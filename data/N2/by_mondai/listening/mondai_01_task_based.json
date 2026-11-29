@@ -1,0 +1,4719 @@
+{
+  "level": "N2",
+  "mondai_info": {
+    "mondai_id": "listening_m1",
+    "section": "listening",
+    "section_name_vi": "Nghe hiểu (聴解)",
+    "mondai_num": 1,
+    "name_jp": "課題理解",
+    "name_vi": "Hiểu vấn đề cần làm",
+    "description": "Nghe đoạn hội thoại và xác định hành động người nói cần thực hiện tiếp theo.",
+    "target_per_exam": 5,
+    "relative_path": "listening/mondai_01_task_based.json"
+  },
+  "total_questions": 120,
+  "questions": [
+    {
+      "id": "n2_201007_p4_q01",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "アパートの情報誌を買いに行く"
+        },
+        {
+          "id": 2,
+          "text": "不動産屋に行く"
+        },
+        {
+          "id": 3,
+          "text": "希望の条件を書きだす"
+        },
+        {
+          "id": 4,
+          "text": "住みたい町を歩く"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で男の人と女の人が話しています。 女の人はこの後何をしますか。男: 青木さん、何見てるの?\n女 : ああ、これ? アパートの情報が載ってる雑誌。 今アパートを探してるんだ。 そういえば、山田君って最近引越ししたんだよね。 どうやって部屋探したの?男: そうだな。 もちろん、 不動産屋にも行ったんだけど、 不動産屋に行く前に、家賃とか日当たりとか、気になる条件をノートに書き出して、整理してみたよ。女:それは一応やったんだけどね。\n男:そうなんだ。あと、 住みたい町に実際に行ってみるといいよ。 運がよければ、歩いているうちによさそうなアパートが見つかるかもしれないし。 住みたい町はもう決まってるの?女:うん、一応候補あるの。 今日はもう授業ないし、これからちょっと行ってみよう女の人はこの後何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1sptrNMA3jrS5kTyy13iCpC-VK4tZjAGZ/preview",
+        "audio_drive_id": "1sptrNMA3jrS5kTyy13iCpC-VK4tZjAGZ"
+      }
+    },
+    {
+      "id": "n2_201007_p4_q02",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "家具がたおれないようにする"
+        },
+        {
+          "id": 2,
+          "text": "背の低い家具を固定する?"
+        },
+        {
+          "id": 3,
+          "text": "避難用のセットを準備する"
+        },
+        {
+          "id": 4,
+          "text": "家族のみんなで避難場所を決める?"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の人が友達と話しています。 女の人は地震に備えて何をしておけばいいですか。女:この間の地震、かなり揺れて怖かったね。 地震が来た時のために、 何かしとかなくちゃって思っ てるんだけど、実際にどういうことをすればいいのかな。男: やっぱり怖いのは家具が倒れることだから、 本棚とか背の高い家具があったら、 かべに固定した ほうがいいよ。女: ああ、でも、うちの家具みんな背が低いから、それは大丈夫かな。男: そっか。 あ、それから、 避難用のセットがある? すぐ持ち出せるように水や食べ物の入れた袋は 必ず用意しといたほうがいいって、 テレビで言ったよ。女: あ、それは持ってないな。 どこで売ってるの?男: デパートとかにあるよ。女: じゃ、 探してみる。男: あとは、うちの人と話し合って、 家族の避難場所を決めておいたほうがいいよ。女:あ、でも、今は家族は皆海外に住んでるから、 それは関係ないかな。 いろいろありがとう。女の人は地震に備えて何をしておけばいいですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1sptrNMA3jrS5kTyy13iCpC-VK4tZjAGZ/preview",
+        "audio_drive_id": "1sptrNMA3jrS5kTyy13iCpC-VK4tZjAGZ"
+      }
+    },
+    {
+      "id": "n2_201007_p4_q03",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "0000 01"
+        },
+        {
+          "id": 2,
+          "text": "0000 02"
+        },
+        {
+          "id": 3,
+          "text": "0503 02"
+        },
+        {
+          "id": 4,
+          "text": "0503 09"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 電話で病院の診察の予約をしようと思っています。今日の午後の診察を予約するには、 どの番号を押せばいいですか。女 : 山川病院自動予約システムです。 最初にご希望のお日にちを4桁の番号で御入力ください。 五月 三日なら0503 となります。 ただし、本日の診察をご希望の方は日にちではなく、 0001 とご入力 ください。 次に、午前中をご希望なら、続けて01、 午後なら02、 特にご希望のない方は09 と入 力してください。今日の午後の診察を予約するには、どの番号を押せばいいですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1sptrNMA3jrS5kTyy13iCpC-VK4tZjAGZ/preview",
+        "audio_drive_id": "1sptrNMA3jrS5kTyy13iCpC-VK4tZjAGZ"
+      }
+    },
+    {
+      "id": "n2_201007_p4_q04",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "田中さんへ会議の時間が変わりました"
+        },
+        {
+          "id": 2,
+          "text": "田中さんへ明日の会議に出席してください"
+        },
+        {
+          "id": 3,
+          "text": "田中さんへサクラ印刷の山川さんに 電話してください"
+        },
+        {
+          "id": 4,
+          "text": "田中さんへサクラ印刷の山川さんが再度電話をくださいます"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人が男の人と電話で話しています。 女の人は同僚の田中さんにどんなメモを書きますか。 女: はい、 富士出版です。男: お世話になっております。 桜印刷の山川ですが、 田中さんはいらっしゃいますか。女: お世話になっております。 あいにく田中は席をはずしておりまして、 2時からミーティングがあ あるので、その前には戻る予定ですが。男: そうですか、 実は先ほど、 私が留守の間、 田中さんからお電話をいただいたようで、明日の会議 の件だと伝言があったんですが。女:そうですか。 では、 田中が戻り次第、 山川さんに折り返しお電話差し上げるよう伝えましょうか。男: お願いできますか。女: はい、かしこまりました。女の人は同僚の田中さんにどんなメモを書きますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1sptrNMA3jrS5kTyy13iCpC-VK4tZjAGZ/preview",
+        "audio_drive_id": "1sptrNMA3jrS5kTyy13iCpC-VK4tZjAGZ"
+      }
+    },
+    {
+      "id": "n2_201007_p4_q05",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "字の間違いを直す"
+        },
+        {
+          "id": 2,
+          "text": "さんこうぶんけんの書き方を直す"
+        },
+        {
+          "id": 3,
+          "text": "グラフを直す"
+        },
+        {
+          "id": 4,
+          "text": "ろんぶんのコピーを3部作る"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で男の学生と先生が話しています。 学生はこの後、まず何をしなければなりませんか。\n男: 先生、 先日お渡しした論文の件なんですが、 見ていただけましたでしょうか。女: うん、よくかけてましたよ。 いくつかの字の間違いがあったのと、参考文献の書き方にちょっと気になる点がありましたけどね。男: あ、はい。女: あとは、このグラフの値、これで正しいですか。男: えーと、 あ、すみません。 直したはずだったんですが、 古いほうのデータです。女: 大事なところだから、 まずはここだけなおして、すぐ見せてください。男: はい、わかりました。女: あ、それから、今年から提出部数が3部になったから、 忘れないでね。学生はこの後、 まず何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1sptrNMA3jrS5kTyy13iCpC-VK4tZjAGZ/preview",
+        "audio_drive_id": "1sptrNMA3jrS5kTyy13iCpC-VK4tZjAGZ"
+      }
+    },
+    {
+      "id": "n2_201012_p4_q01",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "インターネットで調べる"
+        },
+        {
+          "id": 2,
+          "text": "男の学生から本を借りる"
+        },
+        {
+          "id": 3,
+          "text": "図書館へ本を借りに行く"
+        },
+        {
+          "id": 4,
+          "text": "授業のノートを見る"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で女の学生と男の学生が話しています。 女の学生はこの後何をしますか。女: ねえ、 経済学のレポート、 もう書いた?男: うんん、 まだ途中。女 来週の水曜日だよね、 締め切り。 私、 レポートの参考資料が見つからなくて、 困ってるんだ。 インターネットでちょっと調べてみたんだけど。男: 僕が先生の言ってた経済学入門って本、買ったよ。 最初は僕もインターネットで調べて書こうと思ってたんだけど、やっぱりうまく書けそうになくて。女: それ、 今持ってる?男: うん、持ってるよ。 これ。女 : ねえ、悪いんだけど、 一日だけ借りられない?男: あー、 今日、 僕もこれ見ながらレポート書くつもりだからこの本、 図書館にあったから、 借りたら。女: そっか、 行ってみる。男: うん。 授業のノートもけっこう参考になったよ。女: うん、そうだね。 わたしも、 ノートは見てみたんだ。 ありがとう。女の学生はこの後何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1uyxuU_iD9sSOfdXU9RRnnWVq-wrp8PZC/preview",
+        "audio_drive_id": "1uyxuU_iD9sSOfdXU9RRnnWVq-wrp8PZC"
+      }
+    },
+    {
+      "id": "n2_201012_p4_q02",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "サンプルを届ける"
+        },
+        {
+          "id": 2,
+          "text": "工場に電話する"
+        },
+        {
+          "id": 3,
+          "text": "資料を直す"
+        },
+        {
+          "id": 4,
+          "text": "飛行機を予約する"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の人と女の人が出張について話しています。 女の人はこの後何をしなければなりませんか。 男: 出張はもう来週だなあ。 出張に持っていく新製品のサンプル、 届いた? 女: いいえ、それがまだなんです。 今週中には届くことになっておりますが。 男: うーん、 それじゃ、 不安だなあ。 もう一度工場に電話して確認入れといて。女: はい。男: それから、 製品紹介の資料。 前回は分かりにくいって言われた部分があったじゃない? あそこ、 直した?女: はい、修正して机の所に置いておきました。 今度はお客さまに好印象を持っていただけると思います。\n男: あっ、そう。 ありがとう。女: 後で見ておくよ。 飛行機のチッケトは取れてるよね。男: はい、 予約してあります。女の人はこの後何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1uyxuU_iD9sSOfdXU9RRnnWVq-wrp8PZC/preview",
+        "audio_drive_id": "1uyxuU_iD9sSOfdXU9RRnnWVq-wrp8PZC"
+      }
+    },
+    {
+      "id": "n2_201012_p4_q03",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "今いる映画館の前で待つ"
+        },
+        {
+          "id": 2,
+          "text": "もう一つの映画館で待つ"
+        },
+        {
+          "id": 3,
+          "text": "本屋で待つ"
+        },
+        {
+          "id": 4,
+          "text": "喫茶店で待つ"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 電話で女の人と男の人が話しています。女の人はこの後どうしますか。女: はい、 もしもし。男: 遅れてごめん。 今、どこ?女 映画館の前、でも、今日休みみたいだよ。男: えっ?女:どうしよう。男: ごめん。 調べとけばよかった。 ええと、 10分ぐらい歩いたところにもう一つあるけど。女: うん。男: そこはどうかなあ。 そこはやってると思うけど。女: うん。 分からないけど。 とりあえず行ってみる?男: じゃ、 さき行ってて。 場所分かるよね。女: えっ、 分からないよ。 ここで待ってる。男でも、寒いから。 いつもの本屋に入ってて。女: 分かった。 喫茶店の下のところだね。 じゃ、 後で。女の人はこの後どうしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1uyxuU_iD9sSOfdXU9RRnnWVq-wrp8PZC/preview",
+        "audio_drive_id": "1uyxuU_iD9sSOfdXU9RRnnWVq-wrp8PZC"
+      }
+    },
+    {
+      "id": "n2_201012_p4_q04",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "一緒に散歩に行く"
+        },
+        {
+          "id": 2,
+          "text": "車いすを押す練習をする"
+        },
+        {
+          "id": 3,
+          "text": "食事の手伝いをする"
+        },
+        {
+          "id": 4,
+          "text": "仕事の記録を書く"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: お年寄りの介護施設で女の人が男の人に仕事の説明をしています。男の人はこれからまず何をしますか。女: おはようございます。 本日はボランティアに参加していただいてありがとうがございます。 最初 にお願いすることを簡単に説明しますね。男: はい。\n女: 今日は木村さんのお世話を手伝ってもらいます。 木村さんは車椅子をお使いなので、 部屋の移動の時には車椅子を押してください。男: はい。女: 散歩がお好きなので、 午後にでも一緒に庭に散歩に行ってください。男: はい、わかりました。あのう、車椅子を押すのはあまり慣れていないんですが。女:では、 木村さんのところに行く前に練習しましょう。男: ありがとうございます。女:それから、昼食の時は隣に座って食事のお手伝いをしてください。男: はい。女: それと、帰る前に一日の記録をこのファイルに書き込んでください。 よろしくお願いします。男の人はこれからまず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1uyxuU_iD9sSOfdXU9RRnnWVq-wrp8PZC/preview",
+        "audio_drive_id": "1uyxuU_iD9sSOfdXU9RRnnWVq-wrp8PZC"
+      }
+    },
+    {
+      "id": "n2_201012_p4_q05",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "取り消しの人を削除する"
+        },
+        {
+          "id": 2,
+          "text": "参加者を追加する"
+        },
+        {
+          "id": 3,
+          "text": "メールアドレスを削除する"
+        },
+        {
+          "id": 4,
+          "text": "名前を並べ替える"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が研修会について話しています。女の人は参加者リストをどのように直さなければなりませんか。女:あのう、 あしたの研修会の参加者リストのことなんですが。男: ああ、あれね、 取り消しの人はいないんだけどね、 今日参加を申し込んできた人がいたから、付け加えといてくれない?女: はい。男: それから、 あのリスト、 参加者に配るんだったよね。女: はい。男: プライバシーの問題があるから、 メールアドレスは載せない方がいいんじゃない?女: ああ、それは今回全員から許可をいただいてます。男: ああ、そう。女: はい。 あのう、リストの順番は名前のアイウエオ順にしたほうがいいでしょうか。男: いや、それはいいよ。女:はい、では打ちなおしてお持ちします。男:じゃ、 よろしく。女の人は参加者リストをどのように直さなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1uyxuU_iD9sSOfdXU9RRnnWVq-wrp8PZC/preview",
+        "audio_drive_id": "1uyxuU_iD9sSOfdXU9RRnnWVq-wrp8PZC"
+      }
+    },
+    {
+      "id": "n2_201107_p4_q01",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "しりょうをじゅんびする"
+        },
+        {
+          "id": 2,
+          "text": "パンフレットを用意する"
+        },
+        {
+          "id": 3,
+          "text": "めいしを注文する"
+        },
+        {
+          "id": 4,
+          "text": "電子じしょを買う"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話しています。女の人はこれから何をしますか。 女:先輩、来週、海外出張なんですが、特に知っておいたほうがいいことってありますか。 男:会議の資料の準備はできてるんだよね。 女:はい。 男:会社のパンフレット、持った? 女:あっ、そうだ、うっかりしてました。 男:それと、名刺は多めに持って行ったほうがいいよ。前に足りなくなって、慌てて向こうでコピーしたことがあるから。 女:あっ、それは、私も一度失敗したことがあるので、今回はばっちりです。 男:後、電子辞書はもってたよね。 女:はい、大丈夫です。 女の人はこれから何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL/preview",
+        "audio_drive_id": "1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL"
+      }
+    },
+    {
+      "id": "n2_201107_p4_q02",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "先生の都合を聞く"
+        },
+        {
+          "id": 2,
+          "text": "ちんぷんをコピーする"
+        },
+        {
+          "id": 3,
+          "text": "勉強会の日を決める"
+        },
+        {
+          "id": 4,
+          "text": "教室を予約する"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で、女の学生と男の学生が話しています。男の学生は最初に何をしなければなりませんか。 女:夏休み中、ゼミないけど、休みを間も、引き続きみんなで集まって勉強しない?先生は出張でいらっしゃらないから。ゼミの学生だけで、論文を読んだりしましょう? 男:はい、ぜひ、みんなもやりたいって言ってました。ええーと、論文はどうしましょうか。 女:まずは、先週先生が紹介してくださった論文を読みましょうよ。それでいいなら、私、もう持っ出てるから、大丈夫。 男:コピーしたりするのは、僕、やります。 女:コピーは人数が決まってからでいいから、それより日程を調整して? 男:はい、分かりました。みんなにメールしてみます。 女:うん、よろしく。で、日程が固まり次第、教室確保しておいてもらえる? \n男:はい、分かりました。 男の学生は最初に何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL/preview",
+        "audio_drive_id": "1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL"
+      }
+    },
+    {
+      "id": "n2_201107_p4_q03",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "げんこうに自分の経験を入れる"
+        },
+        {
+          "id": 2,
+          "text": "早く話す練習をする"
+        },
+        {
+          "id": 3,
+          "text": "げんこうを短くする"
+        },
+        {
+          "id": 4,
+          "text": "げんこうの表現をやさしくする"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 男の先生と中学生が話しています。留学生はこの後、何をしなければなりませんか。 先生:この間、出してもらったスピーチコンテストの原稿だけどね。 学生:あっ、はい、どうでしたか。 \n先生:うん、「地球を守るためにできること」っていうテーマは面白いね。自分の経験から話し始めるのはなかなかいいと思うよ。 学生:ありがとうございます。 先生:でも、スピーチは五分だったよね。 \n学生:はい。 先生:じゃ、よほど早口で話さないと無理だよ。やっぱり長すぎるなあ。 学生:あぁ、そうですか。じゃ、書き直してみます。あのう、文法、自信なかったんですけど。 \n先生:うん。特に、目に付く間違いなかったんですね。まあ、少し硬い表現もあるけど。このぐらいはいいね。\n留学生はこの後、何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL/preview",
+        "audio_drive_id": "1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL"
+      }
+    },
+    {
+      "id": "n2_201107_p4_q04",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "2500円"
+        },
+        {
+          "id": 2,
+          "text": "3000円"
+        },
+        {
+          "id": 3,
+          "text": "3500円"
+        },
+        {
+          "id": 4,
+          "text": "4000円"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 映画館の窓口で、女の人は料金について聞いています。女の人は全部でいくら支払いますか。 女:すみません、大人二人、子供二人なんですが、あのう、チケットで、いくらですか。 \n男:大人が一枚千円、四歳以上、十五歳以下のお子様は大人の半額になります。 女:じゃあ、上の子は六歳だから、五百円ですね。下の子は三歳なので無料ですか。 男:はい、四歳未満のお子様でお席をご使用にならない場合はチケットは必要ございません。お席をお使いになる場合は子供料金をいただいております。 女:膝に乗せていればいいってことですね。 男:はい、そうです。 女:ずうっとだっこしているのはちょっとつらいかなあ、いいや、五百円だし、この子の分もお願いします。 男:はい。かしこまりました。では、チケットは全部で四枚ですね。 女:はい。それは... 女の人は全部でいくら支払いますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL/preview",
+        "audio_drive_id": "1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL"
+      }
+    },
+    {
+      "id": "n2_201107_p4_q05",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "しりょうをかくにんする"
+        },
+        {
+          "id": 2,
+          "text": "メールでしりょうを送る"
+        },
+        {
+          "id": 3,
+          "text": "けいたい電話にれんらくする"
+        },
+        {
+          "id": 4,
+          "text": "会議に出席する"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の人と女の人が話しています。女の人はこの後まず何をしなければなりませんか。 男:あしたの東事務所との打ち合わせのことなんけれど、僕、その前に別の会議が入ってて、少し遅れるかもしれないんだ。その時は、悪いけど、先に話を進めといてくれないかな。 女:あっ、はい、この前の続きからということでよろしいでしょうか。 男:うん。メールで資料が届いてたんだけど、特に変更点なんかはなかったね。でも確認はしといて。 女:えっ、私のところにはメール、届いてませんけど。 男:えっ、そうなの?じゃあ、急いで送るよ。 女:お願いします。すぐ見ておきますよ。 男:そんなに遅くなることはないと思うけど。何かあったら、携帯のほうに連絡して。じゃよろしくね。 女の人はこの後まず何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL/preview",
+        "audio_drive_id": "1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL"
+      }
+    },
+    {
+      "id": "n2_201112_p4_q01",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "なべを買う"
+        },
+        {
+          "id": 2,
+          "text": "田中さんと話す"
+        },
+        {
+          "id": 3,
+          "text": "お金を集める"
+        },
+        {
+          "id": 4,
+          "text": "花を買う"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で、男の人と女の人が話しています。女の人はこの後まず何をしますか。 男:田中さんが今月いっぱいで退職するから、みんなで何かプレゼントしようと思ってるんだけど。 女:ああ、いいですね。何がいいかな。 男:何かリクエストがあるか聞いてみようと思ってるんだけど。 女:田中さんって、何かほしいものないって、直接聞いてもいいですって言いそうですし。 男:あっ、そうそう。この前、鍋のいいのがほしいとか言ってなかったっけ。料理教室に通い始めたからって。 女:そうでしたね。 男:ああ、でも、もう買っちゃったってこともあるから。それとなく本人に探ってみてよ。それでまだだったら、鍋にしようよ。 女:そうですね。今日のランチの時にでも~。 男:うん、頼んだよ。プレゼント代はその後でみんなから集めて、もしお金が余ったら、それで当日花を買おう。 女:はい、花の注文も私のほうでします。 \n女の人はこの後まず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0/preview",
+        "audio_drive_id": "11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0"
+      }
+    },
+    {
+      "id": "n2_201112_p4_q02",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<img src=\"image/201112N21.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201112N21.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ア"
+        },
+        {
+          "id": 2,
+          "text": "イ"
+        },
+        {
+          "id": 3,
+          "text": "ウ"
+        },
+        {
+          "id": 4,
+          "text": "エ"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 男の人がスポーツクラブに電話をしています。 入会の申し込みの時、男の人は何を持って行かなければなりませんか。 \n男:すみません、そちらのスポーツクラブに入会したいんですが。 女:はい、ありがとうございます。では、一度こちらにお越しいただくことになりますが。 男:はい。 女:こちらに入会申込書がございますので、来ていただいたときに、ご記入をお願いいたします。申み込書には写真が必要ですので、一枚お持ちください。男:はい。 女:それから、身分を証明できるものもお持ちいただけますか。 男:運転免許書でいいですか。 女:はい、けっこうです。それから、申し込み時には入会金3000円をいただくことになっております。 男:すみません。会員の紹介があれば、払わなくてもいいって聞いたんですけど。女:失礼いたしました。その場合は、申込書にその方のお名前を書いていただければけっこうです。 \n男:分かりました。ありがとうございます。 入会の申し込みの時、男の人は何を持って行かなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0/preview",
+        "audio_drive_id": "11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0"
+      }
+    },
+    {
+      "id": "n2_201112_p4_q03",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ボトルの形"
+        },
+        {
+          "id": 2,
+          "text": "お茶の種"
+        },
+        {
+          "id": 3,
+          "text": "開発のコスト"
+        },
+        {
+          "id": 4,
+          "text": "はんばいの方法"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で、男の人と女の人が話しています。男の人は次に何を考えなければなりませんか。 男:部長、ペットボトル入りのお茶の新商品の件なんですが、今、ちょっとよろしいですか。 女:ええ、前回の会議で話した件ね。 男:はい。ペットボトルの形を通常の細長い形ではなく、コーヒーカップのような取っ手のついた形にできないかという話でしたので。 女:ええ。 男:実際に作れるのか、ボトルのメーカーに問い合わせてみたところ、技術的には可能だそうです。 \n女:そう。お茶は商品の種類が多くて競争が激しいから、新しい形で特徴が出されば面白いわね。で、開発にかかるコストは? 男:予算内に収まりそうです。早速、ラベルの検討を始めたいと思いますが、よろしいでしょうか。 女:ちょっと待って。容器の形がこれまでとは違うから、自動販売機では売れないでしょうし、この形をいかすにはどうやって売ればいいか、それが問題ね。 男:そうですね。 女:次回のミーティングまでに、その点を検討しておいてもらえる? 男:分かりました。 男の人は次に何を考えなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0/preview",
+        "audio_drive_id": "11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0"
+      }
+    },
+    {
+      "id": "n2_201112_p4_q04",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "林さんに予定表を送る"
+        },
+        {
+          "id": 2,
+          "text": "予定表の内容をしゅうせいする"
+        },
+        {
+          "id": 3,
+          "text": "林さんに連絡する"
+        },
+        {
+          "id": 4,
+          "text": "出張の準備をする"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 同じ会社の人から、留守番電話にメッセージが入っています。メッセージを聞いた人はこの後すぐ、何をしなければなりませんか。女:あのう、佐藤です。お疲れ様です。先ほど緑のアパートの林さんから新商品の発売についての予定表を送ってほしいと連絡かありました。それで、私のほうから、メールで送付したんですが、再度ご連絡がありまして、何点か内容を確認したい箇所があるそうです。外出するので、携帯のほうにかけてほしいとのことです。林さん明日から海外出張だそうですので、至急お願いします。メッセージを聞いた人はこの後すぐ、何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0/preview",
+        "audio_drive_id": "11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0"
+      }
+    },
+    {
+      "id": "n2_201112_p4_q05",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "1番の薬品"
+        },
+        {
+          "id": 2,
+          "text": "2番の薬品"
+        },
+        {
+          "id": 3,
+          "text": "3番の薬品"
+        },
+        {
+          "id": 4,
+          "text": "4番の薬品"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の実験室で男の学生と女の学生が話しています。 女の学生はどの薬品の容器にラベルを貼りますか。 男: 鈴木さん、昨日作ってもらった四種類の薬品なんだけど、反応を見てくれた? 女:はい。 男:四つのなかで一番いいのを次の実験で使いたいんだ。反応はどうだった? 女:えっと、一番のは紫に、二番と三番は赤に、四番は薄い紫になりました。でも、三番は色が変わるまでに時間がかかって、四十五秒ぐらいでした。ほかは十秒以内に反応したんですけど。 \n男: そうか。次の実験に使いたい薬品は赤く変化するものなんだけど、反応が早いもののほうがいいね。 女:そうですか。 \n男: 使うものにラベル、貼っといてね。 女:はい、分かりました。 女の学生はどの薬品の容器にラベルを貼りますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0/preview",
+        "audio_drive_id": "11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0"
+      }
+    },
+    {
+      "id": "n2_201207_p4_q01",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "申し込み用紙"
+        },
+        {
+          "id": 2,
+          "text": "参加費"
+        },
+        {
+          "id": 3,
+          "text": "りょうしゅう書"
+        },
+        {
+          "id": 4,
+          "text": "じこしょうかいの文"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の事務室で、男の学生と係りの人が話しています。男の学生は交流会当日何を出しますか。 男:来月十日に開催される学生交流会に参加したいんですけど。 女:はい、それでは、この申込用紙に記入してください。それから、参加費として500円お願いします。 男: 申込書、これでいいですか。それから、500円っと。 \n女:はい、確かにお預かりしました。それでは、こちらが領収書です。これはチケットの代わりになりますので、会場へ入る際に必要になります。忘れずにお持ちくださいね。 男:はい。 女:それから、交流会当日、参加者の紹介を載せた印刷物を配りますので、事前にこの用紙に簡単な自己紹介の文を書いて出してください。今月中にここに持ってきてくださいね。 男 : はい、わかりました。 男の学生は交流会当日何を出しますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu/preview",
+        "audio_drive_id": "1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu"
+      }
+    },
+    {
+      "id": "n2_201207_p4_q02",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "りれき書を完成させる。"
+        },
+        {
+          "id": 2,
+          "text": "志望理由書を書き直す"
+        },
+        {
+          "id": 3,
+          "text": "けんこうしんだん書を用意する"
+        },
+        {
+          "id": 4,
+          "text": "せいせきしょうめい書をもらう"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 家で、妹と兄が話しています。妹はこの後何をしなければなりませんか。 女:お兄ちゃん、前相談してた会社に応募しようと思ってるんだけど。書類ちょっと見てくれない? 男:いいよ。 女:ええと、これが必要書類のリストなの。で、こっちが用意した書類。 男:リストのものが揃ってるか確認すればいいんだね。まず、履歴書、これだね。あっ、ここ印鑑が 一押してないよ。 女:ああ、本当だ。押したつもりだったんだけど。今押しちゃうね。ん!これでよしっと。 男:で、次の書類は志望理由書。これか。これ、千字以内だよね。それにしてはちょっと短くないかなあ。もっとたくさん書かないと印象悪いよ。 女:やっぱりそうか。分かった。 男:で、健康診断の結果があって、あれ、成績証明書がないみたいだけど。 女:ああ、ごめん。成績証明書はこれ。さっきもらってきたところで、入れるのを忘れてた。 妹はこの後何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu/preview",
+        "audio_drive_id": "1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu"
+      }
+    },
+    {
+      "id": "n2_201207_p4_q03",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番 <img src=\"image/201207N21.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201207N21.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "1"
+        },
+        {
+          "id": 2,
+          "text": "2"
+        },
+        {
+          "id": 3,
+          "text": "3"
+        },
+        {
+          "id": 4,
+          "text": "4"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 病院で女の人が患者の男の人に薬について説明しています。 男の人は今日の夜、どの薬を塗らなければなりませんか。 女:今日お出しするお薬、こちらになります。 男:はい。 女:ちょっと多いので、ご説明しますね。ええと、痒いうちは朝と夜。この黒い容器の薬を塗ってから、白いほうの薬を塗ってください。ただ、今日はもうこの黒いのは塗ってありますので今日の夜は塗らないで結構です。 男:はい。 女:それで、二三日して、痒くなくなったら、白いのをやめて、この小さい容器の薬に切り替えてください。 男: 黒いのは続けるんですね。 女:はい。二週間はやめないでください。男の人は今日の夜、どの薬を塗らなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu/preview",
+        "audio_drive_id": "1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu"
+      }
+    },
+    {
+      "id": "n2_201207_p4_q04",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "学生カードを受け取る"
+        },
+        {
+          "id": 2,
+          "text": "図書館カードを作る"
+        },
+        {
+          "id": 3,
+          "text": "教科書を買う"
+        },
+        {
+          "id": 4,
+          "text": "とうろくシートを出す"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で事務の人が説明しています。新入生は今日、何をしなければなりませんか。今日です。 男:ええ、これから新入生向けの説明会を実施します。まず、学生カードですが、本日、この説明会の後、学生課でお渡します。このカードは出席確認に使うほか、図書館で本を借りる時にも使います。またこのカードがあれば、大学の中の店で教科書を買う時に割引が受けられます。学生生活の基本となるものですから今日受け取りに行ってください。それから、明日以降授業の登録を受け付けます。登録にはこの授業登録シートを使います。今配ります。 新入生は今日、何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu/preview",
+        "audio_drive_id": "1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu"
+      }
+    },
+    {
+      "id": "n2_201207_p4_q05",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "グラフを見やすくする"
+        },
+        {
+          "id": 2,
+          "text": "最新のデータを使う"
+        },
+        {
+          "id": 3,
+          "text": "ひかくする国を増やす"
+        },
+        {
+          "id": 4,
+          "text": "タイトルを変える"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 男の学生と女の学生が話しています。男の学生はレポートをどのように直しますか。 男:先輩、このレポートをもうすぐ提出なんですけど、ちょっと見てくれませんか。 女:うん、いいよ。「労働に対する意識・日本と世界各国の比較」、へえ、面白そうなタイトルだね。グラフもあってわかりやすいね。あれ、データ、ずいぶん古いけど、いいの? 男:それが調査が10年ごとにしか行われなくて、これでも最新なんです。 女:ふうん、じゃ、仕方ないね。うーん、なんか日本と世界各国の比較っていうタイトルのわりには、比較している国がアジアの3カ国だけっていうのは少なくないかな。 \n男:ああ、確かにそうですね。でも、今からデータ加えるのはちょっと時間ないな。 女:だったら、世界各国じゃなくて、アジアの国との比較にすれば? 男:そうですね。そうします。 女:ほかはこのままでいいんじゃない? 男:そうですか。ありがとうございます。 男の学生はレポートをどのように直しますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu/preview",
+        "audio_drive_id": "1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu"
+      }
+    },
+    {
+      "id": "n2_201212_p4_q01",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "しりょうをさがす"
+        },
+        {
+          "id": 2,
+          "text": "ファイルにしりょうの名前を書く"
+        },
+        {
+          "id": 3,
+          "text": "しりょうをならべなおす"
+        },
+        {
+          "id": 4,
+          "text": "しりょうを分類する方法の案を作る"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話しています。男の人はまず何をしなければなりませんか。 女:この棚、ぜんぜん整理してないみたいだね。資料を探すの大変。 男:そういえば、1年ぐらい片付けてないかもしれません。 \n女:名前すらついてないファイルもあるし、きれいに並べないとね。あのう、悪いんだけど。整理、お願いしてもいい? 男:はい、わかりました。じゃあ、分類しないといけませんね。 女:うん。でも、細かすぎると、かえって使いにくくなると思う。分類の仕方をみんなで話し合ったのほうがいいかもしれないね。来週のミーティングで提案できるように、考えといてくれる? 男:わかりました。じゃ、整理するのはその後ですね。 \n男の人はまず何をしなければなりませんか"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS/preview",
+        "audio_drive_id": "17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS"
+      }
+    },
+    {
+      "id": "n2_201212_p4_q02",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "じゅこうりょう"
+        },
+        {
+          "id": 2,
+          "text": "かいいんしょう"
+        },
+        {
+          "id": 3,
+          "text": "包丁"
+        },
+        {
+          "id": 4,
+          "text": "エプロン"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 電話で、料理教室の人と女の人が話しています。 女の人は料理教室に何を持って行かなければなりませんか。 男:もしもし、若葉料理教室ですが... 女:あっ、こんにちは。 男:この度は料理教室にお申込いただき、ありがとうございます。受講料のご入金の確認ができました。本日、会員証を発送いたしましたので、毎回お持ちください。 女:あ、ありがとうございます。あのう、持ち物のことなんですが、それだけ持っていけばいいんでしょうか。 男:ええ、材料など、こちらで用意しております。 女:あのう、包丁とかって...。 男:ええ、もちろんございます。エプロンもこちらで用意しておりますが、もしご自分のものをお使いになりたいようでしたら、どうぞお持ちください。 女:ああ、はい。なんでも揃ってるんですね。 男:会社からの帰りなので、助かります。 女の人は料理教室に何を持って行かなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS/preview",
+        "audio_drive_id": "17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS"
+      }
+    },
+    {
+      "id": "n2_201212_p4_q03",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "家で本をさがす"
+        },
+        {
+          "id": 2,
+          "text": "本の代金を払う"
+        },
+        {
+          "id": 3,
+          "text": "同じ本を買う"
+        },
+        {
+          "id": 4,
+          "text": "相談カウンターへ行く"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 図書館で男の人と図書館の人が話しています。男の人はまず、何をしなければなりませんか。 男:あのう、ビジネス新時代という本、前に他の本と一緒に返したつもりなんですけど。返してないっていう連絡が来たんです。 \n女:あっ、そうですか。ちょっと確認しますので、図書館カードお貸りしますね。ああ、ビジネス新時代ですね。 男:はい。 女:たしかに、戻って来てないみたいですね。こちらのミスということも考えられますので、ちょっとこちらでも確認してみます。すみませんが、ご自宅の方でももう一度お探しになってみてください。 男:はい。 女:それで、もし探しても見つからないということになりますと、申し訳ないんですけど... 男:あ、本の代金払うことになるんですね。女:あっ、いいえ。同じ本を買って返していただく決まりになってるんです。細かい手続きはその時あちらの相談カウンターでご説明します。 男:はい。 男の人はまず何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS/preview",
+        "audio_drive_id": "17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS"
+      }
+    },
+    {
+      "id": "n2_201212_p4_q04",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "",
+          "image_path": "image/201212N21.png"
+        },
+        {
+          "id": 2,
+          "text": "",
+          "image_path": "image/201212N22.png"
+        },
+        {
+          "id": 3,
+          "text": "",
+          "image_path": "image/201212N23.png"
+        },
+        {
+          "id": 4,
+          "text": "",
+          "image_path": "image/201212N24.png"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 電話で、女の人と男の人が話しています。男の人はポスターにどのような顔を描きますか。 女:えーと、ポスターに描いてもらう絵の人の顔なんだけど、シンプルなのがいいと思うの。 男:うん。 女:丸の中心にちっちゃい鼻と口があって...。 男:目は点みたいなのでいいの? 女:うーん。点じゃ印象が薄いから、周りに丸を書き加えるといいと思うんだよね。 男:なるほど。 女:それで、目の間隔が空いてると、虫っぽく見えちゃうでしょ? 男:たしかにそうかもね。 女:そう、だから、寄せる感じで... 男:わかった。 男の人はポスターにどのような顔を描きますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS/preview",
+        "audio_drive_id": "17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS"
+      }
+    },
+    {
+      "id": "n2_201212_p4_q05",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ボランティア活動をする"
+        },
+        {
+          "id": 2,
+          "text": "けんしゅうに参加する"
+        },
+        {
+          "id": 3,
+          "text": "申込書に記入する"
+        },
+        {
+          "id": 4,
+          "text": "都合のいい曜日をれんらくする"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 市役所で女の学生と職員が話しています。女の学生はこの後、まず何をしますか。 女:あのう、通訳ボランティアをしたいんですけど、申込書、書いてきたんですが、こちらでよろしかないでしょうか。 \n男:はい、ありがとうございます。ええと、ボランティアをされる方は活動に先立って、研修を受けていただくことになっております。実は、ちょうどう今から研修があるんですが、参加されますか。次の研修は二週間後ですので、改めてお越しいただいてもかまいませんが...。 女:今日受けられるんだったら、お願いします。 男:はい、大丈夫です。えーそれでは、申込書をちょっと確認させていただきますね。 女:はい。 男:あっ、ここにボランティア可能な曜日を書いていただけますか。 女:すみません。バイトを始めたばかりで、スケジュールがまだはっきりわからないんです。 男: じゃあ、そこは後で記入するということでお預かりしときますね。近いうちに、都合のいい曜日お知らせください。 女:はい。 女の学生はこの後、まず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS/preview",
+        "audio_drive_id": "17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS"
+      }
+    },
+    {
+      "id": "n2_201307_p4_q01",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ていあん書だけ"
+        },
+        {
+          "id": 2,
+          "text": "ていあん書とカタログ"
+        },
+        {
+          "id": 3,
+          "text": "ていあん書と見積もり書"
+        },
+        {
+          "id": 4,
+          "text": "カタログと見積もり書"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話しています。男の人は打ち合わせに何を持っていきますか。 女:午後から、朝日商事との打ち合わせですよ。持っていくもの、準備できていますか。 男:はい。提案書とカタログと見積書でいいでしょうか。 女:うん、提案書はもちろん、カタログも渡しておきましょう。見積もりは、もう少し話を詰めたうえでのほうがいいんじゃないですか。 男:そうですか。今の段階で出せる数字くらいは出しておいたほうがいいかと思いまして。 女:うーん、お金が絡むことは慎重にしましょう。 男:はい、わかりました。 男の人は打ち合わせに何を持っていきますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3/preview",
+        "audio_drive_id": "12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3"
+      }
+    },
+    {
+      "id": "n2_201307_p4_q02",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "駅で女の人を待つ"
+        },
+        {
+          "id": 2,
+          "text": "ホールの入口の前でならぶ"
+        },
+        {
+          "id": 3,
+          "text": "席に座って待つ"
+        },
+        {
+          "id": 4,
+          "text": "チケットを買う"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 携帯電話で女の人と男の人が話しています。男の人はこれからどうしますか。 女:もしもし。 男:もしもし、鈴木さん、今どこ?僕、もうコンサートホールの前に着いているよ。女:ごめん、電車が遅れていて、今やっと駅に着いたところなの。あと15分ぐらいかかる。 男:わかった。チケット売り場の前あたりで待ってるよ。 女: 悪いけど、先に入口の前で並んでてくれる?今日のコンサートは自由席だから、早く入らないといい席、とれないから。 男:でも、僕はチケット、持っていないから、入れないよ。二枚とも鈴木さんが持っているじゃない? 女:大丈夫。ホールが開いて、入場しはじめるまでには着けると思うから。 男:わかった。 男の人はこれからどうしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3/preview",
+        "audio_drive_id": "12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3"
+      }
+    },
+    {
+      "id": "n2_201307_p4_q03",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "図書館の部屋を予約する"
+        },
+        {
+          "id": 2,
+          "text": "案内のメールを出す。"
+        },
+        {
+          "id": 3,
+          "text": "進行役をいらいする"
+        },
+        {
+          "id": 4,
+          "text": "新しい会員リストを作る"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で男の学生と女の学生が話しています。男の学生はこの後まず何をしなければなりませんか。 男: 来月の勉強会、どうなった? 女:来月はいつもの部屋、使えないんだ。工事中で。で、図書館の会議室、借りといたよ。 男:ああ、そうなんだ。 女:みんなにメール、回しといてくれる? 男:うん、わかった。女:あっ、その前に進行役、一人決めなきゃ、それ、決めないと案内を出せないよね。 男:ああ、まだやってない人、3人ぐらいいたよね。 女:うん、新しい会員リストをつくってあるから、それで確認してお願いしといて。 男:オケッ。 男の学生はこの後まず何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3/preview",
+        "audio_drive_id": "12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3"
+      }
+    },
+    {
+      "id": "n2_201307_p4_q04",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "しんせいの理由書"
+        },
+        {
+          "id": 2,
+          "text": "がくせいしょうのコピー"
+        },
+        {
+          "id": 3,
+          "text": "すいせん書"
+        },
+        {
+          "id": 4,
+          "text": "成績しょうめい書"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で係りの人が奨学金について話しています。学生は申請用紙のほかに、何を出さなければなりませんか。女:新入生のみなさん、ご入学おめでとうございます。これから、奨学金の申請に必要な書類について説明をします。えー、まず今配った申請用紙を見てください。ここには名前と住所、申請する理由を書きます。申請理由は選考の際に、重要なポイントになりますので、きちんと書いてください。学生番号も必ず書いてください。番号は学生証に載っていますから、間違えないようにお願いします。それから、推薦書が必要です。推薦書は担当の先生にお願いして書いてもらってください。通常は成績証明書も必要なのですが、みなさんにはすでに高校の時のものを出してもらっていますから、今回改めて出す必要はありません。 学生は申請用紙のほかに、何を出さなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3/preview",
+        "audio_drive_id": "12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3"
+      }
+    },
+    {
+      "id": "n2_201307_p4_q05",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "報告書の数字をしゅうせいする"
+        },
+        {
+          "id": 2,
+          "text": "報告書の電子ファイルを部長に送る"
+        },
+        {
+          "id": 3,
+          "text": "メモをシュレッダーにかける"
+        },
+        {
+          "id": 4,
+          "text": "報告書をいんさつする"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の人と女の人が話しています。男の人は今日これから何をしなければなりませんか。 男:部長、先日ご一緒した視察の報告書をまとめました。これなんですが。 女:遅い時間までありがとう。あっ、言い忘れていたけど、ここの数字、後から変更が生じたのよ。 男:そうですか。では、確認して新しいものを反映させておきます。 女:悪いわね。あっ、この報告書の電子ファイル、わたし宛に送ってって頼んでたと思うけど、修正も出たから、送るのは全部修正が済んでからにしてくれる? 男:はい、わかりました。それから、これ、部長からお預かりしていた視察のときのメモですが。 女:まとめてくれたなら、もう要らないわね。個人情報もあるし、帰る前にシュレッダーにかけて、捨てておいてください。 男:承知しました。じゃ、数字を修正しておきます。女:今日はもうこんな時間だし、あしたに回して。今晩報告書にじっくり目を通しておくわね。ほかにも修正が出るかもしれないから、印刷は全部確認したあとでお願いします。 \n男:わかりました。では、今日はこれだけやったら失礼します。 男の人は今日これから何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3/preview",
+        "audio_drive_id": "12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q01",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "事務所で教室使用願の紙をもらう"
+        },
+        {
+          "id": 2,
+          "text": "クラブのミーティングに出席する"
+        },
+        {
+          "id": 3,
+          "text": "先生にはんこを押してもらう"
+        },
+        {
+          "id": 4,
+          "text": "女の学生にレシートを渡す"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で女の学生と男の学生が話しています。男の学生はこの後まず何をしなければなりませんか。 \n女:斉藤君、事務所に教室の使用願い出してくれた? 男:え?使用願い?何だっけ? 女:ほら、来週のクラブのミーティングで使う教室よ。結構出席者多いから、大きい教室借りないと。 男:ごめんごめん、忘れるところだった。えーと、手続きって? 女:事務所で用紙をもらってね。申し込むときは、先生のはんこもいるよ。それから斉藤君、新入生歓迎会の準備でお金立て替えてくれてたでしょう?この分返すから、レシートくれる? 男:今日は持ってないから、来週のミーティンの時持ってくる男の学生はこの後まず何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1otOMoVek429yq9GjI6UtkFEXkL9hTVzz/preview",
+        "audio_drive_id": "1otOMoVek429yq9GjI6UtkFEXkL9hTVzz"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q02",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "デザインを作り直す。"
+        },
+        {
+          "id": 2,
+          "text": "予算を見直す"
+        },
+        {
+          "id": 3,
+          "text": "デザインの意味を部長に話す"
+        },
+        {
+          "id": 4,
+          "text": "客観的なデータを取る"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話してしています。女の人はこの後まず何をしますか。女:先輩、あの缶ジュースのデザイン、やり直しになりそうなんです。この間のプレゼン、部長の反応が良くなくて、今までのから、あまり変えないほうがいいんじゃないかって。予算の問題は繰り返したんですけど。 男:新しいデザインの意味、ちゃんと部長に伝わったの? 女:ええ、デザインに込めた意味とか、色の持つ意味とか、力を入れて説明したつもりです。 男:うん。客観的なデータは示した? 女:あ、いいえ、特には。 男:消費者の声も大事だから、好感度とか調べてみたら?具体的な数字があれば、説得力もあるし、それでもだめなら、またいちから新しくデザインし直すしかないけど。 女:そうですね。至急取り掛かります。 女の人はこの後まず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1otOMoVek429yq9GjI6UtkFEXkL9hTVzz/preview",
+        "audio_drive_id": "1otOMoVek429yq9GjI6UtkFEXkL9hTVzz"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q03",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "飛行機の便を変える"
+        },
+        {
+          "id": 2,
+          "text": "ホテルの予約をキャンセルする"
+        },
+        {
+          "id": 3,
+          "text": "社長の出張の日程を確認する"
+        },
+        {
+          "id": 4,
+          "text": "社長にホテルで休むかどうかを聞く"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の人と女の人が話しています。女の人はまず何をしますか。 男:佐藤さん、この問お願いした社長の海外出張の件だけど、ちょっと日程変更が出ちゃったんだよね。飛行機の便を適当の時間に変更するようにって言われてるんだけど。 女:はい、どういう変更ですか。 男:社長は17日の午後に掛国する予定だったんだけど。その日の朝 10 時から日本で会議が入ったから、飛行機は前日の便にしてほしいんだっさて。16日は昼間でしか予定が入っていないから、夕方以降の便だったら、大丈夫だよね。 女:はい。ホテルもキャンセルですね。 男:いや、最終日の宿泊どうするかは、飛行機の時間次第だね、飛行機が深夜の出発だったら、それまですこしでもホテルで休まれたほうがいいんじゃない? 女:あっ、そうですね。 男:じゃ、帰国便が確定し次第、社長にご連絡して、ホテルで休まれるかどうか希望お伺いして。 女:はい、わかりました。女の人はこの後まず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1otOMoVek429yq9GjI6UtkFEXkL9hTVzz/preview",
+        "audio_drive_id": "1otOMoVek429yq9GjI6UtkFEXkL9hTVzz"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q04",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "アルバイト先の友達に譲る"
+        },
+        {
+          "id": 2,
+          "text": "ボランティア団体に寄付する"
+        },
+        {
+          "id": 3,
+          "text": "リサイクルショップに売る"
+        },
+        {
+          "id": 4,
+          "text": "インターネットで売る"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の留学生と男の留学生が話しています。女の留学生はいらなくなったものをどうしますか。 女:いよいよ卒業だね、国に帰るんで、家具とか電気製品、いらなくなるんだけど、どうしたらいいかな。 男:僕の場合は、アルバイト先の友達にゆずるんだ。 女:それはいいね。私のもまだ十分使えるから、捨てるのもったいなくて。 男:この間、大学の掲示板で見たんだけど、先輩の家具を引き取って新入生にあげる活動をしているボランティア団体があるんだって、連絡すれば、取りに来てくれるから、そこにきふすれば? \n女:ええ、いいね。 男:それが、リサイクルショップに売るっていうのもいいよね。ああ、だけど、電気製品の古いのは買い取ってくれないかも。 女:そうなんだ。あっ、インターネットでの販売はどう?写真載せて、買いたい人と直接やり取りするやつ。お店まで持っていく必要がないから、楽でいいかなって思ったんだけど。 男:ああ、それは避けたほうがいいと思うよ。受け渡すとか、お金のこととか、トラブルもあるって聞くし。女:そっか。 \n男:やっぱり、新入生に喜んでもらうのはいいんじゃない。手間かかんないし。 女:うん。じゃ、そうしよう。女の留学生はいらなくなったものをどうしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1otOMoVek429yq9GjI6UtkFEXkL9hTVzz/preview",
+        "audio_drive_id": "1otOMoVek429yq9GjI6UtkFEXkL9hTVzz"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q05",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "郵便局で資料を送る"
+        },
+        {
+          "id": 2,
+          "text": "資料の到着時間を調べる"
+        },
+        {
+          "id": 3,
+          "text": "山口課長に電話をかける"
+        },
+        {
+          "id": 4,
+          "text": "送り先の住所を調べる"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 山口課長からの留守番電話のメッセージを聞いています。課長からのメッセージを聞いたあと、まず何をしなければなりませんか。\n山口課長:あっ、もしもし、山口だけど、会社に電話したら、外出中ということだったんで、携帯のほうに連絡しました。今大阪に向かってるとこなんだけど、明日の会議で使う資料、会社に忘れちゃって。申し訳ないんだけど、資料の場所君しか分からないから、戻ったら、すぐに郵便局に行って速達で大阪のホテルに送ってほしいんだ。で、郵便出すとき、到着時間かくにんしてくれる?うん、とりあえず、これを聞いたら、折り返し僕のほうにかけてくれない?あて先も教えたいし、悪いけど、よろしく。課長からのメッセージを聞いたあと、まず何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1otOMoVek429yq9GjI6UtkFEXkL9hTVzz/preview",
+        "audio_drive_id": "1otOMoVek429yq9GjI6UtkFEXkL9hTVzz"
+      }
+    },
+    {
+      "id": "n2_201407_p4_q01",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "皿を洗う"
+        },
+        {
+          "id": 2,
+          "text": "料理を運ぶ"
+        },
+        {
+          "id": 3,
+          "text": "料理の名前を覚える"
+        },
+        {
+          "id": 4,
+          "text": "店の中をそうじする"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: レストランで男の人がアルバイトの女の人に仕事の説明をしています。女の人はこの後まず何をしなければなりませんか。 男:おはようございます。今日からよろしくお願いします。 女:よろしくお願いします。 \n男:仕事は、初めのうちは主に調理場で洗いをしてもらいます。慣れてきたら、お客さんに料理を運んでもらいます。メニューはたくさんありますが、料理の名前は少しずつ覚えていればいいから、心配しないでください女:はい。男:えーと、今日は店の掃除から始めましょう。で、開店時間になったら調理場に入って皿洗いを手伝ってもらいます。何かあったら聞いてください。 女:はい。男:では、よろしくお願いします。女の人はこの後まず何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N/preview",
+        "audio_drive_id": "1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N"
+      }
+    },
+    {
+      "id": "n2_201407_p4_q02",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "みどり工業の人と会議をする"
+        },
+        {
+          "id": 2,
+          "text": "のうひんのにっていを調整する"
+        },
+        {
+          "id": 3,
+          "text": "じょうしと価格について話し合う"
+        },
+        {
+          "id": 4,
+          "text": "話し合いの報告書を作成する"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話しています。女の人はまず何をしなければなりませんか。 女:課長、みどり工業から製造の依頼があった部品の件で、あちらの担当の方と話してまいりました。 男: どうでしたか。話はうまく進みそうですか。 女:いえ、なかなか難しくて...。まず、こちらが提示した価格と、あちらの予算とが合わないのが一番の問題でしょうか。それと、あちらが納品を希望している日とこちらが納品できそうな日のスケジュールも今のところ合っていません。 男:予算と日程ですか。それは大きな問題ですね。日程については明日以降会議を開いた上で調整しましょう。価格については部長とも相談する必要がありますから、とりあえずすぐに今日の話し合いの報告書を作ってください。細かい話はその後にしましょう。 \n女:はい、わかりました。あ、でも、部品のサンプルについては担当の方の反応は良かったと思います。 男:そう、それはよかった。 女の人はまず何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N/preview",
+        "audio_drive_id": "1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N"
+      }
+    },
+    {
+      "id": "n2_201407_p4_q03",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "グループを決める"
+        },
+        {
+          "id": 2,
+          "text": "調査をする"
+        },
+        {
+          "id": 3,
+          "text": "先生にテーマを知らせる"
+        },
+        {
+          "id": 4,
+          "text": "発表のしりょうを出す"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 先生が学生に授業の課題について説明しています。学生は今週中に何をしなければなりませんか。男:えー、この授業では最後にグループ発表をしてもらいます。関心を持ったテーマについて簡単な調査をして、それをまとめてください。発表は最後の授業の日にします。あと2か月ありますね。えーと、グループはこの前の実習で決めたのと同じです。覚えてるよね。で、テーマだけど、早めに決めて、そうだなあ、今週の終わりまでに僕のところに出してください。発表資料は発表の1週間前までに提出してください。\n学生は今週中に何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N/preview",
+        "audio_drive_id": "1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N"
+      }
+    },
+    {
+      "id": "n2_201407_p4_q04",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "",
+          "image_path": "image/201407N21.png"
+        },
+        {
+          "id": 2,
+          "text": "",
+          "image_path": "image/201407N22.png"
+        },
+        {
+          "id": 3,
+          "text": "",
+          "image_path": "image/201407N23.png"
+        },
+        {
+          "id": 4,
+          "text": "",
+          "image_path": "image/201407N24.png"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で、女の人と男の人が話しています。男の人は会場をどのようにしますか。 >女:明日、朝9時からの研修会の会場なんだけど、会議室の椅子、並べ替えといてもらえますか。 男:はい。わかりました。参加者は何人程度ですか。 女:えー、8人だったかな。 男:8人ですね。 女:ええ。えー、それで、いつもは前を向いて、スクリーンで資料を見せながらの講義形式だけど、明日は話し合いが中心だから、参加者同士顔がよく見えるようにしてもらえるとありがたいんだけど。机は全部横へやってもらって、部屋の隅のほうに、全員互いに顔が見えるようにお願いします。 男:わかりました。 男の人は会場をどのようにしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N/preview",
+        "audio_drive_id": "1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N"
+      }
+    },
+    {
+      "id": "n2_201407_p4_q05",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ポスターを張る場所を増やす"
+        },
+        {
+          "id": 2,
+          "text": "ホームページをじゅうじっさせる"
+        },
+        {
+          "id": 3,
+          "text": "新聞や雑誌に案内を出す"
+        },
+        {
+          "id": 4,
+          "text": "経験ほうふな相談員を募集する"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 市役所で男の職員と女の職員が話しています。女の職員は何をしなければなりませんか。 男:去年オープンした市民相談室、あまり利用者が増えていないようだけど。まだみんなに知られてないのかな。 女:そうですね。市のお知らせに案内を載せたり、いろいろな所にポスターを張ったりしてるんですが。 男:市のホームページには? 女:はい。もう出してます。 男:そう。うーん、市のお知らせだけじゃなくて、新聞や雑誌なんかにも出してみて。費用は出せるから。 女:はい。 男:利用者の反応はどうなの?確かアンケートをとってたよね。 女:ええ。経験豊富な相談員が担当してますから、アンケートでも、いいアドバイスがもらえたという回答が多かったです。男:そうか。そこはいいのか。じゃ、さっき言ったこと、お願いしま 女:はい。やっておきます。 女の職員は何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N/preview",
+        "audio_drive_id": "1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N"
+      }
+    },
+    {
+      "id": "n2_201412_p4_q01",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ホテルの予約のへんこう"
+        },
+        {
+          "id": 2,
+          "text": "会議室の予約のへんこう"
+        },
+        {
+          "id": 3,
+          "text": "工場へのれんらく"
+        },
+        {
+          "id": 4,
+          "text": "しりょうのじゅんび"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の人と女の人が話しています。女の人はこれからまず何をしますか。 男:木村さん、本社の社長がこちらに視察にいらっしゃる件なんだけど、予定が早まって来週になったこと、知って 女:はい、伺っております。ホテルの予約は変更しておきました。会議室も変更してあります。 男:そうか。見学する工場への連絡もすんでいるかな。 女:はい、済んでいます。ただ、資料の準備がなかなか....。 男:えっ、間にあわせてよ。 女:はい、急いでやります。あのう、お見えになるのは社長を含めて三人ということでよろしいでしょうか。 男:ああ、きいていない?四人になったんだよ、増えたんだ。あっ、泊まるとこ、大丈夫? \n女:ああ、それは伺っておりませんでしたので。男:そう。じゃ、先にそっちからやって。女:はい。女の人はこれからまず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9/preview",
+        "audio_drive_id": "1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9"
+      }
+    },
+    {
+      "id": "n2_201412_p4_q02",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "対象者の年代を変える"
+        },
+        {
+          "id": 2,
+          "text": "対象者数を増やす"
+        },
+        {
+          "id": 3,
+          "text": "質問内容を変える"
+        },
+        {
+          "id": 4,
+          "text": "質問のこうもく数を増やす"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で女の先生と男の学生が話しています。学生はアンケート調査の計画をどう変えますか。女:卒業論文のアンケート調査の計画書、昨日、ざっと見てみたんだけど。男:はい。女:調査の対象者が二十代の社会人っていうのは目の付け所はいいんだけど、男性が十人、女性が十人って。 男:すみません。社会人の知り合いがそのぐらいしかいなかったんで。女:質問のほうは内容もおもしろいし、項目数も結構あって、これでちゃんと調査すればいろんなことが明らかになると思うんだけど、残念よね。知っている人が少ないからといってこれじゃ分析のしょうがないでしょう。男:はあ。女:卒業した先輩にこたえてもらうとか、紹介してもらうとかしてこの点を解決してください。 男:わかりました。学生はアンケート調査の計画をどう変えますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9/preview",
+        "audio_drive_id": "1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9"
+      }
+    },
+    {
+      "id": "n2_201412_p4_q03",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "リハーサルをする"
+        },
+        {
+          "id": 2,
+          "text": "いしょうを作る"
+        },
+        {
+          "id": 3,
+          "text": "発表会の会場を見に行く"
+        },
+        {
+          "id": 4,
+          "text": "ブロから手品のぎじゅつを習う"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 市民サークルで男の先生が話しています。メンバーは来週のサークルの活動日に何をしますか。男: 私たち手品サークルの発表会まであと一ヶ月ですね。その前の週にはリハーサルを行いますので、準備期間は実質あと三週間です。衣類装は担当の佐藤さんが来週の活動日までに製作してくれます。来週の活動日なんですが、私は発表会の会場を見に行くので練習には来られません。そのかわり、その日はプロとして手品をしている方を講師におよびしていますので、発表会の前に見せ方のコツなどを学びましょう。メンバーは来週のサークルの活動日に何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9/preview",
+        "audio_drive_id": "1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9"
+      }
+    },
+    {
+      "id": "n2_201412_p4_q04",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "窓口に申込書をていしゅつする"
+        },
+        {
+          "id": 2,
+          "text": "インターネットでしんせいする"
+        },
+        {
+          "id": 3,
+          "text": "しんせいのじょうけんを確かめる"
+        },
+        {
+          "id": 4,
+          "text": "窓口に理由書をていしゅつする"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の事務室で男の学生と事務の人が話しています。男の学生は駐車場を借りるために今日何をしなければなりませんか。 \n男:あのう、すみません、駐車場の使用許可書の中をしたいんですが。 女:学生用の駐車場のことですね。締め切りは今日なんで、今日中に手続きしてください。 男:そうですか。申し込みってこの窓口でできるんですか。 女:申し込みはウェブ上でするんですよ。大学のホームページを見ればすぐわかりますから。 男:はい。 \n女:あっ、学内の駐車場を申請するには自宅と大学の距離とかいろいろ条件があるのは知っていますか。 男:はい、それは知っているんですけど...あのう、うち、許可の範囲にはいらないんですけど、最近研究で帰りが遅くなることも多くて車じゃないと本当に不便なんです。 女:そうですか。えーと、それでは先に申請をしておいて、追加で理由書を提出してもらえますか。書き方は何でもいいので理由を書いて今日中に判を押して持ってきてください。 \n男:今日印鑑を持っていないんですけど。 女:じゃ、あしたで。 男:はい。 男の学生は駐車場を借りるために今日何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9/preview",
+        "audio_drive_id": "1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9"
+      }
+    },
+    {
+      "id": "n2_201412_p4_q05",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ニーズ調査を行う"
+        },
+        {
+          "id": 2,
+          "text": "試作品の量を見直す"
+        },
+        {
+          "id": 3,
+          "text": "試作品の調理法を見直す"
+        },
+        {
+          "id": 4,
+          "text": "試食会のじゅんびをする"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の社員と部長が新商品について話しています。男の社員はこのあと何をしなければなりませんか。 男: 小山部長、こちら新しく開発したお弁当の試作品なんですが。 女:うん。あっ、結構ボリュームがあるけど、ターゲットは?男:二十代から三十代のビジネスマンです。女:ああ、それでご飯が大盛りでおかずもフライがおおいのね。でも若い男性の食事って普段カロリーが高くなりがちだから、むしろ健康的なものの方が受けるんじゃないかな。ニーズ調査の結果は? 男:はい、社内の男性社員を対象に実施したところ、確かに低カロリーで健康的な食事を求める声もあったんですが。やっぱり量を求める声や肉が食べたいっていう声が多くて。 女:じゃ、例えばこの肉を揚げるんじゃなくてやいてみたら?全体のボリュームはかえずにカロリーを抑えられるんじゃない? 男:ああ、それならどちらのニーズにも応えられます。 女:じゃ、ほかのおかずも含めてその線で、再検討してみてくれる?完成したら試食会を開いて社内で試食してみましょう。そっちの準備はすすめておくから。 男:わかりました。 男の社員はこのあと何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9/preview",
+        "audio_drive_id": "1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9"
+      }
+    },
+    {
+      "id": "n2_201507_p4_q01",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "案内のメールを送る"
+        },
+        {
+          "id": 2,
+          "text": "学校の先生にちらしを配る"
+        },
+        {
+          "id": 3,
+          "text": "じゅくにちらしを持っていく"
+        },
+        {
+          "id": 4,
+          "text": "ちらしにイラストを加える"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 町の文化センターで女の職員と男の職員が話しています。女の職員はこのあと何をしますか。 女:あのう、来週開催する子供の教育に関する講演会、まだ申し込みが 50人しかないんですけど。 男:え?50 人か。会場は200人は入るところだよね。 女:はい。センターの利用登録者に一斉メールを送ってお知らせしたんですが。男:いいテーマなのに、もったいないな。子どもの教育の話だし、関心は高いと思うんだけどな。 女:そうですよね。 男:今からでも、どこかちらしを置いてもらえるところを探してみよう。市内の学校の先生方には配ってあるから。そうだなあ、近くの塾に頼みに行ってくれる?女:はい。あのう、今のちらし文字ばかりでぜんぜん目立たないですよね。少しイラストを加えたりして作り直しましょうか。 男:うーん。いい考えだけど、とにかくもう時間がないからね。 女:はい、わかりました。 女の職員はこのあと何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1dE3B4uRLYv_T9JEzVf3GdPKz96oLV04I/preview",
+        "audio_drive_id": "1dE3B4uRLYv_T9JEzVf3GdPKz96oLV04I"
+      }
+    },
+    {
+      "id": "n2_201507_p4_q02",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "食料品を買いに行く"
+        },
+        {
+          "id": 2,
+          "text": "電球を取り替える"
+        },
+        {
+          "id": 3,
+          "text": "庭の手入れをする"
+        },
+        {
+          "id": 4,
+          "text": "食事を作る"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 高齢者を支援するボランティアの男の人と女の人が話しています。男の人はこのあとすぐ何をしますか。 男:こんにちは。ボランティアの佐藤です。お手伝いにきました。 女:あ、佐藤さん、いつもありがとう。この間は、食料品を買いに行ってもらって助かったわ。 男:いいえ、重いものを買うときはいつでもおっしゃってください。 女:ありがとう。電球を取り替えたりするのもお願いできるの? 男:ええ、もちろん。どこのですか。 女:ああ、いいえ、今は大丈夫なんだけど。そろそろ切れるころだと思ってね。 男:そうですか。 女:このごろ庭の雑草が気になってて、今日はそれをお願いできるとありがたいと思ってたんだけど。 男:もちろんです。あ、それから僕、料理もけっこう得意なんですよ。食べたいものがあったら作りますから、言ってください。 女:あら、すごいわね。でも、それくらいは自分でしないとね。 男:そうですか。じゃ、さっそく取り掛かりますね。 男の人はこのあとすぐ何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1dE3B4uRLYv_T9JEzVf3GdPKz96oLV04I/preview",
+        "audio_drive_id": "1dE3B4uRLYv_T9JEzVf3GdPKz96oLV04I"
+      }
+    },
+    {
+      "id": "n2_201507_p4_q03",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "おみやげを買いに行く"
+        },
+        {
+          "id": 2,
+          "text": "ひしょかに相談に行く"
+        },
+        {
+          "id": 3,
+          "text": "観光案内の計画を立てる"
+        },
+        {
+          "id": 4,
+          "text": "おみやげのこうほを課長に伝える"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の人と女の人が話しています。女の人はこの後まず何をしなければなりませんか。 男:田中さん、ちょっといいかな。 女:はい、課長。なんでしょうか。 男:来月海外からお客さんが来るんだけど、何か気が利いたお土産、用意してもらえないかな、二人分。お帰りになる際に渡したいんだ。 女:はい、その方たち、日本ははじめてですか。 男:いや、もう何度も来てるな。 女:じゃ、けっこう難しいですね。 \n男:たしか、去年は秘書課の人が用意してたから、何かアドバイスもらってみて?同じものにならないようにね。 女:はい。あのう、今回、どこか観光地を案内したりするんでしょうか。訪れた土地の名産品なんか、喜ばれると思うんですが。 男:うん、なんとか時間がとれないか調整してみたんだけど、どうにも仕事のスケジュールが厳しくてね、今回は。 女:そうですか。 男:じゃ、候補が決まったら、知らせてくれる?来週だから、急いでね。 女:はい。女の人はこの後まず何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1dE3B4uRLYv_T9JEzVf3GdPKz96oLV04I/preview",
+        "audio_drive_id": "1dE3B4uRLYv_T9JEzVf3GdPKz96oLV04I"
+      }
+    },
+    {
+      "id": "n2_201507_p4_q04",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "イベント前日の午前中"
+        },
+        {
+          "id": 2,
+          "text": "イベント前日の午後"
+        },
+        {
+          "id": 3,
+          "text": "イベンド当日の午前中"
+        },
+        {
+          "id": 4,
+          "text": "イベント当日の午後"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 留守番電話のメッセージを聞いています。荷物をいつ届くように送らなければなりませんか。 男: 白鳥ホテルの渡辺と申します。お世話になっております。このたびはイベント会場として私どものホテルをお選びいただき、ありがとうございます。来月七日のイベントで使われる荷物の件ですが、会場が前日の六日の夜までほかのイベントで使われておりまして、事前に送りいただきましても会場でお預かりできない状況です。申し訳ございません。宅配便は時間指定ができますので、恐縮ではございますが、七日の午前中に着くようにお送りいただけないでしょうか。イベントは夜六時スタートですから、準備は十分間に合うと思います。どうぞよろしくお願いいたします。 荷物をいつ届くように送らなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1dE3B4uRLYv_T9JEzVf3GdPKz96oLV04I/preview",
+        "audio_drive_id": "1dE3B4uRLYv_T9JEzVf3GdPKz96oLV04I"
+      }
+    },
+    {
+      "id": "n2_201507_p4_q05",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "こうせいを考え直す"
+        },
+        {
+          "id": 2,
+          "text": "去年のデータをくわしくぶんせきする"
+        },
+        {
+          "id": 3,
+          "text": "一昨年以前のデータを集める"
+        },
+        {
+          "id": 4,
+          "text": "今後の課題をていじする"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で女の学生と先生が話しています。女の学生はまず何をしなければなりませんか。 女:先生、卒論の第三章、読んでいただけましたか。 男:うん、地域経済の現状について、よく分析してあると思いましたよ。\n構成もしっかりしてるし。ただ、扱っているデータが去年のだけだったけど、もう少し遡って収集する必要がありますね。 女:はい。 男:この分野では、長期的な視点が欠かせないと思いますよ。今後どのような課題に取り組むべきかという提案も、まあ、それによって変わっなってきますから。 \n女:はい。ありがとうございます。女の学生はまず何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1dE3B4uRLYv_T9JEzVf3GdPKz96oLV04I/preview",
+        "audio_drive_id": "1dE3B4uRLYv_T9JEzVf3GdPKz96oLV04I"
+      }
+    },
+    {
+      "id": "n2_201512_p4_q01",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "場所のへんこうをれんらくする"
+        },
+        {
+          "id": 2,
+          "text": "パソコンのじゅんびをする"
+        },
+        {
+          "id": 3,
+          "text": "部長のスケジュールをかくにんする"
+        },
+        {
+          "id": 4,
+          "text": "追加でしりょうを用意する"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の人と女の人が話ていますが、男の人はこの後まず何をしますか? 男:課長、午後の会議の準備ですが、資料の印刷が済みました。 女:ありがとう。場所が一階の会議室に変更になったことはもう連絡してくれた?男:はい。 女:そう、じゃあ、悪いんだけど、パソコンの準備をしておいてもらえる? 男:はい、すぐに。 女:あ、部長だけど、ご都合がよくなって、出席なさることになったって、聞いてるよね。 男:え? 女:部長のスケジュール、前日に確認すること、お願いしてたでしょ? \n男:あ、申し訳ありません。あのう、会議で配る資料なんですが、部長の分、数に入れてなかったので。 女:じゃあ、それを先にやっちゃって、場所の変更については、お伝えしておくから。 男:はい、分かりました。 男の人はこの後まず何をしますか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/163jCFZLxd8Dyy3pq46liHIPprt35lbYJ/preview",
+        "audio_drive_id": "163jCFZLxd8Dyy3pq46liHIPprt35lbYJ"
+      }
+    },
+    {
+      "id": "n2_201512_p4_q02",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ひっき用具と白い布"
+        },
+        {
+          "id": 2,
+          "text": "ひっき用具とはさみ"
+        },
+        {
+          "id": 3,
+          "text": "手ぶくろと白い布"
+        },
+        {
+          "id": 4,
+          "text": "手ぶくろとはさみ"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 市民講座の説明会で、工作の教室の先生が話しています。工作の教室に参加する人は、次に来るとき、何を持ってこなければなりませんか。次にくるときです。女:この工作教室は来週から毎月1回、計5回開催します。毎回持ってきていただく物が違いますので。必ず持ち物のご確認をお願いします。 ただ、筆記用具は毎回ご持参ください。で、来週ですが、草花で布を染めようという企画ですので、ハンカチ程度の大きさの布もお持ちください。布は白じゃないと、きれいに染まりませんよ。それから、来月ですが、外に出る企画となりまして、その際は、石を集めたりしますので、手袋などをご用意いただきます。はさみはほとんどの企画で使いますが、これはこちらでご用意します。\n工作の教室に参加する人は、次に来るとき、何を持ってこなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/163jCFZLxd8Dyy3pq46liHIPprt35lbYJ/preview",
+        "audio_drive_id": "163jCFZLxd8Dyy3pq46liHIPprt35lbYJ"
+      }
+    },
+    {
+      "id": "n2_201512_p4_q03",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ワイシャツを工場へ出す"
+        },
+        {
+          "id": 2,
+          "text": "えりにアイロンをかける"
+        },
+        {
+          "id": 3,
+          "text": "自宅にワイシャツをとどける"
+        },
+        {
+          "id": 4,
+          "text": "割引券を用意する"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: クリーニング店で、男の店員と店長が話しています。男の店員は何をしなければなりませんか。 男:店長、すみません。先、店長の休憩中に、お客様がいらっしゃって、昨日、お返ししたワイシャツの襟に皺がついているって、ワイシャツを置いていかれたんですが 女:このワイシャツですか。確かに、これはちょっと。 男:今日中に受け取りたいっておっしゃっていたんですが。どうしましょうか? 女:うん、工場に持っていくと、あさってまでお返しできないしね。あ、店のアイロンで直せば、今日中にお返しできるか。森田君、お願いはできますか?私はお客様と連絡を取ってみますから。 男:はい、ここだけですよね。分かりました。 女:で、それができたら、ご自宅に直接届けて謝ってきますね。 男:じゃあ、割引券か何か用意しておきましょうか。 女:それも私が。 男:分かりました。 男の店員は何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/163jCFZLxd8Dyy3pq46liHIPprt35lbYJ/preview",
+        "audio_drive_id": "163jCFZLxd8Dyy3pq46liHIPprt35lbYJ"
+      }
+    },
+    {
+      "id": "n2_201512_p4_q04",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "申込書"
+        },
+        {
+          "id": 2,
+          "text": "すいせんじょう"
+        },
+        {
+          "id": 3,
+          "text": "成績しょうめい書"
+        },
+        {
+          "id": 4,
+          "text": "しゅうにゅうに関する書類"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学院の事務室で、女の学生と職員が話しています。女の学生は今月末までに、何を事務室に持っでいかなければなりませんか。 女:すみません、わたし今月大学院に入学したばかりなんですけど、学内の奨学金に応募したいので、申し込み書をいただきたいんですが。 男:ああ、今年からインターネット上で応募してもらうよう変更したので、今月末までに、大学院のホームページにアクセスして入力してください。 女:分かりました。入力したら、そのページを印刷した物も提出しますか? 男:必要ありません。こちらに提出する書類は指導教員の推薦状、出身大学の成績証明書、それから、収入を証明する書類です。一年生ですから、推薦状は来月指導教員が決まってからでないと頼めないですね。それは決まり次第でいいので、それ以外のものを今月末までにこちらに持ってきてください。女:はい、あのう、私この大学の出身なんで、成績証明書は必要ないって聞いたんですけど。 男:あ、それなら、必要ありません。女:分かりました。ありがとうございます。 女の学生ば今月末までに、何を事務室に持っていかなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/163jCFZLxd8Dyy3pq46liHIPprt35lbYJ/preview",
+        "audio_drive_id": "163jCFZLxd8Dyy3pq46liHIPprt35lbYJ"
+      }
+    },
+    {
+      "id": "n2_201512_p4_q05",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "最終リハーサルに参加する"
+        },
+        {
+          "id": 2,
+          "text": "村田さんの代わりをさがす"
+        },
+        {
+          "id": 3,
+          "text": "いしょうの大きさをかくにんする"
+        },
+        {
+          "id": 4,
+          "text": "役のへんこうを部員に伝える"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の演劇クラブで、女の学生と部長が話しています。女の学生はこの後まず何をしますか。 女:部長、大変です。今村田さんから電話があったんですけど。明日の発表会出られないそうなんです。転んで足を骨折してしまったそうで。 男:ええ?村田さん、それ本当? 女:重要な役なのに、どうしましょう。 男:うん、最終のリハーサル、今日の夕方からだし、村田さんの代わり、急いで探さないと。そうだ、鈴木さん、セリフ覚えてない、いつもそばで練習を見てたでしょ。 女:えっ、私ですか。確かにせりふは覚えてますが。私なんか、まだクラブに入ったばかりですから。男:でも、鈴木さん、以前から演劇の経験もあるし、そういえば、この劇をしたことあるって言ってたよね。 女:はい、でも、ほかにどなたかいるんじゃないですか。 男:ほかの人は、みんなすることが決まってるし、村田さんが劇で着ることになってた服を着てみて、合わないようだったら、最終リハーサルまでに、衣装係が調整してくれるから。その間に、みんなに役の変更を伝えておくね。経験者ってことで説明すれば、みんなも納得してくれるよ。 \n女:はい、分かりました。 女の学生はこの後まず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/163jCFZLxd8Dyy3pq46liHIPprt35lbYJ/preview",
+        "audio_drive_id": "163jCFZLxd8Dyy3pq46liHIPprt35lbYJ"
+      }
+    },
+    {
+      "id": "n2_201607_p4_q01",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "しりょうをしゅうせいする"
+        },
+        {
+          "id": 2,
+          "text": "しゅうせいしてあるしりょうを送る"
+        },
+        {
+          "id": 3,
+          "text": "打ち合わせの日を決める"
+        },
+        {
+          "id": 4,
+          "text": "しりょうについて相談する"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 電話で男の人と女の人が話しています。男の人はこのあとすぐ何をしますか。 男:はい。桜デザイン事務所です。 女:もしもし、いつもお世話になっております。南銀行の鈴木です。 男:あ、鈴木様、ちょうど先ほどご依頼のあった資料をメールでお送りしたところです。 \n女:ええ、その件なんですが、拝見したところ、どうもこちらでお願いしたものと内容が違うようで。確か、資料を修正していただくようお願いしたと思うんですけど。 男:えっ、変更されていませんでしたか。大変失礼いたしました。間違って修正前のファイルを添付してしまったんだと思います。 女:では、すみませんが、新しいものを。 男:はい、直ちに。女:次回以降の打ち合わせの日程については、資料を確認したあと、改めてご相談させてください。 男:わかりました。 男の人はこのあとすぐ何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/169HxLn1sIo2rOA0xwvpObwKCNv4xZR3x/preview",
+        "audio_drive_id": "169HxLn1sIo2rOA0xwvpObwKCNv4xZR3x"
+      }
+    },
+    {
+      "id": "n2_201607_p4_q02",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "個人情報を引き出しにしまう"
+        },
+        {
+          "id": 2,
+          "text": "パソコンに張ってあるメモを取る"
+        },
+        {
+          "id": 3,
+          "text": "古い書類を整理する"
+        },
+        {
+          "id": 4,
+          "text": "たなのファイルにラベルをつける"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: オフィスで係長が話しています。社員はこのあと新たに何をしなければなりませんか。\n係長:皆さん、先月の会議でオフィス環境の改善についてお話しましたが、取り組んでくれていますか。机の上に個人情報を出したままにしないというのは徹底してくれているようですね。以前はメモがたくさん張ってあるパソコンをよく見ましたが、最近はなくなりました。えー、 今は使わない昔の書類ですが、ダンボール箱に入ったままになっていますね。年度ごとにファイルにまとめるなどしておいてください。あっ、ファイルといえば、たなの中のものは、ラベルが付いて整理され、見違えるようになりましたね。 社員はこのあと新たに何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/169HxLn1sIo2rOA0xwvpObwKCNv4xZR3x/preview",
+        "audio_drive_id": "169HxLn1sIo2rOA0xwvpObwKCNv4xZR3x"
+      }
+    },
+    {
+      "id": "n2_201607_p4_q03",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "声の出し方の練習を強化する"
+        },
+        {
+          "id": 2,
+          "text": "曲をへんこうする"
+        },
+        {
+          "id": 3,
+          "text": "せいとに歌の意味を考えさせる"
+        },
+        {
+          "id": 4,
+          "text": "体力トレーニングを増やす"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 学校でコーラス部の女の先生と校長先生が話しています。女の先生はこのあとまず何をしますか。 女:校長先生、あのう、校長先生は以前、コーラス部の指導をされていたことがあると伺ったんですが。うちの学校のコーラス部のことで、ご相談したいことがあるんです。少しよろしいですか。 \n男:ええ、なんですか。 女:今コンクールに向けて練習をしているんですけど、生徒たちの声、今ひとつ表現力が乏しくて。声の出し方など、基礎的な練習を強化したほうがいいんでしょうか。 \n男:うん、そういう時は、曲全体を見直したほうがいいんじゃないかな。 女:えっ、曲を変更するんですか。 男:いや、みんなで歌詞を読んで、意味を深く理解する時間を取るっていう意味ですよ。 女:はい。 男:そうすれば、曲の捉え方が変わって、感情の込め方もよくなると思いますよ。 \n女:なるほど。 男:その後様子を見て、必要だったら、体力トレーニングを増やしたりしてもいいと思います。大きく伸びのある声を出すには体の強さも必要だから。女:ありがとうございます。早速やってみます。 女の先生はこのあとまず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/169HxLn1sIo2rOA0xwvpObwKCNv4xZR3x/preview",
+        "audio_drive_id": "169HxLn1sIo2rOA0xwvpObwKCNv4xZR3x"
+      }
+    },
+    {
+      "id": "n2_201607_p4_q04",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "一日体験教室に申し込む"
+        },
+        {
+          "id": 2,
+          "text": "家具の写真を用意する"
+        },
+        {
+          "id": 3,
+          "text": "会員とうろくをする"
+        },
+        {
+          "id": 4,
+          "text": "道具を買う"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 電話でホームセンターの店員と女の人が話しています。女の人はホームセンターに行く前に、何をしなければなりませんか。 男:はい、青空ホームセンターです。。 女:もしもし、あのう、そちらで家具の作り方を教えてもらえるって、インターネットで見たんですが。 男:ええ、今度の土曜日に、親子向けの一日体験教室をやります。定員が限られているので、早めにお申し込みください。 女:ええと、そうじゃなくて、定期的に集まって、ちょっと本格的なものを作っているサークルのようなものがあるって。初心者なんですが。 男:ああ、それなら、毎週日曜の午後にやってます。インストラクターが一人いますから、初心者の方でも大丈夫ですよ。作りたい家具の写真を持ってきてください。あくまで、参考にする程度ですが。 女:わかりました。あっ、ホームページに、会員とうろくが必要だって書いてありましたが。 男:それは一度参加されてから、継続すると決められた時で結構です。 女:そうですか。それから、道具は。 男:初回は、ここのを使っていただけます。その後は、少しずつご自分で買って揃えていってください。 女:わかりました。では、次の日曜日に伺います。わたくし、斎藤と申します。よろしくお願いします。 女の人はホームセンターに行く前に、何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/169HxLn1sIo2rOA0xwvpObwKCNv4xZR3x/preview",
+        "audio_drive_id": "169HxLn1sIo2rOA0xwvpObwKCNv4xZR3x"
+      }
+    },
+    {
+      "id": "n2_201607_p4_q05",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "しりょうを会場に運ぶ"
+        },
+        {
+          "id": 2,
+          "text": "手伝ってくれる人をさがす"
+        },
+        {
+          "id": 3,
+          "text": "しょうたい客の席をかくほする"
+        },
+        {
+          "id": 4,
+          "text": "べんとうを注文する"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の事務室で男の人と女の人が話しています。女の人はこのあとまず何をしますか。 男:山本さん、あしたうちの大学で行うシンポジウムですが、お願いしていた準備進んでますか。 女:はい。配る資料は、すべて印刷が終わっています。 \n男: では早速会場に運んでください。女:はい。男:結構な量ですから。何人か手伝ってくれる人を探したほうがいいですね。 女:今朝声をかけて3人にお願いしてあります。そろそろ来てくれる時間です。 \n男:そうですか。それから会場の席ですが、今回は招待客が来ますから、その方々の分をとっておかなくちゃいけません。前の方の真ん中辺り、十二席に「招待席」と書いた紙を張っておいてください。 女:わかりました。\n男:椅子に張る紙は山本さんたちが資料を運んでる間に、私が作っておきますから、後で取りに来てくれますか。 女:はい。 男:それから、講演していただく先生にお出しするお昼はどうなってますか。 しかなくなりました \n女:お弁当の予約は済んでるんですが、配達の確認は当日の朝することになっているので、必ずやっておきます。 男:そうですか。頼みますよ。 女の人はこのあとまず何をしますか。いくらいにならない"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/169HxLn1sIo2rOA0xwvpObwKCNv4xZR3x/preview",
+        "audio_drive_id": "169HxLn1sIo2rOA0xwvpObwKCNv4xZR3x"
+      }
+    },
+    {
+      "id": "n2_201712_p4_q01",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1 番",
+      "prompt_html": "1 番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "002→開(ひら)く→725"
+        },
+        {
+          "id": 2,
+          "text": "002→開(ひら)く→725→開(ひら)"
+        },
+        {
+          "id": 3,
+          "text": "725→開(ひら)く→002"
+        },
+        {
+          "id": 4,
+          "text": "725→開(ひら)く→002→開(ひら)く"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話しています。女の人は倉庫に入るとき、どの順番で入口のボタンを押さなければなりませんか。\n女:すみません。地下の倉庫に行って、資料を取ってきたいんですが、入口の開け方がわからなくて.... 男:ああ、最近、管理が厳しくなって、入口の横のボタンを押さないとだめなんだよ。倉庫は三つあるけど、何番の? 女:ええと、二番です。 男:じゃ、倉庫の番号は002だね。それと、暗証番号も必要だよ。 女:そうですか。暗証番号は?. 男:725だよ。ドアの横のボタンを暗証番号、「開く」のボタン、倉庫の番号、「開く」のボタンの頭で押して、そうすれば、すぐドアが開くから。\n女:暗証番号、開く、倉庫の番号... 男:そのあとに、「開く」だよ。 女:はい、わかりました。ありがとうございます。女の人は倉庫に入るとき、どの順番で入口のボタンを押さなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ZDFik3Du0qYnlthclSwT3Ln3dzoxlY-w/preview",
+        "audio_drive_id": "1ZDFik3Du0qYnlthclSwT3Ln3dzoxlY-w"
+      }
+    },
+    {
+      "id": "n2_201712_p4_q02",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2 番",
+      "prompt_html": "2 番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "入金(にゅうきん)をかくにんする"
+        },
+        {
+          "id": 2,
+          "text": "商品(しょうひん)を発送(はっそう)する"
+        },
+        {
+          "id": 3,
+          "text": "新商品(しんしょうひん)のサンプルを用意(ようい)する。"
+        },
+        {
+          "id": 4,
+          "text": "青空会社(あおぞらがいしゃ)にれんらくする"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 電話で女の人と課長が話しています。女の人はこの後まず何をしなければなりませんか。 女:はい、山川工業です。 男:もしもし、田中です。今出張先なんだけど。さっき青空会社の遠藤さんから私の携帯に連絡があってね。 女:はい。 \n男:昨日の夕方、青空会社から注文が入った商品についてなんだけど、さっきうちの口座に代金を振り込んだそうだから、入金が確認でき次第、すぐ発送してくれるかな。かなり急ぎみたいで、できるだけ早く送ってほしいって。 \n女:わかりました。新商品のサンプルも一緒に送っておきますね。 男:それは以前送ってあるよ。あ、青空会社の遠藤さんに一言、発送完了の連絡も入れておいて。よろしくね。 女:はい。 女の人はこの後まず何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ZDFik3Du0qYnlthclSwT3Ln3dzoxlY-w/preview",
+        "audio_drive_id": "1ZDFik3Du0qYnlthclSwT3Ln3dzoxlY-w"
+      }
+    },
+    {
+      "id": "n2_201712_p4_q03",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3 番",
+      "prompt_html": "3 番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "話(はなし)のてんかいを変(か)える"
+        },
+        {
+          "id": 2,
+          "text": "イラストの線(せん)の太(ふと)さを変(か)える"
+        },
+        {
+          "id": 3,
+          "text": "主人公(しゅじんこう)の外見(がいけん)をかき変(か)える"
+        },
+        {
+          "id": 4,
+          "text": "げんこうの枚数(まいすう)を減(へ)らす"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 漫画クラブで女の学生と男の学生が話しています。女の学生はこの後どうしますか。 女:山田くん、再来月のコンクールに出す漫画の下書き、読んでくれた? 男:うん、ストーリーの展開がよく工夫されてて、さすがだなあって思った。特に最後、いい意味で読者の期待を裏切る展開になってるね。 \n女:そこ、結構苦労したんだ。あのう、今回は全体的に線を太目に描いたんだけど、どうだった? 男:うん、力強くて、話の世界観に合ってると思ったよ。線の強弱も効果的に使われてたし、コンクールでも評価されるんじゃないかな。 \n女:うん。 男:でも、読む前、ぱっと絵を見たときに、主役のこのインパクトが弱いなあって感じたんだ。髪型とか身につけてるものとか、もうちょっと ・ユニークにできないかな。 女:うん、やってみる。 男:あっ、そういえば、原稿の枚数、確かめてある?たしか制限あったよね。オーバーすると、減点の対象になっちゃうから、多かったら減らしたほうがいいよ。 \n女;枚数は指定内に納まってるよ。 男:そう?じゃ、コンクールまでもうちょっと頑張ってね。 女の学生はこの後どうしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ZDFik3Du0qYnlthclSwT3Ln3dzoxlY-w/preview",
+        "audio_drive_id": "1ZDFik3Du0qYnlthclSwT3Ln3dzoxlY-w"
+      }
+    },
+    {
+      "id": "n2_201712_p4_q04",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4 番",
+      "prompt_html": "4 番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "見積書(みつもりしょ)を課長(かちょう)にわたす"
+        },
+        {
+          "id": 2,
+          "text": "見積書(みつもりしょ)をコピーする"
+        },
+        {
+          "id": 3,
+          "text": "出張(しゅっちょう)報告書(ほうこくしょ)を書直(かきなお)す"
+        },
+        {
+          "id": 4,
+          "text": "出張(しゅっちょう)報告書(ほうこくしょ)をいんさつする"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 電話で女の人と男の人が話しています。男の人はこの後、まず何をしなければなりませんか。 女:もしもし、佐藤さん、おはようございます。中野ですが。今日体調が悪くて、出勤できそうにないんです。申し訳ないんですけど、ちょっとお願いしてもいいですか。 男:大丈夫ですか。なんでも任せてください。\n女:ありがとうございます。今日中に必ず課長に提出しなきゃいけない書類があるんです。私の机の右側に赤いファイルがあるんだけど、その中の一番上にある見積書、課長に渡してもらえますか。 男:わかりました。今確認しますね。あ、これですね。渡す前に、コピー取っておきますか。 \n女:ううん、いいわ。課長、たしか今日は朝から昼過ぎまで桜銀行で会議だから、午後にならないと、オフィスに来ないと思うんだけど、直接手渡してもらえますか。大事な書類だから。男:はい。女:あっそうだ。今日朝10時からのミーティングで、出張報告することになってましたよね。先週佐藤さんと一緒に行った出張の。悪いんですけど、それもやってくれますか。 \n男:わかりました。出張報告書をもう完成してますか。昨日、書き直したい箇所があるっておっしゃってましたよね、。 女:ええ、昨日直して、パソコンの共有フォルダーにデーターを保存してあるので、印刷して会議で配ってください。 男:わかりました。今日はゆっくり休んでくださいね。 男の人はこの後、まず何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ZDFik3Du0qYnlthclSwT3Ln3dzoxlY-w/preview",
+        "audio_drive_id": "1ZDFik3Du0qYnlthclSwT3Ln3dzoxlY-w"
+      }
+    },
+    {
+      "id": "n2_201712_p4_q05",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5 番",
+      "prompt_html": "5 番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "やさしい言葉(ことば)に直(なお)す"
+        },
+        {
+          "id": 2,
+          "text": "実用化(じつようか)された例(れい)をあげる"
+        },
+        {
+          "id": 3,
+          "text": "図(ず)を分(わ)かりやすくする"
+        },
+        {
+          "id": 4,
+          "text": "子(こ)どもたちへの質(しつ)問(もん)を追加(ついか)する"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で女の先生と男の学生が話しています。男の学生はこの後、資料をどのように直しますか。女:送ってくれた資料、見ましたよ。 男:あ、ありがとうございます。 女:これは小学校の交流会で配るものでしたね。 男:はい。子供たちに自分の研究について話すときに配るものです。 \n女:えーとね、なかなかよくできてましたよ。難しい言葉も使っていないし。 男:はい。易しい言葉を使うようにしました。 女:うん、ただ、話が抽象的で、何を言っているのかわからないんじゃないかな。この研究が私たちの身近なこんなところに使われていますとか、こんなことにも役に立っていますとかって説明してあげたらいいんじゃない? \n男:ああ、なるほど。はい、わかりました。 女:あとは、この図もとてもわかりやすいし、問題ないんじゃない。子供たちから質問がたくさん出るといいわね。 男:ありがとうございます。すぐ直します。 男の学生はこの後、資料をどのように直しますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ZDFik3Du0qYnlthclSwT3Ln3dzoxlY-w/preview",
+        "audio_drive_id": "1ZDFik3Du0qYnlthclSwT3Ln3dzoxlY-w"
+      }
+    },
+    {
+      "id": "n2_201812_p4_q01",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "",
+          "image_path": "image/1812N21a.png"
+        },
+        {
+          "id": 2,
+          "text": "",
+          "image_path": "image/1812N21b.png"
+        },
+        {
+          "id": 3,
+          "text": "",
+          "image_path": "image/1812N21c.png"
+        },
+        {
+          "id": 4,
+          "text": "",
+          "image_path": "image/1812N21d.png"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の人と女の人が話しています。男の人は列車の席をどのように予約しますか。男:部長、今度の京都での会議、会長もご一緒ですよね。女:はい。男:じゃ、京都へいらっしゃるのは全部で三名ですね。女:ええ、会長と社長、それから私で三名ですけど。男:そうですよね。いまから京都行きの列車の切符を取ろうと思ってるんですが、先日のミーティングの資料には四席取ることって書いてあったので、間違いでしょうか。女:あっ、いえ、それでいいんです。会長にはゆったり座っていただきたいので、隣の席も取っておきたくて。このことは言ってませんでしたね。すみません。男:ああ~、そういうことなんですか、じゃあ、席はどうしましょうか。前後のほうがいいでしょうか。それとも、通路を挟んで横一列で取りましょうか。女:そうですね、前後でお願いします。男:わかりました。男の人は列車の席をどのように予約しますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1kQjHgK0CXxrIT5wXFVMzKZJMfHQSjp93/preview?autoplay=1",
+        "audio_drive_id": "1kQjHgK0CXxrIT5wXFVMzKZJMfHQSjp93"
+      }
+    },
+    {
+      "id": "n2_201812_p4_q02",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "服をサイズ別に分ける"
+        },
+        {
+          "id": 2,
+          "text": "アイロンをかける。"
+        },
+        {
+          "id": 3,
+          "text": "値段のシールを貼る"
+        },
+        {
+          "id": 4,
+          "text": "値段をかくにんする"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: バザーの運営スタッフの女の人がバザーの準備について話しています。手伝いをする人は今日、何をしなければなりませ んか。女:今日はお手伝いに集まってくださってありがとうございます。あさってのバザーで皆さんに持ってきていただいた洋服を 販売しますが、今日はその準備をします。ええと、お客さんが選びやすいようにサイズ別に分類したいと思いますので、皆さん はその作業をお願いします。もし少ししわが気になるものがあっても時間がありませんので、アイロンはかけずに、そのまま出 します。なお、運営スタッフのほうで、100円から500円の間で値段をつけて値段ごとに色の違うシールを貼っておきますので、 販売するときは、間違いないようにしてください。手伝いをする人は今日、何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1kQjHgK0CXxrIT5wXFVMzKZJMfHQSjp93/preview?autoplay=1",
+        "audio_drive_id": "1kQjHgK0CXxrIT5wXFVMzKZJMfHQSjp93"
+      }
+    },
+    {
+      "id": "n2_201812_p4_q03",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "自分で大学に行って申し込む"
+        },
+        {
+          "id": 2,
+          "text": "郵便で申し込む"
+        },
+        {
+          "id": 3,
+          "text": "代理の人に申し込みをたのむ"
+        },
+        {
+          "id": 4,
+          "text": "インターネットで申し込む"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 電話で大学の係りの人と男の人が話しています。男の人はどのように証明書を申請しますか。女:はい、東上大学です。男:あのう、卒業生なんですが、卒業証明書を取りたい場合、どうすればいいですか。女:はい、証明書でしたら、大学に来て申請していただければ、その日にお渡しできます。その場合は、ご本人であることが確認できるものをお持ちください。男:実は今、海外に住んでいて行けないんですが。女:そうですか、郵送での申請も受け付けていますが、事前にこちらに手数料とを振り込んでいただきます。申し込みの際、身分証明の写しを同封してください。あるいは、窓口で代理の方に申し込んでいただくこともできます。その場合、ご本人との関係を確認するための書類が必要となります。男:そうですか。こちらから振り込むのはちょっと大変なんですよね。女:では、どなたかに窓口に来ていただくようお願いそれではいかがでしょうか。男:じゃあ、そうします。あのう、ちなみに、大学のホームページから申し込むことはできないんですよね。女:すみませんが、インターネットでの申請は本人確認ができないので..男:そうですよね。わかりました。男の人はどのように証明書を申請しますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1kQjHgK0CXxrIT5wXFVMzKZJMfHQSjp93/preview?autoplay=1",
+        "audio_drive_id": "1kQjHgK0CXxrIT5wXFVMzKZJMfHQSjp93"
+      }
+    },
+    {
+      "id": "n2_201812_p4_q04",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "調査結果をぶんせきする"
+        },
+        {
+          "id": 2,
+          "text": "指定された本を読む"
+        },
+        {
+          "id": 3,
+          "text": "商品開発の疑問点を問い合わせる都帝京"
+        },
+        {
+          "id": 4,
+          "text": "新商品のきかくしょを書く"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の人と女の人が話しています。女の人はこの後、研修までに、何をしなければなりませんか。男: 山本さん、来週、商品開発の社内研修、受けるよね。さっき研修の担当者が来たんだけど、山本さん、席外してたから、資料を預かっておいたよ。女:ありがとうございます。男: この資料、去年よく売れた商品の開発前のアンケート調査の結果なんだって、当日までにデータの傾向を見て、それが示す意味をまとめてくるようにって言ってたよ。今仕事も大変だと思うけど、なんとか時間作って。女:わかりました。男:課題図書も出ていたよね。もう読んだ?女:はい、指定された本を読んで商品開発について、いろいろ疑問点や知りたい点が出てきました。男:そうか、じゃあ、研修で質問したりして、しっかり議論してくるといいよ。女:はい。男:この研修会では新商品の企画書を書くところまでするだろう。うまくいけば実際に商品化されることもあるから、いい企画書書けるよう、張って、いい経験になると思うから、女:はい。女の人はこの後、研修までに、何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1kQjHgK0CXxrIT5wXFVMzKZJMfHQSjp93/preview?autoplay=1",
+        "audio_drive_id": "1kQjHgK0CXxrIT5wXFVMzKZJMfHQSjp93"
+      }
+    },
+    {
+      "id": "n2_201812_p4_q05",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ポスターのデザインを考える"
+        },
+        {
+          "id": 2,
+          "text": "みどり大学のたんとうしゃにれんらくする"
+        },
+        {
+          "id": 3,
+          "text": "会場をさがす"
+        },
+        {
+          "id": 4,
+          "text": "作品の写真をとる"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で書道サークルの女の学生と男の部長が話しています。女の学生は何をしなければなりませんか。女:展覧会まで後4ヶ月ですね。ポスターの準備とかそろそろ始めたほうがいいですか。男:うん、ポスターは二年生の渡辺さんにデザインを考えてもらおうかなと思ってるんだ。女:いいですね。男:それでね、去年の展覧会にみどり大学の書道サークルの人たちが来てくれて今度一緒に何かやりたいねって話になったの、覚えてる。女:そうでしたね。男:あっちの部長と連絡取ったんだけど、今年は共同制作とかやろうっていう話になってるんだ。向こうの担当者の連絡先を聞いてるから、詳しいいことを相談してくれる?女:はい、じゃあ、会場も広いほうがいいですよね。男:うん、今までは大学の中だったけど、今回は大学の外の施設を借りてみたらどうかなってと思って、いくつか候補を絞ったところなんだ。女:そうですか。男:それと、宣伝のために、ホームページに作品の写真を載せとこうと思うんだ。過去の展覧会に出したやつ、写真に撮って残してあるから、女:いいですね女の学生は何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1kQjHgK0CXxrIT5wXFVMzKZJMfHQSjp93/preview?autoplay=1",
+        "audio_drive_id": "1kQjHgK0CXxrIT5wXFVMzKZJMfHQSjp93"
+      }
+    },
+    {
+      "id": "n2_201907_p4_q01",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "れいぞうこを友達にあげる"
+        },
+        {
+          "id": 2,
+          "text": "れいぞうこをそだいゴミとして出す"
+        },
+        {
+          "id": 3,
+          "text": "市役所で手続きをする"
+        },
+        {
+          "id": 4,
+          "text": "ひっこし会社に問い合わせる"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 男の人と女の人が話しています。男の人はこの後何をしますか。 男: 森さん、僕、来週引っ越すんだけど、今使ってる冷蔵庫いらなくなるんだ。それで、もらってくれる人を探してるんだけど、誰か知らない?  女:うん...ちょっと心当たりないなあ。  男:そっか。冷蔵庫って、確か粗大ごみとしては出せないんだよね。  女:うん、法律でいらなくなった冷蔵庫を出す時は、手続きをすることになってるよね。  男: そっか、手続きって、どこでするの。  女:市役所に連絡してもいいけど、引越し会社によっては、事前に言っとけば、手続きをしてくれて、引越し当日、冷蔵庫の回収もしてくれるって聞いたことあるよ。  男:えっ、そうなんだ。 女:そのほうが簡単だから、聞いてみたら? 来週まで、時間もないでしょう。 男:わかった。ありがとう。男の人はこの後何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1u_ZnNRzWzAe36JlTqfV5eHIGPwCOCkWY/preview",
+        "audio_drive_id": "1u_ZnNRzWzAe36JlTqfV5eHIGPwCOCkWY"
+      }
+    },
+    {
+      "id": "n2_201907_p4_q02",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "じこしょうかいをいれる"
+        },
+        {
+          "id": 2,
+          "text": "難しい言葉に説明を加える"
+        },
+        {
+          "id": 3,
+          "text": "文をつなぐ言葉を追加する"
+        },
+        {
+          "id": 4,
+          "text": "全体的に短くする"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 日本語学校で、先生が話しています。学生はこの後、スピーチの原稿をどう直しますか。 女:先週提出してもらったスピーチの原稿を返します。はじめのところに自己紹介を入れてもらいましたが、皆さんよく書けて いました。スピーチの内容もそれぞれとても面白かったです。授業で勉強したように、難しい言葉には説明をつけて、分かりや すくしているのも良かったんですが、皆さん、文と文をつなぐ表現がほとんど使われていませんでした。不自然に感じるので、 今から見直して入れてみましょう。そのほかの点については、それぞれコメントを入れました。全体的な長さは今は考えなくてもいいですよ。学生はこの後、スピーチの原稿をどう直しますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1u_ZnNRzWzAe36JlTqfV5eHIGPwCOCkWY/preview",
+        "audio_drive_id": "1u_ZnNRzWzAe36JlTqfV5eHIGPwCOCkWY"
+      }
+    },
+    {
+      "id": "n2_201907_p4_q03",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "内側に折り、ボタンで留める"
+        },
+        {
+          "id": 2,
+          "text": "内側に折り、糸で留める"
+        },
+        {
+          "id": 3,
+          "text": "外側に折り、ボタンで留める"
+        },
+        {
+          "id": 4,
+          "text": "外側に折り、糸で留める"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: デパートの洋服売り場で、店の人と男の人が話しています。店の人はズボンの裾をどのように仕上げますか。 店の人:お客様、そちらのズボン、はいてみていかがですか。  男: ああ、ちょうどいいです。ただズボンの裾が少し長いので、短くしてもらえますか。  店の人:かしこまりました。では、長さを確認いたします。  男: あのう、今これは裾が内側に折ってあるんですけど、外側に折るようにしてもらえますか。売り場に飾ってあったのみたいに。  店の人:あ、はい。  男: できますか。よかった。で、売り場にあったのは、折ったところをボタンで留めるようになってましたが、糸で留めてもらいたいんです。 店の人:ボタンですと、留めたりはずしたりしやすいので、汚れなどのお手入れがしやすいですよ。  男: ううん、僕には必要ないかな。 店の人:承知しました。では、そのように、店の人はズボンの裾をどのように仕上げますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1u_ZnNRzWzAe36JlTqfV5eHIGPwCOCkWY/preview",
+        "audio_drive_id": "1u_ZnNRzWzAe36JlTqfV5eHIGPwCOCkWY"
+      }
+    },
+    {
+      "id": "n2_201907_p4_q04",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "社長の予定をかくにんする"
+        },
+        {
+          "id": 2,
+          "text": "イベントのこうほびをだす"
+        },
+        {
+          "id": 3,
+          "text": "会場を予約する"
+        },
+        {
+          "id": 4,
+          "text": "しょうたいする人のめいぼを作る"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で、女の人と男の人が話しています。男の人はこの後まず何をしなければなりませんか。 女:田中さん、新製品の発売に合わせて行うイベント、あれ、やることが確定したから、準備始めてくれる。 男:はい、わかりました。 女:今回は、社長に挨拶をお願いしてあるから、社長が来られる日じゃないといけないの、秘書課に予定を聞いてくれる? イベントの候補日を絞らないといけないから。 男: はい、日にちが決まったら、会場を予約しますね。参加者は何人ぐらいになるでしょうか。 女:100人ぐらいかな、営業部が今、招待客の名簿を作ってるところなんだけど。 男: じゃ、会場を予約するのは名簿ができてからですね。 女:うん。男の人はこの後まず何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1u_ZnNRzWzAe36JlTqfV5eHIGPwCOCkWY/preview",
+        "audio_drive_id": "1u_ZnNRzWzAe36JlTqfV5eHIGPwCOCkWY"
+      }
+    },
+    {
+      "id": "n2_201907_p4_q05",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ペンキぬりを手伝う"
+        },
+        {
+          "id": 2,
+          "text": "自転車置き場のそうじをする"
+        },
+        {
+          "id": 3,
+          "text": "自分の自転車を駐車場に運ぶ"
+        },
+        {
+          "id": 4,
+          "text": "自転車のかぎを預ける"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: アパートの入り口で、男の管理人と女の学生が話しています。女の学生は明日の朝まず何をしなければなりませんか。 男:あ、リンさん、おはようございます。掲示板にお知らせを貼っておいたんですけど、明日の土曜日、大丈夫ですか。  女:えっ、明日、何かあるんですか。すみません、掲示板ちゃんと読んでなくて、  男:自転車置き場のペンキを塗りなおすんですよ。ついでに、自転車置き場の掃除もするんです。  女:ああ、そうなんですか.すみません、明日はちょっと時間がなくて、  男:ああ、いいえ、自転車をアパートの前の駐車場に移動してほしいんです。今日はまだ駐車場が使えないから、明日の朝七時から十時の間にお願いします。  女:ああ、一緒にペンキを塗るのかと思っちゃいました。  男:はは、それはプロに頼んでありますよ、明日の朝、大丈夫そうですか。無理なら、私がやっておきますが。  女:はい。出かける前にできます。  男:お願いします。動かしたら、すみませんが、鍵は私に預けてください。自転車はこちらで戻しておきますから。 女:わかりました。女の学生は明日の朝まず何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1u_ZnNRzWzAe36JlTqfV5eHIGPwCOCkWY/preview",
+        "audio_drive_id": "1u_ZnNRzWzAe36JlTqfV5eHIGPwCOCkWY"
+      }
+    },
+    {
+      "id": "n2_201912_p4_q01",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "アパートの指定場所に出す"
+        },
+        {
+          "id": 2,
+          "text": "メーカーに送る"
+        },
+        {
+          "id": 3,
+          "text": "買った店に持っていく"
+        },
+        {
+          "id": 4,
+          "text": "市のかいしゅう箱に入れる"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: アパートで女の人と管理人が話しています。女の人は壊れたパソコンをどうしますか。女:すみません。管理人さん、壊れたパソコンは、粗大ごみの申し込みをして、アパートの指定の場所に出せば、収集してくれるんでしたっけ。 薄いノートパソコンなんですけど。   男: パソコンはメーカーに回収してもらうか、パソコンを買ったお店に持っていくかしないと、粗大ごみとして出せないんでね。   女:そうなんですか。十何年も前のものなので、どこで買ったか。   男: でしたら、メーカーに連絡すれば、専用の伝票を送ってくれますから、それを梱包したパソコンに貼って、郵送すればいいんですよ。   女:意外と簡単な手続きなんですね。   男: 大きい自治体だと、市役所とか公共施設に回収箱が設置されていて、そこに入れればパソコンも回収してくれるんですけど。この地域はないですよね。  女:そうですか。 女の人は壊れたパソコンをどうしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1xPGd_uQSp1Adk3LRlbZHwarLowDeJ1ua/preview",
+        "audio_drive_id": "1xPGd_uQSp1Adk3LRlbZHwarLowDeJ1ua"
+      }
+    },
+    {
+      "id": "n2_201912_p4_q02",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "中村さんに伝言をする"
+        },
+        {
+          "id": 2,
+          "text": "せいきゅう書の間違いを直す"
+        },
+        {
+          "id": 3,
+          "text": "会議に出席する"
+        },
+        {
+          "id": 4,
+          "text": "注文数について部長に報告する"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で部長と事務の女の人が話しています。女の人はこの後、\n何をしなければなりませんか。 男: ちょっといいかな、北山食品からのプラスチック容器の注文のことなんだけど、この請求書を作成したのって。 女:ああ、部長、作ったのは私です。何か間違いがありましたか。 男: いいや、これ、中村君に頼まれて作成したんだよね。営業担当は中村君だから。 女:はい。 男: 注文の数がこれまでよりずいぶん減ってるから、その理由が知りたいんだけど、中村君外出中みたいで、何か聞いてない? 女:いいえ。何も。 男: そうか。悪いけど、わたし今から会議だから、中村君戻ったらこの件について、わたしのところに説明にくるよう伝えといてもらえるかな。5時には会議終って戻るから、特に報告受けてなかったものだから、気になっちゃってね。 女:わかりました。 女の人はこの後、何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1xPGd_uQSp1Adk3LRlbZHwarLowDeJ1ua/preview",
+        "audio_drive_id": "1xPGd_uQSp1Adk3LRlbZHwarLowDeJ1ua"
+      }
+    },
+    {
+      "id": "n2_201912_p4_q03",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "最近人気のある商品"
+        },
+        {
+          "id": 2,
+          "text": "これからのチャレンジ"
+        },
+        {
+          "id": 3,
+          "text": "店が困っていること"
+        },
+        {
+          "id": 4,
+          "text": "はってんのれきし"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 日本語のクラスで先生が留学生に話しています。留学生は主に商店街の何についてインタビューのプランを立てますか。\n女:来週の授業では、さくら商店街にいって、グループごとに二軒ずつ古くから続く商店を回って、お店の人にインタビューをします。ええ、さくら商店街は最近では魚のコロッケなどの人気商品で知られ、新しいことに次々とチャレンジしていますが、県内で最も長く続く商店街なんです!そこで商店街全体がこれまでどのように困難を乗り越え、変化、発展してきたのか、話を伺います。今日はこのテーマに基づいてグループごとにインタビューのプランを立てましょう。今から、各グループに店のリストを配ります。留学生は主に商店街の何についてインタビューのプランを立てますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1xPGd_uQSp1Adk3LRlbZHwarLowDeJ1ua/preview",
+        "audio_drive_id": "1xPGd_uQSp1Adk3LRlbZHwarLowDeJ1ua"
+      }
+    },
+    {
+      "id": "n2_201912_p4_q04",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "西山先生に相談する"
+        },
+        {
+          "id": 2,
+          "text": "しんせい書をていしゅつする"
+        },
+        {
+          "id": 3,
+          "text": "病院にしんだん書をもらいに行く"
+        },
+        {
+          "id": 4,
+          "text": "けいじ板をかくにんする"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の事務所で学生と事務所の人が話しています。学生はこの後、まず何をしますか。 男: すみません。先週インフルエンザで経済学の学期末試験を休んでしまったんですが、病気の場合は、もう一度試験が受けられると聞きまして。 女: 経済学は西山先生ですね。まずは先生に試験が受けられるか確認して、受けられるということなら、こちらの申請書を書いて、医師の診断書\nと一緒に出してください。申請、今日までだから、急いで西山先生に確認してくださいね。男:あっ、先生には許可をいただきました。あのう、診断書が必要って知らなくて、病院でもらって来なかったんですけど。女:病気の場合は診断書がないと。\n男:今日は病院が休みで、明日書いてもらって必ず持ってきますので、女:ううん、仕方ないですね。じゃあ、今日は申請書だけで、試験の詳細は来週掲示板に出ますから、自分で確認するようにしてくださいね。男:はい、ありがとうございます。学生はこの後、まず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1xPGd_uQSp1Adk3LRlbZHwarLowDeJ1ua/preview",
+        "audio_drive_id": "1xPGd_uQSp1Adk3LRlbZHwarLowDeJ1ua"
+      }
+    },
+    {
+      "id": "n2_201912_p4_q05",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番<br/><a><img alt=\"DeThiTiengNhat\" src=\"/image/201912N21.png\"/></a>",
+      "target_word": null,
+      "images": [
+        "/image/201912N21.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "アウ"
+        },
+        {
+          "id": 2,
+          "text": "ア エ"
+        },
+        {
+          "id": 3,
+          "text": "イ ウ"
+        },
+        {
+          "id": 4,
+          "text": "イ エ"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 男の人と女の人が話しています。女の人は、パーティーの日に何をしますか。男:山下さん、来月、松田君の結婚パーティーをレストランでやることになったんだけど、手伝ってくれない。女:もちろん、なんでも言って、男:ありがとう。じゃあ、受付をお願いできないかな。会費制でやるから、会費の受け取りをしてほしいんだけど。 女:わかった。男:ねえ、もう一つ、会場の音楽担当か、ビデオ撮影の担当も頼めない?音楽係は事前に松田君と相談して曲を選んで、当日かけてほしいんだ。ダンスの曲とか、撮影係は動画の編集までやってもらいたいんだけど、 女:わたし、動画作るの、得意。 男: 本当。じゃあ、決まりだね。だけど、受付お願いするとなると、時間ギリギリに来場する人がいたら、撮影開始が遅れちゃうか。カメラを最初だけほかの人に任せるとしても、なんか慌ただしいしな。やっぱり、山下さんには受付やめて、会場の飾り付けのグループに入ってもらおうかな、当日2時間前に来られる?女:うん、大丈夫。男:じゃあ、係をふたつお願いすることになるけど、よろしくね。女の人は、パーティーの日に何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1xPGd_uQSp1Adk3LRlbZHwarLowDeJ1ua/preview",
+        "audio_drive_id": "1xPGd_uQSp1Adk3LRlbZHwarLowDeJ1ua"
+      }
+    },
+    {
+      "id": "n2_202012_p4_q01",
+      "level": "N2",
+      "exam_id": "202012",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ホームで忘れ物をさがす"
+        },
+        {
+          "id": 2,
+          "text": "そうじの人に忘れ物がないか聞く"
+        },
+        {
+          "id": 3,
+          "text": "じむしょで忘れ物がないかたずねる"
+        },
+        {
+          "id": 4,
+          "text": "忘れ物センターに問い合わせる"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 駅のホームで女の人と駅員が話しています。女の人はこのあとまず何をしますか。 女: あのう、すみません。赤い傘の忘れ物なかったでしょうか。このあたりにおいたと思って探してみたんですが、ないんです。\n1時間ぐらいまえなんですけど。 男: 傘ですか。さっきまで掃除の人がいましたけどね。見つかった忘れ物は駅の事務所に置いてあるので。行って聞いてみてください。改札の隣です。 女: ありがとうございます。 \n男: もし事務所になかったら、隣の山川駅の忘れ物センターに聞いて\nみてもいいかもしれませんね。まれに拾った方がそちらにお届け\nになることもありますから。女: 分かりました。 \n女の人はこのあとまず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1908Lr-___P5APEjoMSTMqbYy5hpxbWhR/preview",
+        "audio_drive_id": "1908Lr-___P5APEjoMSTMqbYy5hpxbWhR"
+      }
+    },
+    {
+      "id": "n2_202012_p4_q02",
+      "level": "N2",
+      "exam_id": "202012",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "会社のけんしゅうに参加する"
+        },
+        {
+          "id": 2,
+          "text": "通信教育を受ける"
+        },
+        {
+          "id": 3,
+          "text": "外国人の友達と話す"
+        },
+        {
+          "id": 4,
+          "text": "試験に申し込む"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の人と女の人が話しています。男の人は語学の勉強のためにまず何をしますか。 男: この間、課長に、来年あたり海外勤務になるかもしれないから、準備しておくようにって言われたんですよ。 \n女: そう? 男: 今のうちに語学の勉強をしなきゃって思ってるんですが、何かいい方法ありませんか。 女: そうね、うちの会社でも語学の研修やってるでしょう。参加してる? 男: 残業や出張が多いので、なかなか。 女: じゃ、通信教育がいいんじゃない? 移動中も勉強できるし高くなくて、いいの知ってるから、あとでメールで教えようか。 男: ええ、ぜひ。時間を有効に活用できていいですね。女: ただ、あれは聞くのには慣れても、話すのがね。少し耳が慣れてきたら、外国人の友達を紹介するから、あってみるといいよ。話すと会話の練習にもなるし、実践が一番だからね。 \n男: 何から何まですみません。慣れたらぜひお願いします。 \n女: あとは語学試験に申し込んでみるのもいいんじゃない?目標が\nあれば、一人でも勉強を続けようっていう気持ちになるし。 \n男: そうですね。力がついてきたらやってみます。 \n男の人は語学の勉強のためにまず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1908Lr-___P5APEjoMSTMqbYy5hpxbWhR/preview",
+        "audio_drive_id": "1908Lr-___P5APEjoMSTMqbYy5hpxbWhR"
+      }
+    },
+    {
+      "id": "n2_202012_p4_q03",
+      "level": "N2",
+      "exam_id": "202012",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "002→開く→725"
+        },
+        {
+          "id": 2,
+          "text": "002→開く→725→開く"
+        },
+        {
+          "id": 3,
+          "text": "725→開く→002"
+        },
+        {
+          "id": 4,
+          "text": "725→開く→002→開く"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話しています。\n女の人は倉庫に入るとき、どの順番で入口のボタンを押さなければ\nなりませんか。 女: すみません。地下の倉庫に行って、資料を取ってきたいんですが、入口の開け方がわからなくて... \n男: ああ、最近、管理が厳しくなって、入口の横のボタンを押さないと\nだめなんだよ。倉庫は三つあるけど、何番の? 女: ええと、二番です。男: じゃ、倉庫の番号は002だね。それと、暗証番号も必要だよ。 女: そうですか。暗証番号は何番? 男: 725だよ。ドアの横のボタンを暗証番号、「開く」、倉庫の番号、「開く」の順で押して。そうすれば、すぐドアが開くから。 女: 暗証番号、開く、倉庫の番号... \n男: そのあとに、「開く」だよ。 女: はい、わかりました。ありがとうございます。 女の人は倉庫に入るとき、どの順番で入口のボタンを押さなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1908Lr-___P5APEjoMSTMqbYy5hpxbWhR/preview",
+        "audio_drive_id": "1908Lr-___P5APEjoMSTMqbYy5hpxbWhR"
+      }
+    },
+    {
+      "id": "n2_202012_p4_q04",
+      "level": "N2",
+      "exam_id": "202012",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "自分の部屋"
+        },
+        {
+          "id": 2,
+          "text": "ビジネスセンター"
+        },
+        {
+          "id": 3,
+          "text": "インターネットカフェ"
+        },
+        {
+          "id": 4,
+          "text": "ロビー"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ホテルの受付で女の人と男の人が話しています。女の人はどこでパソコンを使いますか。 女: すみません、パソコンの貸出ってできますか。部屋で仕事をしたいんですけど。 男: 申し訳ございません。貸出はしていないんですが、二階にビジネスセンターがございます。午前9時から午後 10時まで、\nコピーやファックスもお使いいただけますが、申し訳ございません、\nあと10分ほどしかございませんね。 女: そうですね。あのう、この近くでパソコン使えるところはないでしょうか。 男: でしたら、ここから3分ほど歩いたところにインターネットカフェがございます。あっ、でもお客様、ロビーにも一台でしたら、パソコンがございます。文章をなおすぐらいなら、お使いになれますよ。あっ、でも今お使いのかたがいらっしゃいますね。お待ちになりますか。 女: いや、いいです。ちょっと歩きたいし、いってきます。ありがとう。 女の人はどこでパソコンを使いますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1908Lr-___P5APEjoMSTMqbYy5hpxbWhR/preview",
+        "audio_drive_id": "1908Lr-___P5APEjoMSTMqbYy5hpxbWhR"
+      }
+    },
+    {
+      "id": "n2_202012_p4_q05",
+      "level": "N2",
+      "exam_id": "202012",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "本にラベルをつける"
+        },
+        {
+          "id": 2,
+          "text": "本を図書館のたなに入れる"
+        },
+        {
+          "id": 3,
+          "text": "本のデータを入力する"
+        },
+        {
+          "id": 4,
+          "text": "本を箱に入れる。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 図書館で職員がボランティアの人たちに話しています。ボランティアの人はこれから何をしますか。 女: 本の整理のお手伝いありがとうございます。こちらの箱に図書館に新しく入った本をいれてありますので、本に貼ってあるラベルの番号をみて、同じ番号の棚に並べる作業を皆さんにお願いします。ラベルの番号は本の分野などを表しています。さきほどお配りした紙に番号の見方が書いてありますので参考にしてください。それで、実はまだデータ入力が済んでいない本がありまして、いまパソコンで作業中です。終わった分からまた箱に追加していきます。よろしくお願いします。 ボランティアの人はこれから何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1908Lr-___P5APEjoMSTMqbYy5hpxbWhR/preview",
+        "audio_drive_id": "1908Lr-___P5APEjoMSTMqbYy5hpxbWhR"
+      }
+    },
+    {
+      "id": "n2_202107_p4_q01",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ポスターをけいじばんにはる"
+        },
+        {
+          "id": 2,
+          "text": "ポスターをはるきょかをもらう"
+        },
+        {
+          "id": 3,
+          "text": "ちらしを作る"
+        },
+        {
+          "id": 4,
+          "text": "ちらしを配る"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学でダンスサークルの男の学生と女の学生が話しています。男の学生は今日何をしますか。男: おはようございます。女: おはよう。 ちょうどよかった。頼みたいことがあるんだけど。男:あー、そのポスター、来週のサークルの紹介でやるダンスのお知らせですね。新入生勧 誘のための。掲示板に貼るんですか。女:うん。その前に学生課で掲示の許可をもらわないといけないから。 今から行くんだ。 男:そうなんですか。後で貼るのを手伝いましょうか。女:これは一人で大丈夫。別にチラシも作ってあるんだけど、それを今日、大学の中で配る 予定なんだ。 その時何人が必要だから、手伝ってくれる。男: はい 分かりました。僕たちのダンスを見て、新入生がたくさん入ってくれるといいで すね。女:そうだね。男の学生は今日何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1JBWGCOlKA2N5o2qz0YdHyINKxutaF_qy/preview",
+        "audio_drive_id": "1JBWGCOlKA2N5o2qz0YdHyINKxutaF_qy"
+      }
+    },
+    {
+      "id": "n2_202107_p4_q02",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "新幹線 指定席"
+        },
+        {
+          "id": 2,
+          "text": "新幹線 自由席"
+        },
+        {
+          "id": 3,
+          "text": "特急 指定席"
+        },
+        {
+          "id": 4,
+          "text": "特急 自由席"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 駅の窓口で女の人が電車の切符を買おうとしています。女の人はどの切符を買いますか。女:あの、明日西川まで行きたいんですけど、あちらに三時半までには着きたいんですね。で、あの、どの電車がいいのかなぁと思って。あの、新幹線でも。男:えっと、新幹線ですと、 西川に行く場合、北川で普通列車に乗り換えていただくことに なりますね。でなければ特急を利用するかですね。 特急ですと、ここから西川まで一本ですね。女:そうですか。 あの、私、乗り換えは間違えないかといつも心配で。男: じゃあ、乗り換えはなしで。 そうしますと、えっと、15時半に西川駅着となりますと、んー、あ、13時40分の特急ですね。指定席ですが、あぁ、もう禁煙車はいっぱいですね。喫煙車でもいいですか。女:いや、タバコは困ります、私。男:わかりました。じゃあ、自由席になりますね。すいませんが、申し込み用紙に記入して窓口までお持ちください。女:はい、じゃあ、そうします。女の人はどの切符を買いますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1JBWGCOlKA2N5o2qz0YdHyINKxutaF_qy/preview",
+        "audio_drive_id": "1JBWGCOlKA2N5o2qz0YdHyINKxutaF_qy"
+      }
+    },
+    {
+      "id": "n2_202107_p4_q03",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "なべを買う"
+        },
+        {
+          "id": 2,
+          "text": "田中さんと話す"
+        },
+        {
+          "id": 3,
+          "text": "お金を集める"
+        },
+        {
+          "id": 4,
+          "text": "花を買う"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の人と女の人が話しています。女の人はこの後まず何をしますか。男:田中さんが今月いっぱいで退職ですから、みんなで何かプレゼントしようと思ってるんだけど。女:あぁ、いいですね。何がいいかなぁ。男:何かリクエストがあるか聞いてみようと思ってるんだけど。女:田中さんって、何かほしいものないって直接聞いても、いいですって言いそうですし。男:あ、そうそう。この前、鍋のいいのがほしいとか言ってなかったっけ。料理教室に通い始めたからって女:そうでしたね。男:ああ、でも、もう買っちゃったってこともあるから、それとなく本人に探ってみてよ。それでまだだったら、鍋にしようよ。女:そうですね。今日のランチの時にでも。男:うん。頼んだよ。プレゼント代はその後でみんなから集めて、もしお金が余ったら、それて当日花を買おう。女:はい。花の注文は私の方でします。女の人はこの後まず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1JBWGCOlKA2N5o2qz0YdHyINKxutaF_qy/preview",
+        "audio_drive_id": "1JBWGCOlKA2N5o2qz0YdHyINKxutaF_qy"
+      }
+    },
+    {
+      "id": "n2_202107_p4_q04",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "つきのお茶"
+        },
+        {
+          "id": 2,
+          "text": "ほしのお茶"
+        },
+        {
+          "id": 3,
+          "text": "にじのお茶"
+        },
+        {
+          "id": 4,
+          "text": "そらのお茶"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の人が新しい商品の紹介をしています。よく頭が痛くなる人は、どの商品を選びますか。女:こちら新発売の中国茶をご案内します。今回皆様にご紹介いたしますのは、月・星・虹空のお茶の4種類でございます。さあ、どうぞ召し上がってください。えー、 月のお茶 は体を温めてくれます。 体が冷えやすい方に向いています。 星のお茶はパソコン等の見すぎ で目が疲れている方。虹のお茶は頭痛でお悩みの方に最適です。なかなか眠れない方には空のお茶がお勧めです。よく頭が痛くなる人は、どの商品を選びますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1JBWGCOlKA2N5o2qz0YdHyINKxutaF_qy/preview",
+        "audio_drive_id": "1JBWGCOlKA2N5o2qz0YdHyINKxutaF_qy"
+      }
+    },
+    {
+      "id": "n2_202107_p4_q05",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "手数料を払う"
+        },
+        {
+          "id": 2,
+          "text": "写真を持ってくる"
+        },
+        {
+          "id": 3,
+          "text": "さいはっこうの申込書を書く"
+        },
+        {
+          "id": 4,
+          "text": "れんらくさきをへんこうする"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の事務室で男の学生と職員が話しています。男の学生はこの後、まず何をしなければなりませんか。男:すみません、学生証をなくしたんですが、再発行をお願いできますか。職員:再発行には手数料が1000円かかります。あと、写真が一枚必要です。えー、それから、再発行するとこれまでのものはもし見つかっても使えませんので。男:はい。手数料、今払います。写真も持ってきました。職員:じゃ、先に写真、いただきます。それから、こちらの再発行の申込書を書いてもらえますか。男:はい。職員:あ、住所や電話番号は変わってませんか。変更がある場合は先にその変更届を出してもらわなくちゃいけないんで。男:入学した時から変わってません。職員:分かりました。えぇ、手数料はここではなく、会計課で払ってもらいます。申込書の記入が済んだらコピーをお渡しするので、それを会計課に持っていって手数料を払ってください。男:はい。職員:明日以降、こちらで領収書と引きかえに新しい学生証をお渡しします。男の学生はこの後、 まず何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1JBWGCOlKA2N5o2qz0YdHyINKxutaF_qy/preview",
+        "audio_drive_id": "1JBWGCOlKA2N5o2qz0YdHyINKxutaF_qy"
+      }
+    },
+    {
+      "id": "n2_202112_p4_q01",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "土曜クラスに空きがあるか調べる"
+        },
+        {
+          "id": 2,
+          "text": "山田さんにれんらくする"
+        },
+        {
+          "id": 3,
+          "text": "木村先生に電話する"
+        },
+        {
+          "id": 4,
+          "text": "じゅこう者リストを直す"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 音楽教室の事務室で女の社員と男の社員が話しています。男の社員はこの後まず何をしますか。女:あの、ちょっと頼みたいことがあるんだけど。男:何でしょうか。女:初級ギターのグループレッスンを受講している山田さんから電話があって、次のレッスンから曜日を日曜から土曜日のクラスに変更したいって、土曜も初級クラスは同じ木村先生が担当なんだけどね。男:じゃ、まず希望するクラスが空いているか確認しましょうか。女:あ、それは大丈夫だった。ただ、テキストと先生が同じでも、クラスによって、進む速さが違う場合もあるでしょう。山田さんに次何をやるのかって聞かれて。男:はい。女:それで、先生に電話して確かめてもらえないかな。で、それを山田さんに伝えてくれる?今日、私早退するので。男:わかりました。女:山田さんへの連絡が済んだら、受講生の名簿の修正もしといてもらえると助かるんだけど。 男: はい。男の社員はこの後、 まず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ufzpyPwksn4G4sf_VUfljLaxzRkXhCpR/preview",
+        "audio_drive_id": "1ufzpyPwksn4G4sf_VUfljLaxzRkXhCpR"
+      }
+    },
+    {
+      "id": "n2_202112_p4_q02",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "雑草をぬく"
+        },
+        {
+          "id": 2,
+          "text": "なえをうえる位置の目印を付ける"
+        },
+        {
+          "id": 3,
+          "text": "そうこからなえを運ぶ"
+        },
+        {
+          "id": 4,
+          "text": "目印に合わせてなえをならべる"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 公園で職員が花壇を作るボランティアの人に話しています。ボランティアの人はまず何をしますか。男:午後のボランティアの皆さん、よろしくお願いします。午前の方には雑草を抜いて、花壇の整備をしていただきました。午後は花の苗を植えていただきます。苗と苗は間隔をあけて植えていく ので、今からこちらの職員が植える場所の目印を付けていきます。その間に、皆さんには私と一緒にそちらの倉庫から花の苗を運んでいただきます。とりあえず、花壇の前に置いていってください。その後、職員が付けた目印に合わせて苗を並べていきます。ボランティアの人はまず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ufzpyPwksn4G4sf_VUfljLaxzRkXhCpR/preview",
+        "audio_drive_id": "1ufzpyPwksn4G4sf_VUfljLaxzRkXhCpR"
+      }
+    },
+    {
+      "id": "n2_202112_p4_q03",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "アルバイト先の友達にゆずる"
+        },
+        {
+          "id": 2,
+          "text": "ボランティア団体にきふする"
+        },
+        {
+          "id": 3,
+          "text": "リサイクルショップに売る"
+        },
+        {
+          "id": 4,
+          "text": "インターネットで売る"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の留学生と男の留学生が話しています。女の留学生はいらなくなったものをどうしますか。女:いよいよ卒業だね。国に帰るんで、家具とか電気製品いらなくなるんだけど、どうしたらいいかな。男:僕の場合は、アルバイト先の友達に譲るんだ。女:それはいいね。私のもまだ十分使えるから、捨てるのもったいなくて。男:この間、大学の掲示板で見たんだけど、先輩の家具を引き取って新入生にあげる活動をしているボランティア団体があるんだって。連絡すれば、取るに来てくれるから、そこに寄付すれば。女:ヘー、いいね。男:それか、リサイクルショップに売るっていうのもいいよね。あー、だけど、電気製品の古いのは買い取ってくれないかも。女:そうなんだ。あっ、インターネットでの販売はどう?写真載せて、買いたい人と直接やり取りするやつ。お店まで持って行く必要がないから、楽でいいかなあって思ったんだけど。男:あ、それは避けたほうがいいと思うよ。受け渡しとか、お金のこととか、トラブルもあるって聞くし。女:そうか。男:やっぱり、新入生に喜んでもらうのがいいんじゃない。手間かかんないし。女:うん、じゃ、そうしよう。女の留学生はいらなくなったものをどうしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ufzpyPwksn4G4sf_VUfljLaxzRkXhCpR/preview",
+        "audio_drive_id": "1ufzpyPwksn4G4sf_VUfljLaxzRkXhCpR"
+      }
+    },
+    {
+      "id": "n2_202112_p4_q04",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "全体のこうせい"
+        },
+        {
+          "id": 2,
+          "text": "どうにゅうの部分"
+        },
+        {
+          "id": 3,
+          "text": "経験を書いた部分"
+        },
+        {
+          "id": 4,
+          "text": "まとめの部分"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で、学生と先生がスピーチの原稿について話しています。学生はまず原稿のどこを直しますか。女:先生、昨日スピーチの原稿を送らせていただいたんですが。男:あー、はい、見ましたよ。女:いかがでしょうか。全体の構成があまりよくないんじゃないかと思うんですが。男:うん、構成は悪くないと思いますよ。わかりやすく書けていますし。え、ただ、導入の部分、詳しく書いてあっていいんですが、全体の長さを考えると、もう少し簡潔にしたほうがいいですね。女:あ、長いですか。真ん中の私の経験を書いた部分ももう少し短くしたほうがいいでしょうか。男:うん、具体的な経験が書いてある部分は大事なところなので、このままでいいと思いますよ。女:そうですか。最後のまとめの部分はどうでしょうか。男:自分の意見をまとめてあって、よく書けてますよ。ここはもう少し長くてもいいような気がしますが、全体がこれ以上長くなると良くないので、とりあえず、このままにしましょう。女:はい、わかりました。じゃ、すぐ直します。ありがとうございました。学生はまず原稿のどこを直しますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ufzpyPwksn4G4sf_VUfljLaxzRkXhCpR/preview",
+        "audio_drive_id": "1ufzpyPwksn4G4sf_VUfljLaxzRkXhCpR"
+      }
+    },
+    {
+      "id": "n2_202112_p4_q05",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番<br/><img src=\"image/202112N21.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202112N21.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "1"
+        },
+        {
+          "id": 2,
+          "text": "2"
+        },
+        {
+          "id": 3,
+          "text": "3"
+        },
+        {
+          "id": 4,
+          "text": "4"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 男の人と女の人がコンピューターを見ながら飛行機の席を選んでいます。男の人はどの席を選ぶことにしますか。男の人です。女:この白いのが空いている席ってことですよね。男:あー、そうだね。窓側がゆっくりできるからいいんだけど、並んで座れるところあるかな。できれば打ち合わせもしたいし。女:そうですね。一つが窓側で、しかも並べるところですと、一番後ろになりますね。男:でも、一番後ろって、座席が倒せないから、苦しんだよね。女:あー、そうなんですか。じゃ、あと、並んで座れるのはこの通路側のところですね。男:うん、仕方ないか。女:まだ側だと、ここに一つ空いてますね。男:うん。女:私はその斜め前に席にしますよ。もしかしたら、私の隣の人が課長の席と変わってくれるかもしれないですから。男:そうだね。そうしたら並べるか。じゃ、そうしよう。男の人はどの席を選ぶことにしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ufzpyPwksn4G4sf_VUfljLaxzRkXhCpR/preview",
+        "audio_drive_id": "1ufzpyPwksn4G4sf_VUfljLaxzRkXhCpR"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q01",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "テーマを決める"
+        },
+        {
+          "id": 2,
+          "text": "商店街の人に話を聞く"
+        },
+        {
+          "id": 3,
+          "text": "クラスで話し合う"
+        },
+        {
+          "id": 4,
+          "text": "町について調べる"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 日本語の授業で先生と学生が話しています。学生は今日の授業で何をしますか。この授業では学期末にまとめとしてレポートを書いてもらいますが、先週はそのテーマを「私たちの町」を決めましたね。次回の授業ではこの街に長く住んでいる商店街の方から昔と今どう変わったかなど色々話を聞いて、その内容についてクラスで話し合います。そのために、今回の授業は町の歴史などを各自図書館に行って、詳しく調べてみましょう。しっかりやりましょう。学生は今日の授業で何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1BLzs0w2u4Ye1j0klIKoNW9CxM4qnT9OC/preview",
+        "audio_drive_id": "1BLzs0w2u4Ye1j0klIKoNW9CxM4qnT9OC"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q02",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "前回のアンケートをまとめる"
+        },
+        {
+          "id": 2,
+          "text": "次会の申し込みの対応をする"
+        },
+        {
+          "id": 3,
+          "text": "次回の資料を発行する"
+        },
+        {
+          "id": 4,
+          "text": "前回の参加者のおれいのメールを送る"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話しています。男の人はこれからまず何をしなければなりませんか。女:山下さん、前回の会社説明会の参加アンケートなんだけど、結果をまとめる作業は終わった?明日の会議で報告するんで、今日中に見てきたいんだけど。男:え!今日中ですか。すみません、次回の説明会の申し込み対応と参加者への事前資料の発送の準備で忙しくて。女:そう。うんん、対応のほうが私がやるから。資料の発送のほうは、まだ時間があるから、今日じゃなくても大丈夫でしょう。とりあえず結果のほうに集中してくれるかな?あ!そうだ。参加者へのお礼のメールはもう送った?男:あ、それはもう。女:そう!じゃ、よろしくね。男の人はこれからまず何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1BLzs0w2u4Ye1j0klIKoNW9CxM4qnT9OC/preview",
+        "audio_drive_id": "1BLzs0w2u4Ye1j0klIKoNW9CxM4qnT9OC"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q03",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "商品名の文字の色を変える"
+        },
+        {
+          "id": 2,
+          "text": "商品の厚さの数字を大きく書く"
+        },
+        {
+          "id": 3,
+          "text": "以前の商品と比べた図を入れる"
+        },
+        {
+          "id": 4,
+          "text": "性能のへんこう点を加える"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と課長が商品のポスターについて話しています。女の人はポスターをどう直しますか。女:課長、今度発売するパソコンの宣伝用ポスターを作成したので、一度見ていただけますか。課長:はい。商品名の文字の色があんまり目立たないほうと、女:そうですか。課長:ああ。全体のバランスを見ると、統一感があるよね。今回の商品は今まで最もつながってるのがアピールポイントだから、それはもっと全面に出した方がいいね。厚さは具体的な数字は大きく目立つように書いてあるけど、これだけでは厚さは分かりにくいね。女:そうですか。課長:今までのものと図面...そういう感じのものがいいんじゃないか。女:はい、そうします。課長:前のモデルからの性能の変更点はわかりやすくまとめたらしい、他に付け加えるものはないね女:あ、ありがとうございます。課長:それじゃ、その一点だけ直しといてよ女:わかりました。女の人はポスターをどう直しますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1BLzs0w2u4Ye1j0klIKoNW9CxM4qnT9OC/preview",
+        "audio_drive_id": "1BLzs0w2u4Ye1j0klIKoNW9CxM4qnT9OC"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q04",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "かんきょう間題のアートを制作する"
+        },
+        {
+          "id": 2,
+          "text": "活動をまとめたぶんけんを読む"
+        },
+        {
+          "id": 3,
+          "text": "かんきょう問題のイベントに参加する"
+        },
+        {
+          "id": 4,
+          "text": "別の人に相談する"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で女の学生と男の学生が話しています。女の学生はこれからまず何をしますか。女:先輩、卒論の発表、お疲れさまでした。私も卒論に向けてそろそろ準備を考えているんですけど、どうしたらいいかわからなくて。男:そう。加藤さん、今度三年生になるんよね。テーマとかは決まったの?女:はい、先輩と同じように環境問題に興味があるので、環境を守る活動についてかけたらって思ってはいるんですが。男:環境を守る活動と言っても色々あるよね。例えば、文学作品やアートを通じて環境問題を訴えることもあるしね。文献とかはもういくつ読んだの?女:まだ授業でテキストを一冊読んだぐらいで。男:そう、じゃ、まず活動についてまとめた文献を読んでみて。それで、興味を感じるものがあったら、関係するイベントとかに参加してみて、イベントとかに参加したら、具体的な問題点も見えてくると思うよ。そしたら、それに関係ある研究をしている友達を紹介できるかもしれない。女:そうですか。その時はまた相談させてください。男:うん。何があるか、知ることからだね女:わかりました。ありがとうございます。女の学生はこれからまず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1BLzs0w2u4Ye1j0klIKoNW9CxM4qnT9OC/preview",
+        "audio_drive_id": "1BLzs0w2u4Ye1j0klIKoNW9CxM4qnT9OC"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q05",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "食品をふくろにつめる"
+        },
+        {
+          "id": 2,
+          "text": "机の下に段ボール箱を置く"
+        },
+        {
+          "id": 3,
+          "text": "食品を机の上にならべる"
+        },
+        {
+          "id": 4,
+          "text": "学生が取った食品の数をかくにんする"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で職員が話しています。ボランティアの参加者はこの後、まず何をしますか。学生へ食品を配るボランティア活動へのご参加、ありがとうございます。こちらの教室で授業用紙配ります。これまでは食品をまとめて袋に詰めたものを学生に渡しとなりましたが、一人当たりの数を決めて学生に自由に選んで持ち帰ってもらう方法に検討になりました。ええ、食品が入った段ボールをそれぞれの机の下に置いてときました。取りやすいように箱の中身を机の上に置いてください。配る際ですが、袋を持たずに来てしまった学生には袋の用意がないことを食品の数を取りすぎてしまった学生がいた場合は、数に限りがあることをお伝えいただけますでしょうか。それではよろしくお願いいたします。ボランティアの参加者はこの後、まず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1BLzs0w2u4Ye1j0klIKoNW9CxM4qnT9OC/preview",
+        "audio_drive_id": "1BLzs0w2u4Ye1j0klIKoNW9CxM4qnT9OC"
+      }
+    },
+    {
+      "id": "n2_202212_p4_q01",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "出発時間のへんこうをバス会社に伝える"
+        },
+        {
+          "id": 2,
+          "text": "コーチに集合時間を伝える"
+        },
+        {
+          "id": 3,
+          "text": "着く時間をペンションに伝える"
+        },
+        {
+          "id": 4,
+          "text": "クラブのみんなに持ち物を伝える"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で、女の先輩と男の学生がクラブの合宿について話しています。男の学生は何をしなければなりませんか?女:明後日からのテニスクラブの合宿について、確認をしたいんだけど、今いい?まず、人数だけど。男:参加者は、コーチを入れて20人で確定です。申し込んだ時から、変更はありません。女:ありがとう。コーチの都合で、出発時間が 30 分遅くなったでしょう?貸切バスの会社には、もう知らせたって言ってたよね?男:はい。女:じゃあ大丈夫だね。コーチと他のメンバーたちには、当日の集合時間が変わったこと、連絡しておいたよ。ペンションにも、到着時間の変更を伝えてあるよね?男:そうでした、すみません。女:忘れずにね。迷惑かかるといけないから。えーと、朝晩はこの時期にしては、気温が低くなるらしいんだ。上着を持って行った方が安心だと思うから、みんなにメールで伝えておくね。男:ありがとうございます。男の学生は何をしなければなりませんか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1nym9fZOJ8yuInnYv_5Ib8rfD-SVVPEcz/preview",
+        "audio_drive_id": "1nym9fZOJ8yuInnYv_5Ib8rfD-SVVPEcz"
+      }
+    },
+    {
+      "id": "n2_202212_p4_q02",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "生け花の写真"
+        },
+        {
+          "id": 2,
+          "text": "会場とタイトルの文字"
+        },
+        {
+          "id": 3,
+          "text": "日時"
+        },
+        {
+          "id": 4,
+          "text": "場所"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 地域の生花サークルの部長から、留守番電話にメッセージが入っています。このメッセージを聞いた後、ポスターのどこを直しますか?森さん、島田です。メールありがとう。急いでいるので、電話しました。森さんの作ってくれた、展覧会のポスターのファイル、見ました。会場とタイトルの文字を、去年のポスターより一回り大きくしてくれて、見やすくなったと思います。生花の写真なんだけど、位置がいくらか左によっている感じがするんだ。少し真ん中に寄せてくれる?あと森さんは、日時が書いてある位置を少し下げた方がいいって提案してくれたけど、それは動かさないでいきましょう。じゃあ、よろしくお願いします。このメッセージを聞いた後、ポスターのどこを直しますか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1nym9fZOJ8yuInnYv_5Ib8rfD-SVVPEcz/preview",
+        "audio_drive_id": "1nym9fZOJ8yuInnYv_5Ib8rfD-SVVPEcz"
+      }
+    },
+    {
+      "id": "n2_202212_p4_q03",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ターゲットをする時代"
+        },
+        {
+          "id": 2,
+          "text": "箱のデザイン"
+        },
+        {
+          "id": 3,
+          "text": "設定価値"
+        },
+        {
+          "id": 4,
+          "text": "発売する時期"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: お菓子の会社で、男の人と女の人が話しています。女の人はこの後、クッキーの企画の何を変更しますか?男:山田さん、新商品のこの企画書、読みました。甘さを抑えた大人向けのクッキーの企画、いいと思いますよ。うちのクッキーは、これまで子供をターゲットにした商品ばかりでしたからね。女:ありがとうございます。男:箱のデザインは、高級感を出そうという狙いですね。女:はい。販売価格を少し高めに設定したので、それに合わせてみたんです。そう、この案だと商品が店の棚に並んだ時に、消費者の目に止まりにくいように思うんですよ。少し目立つ色を入れたりするとか、してみてくれます?女:あ、はい。そうですね。じゃあ、価格については?男:価格は、後で細かい調整をしますから、企画書のままでいいので、指摘した点を修正してもらえますか?発売する時期は今のように、来年の春とだけ書いていておいてくれれば十分です。女:わかりました。女の人はこの後、クッキーの企画の何を変更しますか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1nym9fZOJ8yuInnYv_5Ib8rfD-SVVPEcz/preview",
+        "audio_drive_id": "1nym9fZOJ8yuInnYv_5Ib8rfD-SVVPEcz"
+      }
+    },
+    {
+      "id": "n2_202212_p4_q04",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ケースをそうじする回数を増やす"
+        },
+        {
+          "id": 2,
+          "text": "ケースに入れる貝を増やす"
+        },
+        {
+          "id": 3,
+          "text": "ケースに入れるえさを減らす"
+        },
+        {
+          "id": 4,
+          "text": "ケースを移動する"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で、女の学生と男の学生が話しています。女の学生はこの後どうしますか?女:鈴木くん、確か金魚飼ってるって言ってたよね?男:うん。女:私も2ヶ月前から飼い始めたんだけど、魚を入れているガラスケースがすぐに汚れちゃうんだ。毎週のように掃除しなきゃならなくて。どうしたらいいかな?男:水の中に貝は入れてる?ガラスケースについた汚れを食べてくれる貝があるよ。女:うん。店で勧められたからね。男:そっか、あと、餌の量が多かったり、日当たりの良い部屋に置いたりしていない?そういうのも汚れに影響するよ。女:私の部屋、日当たりがいいけど他に置くところないんだ。餌は店で教えてもらった通りにやっているよ。少なすぎるかなと思うくらい。男:場所は、玄関に置けば?餌は食べずに残ったものが汚れの原因になるから、少なすぎるくらいでいいんだよ。女:そっか。じゃあ、餌はいいとして、置き場所を変えてみる。女の学生はこの後どうしますか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1nym9fZOJ8yuInnYv_5Ib8rfD-SVVPEcz/preview",
+        "audio_drive_id": "1nym9fZOJ8yuInnYv_5Ib8rfD-SVVPEcz"
+      }
+    },
+    {
+      "id": "n2_202212_p4_q05",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "かんい説明書の文字を大きくする"
+        },
+        {
+          "id": 2,
+          "text": "かんい説明書の内容を減らす"
+        },
+        {
+          "id": 3,
+          "text": "動画の省略可能な部分を省略する"
+        },
+        {
+          "id": 4,
+          "text": "動 画にじまくをつける"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で、課長と男の人が話しています。男の人は、この後何をしなければなりませんか?課長:中山さん、新製品の洗濯機につけるマニュアルの案、みましたよ。ちょっといいですか?男:はい、課長。課長:今回のマニュアルは、詳細な取扱説明書と簡単な簡易説明書、これは印刷物で、もう一つはインターネトの使い方の動画、この 3 つということですね?男:はい。課長:詳細な取扱説明書は、このままで問題ないです。簡易説明書の方は、文字を大きくしたんですね?男:はい、見やすい方がいいと思いまして。課長:いいと思いますよ。絵もシンプルだし、説明の言葉も簡潔で。動画は、洗剤を入れるところなんかは、あんなに時間を取らなくてもいいんじゃないですか?男:ああ、そうですね。課長:他にも、省略できるところは省いて、もう少し簡潔にしてみてください。動画の字幕を複数の言語に対応させたのは、今のニーズに合っていると思いますよ。男:ありがとうございます。承知しました。男の人は、この後何をしなければなりませんか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1nym9fZOJ8yuInnYv_5Ib8rfD-SVVPEcz/preview",
+        "audio_drive_id": "1nym9fZOJ8yuInnYv_5Ib8rfD-SVVPEcz"
+      }
+    },
+    {
+      "id": "n2_202307_p4_q01",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "サークル活動"
+        },
+        {
+          "id": 2,
+          "text": "アルバイトの選び方"
+        },
+        {
+          "id": 3,
+          "text": "勉強の工夫"
+        },
+        {
+          "id": 4,
+          "text": "就職のための準備"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で女の留学生と先生が話しています。女の留学生は新入生のオリエンテーションで何の話を担当しますか。女:先生、新入生のオリエンテーションの件で話があるって聞きましたが・・・。男:あ、ハンさん。そうなんですよ。ハンさん、新入生の時、先輩の留学生がオリエンテーションに何人か来て、自分の体験を話してくれたの覚えてる?女:はい、先輩からサークルやアルバイトの話を聞いたのを覚えています。男:そうですか。で、実はね、優秀な成績だということでハンさんの勉強の進め方やその工夫などについて紹介してほしいんです。アルバイトやサークルで忙しい中でも勉強頑張っているみたいだし、新入生にも良い刺激になると思うから。女:わかりました。私でお役に立てるなら引き受けさせてもらいますが、新入生ってサークルやアルバイト、それに就職に興味あるんじゃないかなと思いますけど。男:ええ。そのことについては、他の学生が担当してくれることになってるんです。女:わかりました。あ、今度、就職についてご相談したいことがあるんですが、よろしいですか?男:もちろんです。女の留学生は新入生のオリエンテーションで何の話を担当しますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1fij_--2eHpeCEdMRbT5IHMt0KJo-xH-F/preview",
+        "audio_drive_id": "1fij_--2eHpeCEdMRbT5IHMt0KJo-xH-F"
+      }
+    },
+    {
+      "id": "n2_202307_p4_q02",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ねぎを収穫する"
+        },
+        {
+          "id": 2,
+          "text": "雑草をとる"
+        },
+        {
+          "id": 3,
+          "text": "ほうれんそうの種をまく"
+        },
+        {
+          "id": 4,
+          "text": "土をたがやす"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 農家で農家の女の人とアルバイトの男の人が話しています。アルバイトの男の人はまずどんな作業をしますか。女:中村君、今日からよろしくお願いします。農作業はしたことがありますか?男:祖父が庭で野菜を作ってて、土を耕したり、種を蒔いたりするのは手伝ったことがあります。女:じゃ、全く初めてじゃないんですね。うちはいろんな野菜を栽培してるんだけど、今の時期、ネギの収穫をやっているんです。男:はい。女:ネギの畑の雑草を抜く作業やってもらえますか?収穫は明日機械でするんだけど、余計な草を抜いとかないと途中で機械に絡まっちゃって機械を止めないといけないんです。男:そうなんですか。女:大変だけど、大事な作業なんでお願いします。これが終わったら隣の畑にほうれん草の種を蒔くから私と一緒にお願いできます?土を耕すのは済んでるから。男:わかりました。アルバイトの男の人はまずどんな作業をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1fij_--2eHpeCEdMRbT5IHMt0KJo-xH-F/preview",
+        "audio_drive_id": "1fij_--2eHpeCEdMRbT5IHMt0KJo-xH-F"
+      }
+    },
+    {
+      "id": "n2_202307_p4_q03",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ホームページから申し込む"
+        },
+        {
+          "id": 2,
+          "text": "ふりこみ先を確認する"
+        },
+        {
+          "id": 3,
+          "text": "銀行で受講料を支払う"
+        },
+        {
+          "id": 4,
+          "text": "クレジットカードを作る"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 男の学生と女の学生が話しています。男の学生はこれからまず何をしますか。男:ビジネスの立ち上げ方のセミナーの申し込み、もうやった?女:うん、ホームページから申し込みしたよ。男:そっか。僕も申し込みたいんだけど、受講料の支払いってクレジットカードが必要じゃない?まだクレジットカード持ってないから・・・。女:ホームページに振り込み先の銀行名と口座番号が書いてあるから振り込みでも払えるよ。確認してみて。男:え、そうなの?知らなかった。もう一度ホームページ見てみる。女:支払いが済んだ用紙の写真を添付すれば、ホームページから申し込みできるって書いてあったよ。男:ありがとう。でもやっぱりクレジットカードがないとこんな時、本当不便だね。女:そうだね。男:今回のセミナーの申し込みにも間に合うかもしれないから、早速カード作ろうかな。女:だけど、クレジットカードは自宅に届くまで2週間くらいはかかるかも。申し込み、今週いっぱいだよ。男:そっか。じゃ、今回は間に合わないし、また今度にしよう。男の学生はこれからまず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1fij_--2eHpeCEdMRbT5IHMt0KJo-xH-F/preview",
+        "audio_drive_id": "1fij_--2eHpeCEdMRbT5IHMt0KJo-xH-F"
+      }
+    },
+    {
+      "id": "n2_202307_p4_q04",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "しょうめい器具の位置"
+        },
+        {
+          "id": 2,
+          "text": "しょうめい器具のそざい"
+        },
+        {
+          "id": 3,
+          "text": "しょうめいの光の強さ"
+        },
+        {
+          "id": 4,
+          "text": "しょうめいの明かりの色"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 建築設計事務所で女の人と課長が照明の設計について話しています。女の人はこれから何を変更しますか。女:課長、カフェ北山に提案する照明デザインなんですけど、案を見ていただけましたか?男:うん、見たよ。この資料だよね。前回見せてもらった時は天井に大型の照明を1つ取り付けるってことだったけど、今回の案では天井から小さめの照明をいくつも並べてぶら下げることにしたんだね。女:はい。男:面白いと思うよ。天井からぶら下げる高さもよく考えてあるね。女:ありがとうございます。あの、照明器具の素材はガラス製のものにしたんですが、どうですか?男:ガラスも悪くはないと思うけど、店の雰囲気から考えると和紙なんかも合うね。女:あ、考えていませんでした。そうですね、そうしてみます。男:光の強さについてはリラックスする空間にふさわしく抑えてあるね。明かりの色は白すぎず、温かみのある色になっているから案の通りで。女:はい、わかりました。女の人はこれから何を変更しますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1fij_--2eHpeCEdMRbT5IHMt0KJo-xH-F/preview",
+        "audio_drive_id": "1fij_--2eHpeCEdMRbT5IHMt0KJo-xH-F"
+      }
+    },
+    {
+      "id": "n2_202307_p4_q05",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "机といすをならべる"
+        },
+        {
+          "id": 2,
+          "text": "パソコンを設置する"
+        },
+        {
+          "id": 3,
+          "text": "机に封筒を置く"
+        },
+        {
+          "id": 4,
+          "text": "来場者の案内をする"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 説明会の会場で課長が部下の社員に話しています。部下の社員は今日この後、何をしますか。女:皆さん、暑い中、明日の新商品説明会の準備をありがとうございます。おかげさまで机、いすは準備が整い、パソコンやスクリーンの設置は当日行いますのでパンフレットが入った封筒を各\n机に置いて準備は完了となります。今回の説明会は規模はかなり大きいので当日は来場者の案内もよろしくお願いします。部下の社員は今日この後、何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1fij_--2eHpeCEdMRbT5IHMt0KJo-xH-F/preview",
+        "audio_drive_id": "1fij_--2eHpeCEdMRbT5IHMt0KJo-xH-F"
+      }
+    },
+    {
+      "id": "n2_202312_p4_q01",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "話す内容を整理する"
+        },
+        {
+          "id": 2,
+          "text": "げんこうに内容を足す"
+        },
+        {
+          "id": 3,
+          "text": "ゆっくり話す練習をする"
+        },
+        {
+          "id": 4,
+          "text": "げんこうを暗記する"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で女の学生と男の学生がプレゼンテーションの練習の後に話しています。女の学生はこれから何をしなければなりませんか。女:先輩、プレゼンの練習を見ていただけてありがたいです。他の大学との合同ゼミでの発表なんて、私、初めてなんで。今の私のプレゼンどうでしたか。男:うん。話す内容が整理されてて、簡潔に纏められてるって感じがするよ。女:そうですか。あのう、自分で時間をはかってみたら、予定したじかんより、早く終わるんです。それで、もう少し内容を追加できそうなんですが、説明足りていない部分はありますか。男:今以上に詰め込むことはないよ、それより速度を少し落として話す練習をしといて。原稿を読むのに、一生懸命になっちゃって、早くなりがちだったから。聞いている人の理解が追い付かなくなちゃうよ。女:はい、原稿は暗記しなちゃだめですか。男:覚えたつもりです、言葉がでなくなることがあるから、見ながらやっていいんじゃない。女:わかりました。女の学生はこれから何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11Saf2nEm0xlShgataEPVVJ5IECuRCngV/preview",
+        "audio_drive_id": "11Saf2nEm0xlShgataEPVVJ5IECuRCngV"
+      }
+    },
+    {
+      "id": "n2_202312_p4_q02",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<br/><img src=\"image/202312N2-1.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202312N2-1.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "アイウ"
+        },
+        {
+          "id": 2,
+          "text": "アイエ"
+        },
+        {
+          "id": 3,
+          "text": "アウエ"
+        },
+        {
+          "id": 4,
+          "text": "イウエ"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の人と女の人が話しています。女の人は新幹線の席をどう予約しますか。男:山本さん、明後日私と行く出張の件だけど。部長も一緒に行くことになったから、新幹線のチケット、私と部長の分も一緒に取ってくれますか。女:ちょうど今予約をしようとしていたところです。7 時発のがあります、えーと、先頭の車両に4つ空きがありますけど、3人並んで座るのが無理ですね。画面見ていただきますか。白い所が空席です。男:えーと、部長に窓側希望って言われているので、窓側の席を抑えてもらえますか、あと私達の席は部長も私達がずっと横にいるより、一人のほうがリラックスできるでしょうから、私達は今空いている残りの2席でいいですよね。女:そうですね。分かりました。女の人は 新幹線の席をどう予約しますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11Saf2nEm0xlShgataEPVVJ5IECuRCngV/preview",
+        "audio_drive_id": "11Saf2nEm0xlShgataEPVVJ5IECuRCngV"
+      }
+    },
+    {
+      "id": "n2_202312_p4_q03",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "発表のテーマ"
+        },
+        {
+          "id": 2,
+          "text": "発表で取り上げる国"
+        },
+        {
+          "id": 3,
+          "text": "グループの係り"
+        },
+        {
+          "id": 4,
+          "text": "しりょう集めのぶんたん"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 日本語のクラスで先生が留学生に話しています。留学生は今日の授業の終わるまでにグループで何を決めなければなりませんか。えー、テキストの第4課ではゴミ処理の現状と問題点、その対策について日本の例を読みました。前回話した通り皆さんにはグループで一つの国を取り上げ、ごみ処理の現状、問題点、対策をテーマに来月発表してもらいます。今からどの国について調べるか、グループで話し合ってもらいます。うちで参考になりそうな資料を探したりして、調べたい国をそれぞれ考えて来ましたね。前回の授業でグループのリーダーや記録係など役割を分担しました。リーターを中心に話し合って、授業の終わりに、私に報告してください。留学生は 今日の授業の終わるまでにグループで何を決めなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11Saf2nEm0xlShgataEPVVJ5IECuRCngV/preview",
+        "audio_drive_id": "11Saf2nEm0xlShgataEPVVJ5IECuRCngV"
+      }
+    },
+    {
+      "id": "n2_202312_p4_q04",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "えんそうの動画を作る"
+        },
+        {
+          "id": 2,
+          "text": "えんそうの動画をていしゅつする"
+        },
+        {
+          "id": 3,
+          "text": "応募の書類を作る"
+        },
+        {
+          "id": 4,
+          "text": "応募の書類をていしゅつする"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で男の学生と女の学生が話しています。女の学生はこの後まず、何をしますか。男:中村さん、青葉市の市民文化祭の事だけど、ステージ演奏の出演者募集に応募しようっていう話。女:二人でギター弾いて、歌おうって言ってたやつね。事前先行のための演奏動画の作成が締め切りに間に合わないって、諦めたよね。男:それ、僕の勘違いだったよ。ごめん!応募申請書と動画を同時に提出しなきゃいけないと思ってたんだけど、動画は申請書の締め切り後、一週間以内の提出だったんだ。女:えっ!そうだったの!私もホームページ見たのに、気が付かなかった。ごめんね!男:うん。間に合いそうだから、申し込もうよ!パソコンで申請書作ってくれたって言ってたけど、削除しちゃった?\n女:残してあるよ。男:じゃ、それ使えるね!締め切り明日だから、提出、任せるね。女:了解。男:動画作成もすぐに取り掛からなきゃ、応募する以上は絶対出たいからね。女の学生はこの後まず、何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11Saf2nEm0xlShgataEPVVJ5IECuRCngV/preview",
+        "audio_drive_id": "11Saf2nEm0xlShgataEPVVJ5IECuRCngV"
+      }
+    },
+    {
+      "id": "n2_202312_p4_q05",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "置く場所を変える"
+        },
+        {
+          "id": 2,
+          "text": "水を十分にあたえる"
+        },
+        {
+          "id": 3,
+          "text": "弱くなったえだを切る"
+        },
+        {
+          "id": 4,
+          "text": "別のはちにうえる"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ガーデニングの店で男の人と店員が話しています。男の人はまず、植物をどうしますか。男:すみません。うちで育てている植物の事で教えていただきたいんです。この写真の葉っぱが掌みたいな植物なんですが、最近 葉も枝も弱弱しくなっちゃって。店員:あ、これですか。写真では日当たりがあまり良くないように見えますが・・男:ソファーの横に置いてるんですけど、あまり日は・・。店員:これ日当たりのいい場所を好みますから、日光が良く当たる窓際に移してあげるといいですよ。水はどうしていますか。男:昨日はやりましたけど、毎日はやってないです。店員:それでいいですよ。土の表面が乾いてからやれば十分ですから。男:はい。あのう、弱ってる枝って、切るんですか。店員:その必要はないですよ。それより、元気になったら、今より少し大きめの鉢に植え替えてやると、良く育ちますよ。\n男:ありがとうございます。元気になるように、必要な事をまずやってみます。男の人はまず、植物をどうしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11Saf2nEm0xlShgataEPVVJ5IECuRCngV/preview",
+        "audio_drive_id": "11Saf2nEm0xlShgataEPVVJ5IECuRCngV"
+      }
+    }
+  ]
+}

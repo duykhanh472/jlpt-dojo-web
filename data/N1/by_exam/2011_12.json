@@ -1,0 +1,2592 @@
+{
+  "level": "N1",
+  "exam_id": "201112",
+  "year": 2011,
+  "month": 12,
+  "title": "Đề thi JLPT N1 12/2011",
+  "total_questions": 70,
+  "questions": [
+    {
+      "id": "n1_201112_p1_q01",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m1",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1. 時間がたつにつれて、選手の動きが鈍ってきた。",
+      "prompt_html": "1. 時間がたつにつれて、選手の動きが<u>鈍って</u>きた。",
+      "target_word": "鈍って",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "にぶって"
+        },
+        {
+          "id": 2,
+          "text": "とどこおって"
+        },
+        {
+          "id": 3,
+          "text": "おとって"
+        },
+        {
+          "id": 4,
+          "text": "ちぢまって"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q02",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m1",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2. 高校生のごる、「将来は海外で動きたい」と漠然と考えていた。",
+      "prompt_html": "2. 高校生のごる、｢将来は海外で動きたい｣と<u>漠然</u>と考えていた。",
+      "target_word": "漠然",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "まくぜん"
+        },
+        {
+          "id": 2,
+          "text": "ばくぜん"
+        },
+        {
+          "id": 3,
+          "text": "もうぜん"
+        },
+        {
+          "id": 4,
+          "text": "ばうぜん"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q03",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m1",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3. 閲覧した資料は、カワンク―に戻してください。",
+      "prompt_html": "3. <u>閲覧</u>した資料は、カワンｸ―に戻してください。",
+      "target_word": "閲覧",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "はいらん"
+        },
+        {
+          "id": 2,
+          "text": "はいけん"
+        },
+        {
+          "id": 3,
+          "text": "えつらん"
+        },
+        {
+          "id": 4,
+          "text": "えつけん"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q04",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m1",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4. 首相は自身の発言についての釈明におわれた。",
+      "prompt_html": "4. 首相は自身の発言についての<u>釈明</u>におわれた。",
+      "target_word": "釈明",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "しゅくめい"
+        },
+        {
+          "id": 2,
+          "text": "やくめい"
+        },
+        {
+          "id": 3,
+          "text": "たくめい"
+        },
+        {
+          "id": 4,
+          "text": "しゃくめい"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q05",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m1",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5. 弊社は今回の合併を機に社名を変更します。",
+      "prompt_html": "5. 弊社は今回の<u>合併</u>を機に社名を変更します。",
+      "target_word": "合併",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ごうべい"
+        },
+        {
+          "id": 2,
+          "text": "ごうべん"
+        },
+        {
+          "id": 3,
+          "text": "がっぺい"
+        },
+        {
+          "id": 4,
+          "text": "がっぺん"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q06",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m1",
+      "order": 6,
+      "source_num": 6,
+      "prompt_text": "6. ようや景気回復の兆しが見えてきた。",
+      "prompt_html": "6. ようや景気回復の<u>兆し</u>が見えてきた。",
+      "target_word": "兆し",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "しるし"
+        },
+        {
+          "id": 2,
+          "text": "あかし"
+        },
+        {
+          "id": 3,
+          "text": "きざし"
+        },
+        {
+          "id": 4,
+          "text": "ひざし"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q07",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m2",
+      "order": 7,
+      "source_num": 7,
+      "prompt_text": "7. 大学をやめると言ったら、母に( )反対された。",
+      "prompt_html": "7. 大学をやめると言ったら、母に（ ）反対された。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "猛"
+        },
+        {
+          "id": 2,
+          "text": "強"
+        },
+        {
+          "id": 3,
+          "text": "頑"
+        },
+        {
+          "id": 4,
+          "text": "厳"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q08",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m2",
+      "order": 8,
+      "source_num": 8,
+      "prompt_text": "8. ぞんな軽装で冬の山に登るなんて、( )だ。",
+      "prompt_html": "8. ぞんな軽装で冬の山に登るなんて、（ ）だ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "無残"
+        },
+        {
+          "id": 2,
+          "text": "無謀"
+        },
+        {
+          "id": 3,
+          "text": "無実"
+        },
+        {
+          "id": 4,
+          "text": "無念"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q09",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m2",
+      "order": 9,
+      "source_num": 9,
+      "prompt_text": "9. 今回の作品は、彼にとって( )の出来と言えるだろう。",
+      "prompt_html": "9. 今回の作品は、彼にとって（ ）の出来と言えるだろう。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "核心"
+        },
+        {
+          "id": 2,
+          "text": "真心"
+        },
+        {
+          "id": 3,
+          "text": "会心"
+        },
+        {
+          "id": 4,
+          "text": "気心"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q10",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m2",
+      "order": 10,
+      "source_num": 10,
+      "prompt_text": "10. この言葉には、やや批判的な( )が含まれている。",
+      "prompt_html": "10. この言葉には、やや批判的な（ ）が含まれている。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "センス"
+        },
+        {
+          "id": 2,
+          "text": "キャラクター"
+        },
+        {
+          "id": 3,
+          "text": "ニュアンス"
+        },
+        {
+          "id": 4,
+          "text": "インスピレーション"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q11",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m2",
+      "order": 11,
+      "source_num": 11,
+      "prompt_text": "11. この辺りは、高速道路と鉄道が( )して走っている。",
+      "prompt_html": "11. この辺りは、高速道路と鉄道が（ ）して走っている。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "同調"
+        },
+        {
+          "id": 2,
+          "text": "並列"
+        },
+        {
+          "id": 3,
+          "text": "同伴"
+        },
+        {
+          "id": 4,
+          "text": "並行"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q12",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m2",
+      "order": 12,
+      "source_num": 12,
+      "prompt_text": "12.この文章は新聞記事からの( )です。",
+      "prompt_html": "12．この文章は新聞記事からの（ ）です。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "抽選"
+        },
+        {
+          "id": 2,
+          "text": "摘出"
+        },
+        {
+          "id": 3,
+          "text": "採取"
+        },
+        {
+          "id": 4,
+          "text": "抜粋"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q13",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m2",
+      "order": 13,
+      "source_num": 13,
+      "prompt_text": "13. コピー用紙の( )が減ったら、注文しておいてください。",
+      "prompt_html": "13. コピー用紙の（ ）が減ったら、注文しておいてください。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "キープ"
+        },
+        {
+          "id": 2,
+          "text": "チャージ"
+        },
+        {
+          "id": 3,
+          "text": "ストック"
+        },
+        {
+          "id": 4,
+          "text": "シェア"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q14",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m3",
+      "order": 14,
+      "source_num": 14,
+      "prompt_text": "14.今日の会議で出た意見は、ありきたりのものが多かった。",
+      "prompt_html": "14．今日の会議で出た意見は、<u>ありきたりの</u>ものが多かった。",
+      "target_word": "ありきたりの",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "的確な"
+        },
+        {
+          "id": 2,
+          "text": "平凡な"
+        },
+        {
+          "id": 3,
+          "text": "積極的な"
+        },
+        {
+          "id": 4,
+          "text": "否定的な"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q15",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m3",
+      "order": 15,
+      "source_num": 15,
+      "prompt_text": "15.両チームの実力の差は歴然としている。",
+      "prompt_html": "15．両チームの実力の差は<u>歴然としている</u>。",
+      "target_word": "歴然としている",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "以前と変わらない"
+        },
+        {
+          "id": 2,
+          "text": "ほとんどない"
+        },
+        {
+          "id": 3,
+          "text": "以前より大きくなっている"
+        },
+        {
+          "id": 4,
+          "text": "はっきりしている"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q16",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m3",
+      "order": 16,
+      "source_num": 16,
+      "prompt_text": "16. 無駄な経費は極力減らそう。",
+      "prompt_html": "16. 無駄な経費は<u>極力</u>減らそう。",
+      "target_word": "極力",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "少しずつ"
+        },
+        {
+          "id": 2,
+          "text": "大幅に"
+        },
+        {
+          "id": 3,
+          "text": "できる限り"
+        },
+        {
+          "id": 4,
+          "text": "真っ先に"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q17",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m3",
+      "order": 17,
+      "source_num": 17,
+      "prompt_text": "17.ぞの結果を聞いて落胆した。",
+      "prompt_html": "17．ぞの結果を聞いて<u>落胆した</u>。",
+      "target_word": "落胆した",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "びっくりした"
+        },
+        {
+          "id": 2,
+          "text": "がっかりした"
+        },
+        {
+          "id": 3,
+          "text": "動揺した"
+        },
+        {
+          "id": 4,
+          "text": "疑問を持った"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q18",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m3",
+      "order": 18,
+      "source_num": 18,
+      "prompt_text": "18.あの小説の結末はあっけないものだったらしい。",
+      "prompt_html": "18．あの小説の結末は<u>あっけない</u>ものだったらしい。",
+      "target_word": "あっけない",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "意外につまらない"
+        },
+        {
+          "id": 2,
+          "text": "意外におもしろい"
+        },
+        {
+          "id": 3,
+          "text": "予想通りつまらない"
+        },
+        {
+          "id": 4,
+          "text": "予想通りおもしろい"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q19",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m3",
+      "order": 19,
+      "source_num": 19,
+      "prompt_text": "19. あのポスターは色のコントラストが印象的だ。",
+      "prompt_html": "19. あのポスターは色の<u>コントラスト</u>が印象的だ。",
+      "target_word": "コントラスト",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "対比"
+        },
+        {
+          "id": 2,
+          "text": "効果"
+        },
+        {
+          "id": 3,
+          "text": "繊細"
+        },
+        {
+          "id": 4,
+          "text": "豊富さ"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q20",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m4",
+      "order": 20,
+      "source_num": 20,
+      "prompt_text": "20. とっくに",
+      "prompt_html": "20. とっくに",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "このへんには、とっくに大きいお寺があった。"
+        },
+        {
+          "id": 2,
+          "text": "山田さんならとっくに帰りました。"
+        },
+        {
+          "id": 3,
+          "text": "あのときのことを今ごろ謝ってもとっくに遅いよ。"
+        },
+        {
+          "id": 4,
+          "text": "さっきから電話がとっくに鳴りっぱなしだ。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q21",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m4",
+      "order": 21,
+      "source_num": 21,
+      "prompt_text": "21. まちまち",
+      "prompt_html": "21. まちまち",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "うちの家族は夕食をとる時間なまちまちだ。"
+        },
+        {
+          "id": 2,
+          "text": "自分用と贈り物用をまちまちにつ包んでもちった。"
+        },
+        {
+          "id": 3,
+          "text": "この花束はまちまちな色が混ざっていてきれいだね。"
+        },
+        {
+          "id": 4,
+          "text": "営業時間や定休日は、まちまちの店舗で異なります。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q22",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m4",
+      "order": 22,
+      "source_num": 22,
+      "prompt_text": "22. ゆとり",
+      "prompt_html": "22. ゆとり",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "参加者が多かったので、資料のゆとりはあと一枚だけです。"
+        },
+        {
+          "id": 2,
+          "text": "子供が生まれてからは経済的にゆとりがなくなった"
+        },
+        {
+          "id": 3,
+          "text": "レポート提出まで、あと一日だけゆとりをください。"
+        },
+        {
+          "id": 4,
+          "text": "すでにかなり譲歩したので、これ以上交渉のゆとりはない。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q23",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m4",
+      "order": 23,
+      "source_num": 23,
+      "prompt_text": "23. 配布",
+      "prompt_html": "23. 配布",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "インターネットでは、最新ニュースがすくに配布される。"
+        },
+        {
+          "id": 2,
+          "text": "携帯電話の電波は、どこにいても配布だれる。"
+        },
+        {
+          "id": 3,
+          "text": "ご購入いただいた商品は、ご自宅まで配布いたします。"
+        },
+        {
+          "id": 4,
+          "text": "あの店では今、化粧品の無料サンプルを配布している。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q24",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m4",
+      "order": 24,
+      "source_num": 24,
+      "prompt_text": "24. 質素",
+      "prompt_html": "24. 質素",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "この文章は質素で、とてもわかりやすい。"
+        },
+        {
+          "id": 2,
+          "text": "もう尐し値段の質素なツアーはありませんか。"
+        },
+        {
+          "id": 3,
+          "text": "経験は質素でも、やる気のある人を採用したい。"
+        },
+        {
+          "id": 4,
+          "text": "無駄なものは買わずに、質素な生活を送っている。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q25",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "vocab_m4",
+      "order": 25,
+      "source_num": 25,
+      "prompt_text": "25. 見失う",
+      "prompt_html": "25. 見失う",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "相手チームのわずかなすきを見失わず、点を取った。"
+        },
+        {
+          "id": 2,
+          "text": "何度もチェックしたはずなのに、間違いを見失っていた。"
+        },
+        {
+          "id": 3,
+          "text": "先生は、最後まで私たちを見失わずに指導してくれた。"
+        },
+        {
+          "id": 4,
+          "text": "よそ見をしながら歩いていから、友達を見失ってしまった。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q26",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "grammar_m5",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 燃料価格の高騰( )、複数の航空会社が運賃を値上げした。",
+      "prompt_html": "26. 燃料価格の高騰（ ）、複数の航空会社が運賃を値上げした。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "を受けて"
+        },
+        {
+          "id": 2,
+          "text": "に沿って"
+        },
+        {
+          "id": 3,
+          "text": "にわたって"
+        },
+        {
+          "id": 4,
+          "text": "を通じる"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q27",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "grammar_m5",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. 本日結論が出なかった問題については、次回、改めて検討すること( )致します。",
+      "prompt_html": "27. 本日結論が出なかった問題については、次回、改めて検討すること（ ）致します。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "の"
+        },
+        {
+          "id": 2,
+          "text": "で"
+        },
+        {
+          "id": 3,
+          "text": "が"
+        },
+        {
+          "id": 4,
+          "text": "と"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q28",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "grammar_m5",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 全国の名産品を電話一本で自宅まで届けてくれるサービスが、その手軽さ( )人気を集めている。",
+      "prompt_html": "28. 全国の名産品を電話一本で自宅まで届けてくれるサービスが、その手軽さ（ ）人気を集めている。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ながら"
+        },
+        {
+          "id": 2,
+          "text": "ゆえに"
+        },
+        {
+          "id": 3,
+          "text": "どころか"
+        },
+        {
+          "id": 4,
+          "text": "なくして"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q29",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "grammar_m5",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. A「頂上まで、どのくらいかかりますか。」\nB「大人の私で2時間半といった( )でしたから、お子さん連れなら、半日かかるかもしれませんね。」",
+      "prompt_html": "29. Ａ「頂上まで、どのくらいかかりますか。」\nＢ「大人の私で2時間半といった（ ）でしたから、お子さん連れなら、半日かかるかもしれませんね。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "こと"
+        },
+        {
+          "id": 2,
+          "text": "ばかり"
+        },
+        {
+          "id": 3,
+          "text": "とき"
+        },
+        {
+          "id": 4,
+          "text": "ところ"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q30",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "grammar_m5",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 100年の伝統を誇るこの旅館のサービスには、老舗旅館( )細やかな心遣いが感じられる。",
+      "prompt_html": "30. 1００年の伝統を誇るこの旅館のサービスには、老舗旅館（ ）細やかな心遣いが感じられる。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ごときの"
+        },
+        {
+          "id": 2,
+          "text": "がらみの"
+        },
+        {
+          "id": 3,
+          "text": "ほどまでの"
+        },
+        {
+          "id": 4,
+          "text": "ならではの"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q31",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "grammar_m5",
+      "order": 31,
+      "source_num": 31,
+      "prompt_text": "31. 彼の論文は、構成にはまだ尐し問題がある気が( )、内容自体はだいぶよくなったと思う。",
+      "prompt_html": "31. 彼の論文は、構成にはまだ尐し問題がある気が（ ）、内容自体はだいぶよくなったと思う。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "することはないが"
+        },
+        {
+          "id": 2,
+          "text": "しないでもないが"
+        },
+        {
+          "id": 3,
+          "text": "するよりほかないが"
+        },
+        {
+          "id": 4,
+          "text": "しないのではないが"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q32",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "grammar_m5",
+      "order": 32,
+      "source_num": 32,
+      "prompt_text": "32. 夫「週末の旅行、このスーツケースでどうかなあ?」\n妻「何週間も海外に( )、今度はそんなに大きいスーツケースは要らないんじゃない?」",
+      "prompt_html": "32. 夫「週末の旅行、このスーツケースでどうかなあ？」\n妻「何週間も海外に（ ）、今度はそんなに大きいスーツケースは要らないんじゃない？」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "行くわけじゃあるまいし"
+        },
+        {
+          "id": 2,
+          "text": "行くもんだっただろうに"
+        },
+        {
+          "id": 3,
+          "text": "行くわけだったんだから"
+        },
+        {
+          "id": 4,
+          "text": "行くもんじゃないだろうけど"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q33",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "grammar_m5",
+      "order": 33,
+      "source_num": 33,
+      "prompt_text": "33. (インタビューで)\n記者「田中監督、優勝おめでとうございます。田中監督語自身の今のお気持ちを(   )。」\n監督「はい。優勝できて本当にうれしいです。」",
+      "prompt_html": "33. (インタビューで)\n記者「田中監督、優勝おめでとうございます。田中監督語自身の今のお気持ちを（   ）。」\n監督「はい。優勝できて本当にうれしいです。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "お聞きいただけません。"
+        },
+        {
+          "id": 2,
+          "text": "お聞かせ願えますか"
+        },
+        {
+          "id": 3,
+          "text": "お話になるでしょうか。"
+        },
+        {
+          "id": 4,
+          "text": "お話し申し上げましょうか"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q34",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "grammar_m5",
+      "order": 34,
+      "source_num": 34,
+      "prompt_text": "34. 今年は花粉の量が多いので、花粉症の人は辛いらしい。目が多少かゆくなる(   )、ひどい場合は痛くて目が開けられなくなることもあるそうだ。",
+      "prompt_html": "34. 今年は花粉の量が多いので、花粉症の人は辛いらしい。目が多少かゆくなる（   ）、ひどい場合は痛くて目が開けられなくなることもあるそうだ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "までにならないとしても"
+        },
+        {
+          "id": 2,
+          "text": "めでにならないとすれば"
+        },
+        {
+          "id": 3,
+          "text": "くらいはいいとしても"
+        },
+        {
+          "id": 4,
+          "text": "くらいでいいとすれば"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q35",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "grammar_m5",
+      "order": 35,
+      "source_num": 35,
+      "prompt_text": "35. 駅前の再開発の意義は理解出来ても。長年そこで商売をしてきた人達にとっては閉店や立ち退きは不本意で、すぐには(   )と思われる。",
+      "prompt_html": "35. 駅前の再開発の意義は理解出来ても。長年そこで商売をしてきた人達にとっては閉店や立ち退きは不本意で、すぐには（   ）と思われる。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "受け入れずにすまないのではないか"
+        },
+        {
+          "id": 2,
+          "text": "受け入れないにかぎるではないか"
+        },
+        {
+          "id": 3,
+          "text": "受け入れがたいのではないか"
+        },
+        {
+          "id": 4,
+          "text": "受け入れないではないか"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q36",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "grammar_m6",
+      "order": 36,
+      "source_num": 36,
+      "prompt_text": "36. 雑誌で紹介された    __ __   ★ __     というわけでわないだろう。",
+      "prompt_html": "36. 雑誌で紹介された    __ __   ★ __     というわけでわないだろう。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "レストラン"
+        },
+        {
+          "id": 2,
+          "text": "おいしい"
+        },
+        {
+          "id": 3,
+          "text": "からといって"
+        },
+        {
+          "id": 4,
+          "text": "必ずしも"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: からといって必ずしも おいしい レストラン"
+      },
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q37",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "grammar_m6",
+      "order": 37,
+      "source_num": 37,
+      "prompt_text": "37. 彼はとても優秀で成績が学年の上位に入っている __ __  ★ __      真面目で好感がもてる。",
+      "prompt_html": "37. 彼はとても優秀で成績が学年の上位に入っている __ __  ★ __      真面目で好感がもてる。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "授業に取り組む"
+        },
+        {
+          "id": 2,
+          "text": "のみならず"
+        },
+        {
+          "id": 3,
+          "text": "姿勢そのものも"
+        },
+        {
+          "id": 4,
+          "text": "ことが多い"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ことが多いのみならず 授業に取り組む 姿勢そのものも"
+      },
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q38",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "grammar_m6",
+      "order": 38,
+      "source_num": 38,
+      "prompt_text": "38. (会社で)A: 「X 社に行くなら、電話で連絡してから行ったら。」\nB: 「いや、X 社の担当者が __ __  ★ __     だから、しなくれいいよ。」",
+      "prompt_html": "38. (会社で)<br/>A: 「X 社に行くなら、電話で連絡してから行ったら。」\nB: 「いや、X 社の担当者が __ __  ★ __     だから、しなくれいいよ。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "この書類を"
+        },
+        {
+          "id": 2,
+          "text": "だけのこと"
+        },
+        {
+          "id": 3,
+          "text": "不在なら"
+        },
+        {
+          "id": 4,
+          "text": "預けてくればいい"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 不在ならこの書類を 預けてくればいい だけのこと"
+      },
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q39",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "grammar_m6",
+      "order": 39,
+      "source_num": 39,
+      "prompt_text": "39. 政府は  __ __  ★ __     として、手始め自動車税の引き上げを主張している。",
+      "prompt_html": "39. 政府は  __ __  ★ __     として、手始め自動車税の引き上げを主張している。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "もの"
+        },
+        {
+          "id": 2,
+          "text": "増税"
+        },
+        {
+          "id": 3,
+          "text": "のない"
+        },
+        {
+          "id": 4,
+          "text": "避けよう"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 増税避けようのない もの"
+      },
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q40",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "grammar_m6",
+      "order": 40,
+      "source_num": 40,
+      "prompt_text": "40. 「反省」とは、あたかも他人 __ __  ★ __     自らを客観的して精神活動である。",
+      "prompt_html": "40. 「反省」とは、あたかも他人 __ __  ★ __     自らを客観的して精神活動である。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "が"
+        },
+        {
+          "id": 2,
+          "text": "を"
+        },
+        {
+          "id": 3,
+          "text": "ごとく"
+        },
+        {
+          "id": 4,
+          "text": "眺める"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: を眺める が ごとく"
+      },
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q41",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "grammar_m7",
+      "order": 41,
+      "source_num": null,
+      "prompt_text": "【41】",
+      "prompt_html": "【41】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以下は、作家有栖川氏が友人の野間氏似当てて書いた手紙である。\n(前略) ご無沙汰していますが、お変わりありませんか。\nこちらは元気でやっています。先にハガキでお知らしたとおり、三月に引つ越しをしました。大阪にくることがればぜひ立ち寄ってください。積もる話もあるので、泊まりがけで着てもらえるなら、なお歓迎します。\nさて、お送り下アモン. デユール∐の、『ウルフ. ｼデイ』ハ、大学時代に【４1】借りたもののばすです。長い間、どうもありがとう。二十年以上もか借りてしまって、申し訳ない。[なくしたと思ってＣＤで買い直した]ということのありませんように。\n引つ越し後二整理をしていたら、（注1）人様から借り他ままの本レコードがぼろと出てきて（注2）\n猛省し、項に持ち主へ返還していっているのです。\n【42】[ある筈なのに見当 足らない本]が尐なからずあって、それを誰に貸しをたか思い出すのに\n一苦労しています。君のように、借りた本をきちんと返す人は珍しいわけです。\n君に【43】、たった一つ。五年ほど前、神戸で合った時、[ホテルに財布を忘れてきた]と言うから貸した一万円だけか。【44】会っていないんですね。年をとると、時間がたつのが早く驚きます。ともあれ、遠からぬ（注3）来訪を待っています。神戸で盛り上がった話の続きでも【45】。\nでは、また連絡ください。奥さんによろしく。<div style=\"text-align:right\">草々二００四年五月十六日野間亜門様有栖川有栖</div>\n（注1）人様（ひとさま）：ほかの人  （注2）猛省する（もうせい）：強く反省する  （注3）来訪（らいほう）：訪ねてくること",
+        "text_plain": "以下は、作家有栖川氏が友人の野間氏似当てて書いた手紙である。\n(前略) ご無沙汰していますが、お変わりありませんか。\nこちらは元気でやっています。先にハガキでお知らしたとおり、三月に引つ越しをしました。大阪にくることがればぜひ立ち寄ってください。積もる話もあるので、泊まりがけで着てもらえるなら、なお歓迎します。\nさて、お送り下アモン. デユール∐の、『ウルフ. シデイ』ハ、大学時代に【41】借りたもののばすです。長い間、どうもありがとう。二十年以上もか借りてしまって、申し訳ない。[なくしたと思ってCDで買い直した]ということのありませんように。\n引つ越し後二整理をしていたら、(注1)人様から借り他ままの本レコードがぼろと出てきて(注2)\n猛省し、項に持ち主へ返還していっているのです。\n【42】[ある筈なのに見当 足らない本]が尐なからずあって、それを誰に貸しをたか思い出すのに\n一苦労しています。君のように、借りた本をきちんと返す人は珍しいわけです。\n君に【43】、たった一つ。五年ほど前、神戸で合った時、[ホテルに財布を忘れてきた]と言うから貸した一万円だけか。【44】会っていないんですね。年をとると、時間がたつのが早く驚きます。ともあれ、遠からぬ(注3)来訪を待っています。神戸で盛り上がった話の続きでも【45】。\nでは、また連絡ください。奥さんによろしく。草々二00四年五月十六日野間亜門様有栖川有栖\n(注1)人様(ひとさま):ほかの人  (注2)猛省する(もうせい):強く反省する  (注3)来訪(らいほう):訪ねてくること",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "君から"
+        },
+        {
+          "id": 2,
+          "text": "他の人から"
+        },
+        {
+          "id": 3,
+          "text": "友人に"
+        },
+        {
+          "id": 4,
+          "text": "誰かに"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q42",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "grammar_m7",
+      "order": 42,
+      "source_num": null,
+      "prompt_text": "【42】",
+      "prompt_html": "【42】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以下は、作家有栖川氏が友人の野間氏似当てて書いた手紙である。\n(前略) ご無沙汰していますが、お変わりありませんか。\nこちらは元気でやっています。先にハガキでお知らしたとおり、三月に引つ越しをしました。大阪にくることがればぜひ立ち寄ってください。積もる話もあるので、泊まりがけで着てもらえるなら、なお歓迎します。\nさて、お送り下アモン. デユール∐の、『ウルフ. ｼデイ』ハ、大学時代に【４1】借りたもののばすです。長い間、どうもありがとう。二十年以上もか借りてしまって、申し訳ない。[なくしたと思ってＣＤで買い直した]ということのありませんように。\n引つ越し後二整理をしていたら、（注1）人様から借り他ままの本レコードがぼろと出てきて（注2）\n猛省し、項に持ち主へ返還していっているのです。\n【42】[ある筈なのに見当 足らない本]が尐なからずあって、それを誰に貸しをたか思い出すのに\n一苦労しています。君のように、借りた本をきちんと返す人は珍しいわけです。\n君に【43】、たった一つ。五年ほど前、神戸で合った時、[ホテルに財布を忘れてきた]と言うから貸した一万円だけか。【44】会っていないんですね。年をとると、時間がたつのが早く驚きます。ともあれ、遠からぬ（注3）来訪を待っています。神戸で盛り上がった話の続きでも【45】。\nでは、また連絡ください。奥さんによろしく。<div style=\"text-align:right\">草々二００四年五月十六日野間亜門様有栖川有栖</div>\n（注1）人様（ひとさま）：ほかの人  （注2）猛省する（もうせい）：強く反省する  （注3）来訪（らいほう）：訪ねてくること",
+        "text_plain": "以下は、作家有栖川氏が友人の野間氏似当てて書いた手紙である。\n(前略) ご無沙汰していますが、お変わりありませんか。\nこちらは元気でやっています。先にハガキでお知らしたとおり、三月に引つ越しをしました。大阪にくることがればぜひ立ち寄ってください。積もる話もあるので、泊まりがけで着てもらえるなら、なお歓迎します。\nさて、お送り下アモン. デユール∐の、『ウルフ. シデイ』ハ、大学時代に【41】借りたもののばすです。長い間、どうもありがとう。二十年以上もか借りてしまって、申し訳ない。[なくしたと思ってCDで買い直した]ということのありませんように。\n引つ越し後二整理をしていたら、(注1)人様から借り他ままの本レコードがぼろと出てきて(注2)\n猛省し、項に持ち主へ返還していっているのです。\n【42】[ある筈なのに見当 足らない本]が尐なからずあって、それを誰に貸しをたか思い出すのに\n一苦労しています。君のように、借りた本をきちんと返す人は珍しいわけです。\n君に【43】、たった一つ。五年ほど前、神戸で合った時、[ホテルに財布を忘れてきた]と言うから貸した一万円だけか。【44】会っていないんですね。年をとると、時間がたつのが早く驚きます。ともあれ、遠からぬ(注3)来訪を待っています。神戸で盛り上がった話の続きでも【45】。\nでは、また連絡ください。奥さんによろしく。草々二00四年五月十六日野間亜門様有栖川有栖\n(注1)人様(ひとさま):ほかの人  (注2)猛省する(もうせい):強く反省する  (注3)来訪(らいほう):訪ねてくること",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "即ち"
+        },
+        {
+          "id": 2,
+          "text": "一方"
+        },
+        {
+          "id": 3,
+          "text": "あるいは"
+        },
+        {
+          "id": 4,
+          "text": "といっても"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q43",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "grammar_m7",
+      "order": 43,
+      "source_num": null,
+      "prompt_text": "【43】",
+      "prompt_html": "【43】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以下は、作家有栖川氏が友人の野間氏似当てて書いた手紙である。\n(前略) ご無沙汰していますが、お変わりありませんか。\nこちらは元気でやっています。先にハガキでお知らしたとおり、三月に引つ越しをしました。大阪にくることがればぜひ立ち寄ってください。積もる話もあるので、泊まりがけで着てもらえるなら、なお歓迎します。\nさて、お送り下アモン. デユール∐の、『ウルフ. ｼデイ』ハ、大学時代に【４1】借りたもののばすです。長い間、どうもありがとう。二十年以上もか借りてしまって、申し訳ない。[なくしたと思ってＣＤで買い直した]ということのありませんように。\n引つ越し後二整理をしていたら、（注1）人様から借り他ままの本レコードがぼろと出てきて（注2）\n猛省し、項に持ち主へ返還していっているのです。\n【42】[ある筈なのに見当 足らない本]が尐なからずあって、それを誰に貸しをたか思い出すのに\n一苦労しています。君のように、借りた本をきちんと返す人は珍しいわけです。\n君に【43】、たった一つ。五年ほど前、神戸で合った時、[ホテルに財布を忘れてきた]と言うから貸した一万円だけか。【44】会っていないんですね。年をとると、時間がたつのが早く驚きます。ともあれ、遠からぬ（注3）来訪を待っています。神戸で盛り上がった話の続きでも【45】。\nでは、また連絡ください。奥さんによろしく。<div style=\"text-align:right\">草々二００四年五月十六日野間亜門様有栖川有栖</div>\n（注1）人様（ひとさま）：ほかの人  （注2）猛省する（もうせい）：強く反省する  （注3）来訪（らいほう）：訪ねてくること",
+        "text_plain": "以下は、作家有栖川氏が友人の野間氏似当てて書いた手紙である。\n(前略) ご無沙汰していますが、お変わりありませんか。\nこちらは元気でやっています。先にハガキでお知らしたとおり、三月に引つ越しをしました。大阪にくることがればぜひ立ち寄ってください。積もる話もあるので、泊まりがけで着てもらえるなら、なお歓迎します。\nさて、お送り下アモン. デユール∐の、『ウルフ. シデイ』ハ、大学時代に【41】借りたもののばすです。長い間、どうもありがとう。二十年以上もか借りてしまって、申し訳ない。[なくしたと思ってCDで買い直した]ということのありませんように。\n引つ越し後二整理をしていたら、(注1)人様から借り他ままの本レコードがぼろと出てきて(注2)\n猛省し、項に持ち主へ返還していっているのです。\n【42】[ある筈なのに見当 足らない本]が尐なからずあって、それを誰に貸しをたか思い出すのに\n一苦労しています。君のように、借りた本をきちんと返す人は珍しいわけです。\n君に【43】、たった一つ。五年ほど前、神戸で合った時、[ホテルに財布を忘れてきた]と言うから貸した一万円だけか。【44】会っていないんですね。年をとると、時間がたつのが早く驚きます。ともあれ、遠からぬ(注3)来訪を待っています。神戸で盛り上がった話の続きでも【45】。\nでは、また連絡ください。奥さんによろしく。草々二00四年五月十六日野間亜門様有栖川有栖\n(注1)人様(ひとさま):ほかの人  (注2)猛省する(もうせい):強く反省する  (注3)来訪(らいほう):訪ねてくること",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "借りているのっは"
+        },
+        {
+          "id": 2,
+          "text": "貸したままなのは"
+        },
+        {
+          "id": 3,
+          "text": "借りなくてはいけないのは"
+        },
+        {
+          "id": 4,
+          "text": "貸すことができるのは"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q44",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "grammar_m7",
+      "order": 44,
+      "source_num": null,
+      "prompt_text": "【44】",
+      "prompt_html": "【44】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以下は、作家有栖川氏が友人の野間氏似当てて書いた手紙である。\n(前略) ご無沙汰していますが、お変わりありませんか。\nこちらは元気でやっています。先にハガキでお知らしたとおり、三月に引つ越しをしました。大阪にくることがればぜひ立ち寄ってください。積もる話もあるので、泊まりがけで着てもらえるなら、なお歓迎します。\nさて、お送り下アモン. デユール∐の、『ウルフ. ｼデイ』ハ、大学時代に【４1】借りたもののばすです。長い間、どうもありがとう。二十年以上もか借りてしまって、申し訳ない。[なくしたと思ってＣＤで買い直した]ということのありませんように。\n引つ越し後二整理をしていたら、（注1）人様から借り他ままの本レコードがぼろと出てきて（注2）\n猛省し、項に持ち主へ返還していっているのです。\n【42】[ある筈なのに見当 足らない本]が尐なからずあって、それを誰に貸しをたか思い出すのに\n一苦労しています。君のように、借りた本をきちんと返す人は珍しいわけです。\n君に【43】、たった一つ。五年ほど前、神戸で合った時、[ホテルに財布を忘れてきた]と言うから貸した一万円だけか。【44】会っていないんですね。年をとると、時間がたつのが早く驚きます。ともあれ、遠からぬ（注3）来訪を待っています。神戸で盛り上がった話の続きでも【45】。\nでは、また連絡ください。奥さんによろしく。<div style=\"text-align:right\">草々二００四年五月十六日野間亜門様有栖川有栖</div>\n（注1）人様（ひとさま）：ほかの人  （注2）猛省する（もうせい）：強く反省する  （注3）来訪（らいほう）：訪ねてくること",
+        "text_plain": "以下は、作家有栖川氏が友人の野間氏似当てて書いた手紙である。\n(前略) ご無沙汰していますが、お変わりありませんか。\nこちらは元気でやっています。先にハガキでお知らしたとおり、三月に引つ越しをしました。大阪にくることがればぜひ立ち寄ってください。積もる話もあるので、泊まりがけで着てもらえるなら、なお歓迎します。\nさて、お送り下アモン. デユール∐の、『ウルフ. シデイ』ハ、大学時代に【41】借りたもののばすです。長い間、どうもありがとう。二十年以上もか借りてしまって、申し訳ない。[なくしたと思ってCDで買い直した]ということのありませんように。\n引つ越し後二整理をしていたら、(注1)人様から借り他ままの本レコードがぼろと出てきて(注2)\n猛省し、項に持ち主へ返還していっているのです。\n【42】[ある筈なのに見当 足らない本]が尐なからずあって、それを誰に貸しをたか思い出すのに\n一苦労しています。君のように、借りた本をきちんと返す人は珍しいわけです。\n君に【43】、たった一つ。五年ほど前、神戸で合った時、[ホテルに財布を忘れてきた]と言うから貸した一万円だけか。【44】会っていないんですね。年をとると、時間がたつのが早く驚きます。ともあれ、遠からぬ(注3)来訪を待っています。神戸で盛り上がった話の続きでも【45】。\nでは、また連絡ください。奥さんによろしく。草々二00四年五月十六日野間亜門様有栖川有栖\n(注1)人様(ひとさま):ほかの人  (注2)猛省する(もうせい):強く反省する  (注3)来訪(らいほう):訪ねてくること",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "その際"
+        },
+        {
+          "id": 2,
+          "text": "それ以前"
+        },
+        {
+          "id": 3,
+          "text": "あの時"
+        },
+        {
+          "id": 4,
+          "text": "あれ以来"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p1_q45",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "grammar_m7",
+      "order": 45,
+      "source_num": null,
+      "prompt_text": "【45】",
+      "prompt_html": "【45】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以下は、作家有栖川氏が友人の野間氏似当てて書いた手紙である。\n(前略) ご無沙汰していますが、お変わりありませんか。\nこちらは元気でやっています。先にハガキでお知らしたとおり、三月に引つ越しをしました。大阪にくることがればぜひ立ち寄ってください。積もる話もあるので、泊まりがけで着てもらえるなら、なお歓迎します。\nさて、お送り下アモン. デユール∐の、『ウルフ. ｼデイ』ハ、大学時代に【４1】借りたもののばすです。長い間、どうもありがとう。二十年以上もか借りてしまって、申し訳ない。[なくしたと思ってＣＤで買い直した]ということのありませんように。\n引つ越し後二整理をしていたら、（注1）人様から借り他ままの本レコードがぼろと出てきて（注2）\n猛省し、項に持ち主へ返還していっているのです。\n【42】[ある筈なのに見当 足らない本]が尐なからずあって、それを誰に貸しをたか思い出すのに\n一苦労しています。君のように、借りた本をきちんと返す人は珍しいわけです。\n君に【43】、たった一つ。五年ほど前、神戸で合った時、[ホテルに財布を忘れてきた]と言うから貸した一万円だけか。【44】会っていないんですね。年をとると、時間がたつのが早く驚きます。ともあれ、遠からぬ（注3）来訪を待っています。神戸で盛り上がった話の続きでも【45】。\nでは、また連絡ください。奥さんによろしく。<div style=\"text-align:right\">草々二００四年五月十六日野間亜門様有栖川有栖</div>\n（注1）人様（ひとさま）：ほかの人  （注2）猛省する（もうせい）：強く反省する  （注3）来訪（らいほう）：訪ねてくること",
+        "text_plain": "以下は、作家有栖川氏が友人の野間氏似当てて書いた手紙である。\n(前略) ご無沙汰していますが、お変わりありませんか。\nこちらは元気でやっています。先にハガキでお知らしたとおり、三月に引つ越しをしました。大阪にくることがればぜひ立ち寄ってください。積もる話もあるので、泊まりがけで着てもらえるなら、なお歓迎します。\nさて、お送り下アモン. デユール∐の、『ウルフ. シデイ』ハ、大学時代に【41】借りたもののばすです。長い間、どうもありがとう。二十年以上もか借りてしまって、申し訳ない。[なくしたと思ってCDで買い直した]ということのありませんように。\n引つ越し後二整理をしていたら、(注1)人様から借り他ままの本レコードがぼろと出てきて(注2)\n猛省し、項に持ち主へ返還していっているのです。\n【42】[ある筈なのに見当 足らない本]が尐なからずあって、それを誰に貸しをたか思い出すのに\n一苦労しています。君のように、借りた本をきちんと返す人は珍しいわけです。\n君に【43】、たった一つ。五年ほど前、神戸で合った時、[ホテルに財布を忘れてきた]と言うから貸した一万円だけか。【44】会っていないんですね。年をとると、時間がたつのが早く驚きます。ともあれ、遠からぬ(注3)来訪を待っています。神戸で盛り上がった話の続きでも【45】。\nでは、また連絡ください。奥さんによろしく。草々二00四年五月十六日野間亜門様有栖川有栖\n(注1)人様(ひとさま):ほかの人  (注2)猛省する(もうせい):強く反省する  (注3)来訪(らいほう):訪ねてくること",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "してみます"
+        },
+        {
+          "id": 2,
+          "text": "するようです"
+        },
+        {
+          "id": 3,
+          "text": "しましょうか"
+        },
+        {
+          "id": 4,
+          "text": "するのですか"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q01",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m8",
+      "order": 1,
+      "source_num": 46,
+      "prompt_text": "46. 筆者によると,勘や察しがいいとはどういうことか。",
+      "prompt_html": "46. 筆者によると，勘や察しがいいとはどういうことか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(1) 人間は、目の前のものやできごとを、自分の目だけで見ているとか、感じているとかというように思うかもしれないが、実際には, 頭の中では、同時に記憶の中から同じような情報を引っ張り出して、素早く比較、検討しているのだ。 つまり、勘がいいとか，察しがいいというのは、目で見たこと、聞いたことだけでものごとを判断しているわけではなく、想像力が発達しているということになる。脳のお記憶をいかにうまく使いこなしているかという差が表れてくるのだ。 \n<div style=\"text-align:right\">（米山公啓 「頭がいい」とはどういうことか  にようる）</div>",
+        "text_plain": "(1) 人間は、目の前のものやできごとを、自分の目だけで見ているとか、感じているとかというように思うかもしれないが、実際には, 頭の中では、同時に記憶の中から同じような情報を引っ張り出して、素早く比較、検討しているのだ。 つまり、勘がいいとか,察しがいいというのは、目で見たこと、聞いたことだけでものごとを判断しているわけではなく、想像力が発達しているということになる。脳のお記憶をいかにうまく使いこなしているかという差が表れてくるのだ。 \n(米山公啓 「頭がいい」とはどういうことか  にようる)",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "目や耳で得られる情報から、経験したことのないものごとを瞬時に判断できる。"
+        },
+        {
+          "id": 2,
+          "text": "今までの記憶にこだわらずに、目の前のできごとの本質を素早くとらえられる。"
+        },
+        {
+          "id": 3,
+          "text": "頭の中に蓄積した情報を上手に上手に活用し、目の前のものごとを瞬時に判断できる。"
+        },
+        {
+          "id": 4,
+          "text": "目や耳から入る情報に集中し、その場のできごとの全体を一瞬で理解できる。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q02",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m8",
+      "order": 2,
+      "source_num": 47,
+      "prompt_text": "47. このメールの用件は何か。",
+      "prompt_html": "47. このメールの用件は何か。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "（2）以下は、ある会社が取り引き先に出したメールである。\n（株）中田清掃社\n総務課 田山 広 様\n毎度、お引き立ていただきありがとうございます。\nさて、11月５日にご注文いただきました品を、本日、添付の納品明細書通り発送いたしました。\nなお、「床用洗剤スリーン」につきましては，誠に申し訳ございませんが、在庫不足のため、５０箱のみの発送とさせていただきました。未発送分は入荷次第（2週間後の予定）発送いたします。本日発送の商品が到着しましたら、大変お手数をおかけいますが、一緒にお送りした品物受取書に押印のうえ、返信用封筒にてお送りくださるようお願い申し上げます。\n添付書類：納品明細書（写し）1通\n（株）キイト\n営業課長  佐川 明人",
+        "text_plain": "(2)以下は、ある会社が取り引き先に出したメールである。\n(株)中田清掃社\n総務課 田山 広 様\n毎度、お引き立ていただきありがとうございます。\nさて、11月5日にご注文いただきました品を、本日、添付の納品明細書通り発送いたしました。\nなお、「床用洗剤スリーン」につきましては,誠に申し訳ございませんが、在庫不足のため、50箱のみの発送とさせていただきました。未発送分は入荷次第(2週間後の予定)発送いたします。本日発送の商品が到着しましたら、大変お手数をおかけいますが、一緒にお送りした品物受取書に押印のうえ、返信用封筒にてお送りくださるようお願い申し上げます。\n添付書類:納品明細書(写し)1通\n(株)キイト\n営業課長  佐川 明人",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "出荷状況のお知らせと受取返信のお願い"
+        },
+        {
+          "id": 2,
+          "text": "不足分発送のお知らせと商品確認のお願い"
+        },
+        {
+          "id": 3,
+          "text": "入荷予定のお知らせと添付書類確認のお願い"
+        },
+        {
+          "id": 4,
+          "text": "在庫状況のお知らせと納品明細書返信のお願い"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q03",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m8",
+      "order": 3,
+      "source_num": 48,
+      "prompt_text": "48. 筆者は、専門家・研究者の環境問題への取り組みをどのようにとらえているか。",
+      "prompt_html": "48. 筆者は、専門家・研究者の環境問題への取り組みをどのようにとらえているか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "（3） 専門家・研究者やマスコミには、ごみの問題や斜面林や里山などの破壊といった身近な環境問題を重視せず、いくつかの代表的な環境問題ばかりを取り扱う傾向が強い。マスコミなどが注目する環境問題に取り込んでいることが、専門家の専門性を誇示し、専門家としてのステースタを維持させることにつながっているかのように見える。環境問題が話題性の高いものに特化されることは、日常的な環境問題が大部分の専門家・研究者から無視され、放置されることになる。\n<div style=\"text-align:right\">（御代川貴久夫・関啓子「環境教育を学ぶ人のために」による）</div>\n（注）里山（さとやま）：人家の近くにあって、、人の生活と関係が深い森林や山",
+        "text_plain": "(3) 専門家・研究者やマスコミには、ごみの問題や斜面林や里山などの破壊といった身近な環境問題を重視せず、いくつかの代表的な環境問題ばかりを取り扱う傾向が強い。マスコミなどが注目する環境問題に取り込んでいることが、専門家の専門性を誇示し、専門家としてのステースタを維持させることにつながっているかのように見える。環境問題が話題性の高いものに特化されることは、日常的な環境問題が大部分の専門家・研究者から無視され、放置されることになる。\n(御代川貴久夫・関啓子「環境教育を学ぶ人のために」による)\n(注)里山(さとやま):人家の近くにあって、、人の生活と関係が深い森林や山",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "専門性を生かして日常的な環境問題の解決を図っている。"
+        },
+        {
+          "id": 2,
+          "text": "マスコミが注目している問題に特化して研究を進めている。"
+        },
+        {
+          "id": 3,
+          "text": "社会的に注目されている身近な課題に積極的に取り込んでいる。"
+        },
+        {
+          "id": 4,
+          "text": "マスコミと連携してあまり注目されない問題を取り上げている。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q04",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m8",
+      "order": 4,
+      "source_num": 49,
+      "prompt_text": "49. この文章で筆者が述べていることは何か。",
+      "prompt_html": "49. この文章で筆者が述べていることは何か。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(4) 人は一人では生きられない。よほどの変人か仙人のよな人でなければ、人は世の中と無関係には生きられない。しかも, その世の中というものは固定されたものではなく, ものすごい速さで形を変えていて, それにいちいち適応していくのには, 体力も技術も精神力も要る。そんな化け物のような世の中から自分を守るために, 一人きりで孤高の城に籠城すれば、やがて孤独に自滅する。その矛盾をどうしていったらいいのだろう。\n<div style=\"text-align:right\">（山本文緒＜結婚願望＞による）</div>\n（注1）仙人：世の中と離れて生きる神のような人   （注2）化け物：怪物\n（注3）孤高の城に籠城する：ここでは, 外部との接触を一切持たずに自分の殻に閉じこもる",
+        "text_plain": "(4) 人は一人では生きられない。よほどの変人か仙人のよな人でなければ、人は世の中と無関係には生きられない。しかも, その世の中というものは固定されたものではなく, ものすごい速さで形を変えていて, それにいちいち適応していくのには, 体力も技術も精神力も要る。そんな化け物のような世の中から自分を守るために, 一人きりで孤高の城に籠城すれば、やがて孤独に自滅する。その矛盾をどうしていったらいいのだろう。\n(山本文緒<結婚願望>による)\n(注1)仙人:世の中と離れて生きる神のような人   (注2)化け物:怪物\n(注3)孤高の城に籠城する:ここでは, 外部との接触を一切持たずに自分の殻に閉じこもる",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "世の中から自分を守るには一人で生きる精神力が必要だ。"
+        },
+        {
+          "id": 2,
+          "text": "世の中の矛盾に耐えるための精神力を維持するのは大変だ。"
+        },
+        {
+          "id": 3,
+          "text": "社会にうまく適応できたとしても、人間には孤独も必要だ。"
+        },
+        {
+          "id": 4,
+          "text": "人は孤独に生きられないが、世の中に合わせるのも大変だ。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q05",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m9",
+      "order": 5,
+      "source_num": 50,
+      "prompt_text": "50. 大変な間違いだたあるが、何が間違いだったのか。",
+      "prompt_html": "50. 大変な間違いだたあるが、何が間違いだったのか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "（1）以下は, 市民向け講座の講師を務めた大学教員の話である。\n正直なことをいうと、成人した人々の集まりであるNHK 文化センターで, 美術史の話をするのは, 最初はかなり疑わしい気分だった。というのは、多かれ尐なかれ社会に出たり、家庭を持ったりした経験があって、それなりの見識なり専門なりを持ている人々が、いまさら“役にも立たぬ”過去の芸術に、それほど深い興味を持つだるうなどとは思えなかったからである。また、仮に持ったとしても、それは、自分の好みに合った美術品を, 楽しんで眺める、といった種類のものかと思っていた。ところが、それが大変な間違いだということがわかった。ひたひたと押し寄せてくる、にせものでない, 深い興味が近頃の大学生にこそ見つけることのできないものであった。はたちになるやならずの若者たちは, 多くの場合, 単位をとるためにそこにいるのであって、どこまで心からきょうみを抱いてそこにいるのか全く疑わしい。（中略）市民講座の熱心さは、かつて, 喜びもなく学生時代を過ごしてしまった人々の、いわばノスタルシーの場合なのであるうか。失われて初めて、その喜びを知ったというわけなのか. 私はそう思うようになった。ところが、それもまた、間違いだということがわかった。1年と数カ月講座を続けた今は、あることがわかったのである。つまり、芸術は、子供には“わからない”ということである。芸術とは, 人生の経験であり、憧れであり、また失望と悲哀である。一片の絵にも, 人生が詰まっている。人生を生きていないものに、絵がわかるわけがない。もちろん、若者でも、ある程度はわかる。しかし、本当に深くわかるのは、すでに生きた人々である。<div style=\"text-align:right\">（みどり「レット・イット・ビー」による）</div>（注）ノスタルジー：過ぎた日々を懐かしがること",
+        "text_plain": "(1)以下は, 市民向け講座の講師を務めた大学教員の話である。\n正直なことをいうと、成人した人々の集まりであるNHK 文化センターで, 美術史の話をするのは, 最初はかなり疑わしい気分だった。というのは、多かれ尐なかれ社会に出たり、家庭を持ったりした経験があって、それなりの見識なり専門なりを持ている人々が、いまさら“役にも立たぬ”過去の芸術に、それほど深い興味を持つだるうなどとは思えなかったからである。また、仮に持ったとしても、それは、自分の好みに合った美術品を, 楽しんで眺める、といった種類のものかと思っていた。ところが、それが大変な間違いだということがわかった。ひたひたと押し寄せてくる、にせものでない, 深い興味が近頃の大学生にこそ見つけることのできないものであった。はたちになるやならずの若者たちは, 多くの場合, 単位をとるためにそこにいるのであって、どこまで心からきょうみを抱いてそこにいるのか全く疑わしい。(中略)市民講座の熱心さは、かつて, 喜びもなく学生時代を過ごしてしまった人々の、いわばノスタルシーの場合なのであるうか。失われて初めて、その喜びを知ったというわけなのか. 私はそう思うようになった。ところが、それもまた、間違いだということがわかった。1年と数カ月講座を続けた今は、あることがわかったのである。つまり、芸術は、子供には“わからない”ということである。芸術とは, 人生の経験であり、憧れであり、また失望と悲哀である。一片の絵にも, 人生が詰まっている。人生を生きていないものに、絵がわかるわけがない。もちろん、若者でも、ある程度はわかる。しかし、本当に深くわかるのは、すでに生きた人々である。(みどり「レット・イット・ビー」による)(注)ノスタルジー:過ぎた日々を懐かしがること",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "家庭を持って人が市民講座を聞きに来るとは思えなかったこと"
+        },
+        {
+          "id": 2,
+          "text": "専門知識のある人は自分の話を理解できるだろうと思っていたこと"
+        },
+        {
+          "id": 3,
+          "text": "社会経験のある人が美術史に大きな関心を示すとは思えなかったこと"
+        },
+        {
+          "id": 4,
+          "text": "美術の見識を持った人なら過去の芸術の話に興味を持つと思っていたこと"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q06",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m9",
+      "order": 6,
+      "source_num": 51,
+      "prompt_text": "51. 市民講座の熱心さとあるが、筆者は講座を受ける人たちが熱心なのはどうしてだと思っていたか。",
+      "prompt_html": "51. 市民講座の熱心さとあるが、筆者は講座を受ける人たちが熱心なのはどうしてだと思っていたか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "（1）以下は, 市民向け講座の講師を務めた大学教員の話である。\n正直なことをいうと、成人した人々の集まりであるNHK 文化センターで, 美術史の話をするのは, 最初はかなり疑わしい気分だった。というのは、多かれ尐なかれ社会に出たり、家庭を持ったりした経験があって、それなりの見識なり専門なりを持ている人々が、いまさら“役にも立たぬ”過去の芸術に、それほど深い興味を持つだるうなどとは思えなかったからである。また、仮に持ったとしても、それは、自分の好みに合った美術品を, 楽しんで眺める、といった種類のものかと思っていた。ところが、それが大変な間違いだということがわかった。ひたひたと押し寄せてくる、にせものでない, 深い興味が近頃の大学生にこそ見つけることのできないものであった。はたちになるやならずの若者たちは, 多くの場合, 単位をとるためにそこにいるのであって、どこまで心からきょうみを抱いてそこにいるのか全く疑わしい。（中略）市民講座の熱心さは、かつて, 喜びもなく学生時代を過ごしてしまった人々の、いわばノスタルシーの場合なのであるうか。失われて初めて、その喜びを知ったというわけなのか. 私はそう思うようになった。ところが、それもまた、間違いだということがわかった。1年と数カ月講座を続けた今は、あることがわかったのである。つまり、芸術は、子供には“わからない”ということである。芸術とは, 人生の経験であり、憧れであり、また失望と悲哀である。一片の絵にも, 人生が詰まっている。人生を生きていないものに、絵がわかるわけがない。もちろん、若者でも、ある程度はわかる。しかし、本当に深くわかるのは、すでに生きた人々である。<div style=\"text-align:right\">（みどり「レット・イット・ビー」による）</div>（注）ノスタルジー：過ぎた日々を懐かしがること",
+        "text_plain": "(1)以下は, 市民向け講座の講師を務めた大学教員の話である。\n正直なことをいうと、成人した人々の集まりであるNHK 文化センターで, 美術史の話をするのは, 最初はかなり疑わしい気分だった。というのは、多かれ尐なかれ社会に出たり、家庭を持ったりした経験があって、それなりの見識なり専門なりを持ている人々が、いまさら“役にも立たぬ”過去の芸術に、それほど深い興味を持つだるうなどとは思えなかったからである。また、仮に持ったとしても、それは、自分の好みに合った美術品を, 楽しんで眺める、といった種類のものかと思っていた。ところが、それが大変な間違いだということがわかった。ひたひたと押し寄せてくる、にせものでない, 深い興味が近頃の大学生にこそ見つけることのできないものであった。はたちになるやならずの若者たちは, 多くの場合, 単位をとるためにそこにいるのであって、どこまで心からきょうみを抱いてそこにいるのか全く疑わしい。(中略)市民講座の熱心さは、かつて, 喜びもなく学生時代を過ごしてしまった人々の、いわばノスタルシーの場合なのであるうか。失われて初めて、その喜びを知ったというわけなのか. 私はそう思うようになった。ところが、それもまた、間違いだということがわかった。1年と数カ月講座を続けた今は、あることがわかったのである。つまり、芸術は、子供には“わからない”ということである。芸術とは, 人生の経験であり、憧れであり、また失望と悲哀である。一片の絵にも, 人生が詰まっている。人生を生きていないものに、絵がわかるわけがない。もちろん、若者でも、ある程度はわかる。しかし、本当に深くわかるのは、すでに生きた人々である。(みどり「レット・イット・ビー」による)(注)ノスタルジー:過ぎた日々を懐かしがること",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "学生時代に感じた学ぶ喜びを懐かしんでいるから"
+        },
+        {
+          "id": 2,
+          "text": "学生時代に知らなかった学ぶ喜びを初めて知ったから"
+        },
+        {
+          "id": 3,
+          "text": "学生時代にあった美術への興味が再びわいてきたから"
+        },
+        {
+          "id": 4,
+          "text": "学生時代に学んだ知識をより深めたいと思っているから"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q07",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m9",
+      "order": 7,
+      "source_num": 52,
+      "prompt_text": "52. 筆者が市民講座での経験を通して最も強く感じたことは何か",
+      "prompt_html": "52. 筆者が市民講座での経験を通して最も強く感じたことは何か",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "（1）以下は, 市民向け講座の講師を務めた大学教員の話である。\n正直なことをいうと、成人した人々の集まりであるNHK 文化センターで, 美術史の話をするのは, 最初はかなり疑わしい気分だった。というのは、多かれ尐なかれ社会に出たり、家庭を持ったりした経験があって、それなりの見識なり専門なりを持ている人々が、いまさら“役にも立たぬ”過去の芸術に、それほど深い興味を持つだるうなどとは思えなかったからである。また、仮に持ったとしても、それは、自分の好みに合った美術品を, 楽しんで眺める、といった種類のものかと思っていた。ところが、それが大変な間違いだということがわかった。ひたひたと押し寄せてくる、にせものでない, 深い興味が近頃の大学生にこそ見つけることのできないものであった。はたちになるやならずの若者たちは, 多くの場合, 単位をとるためにそこにいるのであって、どこまで心からきょうみを抱いてそこにいるのか全く疑わしい。（中略）市民講座の熱心さは、かつて, 喜びもなく学生時代を過ごしてしまった人々の、いわばノスタルシーの場合なのであるうか。失われて初めて、その喜びを知ったというわけなのか. 私はそう思うようになった。ところが、それもまた、間違いだということがわかった。1年と数カ月講座を続けた今は、あることがわかったのである。つまり、芸術は、子供には“わからない”ということである。芸術とは, 人生の経験であり、憧れであり、また失望と悲哀である。一片の絵にも, 人生が詰まっている。人生を生きていないものに、絵がわかるわけがない。もちろん、若者でも、ある程度はわかる。しかし、本当に深くわかるのは、すでに生きた人々である。<div style=\"text-align:right\">（みどり「レット・イット・ビー」による）</div>（注）ノスタルジー：過ぎた日々を懐かしがること",
+        "text_plain": "(1)以下は, 市民向け講座の講師を務めた大学教員の話である。\n正直なことをいうと、成人した人々の集まりであるNHK 文化センターで, 美術史の話をするのは, 最初はかなり疑わしい気分だった。というのは、多かれ尐なかれ社会に出たり、家庭を持ったりした経験があって、それなりの見識なり専門なりを持ている人々が、いまさら“役にも立たぬ”過去の芸術に、それほど深い興味を持つだるうなどとは思えなかったからである。また、仮に持ったとしても、それは、自分の好みに合った美術品を, 楽しんで眺める、といった種類のものかと思っていた。ところが、それが大変な間違いだということがわかった。ひたひたと押し寄せてくる、にせものでない, 深い興味が近頃の大学生にこそ見つけることのできないものであった。はたちになるやならずの若者たちは, 多くの場合, 単位をとるためにそこにいるのであって、どこまで心からきょうみを抱いてそこにいるのか全く疑わしい。(中略)市民講座の熱心さは、かつて, 喜びもなく学生時代を過ごしてしまった人々の、いわばノスタルシーの場合なのであるうか。失われて初めて、その喜びを知ったというわけなのか. 私はそう思うようになった。ところが、それもまた、間違いだということがわかった。1年と数カ月講座を続けた今は、あることがわかったのである。つまり、芸術は、子供には“わからない”ということである。芸術とは, 人生の経験であり、憧れであり、また失望と悲哀である。一片の絵にも, 人生が詰まっている。人生を生きていないものに、絵がわかるわけがない。もちろん、若者でも、ある程度はわかる。しかし、本当に深くわかるのは、すでに生きた人々である。(みどり「レット・イット・ビー」による)(注)ノスタルジー:過ぎた日々を懐かしがること",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "芸術に対する憧れは年をとるにつれて強くなる"
+        },
+        {
+          "id": 2,
+          "text": "芸術は人生の経験があってこそ理解できる"
+        },
+        {
+          "id": 3,
+          "text": "絵が理解できるようになれば人生に深みがでる"
+        },
+        {
+          "id": 4,
+          "text": "絵は人の生き方を表したをもである"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q08",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m9",
+      "order": 8,
+      "source_num": 53,
+      "prompt_text": "53. この記事によると、国立国会図書館で2010年8月上旪に何が行われたか",
+      "prompt_html": "53. この記事によると、国立国会図書館で2０1０年８月上旪に何が行われたか",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "（2）以下は、国立国会図書館についての新聞記事である。\n８月上旪、地下1階に用意された大型保温テントに６６箱の段ボールが運びこまれた。 に置いた６本のボンベから、濃度６０％の二酸化炭素ガス流し込まれた。\n段ボールの中身は、個人や団体が所蔵していた1９3０～４０年代の和紙製の書籍や小冊子だ。同図書館資料保存課の中島尚子さんは「室温2５度、濃度６０％で2週間燻蒸すると、成虫はもちろん、目に見えない卵までか駆除できます」と話す。\n同図書館の書庫の大半は閉架で、見学者以外の一般人は立ち入る機会がない。これまで虫食い被害は数件しかなく、外部からの害虫の侵入はあまり警戒されてこなかったという。\nところが、2００６年に館内一斉調査をすると、過去に古書店から購入した和紙の巻物2本が、保管ケース内で繁殖した甲虫の一種「シバンムシ」の幼虫に食べられているのが見つかった。\n０７年には書庫内でカビ発生し、数千冊の本に被害が出た。カビは本そのものを傷めるだけでなく、虫の餌にもなる。\n調査の結果、外部から持ち込まれる本や、ホコリに付着した虫やカビが、図書館内で増する可能性があることがわかった。\nこれまでも、虫が見つかった本を取り出し、化学薬品で駆除してきた。二酸化炭素は人や環境への影響も尐なく、低費用で済む。書庫に入れる前に、段ボールごと一斉駆除できるのが最大のメリットとうい。\n同図書館は、こうしたノウハウをホームページや論文で国内外に紹介している。\n<div style=\"text-align:right\">（ 朝日新聞2０1０年８月1７日付く夕刊による）</div>\n（注1）燻蒸する：ここでは、ガスや煙で殺菌殺虫を行う\n（注2）閉架：利用者に書棚を開放せず、請求に応じて本を取り出して見せるシステム\n（注3）巻物：長い紙に書かれて、巻いて保管された昔の書物",
+        "text_plain": "(2)以下は、国立国会図書館についての新聞記事である。\n8月上旪、地下1階に用意された大型保温テントに66箱の段ボールが運びこまれた。 に置いた6本のボンベから、濃度60%の二酸化炭素ガス流し込まれた。\n段ボールの中身は、個人や団体が所蔵していた1930~40年代の和紙製の書籍や小冊子だ。同図書館資料保存課の中島尚子さんは「室温25度、濃度60%で2週間燻蒸すると、成虫はもちろん、目に見えない卵までか駆除できます」と話す。\n同図書館の書庫の大半は閉架で、見学者以外の一般人は立ち入る機会がない。これまで虫食い被害は数件しかなく、外部からの害虫の侵入はあまり警戒されてこなかったという。\nところが、2006年に館内一斉調査をすると、過去に古書店から購入した和紙の巻物2本が、保管ケース内で繁殖した甲虫の一種「シバンムシ」の幼虫に食べられているのが見つかった。\n07年には書庫内でカビ発生し、数千冊の本に被害が出た。カビは本そのものを傷めるだけでなく、虫の餌にもなる。\n調査の結果、外部から持ち込まれる本や、ホコリに付着した虫やカビが、図書館内で増する可能性があることがわかった。\nこれまでも、虫が見つかった本を取り出し、化学薬品で駆除してきた。二酸化炭素は人や環境への影響も尐なく、低費用で済む。書庫に入れる前に、段ボールごと一斉駆除できるのが最大のメリットとうい。\n同図書館は、こうしたノウハウをホームページや論文で国内外に紹介している。\n( 朝日新聞2010年8月17日付く夕刊による)\n(注1)燻蒸する:ここでは、ガスや煙で殺菌殺虫を行う\n(注2)閉架:利用者に書棚を開放せず、請求に応じて本を取り出して見せるシステム\n(注3)巻物:長い紙に書かれて、巻いて保管された昔の書物",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "2006年に虫食い被害がみつかった本に対する一斉調査が行われた。"
+        },
+        {
+          "id": 2,
+          "text": "同図書館が保管してきた書籍に対して虫食い被害の一斉調査が行われた。"
+        },
+        {
+          "id": 3,
+          "text": "個人や団体が所有していて和紙製の本などの害虫駆除作業がおこなわれた。"
+        },
+        {
+          "id": 4,
+          "text": "1) 930-40年代から同図書館が所蔵していた書籍の害虫駆除作業がおこなわれた。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q09",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m9",
+      "order": 9,
+      "source_num": 54,
+      "prompt_text": "54. この記事によると、国立国会図書館では本が傷んだ原因をどのように考えているか。",
+      "prompt_html": "54. この記事によると、国立国会図書館では本が傷んだ原因をどのように考えているか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "（2）以下は、国立国会図書館についての新聞記事である。\n８月上旪、地下1階に用意された大型保温テントに６６箱の段ボールが運びこまれた。 に置いた６本のボンベから、濃度６０％の二酸化炭素ガス流し込まれた。\n段ボールの中身は、個人や団体が所蔵していた1９3０～４０年代の和紙製の書籍や小冊子だ。同図書館資料保存課の中島尚子さんは「室温2５度、濃度６０％で2週間燻蒸すると、成虫はもちろん、目に見えない卵までか駆除できます」と話す。\n同図書館の書庫の大半は閉架で、見学者以外の一般人は立ち入る機会がない。これまで虫食い被害は数件しかなく、外部からの害虫の侵入はあまり警戒されてこなかったという。\nところが、2００６年に館内一斉調査をすると、過去に古書店から購入した和紙の巻物2本が、保管ケース内で繁殖した甲虫の一種「シバンムシ」の幼虫に食べられているのが見つかった。\n０７年には書庫内でカビ発生し、数千冊の本に被害が出た。カビは本そのものを傷めるだけでなく、虫の餌にもなる。\n調査の結果、外部から持ち込まれる本や、ホコリに付着した虫やカビが、図書館内で増する可能性があることがわかった。\nこれまでも、虫が見つかった本を取り出し、化学薬品で駆除してきた。二酸化炭素は人や環境への影響も尐なく、低費用で済む。書庫に入れる前に、段ボールごと一斉駆除できるのが最大のメリットとうい。\n同図書館は、こうしたノウハウをホームページや論文で国内外に紹介している。\n<div style=\"text-align:right\">（ 朝日新聞2０1０年８月1７日付く夕刊による）</div>\n（注1）燻蒸する：ここでは、ガスや煙で殺菌殺虫を行う\n（注2）閉架：利用者に書棚を開放せず、請求に応じて本を取り出して見せるシステム\n（注3）巻物：長い紙に書かれて、巻いて保管された昔の書物",
+        "text_plain": "(2)以下は、国立国会図書館についての新聞記事である。\n8月上旪、地下1階に用意された大型保温テントに66箱の段ボールが運びこまれた。 に置いた6本のボンベから、濃度60%の二酸化炭素ガス流し込まれた。\n段ボールの中身は、個人や団体が所蔵していた1930~40年代の和紙製の書籍や小冊子だ。同図書館資料保存課の中島尚子さんは「室温25度、濃度60%で2週間燻蒸すると、成虫はもちろん、目に見えない卵までか駆除できます」と話す。\n同図書館の書庫の大半は閉架で、見学者以外の一般人は立ち入る機会がない。これまで虫食い被害は数件しかなく、外部からの害虫の侵入はあまり警戒されてこなかったという。\nところが、2006年に館内一斉調査をすると、過去に古書店から購入した和紙の巻物2本が、保管ケース内で繁殖した甲虫の一種「シバンムシ」の幼虫に食べられているのが見つかった。\n07年には書庫内でカビ発生し、数千冊の本に被害が出た。カビは本そのものを傷めるだけでなく、虫の餌にもなる。\n調査の結果、外部から持ち込まれる本や、ホコリに付着した虫やカビが、図書館内で増する可能性があることがわかった。\nこれまでも、虫が見つかった本を取り出し、化学薬品で駆除してきた。二酸化炭素は人や環境への影響も尐なく、低費用で済む。書庫に入れる前に、段ボールごと一斉駆除できるのが最大のメリットとうい。\n同図書館は、こうしたノウハウをホームページや論文で国内外に紹介している。\n( 朝日新聞2010年8月17日付く夕刊による)\n(注1)燻蒸する:ここでは、ガスや煙で殺菌殺虫を行う\n(注2)閉架:利用者に書棚を開放せず、請求に応じて本を取り出して見せるシステム\n(注3)巻物:長い紙に書かれて、巻いて保管された昔の書物",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "外から持ち込まれる本などについた虫やカビ増殖したから。"
+        },
+        {
+          "id": 2,
+          "text": "本や冊子を入れていた保管ケースの機能が十分ではなかったから。"
+        },
+        {
+          "id": 3,
+          "text": "外部から侵入した害虫の駆除のために、化学薬品を使用したから。"
+        },
+        {
+          "id": 4,
+          "text": "書庫は人の出入りが尐ない、虫やカビの増殖に適した環境だったから。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q10",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m9",
+      "order": 10,
+      "source_num": 55,
+      "prompt_text": "55. 国立国会図書館で行われた作業の方法は以前のものとどのように違うか。",
+      "prompt_html": "55. 国立国会図書館で行われた作業の方法は以前のものとどのように違うか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "（2）以下は、国立国会図書館についての新聞記事である。\n８月上旪、地下1階に用意された大型保温テントに６６箱の段ボールが運びこまれた。 に置いた６本のボンベから、濃度６０％の二酸化炭素ガス流し込まれた。\n段ボールの中身は、個人や団体が所蔵していた1９3０～４０年代の和紙製の書籍や小冊子だ。同図書館資料保存課の中島尚子さんは「室温2５度、濃度６０％で2週間燻蒸すると、成虫はもちろん、目に見えない卵までか駆除できます」と話す。\n同図書館の書庫の大半は閉架で、見学者以外の一般人は立ち入る機会がない。これまで虫食い被害は数件しかなく、外部からの害虫の侵入はあまり警戒されてこなかったという。\nところが、2００６年に館内一斉調査をすると、過去に古書店から購入した和紙の巻物2本が、保管ケース内で繁殖した甲虫の一種「シバンムシ」の幼虫に食べられているのが見つかった。\n０７年には書庫内でカビ発生し、数千冊の本に被害が出た。カビは本そのものを傷めるだけでなく、虫の餌にもなる。\n調査の結果、外部から持ち込まれる本や、ホコリに付着した虫やカビが、図書館内で増する可能性があることがわかった。\nこれまでも、虫が見つかった本を取り出し、化学薬品で駆除してきた。二酸化炭素は人や環境への影響も尐なく、低費用で済む。書庫に入れる前に、段ボールごと一斉駆除できるのが最大のメリットとうい。\n同図書館は、こうしたノウハウをホームページや論文で国内外に紹介している。\n<div style=\"text-align:right\">（ 朝日新聞2０1０年８月1７日付く夕刊による）</div>\n（注1）燻蒸する：ここでは、ガスや煙で殺菌殺虫を行う\n（注2）閉架：利用者に書棚を開放せず、請求に応じて本を取り出して見せるシステム\n（注3）巻物：長い紙に書かれて、巻いて保管された昔の書物",
+        "text_plain": "(2)以下は、国立国会図書館についての新聞記事である。\n8月上旪、地下1階に用意された大型保温テントに66箱の段ボールが運びこまれた。 に置いた6本のボンベから、濃度60%の二酸化炭素ガス流し込まれた。\n段ボールの中身は、個人や団体が所蔵していた1930~40年代の和紙製の書籍や小冊子だ。同図書館資料保存課の中島尚子さんは「室温25度、濃度60%で2週間燻蒸すると、成虫はもちろん、目に見えない卵までか駆除できます」と話す。\n同図書館の書庫の大半は閉架で、見学者以外の一般人は立ち入る機会がない。これまで虫食い被害は数件しかなく、外部からの害虫の侵入はあまり警戒されてこなかったという。\nところが、2006年に館内一斉調査をすると、過去に古書店から購入した和紙の巻物2本が、保管ケース内で繁殖した甲虫の一種「シバンムシ」の幼虫に食べられているのが見つかった。\n07年には書庫内でカビ発生し、数千冊の本に被害が出た。カビは本そのものを傷めるだけでなく、虫の餌にもなる。\n調査の結果、外部から持ち込まれる本や、ホコリに付着した虫やカビが、図書館内で増する可能性があることがわかった。\nこれまでも、虫が見つかった本を取り出し、化学薬品で駆除してきた。二酸化炭素は人や環境への影響も尐なく、低費用で済む。書庫に入れる前に、段ボールごと一斉駆除できるのが最大のメリットとうい。\n同図書館は、こうしたノウハウをホームページや論文で国内外に紹介している。\n( 朝日新聞2010年8月17日付く夕刊による)\n(注1)燻蒸する:ここでは、ガスや煙で殺菌殺虫を行う\n(注2)閉架:利用者に書棚を開放せず、請求に応じて本を取り出して見せるシステム\n(注3)巻物:長い紙に書かれて、巻いて保管された昔の書物",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "以前は二酸化炭素ガスを使用していやが,最近では低費用で人や環境への影響が尐ない薬品を使用するになった。"
+        },
+        {
+          "id": 2,
+          "text": "以前は問題がみつかった本だけを処理していたが、最近ては新しい受け入れた本について処理するようになった。"
+        },
+        {
+          "id": 3,
+          "text": "以前は書庫に入れる前に一冊ずつ処理していたが、最近では書庫内で一斉に処理するようになった。"
+        },
+        {
+          "id": 4,
+          "text": "以前は人や環境に有害なガス使用していたが、最近では化学薬品を使用するようになった。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q11",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m9",
+      "order": 11,
+      "source_num": 56,
+      "prompt_text": "56. ここでの1混沌とはどのような状態か。",
+      "prompt_html": "56. ここでの①<u>混沌</u>とはどのような状態か。",
+      "target_word": "混沌",
+      "images": [],
+      "passage": {
+        "text_html": "（3）文章を書こうとすると、私たちの心の闇に一つの言葉が光る。その言葉がおぼろげな内容を象徴していて、そこから次の言葉が生まれる気配が感じられる．紙の上にその言葉を書きとめてみる。その言葉によってはじめて自分が何を書こうとしているかが、わかりはじめるのだ。“①<u>混沌</u>からことばへ”とはこの場面を指している。人間の言葉が本当に生きているのはここである。\nわたちは、ぺﾝが書いてゆくにつれて考える。“考える”とは、音声にならない言葉をひとりごとのように口の中で言うことだ。その言葉をペンが書き留める。書きとめた言葉がさらに次の思考を呼ぶ。これが文章表現の“現場”だ。\n文章を書いた経験をふりかえれば、だれでも思いあたることだが、書き上げた文章は必ず、自分がはじめに漠然と②<u>予感していた内容とは違ったものになっている</u>。心の闇に一つ二つで危うく連れなって光っていた言葉が漠然と象徴していた内容と、複雑な思考を経て言葉の秩序によって組織され他人にも理解されるようになった文章との違いが、そう感じさせるのだ。\n私たちは自分の考えたことを文章に表現しようとすることによって。実際には。考えていた以上のことをその表現された文章の内に発見する。これが文章表現における発見である。書かれた内容（世界）についての発見と、それが自分の中から出てきたという驚き。文章を書くということは、言葉によって、世界を知り自分を知るという二つの驚き。文章を書くということは、言葉によって、世界を知り自分を知るという二つの驚きを同時に経験することでもある。\n<div style=\"text-align:right\">（梅田卓夫．清水良典．服部左右一．松川由博编『高校生のための文章読本』による）</div>\n（注）おぼろげな：はっきりしない",
+        "text_plain": "(3)文章を書こうとすると、私たちの心の闇に一つの言葉が光る。その言葉がおぼろげな内容を象徴していて、そこから次の言葉が生まれる気配が感じられる.紙の上にその言葉を書きとめてみる。その言葉によってはじめて自分が何を書こうとしているかが、わかりはじめるのだ。“1混沌からことばへ”とはこの場面を指している。人間の言葉が本当に生きているのはここである。\nわたちは、ぺンが書いてゆくにつれて考える。“考える”とは、音声にならない言葉をひとりごとのように口の中で言うことだ。その言葉をペンが書き留める。書きとめた言葉がさらに次の思考を呼ぶ。これが文章表現の“現場”だ。\n文章を書いた経験をふりかえれば、だれでも思いあたることだが、書き上げた文章は必ず、自分がはじめに漠然と2予感していた内容とは違ったものになっている。心の闇に一つ二つで危うく連れなって光っていた言葉が漠然と象徴していた内容と、複雑な思考を経て言葉の秩序によって組織され他人にも理解されるようになった文章との違いが、そう感じさせるのだ。\n私たちは自分の考えたことを文章に表現しようとすることによって。実際には。考えていた以上のことをその表現された文章の内に発見する。これが文章表現における発見である。書かれた内容(世界)についての発見と、それが自分の中から出てきたという驚き。文章を書くということは、言葉によって、世界を知り自分を知るという二つの驚き。文章を書くということは、言葉によって、世界を知り自分を知るという二つの驚きを同時に経験することでもある。\n(梅田卓夫.清水良典.服部左右一.松川由博编『高校生のための文章読本』による)\n(注)おぼろげな:はっきりしない",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "書きたいことがあってもそれがほんやりしている状態"
+        },
+        {
+          "id": 2,
+          "text": "書こうとしても書くことがなかなか見つからない状態"
+        },
+        {
+          "id": 3,
+          "text": "書こうと思う内容が複雑でうまく言葉で表せない状態"
+        },
+        {
+          "id": 4,
+          "text": "書きたいことがたくさんあってうまくまとまらない状態"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q12",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m9",
+      "order": 12,
+      "source_num": 57,
+      "prompt_text": "57. 書き上げた文章が2予感していた内容とは違ったものになっているのはなぜか。",
+      "prompt_html": "57. 書き上げた文章が②<u>予感していた内容とは違ったものになっている</u>のはなぜか。",
+      "target_word": "予感していた内容とは違ったものになっている",
+      "images": [],
+      "passage": {
+        "text_html": "（3）文章を書こうとすると、私たちの心の闇に一つの言葉が光る。その言葉がおぼろげな内容を象徴していて、そこから次の言葉が生まれる気配が感じられる．紙の上にその言葉を書きとめてみる。その言葉によってはじめて自分が何を書こうとしているかが、わかりはじめるのだ。“①<u>混沌</u>からことばへ”とはこの場面を指している。人間の言葉が本当に生きているのはここである。\nわたちは、ぺﾝが書いてゆくにつれて考える。“考える”とは、音声にならない言葉をひとりごとのように口の中で言うことだ。その言葉をペンが書き留める。書きとめた言葉がさらに次の思考を呼ぶ。これが文章表現の“現場”だ。\n文章を書いた経験をふりかえれば、だれでも思いあたることだが、書き上げた文章は必ず、自分がはじめに漠然と②<u>予感していた内容とは違ったものになっている</u>。心の闇に一つ二つで危うく連れなって光っていた言葉が漠然と象徴していた内容と、複雑な思考を経て言葉の秩序によって組織され他人にも理解されるようになった文章との違いが、そう感じさせるのだ。\n私たちは自分の考えたことを文章に表現しようとすることによって。実際には。考えていた以上のことをその表現された文章の内に発見する。これが文章表現における発見である。書かれた内容（世界）についての発見と、それが自分の中から出てきたという驚き。文章を書くということは、言葉によって、世界を知り自分を知るという二つの驚き。文章を書くということは、言葉によって、世界を知り自分を知るという二つの驚きを同時に経験することでもある。\n<div style=\"text-align:right\">（梅田卓夫．清水良典．服部左右一．松川由博编『高校生のための文章読本』による）</div>\n（注）おぼろげな：はっきりしない",
+        "text_plain": "(3)文章を書こうとすると、私たちの心の闇に一つの言葉が光る。その言葉がおぼろげな内容を象徴していて、そこから次の言葉が生まれる気配が感じられる.紙の上にその言葉を書きとめてみる。その言葉によってはじめて自分が何を書こうとしているかが、わかりはじめるのだ。“1混沌からことばへ”とはこの場面を指している。人間の言葉が本当に生きているのはここである。\nわたちは、ぺンが書いてゆくにつれて考える。“考える”とは、音声にならない言葉をひとりごとのように口の中で言うことだ。その言葉をペンが書き留める。書きとめた言葉がさらに次の思考を呼ぶ。これが文章表現の“現場”だ。\n文章を書いた経験をふりかえれば、だれでも思いあたることだが、書き上げた文章は必ず、自分がはじめに漠然と2予感していた内容とは違ったものになっている。心の闇に一つ二つで危うく連れなって光っていた言葉が漠然と象徴していた内容と、複雑な思考を経て言葉の秩序によって組織され他人にも理解されるようになった文章との違いが、そう感じさせるのだ。\n私たちは自分の考えたことを文章に表現しようとすることによって。実際には。考えていた以上のことをその表現された文章の内に発見する。これが文章表現における発見である。書かれた内容(世界)についての発見と、それが自分の中から出てきたという驚き。文章を書くということは、言葉によって、世界を知り自分を知るという二つの驚き。文章を書くということは、言葉によって、世界を知り自分を知るという二つの驚きを同時に経験することでもある。\n(梅田卓夫.清水良典.服部左右一.松川由博编『高校生のための文章読本』による)\n(注)おぼろげな:はっきりしない",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "他人に理解されるように文章を整理して書き直したから"
+        },
+        {
+          "id": 2,
+          "text": "心に浮かんだ言葉で表現したら複雑な内容になったから"
+        },
+        {
+          "id": 3,
+          "text": "書き進むにつれて言葉が自然にわき出てペンを動かしたから"
+        },
+        {
+          "id": 4,
+          "text": "書き進むにつれて他人にわかるような文章にまとまったから"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q13",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m9",
+      "order": 13,
+      "source_num": 58,
+      "prompt_text": "58. 文章を書くことについて筆者はどのように述べているか。",
+      "prompt_html": "58. 文章を書くことについて筆者はどのように述べているか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "（3）文章を書こうとすると、私たちの心の闇に一つの言葉が光る。その言葉がおぼろげな内容を象徴していて、そこから次の言葉が生まれる気配が感じられる．紙の上にその言葉を書きとめてみる。その言葉によってはじめて自分が何を書こうとしているかが、わかりはじめるのだ。“①<u>混沌</u>からことばへ”とはこの場面を指している。人間の言葉が本当に生きているのはここである。\nわたちは、ぺﾝが書いてゆくにつれて考える。“考える”とは、音声にならない言葉をひとりごとのように口の中で言うことだ。その言葉をペンが書き留める。書きとめた言葉がさらに次の思考を呼ぶ。これが文章表現の“現場”だ。\n文章を書いた経験をふりかえれば、だれでも思いあたることだが、書き上げた文章は必ず、自分がはじめに漠然と②<u>予感していた内容とは違ったものになっている</u>。心の闇に一つ二つで危うく連れなって光っていた言葉が漠然と象徴していた内容と、複雑な思考を経て言葉の秩序によって組織され他人にも理解されるようになった文章との違いが、そう感じさせるのだ。\n私たちは自分の考えたことを文章に表現しようとすることによって。実際には。考えていた以上のことをその表現された文章の内に発見する。これが文章表現における発見である。書かれた内容（世界）についての発見と、それが自分の中から出てきたという驚き。文章を書くということは、言葉によって、世界を知り自分を知るという二つの驚き。文章を書くということは、言葉によって、世界を知り自分を知るという二つの驚きを同時に経験することでもある。\n<div style=\"text-align:right\">（梅田卓夫．清水良典．服部左右一．松川由博编『高校生のための文章読本』による）</div>\n（注）おぼろげな：はっきりしない",
+        "text_plain": "(3)文章を書こうとすると、私たちの心の闇に一つの言葉が光る。その言葉がおぼろげな内容を象徴していて、そこから次の言葉が生まれる気配が感じられる.紙の上にその言葉を書きとめてみる。その言葉によってはじめて自分が何を書こうとしているかが、わかりはじめるのだ。“1混沌からことばへ”とはこの場面を指している。人間の言葉が本当に生きているのはここである。\nわたちは、ぺンが書いてゆくにつれて考える。“考える”とは、音声にならない言葉をひとりごとのように口の中で言うことだ。その言葉をペンが書き留める。書きとめた言葉がさらに次の思考を呼ぶ。これが文章表現の“現場”だ。\n文章を書いた経験をふりかえれば、だれでも思いあたることだが、書き上げた文章は必ず、自分がはじめに漠然と2予感していた内容とは違ったものになっている。心の闇に一つ二つで危うく連れなって光っていた言葉が漠然と象徴していた内容と、複雑な思考を経て言葉の秩序によって組織され他人にも理解されるようになった文章との違いが、そう感じさせるのだ。\n私たちは自分の考えたことを文章に表現しようとすることによって。実際には。考えていた以上のことをその表現された文章の内に発見する。これが文章表現における発見である。書かれた内容(世界)についての発見と、それが自分の中から出てきたという驚き。文章を書くということは、言葉によって、世界を知り自分を知るという二つの驚き。文章を書くということは、言葉によって、世界を知り自分を知るという二つの驚きを同時に経験することでもある。\n(梅田卓夫.清水良典.服部左右一.松川由博编『高校生のための文章読本』による)\n(注)おぼろげな:はっきりしない",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "自分の複雑な思考を他人に示すためのものである"
+        },
+        {
+          "id": 2,
+          "text": "自分の考えを言葉にするという喜びを伴うものである"
+        },
+        {
+          "id": 3,
+          "text": "考え内容以上のことを表現でき、自分を発見するものである"
+        },
+        {
+          "id": 4,
+          "text": "書きたい内容がまとまり、自分の思考も再確認できるものである"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q14",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m10",
+      "order": 14,
+      "source_num": 59,
+      "prompt_text": "59. 科学的にもごとを見るとういうことを、筆者はどうのようにとらえているか。",
+      "prompt_html": "59. 科学的にもごとを見るとういうことを、筆者はどうのようにとらえているか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以上は、筆者が著書の中で「哲学の役割」について書いたものである。\nここで大切なのは、とりわけ科学の意義と限界をしっかりと見定めて、人間的知の全体をほんとに見渡しうる哲学的知の立場を我がものとすることにある。というのは、科学的知は、二つの限界を持ち、その限界内でしか意義を持たないからである。\n一つには、科学的知は、対象を突き放して、第三者的立場で、自分に関わのない客観的事象として眺め、しかも、必ずそのつど、特定の観点からだけ対象を扱い、自分が関心を持つ側面だけを取しゃしょうり上げ、それ以外の局面を捨象し、（注）決して対象の全体を見ようとはしないのである。だから、科学が進むと、細分化が必至となり、隣の研究室でやっていることが、お互いにはまったく分からなくなる。専門化と特殊化が、科学の運命であり、いかに学際化が叫ばれても、根本的には①<u>この傾向</u>には歯止めが利かない。それはちょうど、近代的病院で、病気を扱う諸部門が、外科や内科等々として、細かく分かれ、人間全体を扱ってくれる部署が存在しないのと、同様である\n二つには、科学的知は、対象を、自分と無関係な事柄として扱う客観性がその特色をなしているので、そこでは、私たちが、自己として、主体的に決断して実践的に生きてゆく行為の問題を、本質的に扱うことができないのである。というのも、ある状況のなかで、いかに生きるべきかをよく考え、決断し、行為してゆくためには、来し方行く末をよく熟慮して、もはや無い過去と、いまだ無い将来とを視野に収めながら、現在の状況のなかに突き入ってゆかねばならない。しかし、そのような無いものを視野に収めながら、記憶と期待の熱い思いを抱きつつ行為することは、知覚的に有る現在の事実に検証されることによってのみ確実性を得ようとする科学の実証性とは、まったく別個の事柄だからである。客観的な事実確認のみを大事と考える科学の次元と、人生の岐路に立って、右すべきか左すべきかに思い悩む行為者の立場とは、別個の事柄である。②<u>科学は、いかに生きるべきかという後者の問題を、本質的に扱うことができない</u>のである。\nしたがって、科学とは別に、存在の全体を視野に収め、世界のあり方の原理的全体を考慮して、世界観の知を育むと同時に、そのなかで、人間はいかに生きるべきであるのかという、人間の主体的\nな行為の根本を考究して、人生観の知を形成するところに、哲学的な知の本質的な成立根拠があることになる。哲学が愛し求める真実の知とは、こうした人生観・世界観の根本的にほかならない。                                                                       <div style=\"text-align:right\">（ 二郎 『現代の哲学』 による ）</div>\n（注）捨象（しゃしょう）する:捨て去る",
+        "text_plain": "以上は、筆者が著書の中で「哲学の役割」について書いたものである。\nここで大切なのは、とりわけ科学の意義と限界をしっかりと見定めて、人間的知の全体をほんとに見渡しうる哲学的知の立場を我がものとすることにある。というのは、科学的知は、二つの限界を持ち、その限界内でしか意義を持たないからである。\n一つには、科学的知は、対象を突き放して、第三者的立場で、自分に関わのない客観的事象として眺め、しかも、必ずそのつど、特定の観点からだけ対象を扱い、自分が関心を持つ側面だけを取しゃしょうり上げ、それ以外の局面を捨象し、(注)決して対象の全体を見ようとはしないのである。だから、科学が進むと、細分化が必至となり、隣の研究室でやっていることが、お互いにはまったく分からなくなる。専門化と特殊化が、科学の運命であり、いかに学際化が叫ばれても、根本的には1この傾向には歯止めが利かない。それはちょうど、近代的病院で、病気を扱う諸部門が、外科や内科等々として、細かく分かれ、人間全体を扱ってくれる部署が存在しないのと、同様である\n二つには、科学的知は、対象を、自分と無関係な事柄として扱う客観性がその特色をなしているので、そこでは、私たちが、自己として、主体的に決断して実践的に生きてゆく行為の問題を、本質的に扱うことができないのである。というのも、ある状況のなかで、いかに生きるべきかをよく考え、決断し、行為してゆくためには、来し方行く末をよく熟慮して、もはや無い過去と、いまだ無い将来とを視野に収めながら、現在の状況のなかに突き入ってゆかねばならない。しかし、そのような無いものを視野に収めながら、記憶と期待の熱い思いを抱きつつ行為することは、知覚的に有る現在の事実に検証されることによってのみ確実性を得ようとする科学の実証性とは、まったく別個の事柄だからである。客観的な事実確認のみを大事と考える科学の次元と、人生の岐路に立って、右すべきか左すべきかに思い悩む行為者の立場とは、別個の事柄である。2科学は、いかに生きるべきかという後者の問題を、本質的に扱うことができないのである。\nしたがって、科学とは別に、存在の全体を視野に収め、世界のあり方の原理的全体を考慮して、世界観の知を育むと同時に、そのなかで、人間はいかに生きるべきであるのかという、人間の主体的\nな行為の根本を考究して、人生観の知を形成するところに、哲学的な知の本質的な成立根拠があることになる。哲学が愛し求める真実の知とは、こうした人生観・世界観の根本的にほかならない。                                                                       ( 二郎 『現代の哲学』 による )\n(注)捨象(しゃしょう)する:捨て去る",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "現在の事象の一部だけを取り上げて客観的な立場で検証する。"
+        },
+        {
+          "id": 2,
+          "text": "関心のある対象だけを客観的な立場で検証し未来を予測する。"
+        },
+        {
+          "id": 3,
+          "text": "過去の経験をもとにして客観的な立場で現在の状況を扱う。"
+        },
+        {
+          "id": 4,
+          "text": "人間的知の全体を客観的な立場からだけとらえる。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q15",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m10",
+      "order": 15,
+      "source_num": 60,
+      "prompt_text": "60. 1この傾向とあるが、どうのような傾向か。",
+      "prompt_html": "60. ①<u>この傾向</u>とあるが、どうのような傾向か。",
+      "target_word": "この傾向",
+      "images": [],
+      "passage": {
+        "text_html": "以上は、筆者が著書の中で「哲学の役割」について書いたものである。\nここで大切なのは、とりわけ科学の意義と限界をしっかりと見定めて、人間的知の全体をほんとに見渡しうる哲学的知の立場を我がものとすることにある。というのは、科学的知は、二つの限界を持ち、その限界内でしか意義を持たないからである。\n一つには、科学的知は、対象を突き放して、第三者的立場で、自分に関わのない客観的事象として眺め、しかも、必ずそのつど、特定の観点からだけ対象を扱い、自分が関心を持つ側面だけを取しゃしょうり上げ、それ以外の局面を捨象し、（注）決して対象の全体を見ようとはしないのである。だから、科学が進むと、細分化が必至となり、隣の研究室でやっていることが、お互いにはまったく分からなくなる。専門化と特殊化が、科学の運命であり、いかに学際化が叫ばれても、根本的には①<u>この傾向</u>には歯止めが利かない。それはちょうど、近代的病院で、病気を扱う諸部門が、外科や内科等々として、細かく分かれ、人間全体を扱ってくれる部署が存在しないのと、同様である\n二つには、科学的知は、対象を、自分と無関係な事柄として扱う客観性がその特色をなしているので、そこでは、私たちが、自己として、主体的に決断して実践的に生きてゆく行為の問題を、本質的に扱うことができないのである。というのも、ある状況のなかで、いかに生きるべきかをよく考え、決断し、行為してゆくためには、来し方行く末をよく熟慮して、もはや無い過去と、いまだ無い将来とを視野に収めながら、現在の状況のなかに突き入ってゆかねばならない。しかし、そのような無いものを視野に収めながら、記憶と期待の熱い思いを抱きつつ行為することは、知覚的に有る現在の事実に検証されることによってのみ確実性を得ようとする科学の実証性とは、まったく別個の事柄だからである。客観的な事実確認のみを大事と考える科学の次元と、人生の岐路に立って、右すべきか左すべきかに思い悩む行為者の立場とは、別個の事柄である。②<u>科学は、いかに生きるべきかという後者の問題を、本質的に扱うことができない</u>のである。\nしたがって、科学とは別に、存在の全体を視野に収め、世界のあり方の原理的全体を考慮して、世界観の知を育むと同時に、そのなかで、人間はいかに生きるべきであるのかという、人間の主体的\nな行為の根本を考究して、人生観の知を形成するところに、哲学的な知の本質的な成立根拠があることになる。哲学が愛し求める真実の知とは、こうした人生観・世界観の根本的にほかならない。                                                                       <div style=\"text-align:right\">（ 二郎 『現代の哲学』 による ）</div>\n（注）捨象（しゃしょう）する:捨て去る",
+        "text_plain": "以上は、筆者が著書の中で「哲学の役割」について書いたものである。\nここで大切なのは、とりわけ科学の意義と限界をしっかりと見定めて、人間的知の全体をほんとに見渡しうる哲学的知の立場を我がものとすることにある。というのは、科学的知は、二つの限界を持ち、その限界内でしか意義を持たないからである。\n一つには、科学的知は、対象を突き放して、第三者的立場で、自分に関わのない客観的事象として眺め、しかも、必ずそのつど、特定の観点からだけ対象を扱い、自分が関心を持つ側面だけを取しゃしょうり上げ、それ以外の局面を捨象し、(注)決して対象の全体を見ようとはしないのである。だから、科学が進むと、細分化が必至となり、隣の研究室でやっていることが、お互いにはまったく分からなくなる。専門化と特殊化が、科学の運命であり、いかに学際化が叫ばれても、根本的には1この傾向には歯止めが利かない。それはちょうど、近代的病院で、病気を扱う諸部門が、外科や内科等々として、細かく分かれ、人間全体を扱ってくれる部署が存在しないのと、同様である\n二つには、科学的知は、対象を、自分と無関係な事柄として扱う客観性がその特色をなしているので、そこでは、私たちが、自己として、主体的に決断して実践的に生きてゆく行為の問題を、本質的に扱うことができないのである。というのも、ある状況のなかで、いかに生きるべきかをよく考え、決断し、行為してゆくためには、来し方行く末をよく熟慮して、もはや無い過去と、いまだ無い将来とを視野に収めながら、現在の状況のなかに突き入ってゆかねばならない。しかし、そのような無いものを視野に収めながら、記憶と期待の熱い思いを抱きつつ行為することは、知覚的に有る現在の事実に検証されることによってのみ確実性を得ようとする科学の実証性とは、まったく別個の事柄だからである。客観的な事実確認のみを大事と考える科学の次元と、人生の岐路に立って、右すべきか左すべきかに思い悩む行為者の立場とは、別個の事柄である。2科学は、いかに生きるべきかという後者の問題を、本質的に扱うことができないのである。\nしたがって、科学とは別に、存在の全体を視野に収め、世界のあり方の原理的全体を考慮して、世界観の知を育むと同時に、そのなかで、人間はいかに生きるべきであるのかという、人間の主体的\nな行為の根本を考究して、人生観の知を形成するところに、哲学的な知の本質的な成立根拠があることになる。哲学が愛し求める真実の知とは、こうした人生観・世界観の根本的にほかならない。                                                                       ( 二郎 『現代の哲学』 による )\n(注)捨象(しゃしょう)する:捨て去る",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "近代的な研究を行う部門がさらに増えてきた。"
+        },
+        {
+          "id": 2,
+          "text": "特殊な研究対象が排除されるようになってきた。"
+        },
+        {
+          "id": 3,
+          "text": "研究対象をより実践的にとらえるようになってきた。"
+        },
+        {
+          "id": 4,
+          "text": "専門分野が以前より細かく分かれるようになってきた。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q16",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m10",
+      "order": 16,
+      "source_num": 61,
+      "prompt_text": "61. 2科学は、いかに生きるべきかという後者の問題を、本質的に扱うことができないとあるがなぜか。",
+      "prompt_html": "61. ②<u>科学は、いかに生きるべきかという後者の問題を、本質的に扱うことができない</u>とあるがなぜか。",
+      "target_word": "科学は、いかに生きるべきかという後者の問題を、本質的に扱うことができない",
+      "images": [],
+      "passage": {
+        "text_html": "以上は、筆者が著書の中で「哲学の役割」について書いたものである。\nここで大切なのは、とりわけ科学の意義と限界をしっかりと見定めて、人間的知の全体をほんとに見渡しうる哲学的知の立場を我がものとすることにある。というのは、科学的知は、二つの限界を持ち、その限界内でしか意義を持たないからである。\n一つには、科学的知は、対象を突き放して、第三者的立場で、自分に関わのない客観的事象として眺め、しかも、必ずそのつど、特定の観点からだけ対象を扱い、自分が関心を持つ側面だけを取しゃしょうり上げ、それ以外の局面を捨象し、（注）決して対象の全体を見ようとはしないのである。だから、科学が進むと、細分化が必至となり、隣の研究室でやっていることが、お互いにはまったく分からなくなる。専門化と特殊化が、科学の運命であり、いかに学際化が叫ばれても、根本的には①<u>この傾向</u>には歯止めが利かない。それはちょうど、近代的病院で、病気を扱う諸部門が、外科や内科等々として、細かく分かれ、人間全体を扱ってくれる部署が存在しないのと、同様である\n二つには、科学的知は、対象を、自分と無関係な事柄として扱う客観性がその特色をなしているので、そこでは、私たちが、自己として、主体的に決断して実践的に生きてゆく行為の問題を、本質的に扱うことができないのである。というのも、ある状況のなかで、いかに生きるべきかをよく考え、決断し、行為してゆくためには、来し方行く末をよく熟慮して、もはや無い過去と、いまだ無い将来とを視野に収めながら、現在の状況のなかに突き入ってゆかねばならない。しかし、そのような無いものを視野に収めながら、記憶と期待の熱い思いを抱きつつ行為することは、知覚的に有る現在の事実に検証されることによってのみ確実性を得ようとする科学の実証性とは、まったく別個の事柄だからである。客観的な事実確認のみを大事と考える科学の次元と、人生の岐路に立って、右すべきか左すべきかに思い悩む行為者の立場とは、別個の事柄である。②<u>科学は、いかに生きるべきかという後者の問題を、本質的に扱うことができない</u>のである。\nしたがって、科学とは別に、存在の全体を視野に収め、世界のあり方の原理的全体を考慮して、世界観の知を育むと同時に、そのなかで、人間はいかに生きるべきであるのかという、人間の主体的\nな行為の根本を考究して、人生観の知を形成するところに、哲学的な知の本質的な成立根拠があることになる。哲学が愛し求める真実の知とは、こうした人生観・世界観の根本的にほかならない。                                                                       <div style=\"text-align:right\">（ 二郎 『現代の哲学』 による ）</div>\n（注）捨象（しゃしょう）する:捨て去る",
+        "text_plain": "以上は、筆者が著書の中で「哲学の役割」について書いたものである。\nここで大切なのは、とりわけ科学の意義と限界をしっかりと見定めて、人間的知の全体をほんとに見渡しうる哲学的知の立場を我がものとすることにある。というのは、科学的知は、二つの限界を持ち、その限界内でしか意義を持たないからである。\n一つには、科学的知は、対象を突き放して、第三者的立場で、自分に関わのない客観的事象として眺め、しかも、必ずそのつど、特定の観点からだけ対象を扱い、自分が関心を持つ側面だけを取しゃしょうり上げ、それ以外の局面を捨象し、(注)決して対象の全体を見ようとはしないのである。だから、科学が進むと、細分化が必至となり、隣の研究室でやっていることが、お互いにはまったく分からなくなる。専門化と特殊化が、科学の運命であり、いかに学際化が叫ばれても、根本的には1この傾向には歯止めが利かない。それはちょうど、近代的病院で、病気を扱う諸部門が、外科や内科等々として、細かく分かれ、人間全体を扱ってくれる部署が存在しないのと、同様である\n二つには、科学的知は、対象を、自分と無関係な事柄として扱う客観性がその特色をなしているので、そこでは、私たちが、自己として、主体的に決断して実践的に生きてゆく行為の問題を、本質的に扱うことができないのである。というのも、ある状況のなかで、いかに生きるべきかをよく考え、決断し、行為してゆくためには、来し方行く末をよく熟慮して、もはや無い過去と、いまだ無い将来とを視野に収めながら、現在の状況のなかに突き入ってゆかねばならない。しかし、そのような無いものを視野に収めながら、記憶と期待の熱い思いを抱きつつ行為することは、知覚的に有る現在の事実に検証されることによってのみ確実性を得ようとする科学の実証性とは、まったく別個の事柄だからである。客観的な事実確認のみを大事と考える科学の次元と、人生の岐路に立って、右すべきか左すべきかに思い悩む行為者の立場とは、別個の事柄である。2科学は、いかに生きるべきかという後者の問題を、本質的に扱うことができないのである。\nしたがって、科学とは別に、存在の全体を視野に収め、世界のあり方の原理的全体を考慮して、世界観の知を育むと同時に、そのなかで、人間はいかに生きるべきであるのかという、人間の主体的\nな行為の根本を考究して、人生観の知を形成するところに、哲学的な知の本質的な成立根拠があることになる。哲学が愛し求める真実の知とは、こうした人生観・世界観の根本的にほかならない。                                                                       ( 二郎 『現代の哲学』 による )\n(注)捨象(しゃしょう)する:捨て去る",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "客観的な事実確認を重視するものだから。"
+        },
+        {
+          "id": 2,
+          "text": "現在の行為だけを主体的に扱うものだから。"
+        },
+        {
+          "id": 3,
+          "text": "人間全体を解明すろことができないから。"
+        },
+        {
+          "id": 4,
+          "text": "人間の考えや行為の多くをまだ実証できないから。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q17",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m10",
+      "order": 17,
+      "source_num": 62,
+      "prompt_text": "62. 哲学的知の重要性はどこにあるか。",
+      "prompt_html": "62. 哲学的知の重要性はどこにあるか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以上は、筆者が著書の中で「哲学の役割」について書いたものである。\nここで大切なのは、とりわけ科学の意義と限界をしっかりと見定めて、人間的知の全体をほんとに見渡しうる哲学的知の立場を我がものとすることにある。というのは、科学的知は、二つの限界を持ち、その限界内でしか意義を持たないからである。\n一つには、科学的知は、対象を突き放して、第三者的立場で、自分に関わのない客観的事象として眺め、しかも、必ずそのつど、特定の観点からだけ対象を扱い、自分が関心を持つ側面だけを取しゃしょうり上げ、それ以外の局面を捨象し、（注）決して対象の全体を見ようとはしないのである。だから、科学が進むと、細分化が必至となり、隣の研究室でやっていることが、お互いにはまったく分からなくなる。専門化と特殊化が、科学の運命であり、いかに学際化が叫ばれても、根本的には①<u>この傾向</u>には歯止めが利かない。それはちょうど、近代的病院で、病気を扱う諸部門が、外科や内科等々として、細かく分かれ、人間全体を扱ってくれる部署が存在しないのと、同様である\n二つには、科学的知は、対象を、自分と無関係な事柄として扱う客観性がその特色をなしているので、そこでは、私たちが、自己として、主体的に決断して実践的に生きてゆく行為の問題を、本質的に扱うことができないのである。というのも、ある状況のなかで、いかに生きるべきかをよく考え、決断し、行為してゆくためには、来し方行く末をよく熟慮して、もはや無い過去と、いまだ無い将来とを視野に収めながら、現在の状況のなかに突き入ってゆかねばならない。しかし、そのような無いものを視野に収めながら、記憶と期待の熱い思いを抱きつつ行為することは、知覚的に有る現在の事実に検証されることによってのみ確実性を得ようとする科学の実証性とは、まったく別個の事柄だからである。客観的な事実確認のみを大事と考える科学の次元と、人生の岐路に立って、右すべきか左すべきかに思い悩む行為者の立場とは、別個の事柄である。②<u>科学は、いかに生きるべきかという後者の問題を、本質的に扱うことができない</u>のである。\nしたがって、科学とは別に、存在の全体を視野に収め、世界のあり方の原理的全体を考慮して、世界観の知を育むと同時に、そのなかで、人間はいかに生きるべきであるのかという、人間の主体的\nな行為の根本を考究して、人生観の知を形成するところに、哲学的な知の本質的な成立根拠があることになる。哲学が愛し求める真実の知とは、こうした人生観・世界観の根本的にほかならない。                                                                       <div style=\"text-align:right\">（ 二郎 『現代の哲学』 による ）</div>\n（注）捨象（しゃしょう）する:捨て去る",
+        "text_plain": "以上は、筆者が著書の中で「哲学の役割」について書いたものである。\nここで大切なのは、とりわけ科学の意義と限界をしっかりと見定めて、人間的知の全体をほんとに見渡しうる哲学的知の立場を我がものとすることにある。というのは、科学的知は、二つの限界を持ち、その限界内でしか意義を持たないからである。\n一つには、科学的知は、対象を突き放して、第三者的立場で、自分に関わのない客観的事象として眺め、しかも、必ずそのつど、特定の観点からだけ対象を扱い、自分が関心を持つ側面だけを取しゃしょうり上げ、それ以外の局面を捨象し、(注)決して対象の全体を見ようとはしないのである。だから、科学が進むと、細分化が必至となり、隣の研究室でやっていることが、お互いにはまったく分からなくなる。専門化と特殊化が、科学の運命であり、いかに学際化が叫ばれても、根本的には1この傾向には歯止めが利かない。それはちょうど、近代的病院で、病気を扱う諸部門が、外科や内科等々として、細かく分かれ、人間全体を扱ってくれる部署が存在しないのと、同様である\n二つには、科学的知は、対象を、自分と無関係な事柄として扱う客観性がその特色をなしているので、そこでは、私たちが、自己として、主体的に決断して実践的に生きてゆく行為の問題を、本質的に扱うことができないのである。というのも、ある状況のなかで、いかに生きるべきかをよく考え、決断し、行為してゆくためには、来し方行く末をよく熟慮して、もはや無い過去と、いまだ無い将来とを視野に収めながら、現在の状況のなかに突き入ってゆかねばならない。しかし、そのような無いものを視野に収めながら、記憶と期待の熱い思いを抱きつつ行為することは、知覚的に有る現在の事実に検証されることによってのみ確実性を得ようとする科学の実証性とは、まったく別個の事柄だからである。客観的な事実確認のみを大事と考える科学の次元と、人生の岐路に立って、右すべきか左すべきかに思い悩む行為者の立場とは、別個の事柄である。2科学は、いかに生きるべきかという後者の問題を、本質的に扱うことができないのである。\nしたがって、科学とは別に、存在の全体を視野に収め、世界のあり方の原理的全体を考慮して、世界観の知を育むと同時に、そのなかで、人間はいかに生きるべきであるのかという、人間の主体的\nな行為の根本を考究して、人生観の知を形成するところに、哲学的な知の本質的な成立根拠があることになる。哲学が愛し求める真実の知とは、こうした人生観・世界観の根本的にほかならない。                                                                       ( 二郎 『現代の哲学』 による )\n(注)捨象(しゃしょう)する:捨て去る",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "人間の生き方の根本を扱えること。"
+        },
+        {
+          "id": 2,
+          "text": "主体的に考え方法を示せること。"
+        },
+        {
+          "id": 3,
+          "text": "科学的な世界えを視野に入れられること。"
+        },
+        {
+          "id": 4,
+          "text": "世界のあり方を客観的にたらえられること。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q18",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m11",
+      "order": 18,
+      "source_num": 63,
+      "prompt_text": "63. A とB はアートを買うことについて、どのような考えを持っているか。",
+      "prompt_html": "63. A とB はアートを買うことについて、どのような考えを持っているか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "<b>B</b> 真にアートの価値が分かる用になるためには、やはり、買うと言うステッブに至らないといけないと思う。実際に買って自分のものにしてこそ、本当にわかってくるものだ。自分がお金を出して手に入れたものだからこそ、愛着も出てくるだろうし、身近において毎日みていることで、いろんな刺激を受けていくはずだ。 （中略）\n数万円にしろ、数万円にしろ、いくらかのお金を出して買うんだから、それに見合うだけのものかどうかをしっかり吟味すること。ギャラリー（注2）で作品と対峙（注3）して、これ、おもしろいな、とか、好きだなと心を動かされる作品に出会えたら、さらに、どうして自分はこれが好きなのか、一歩踏み込んでその理由を考えてみることだ。\n大切なのは、自分にとって、これは充分な価値のあるものだと思えるような、自分自身の基準を持つということである。\n<div style=\"text-align:right\">（小山登美夫 『その絵、いくら? 現代アートの相場がわかる』による）</div>（注1）堰を切ったように：ここでは、勢いが止まらずに （注2）ギャラリー：美術品の展示場 （注3）対峙する：向き合う",
+        "text_plain": "B 真にアートの価値が分かる用になるためには、やはり、買うと言うステッブに至らないといけないと思う。実際に買って自分のものにしてこそ、本当にわかってくるものだ。自分がお金を出して手に入れたものだからこそ、愛着も出てくるだろうし、身近において毎日みていることで、いろんな刺激を受けていくはずだ。 (中略)\n数万円にしろ、数万円にしろ、いくらかのお金を出して買うんだから、それに見合うだけのものかどうかをしっかり吟味すること。ギャラリー(注2)で作品と対峙(注3)して、これ、おもしろいな、とか、好きだなと心を動かされる作品に出会えたら、さらに、どうして自分はこれが好きなのか、一歩踏み込んでその理由を考えてみることだ。\n大切なのは、自分にとって、これは充分な価値のあるものだと思えるような、自分自身の基準を持つということである。\n(小山登美夫 『その絵、いくら? 現代アートの相場がわかる』による)(注1)堰を切ったように:ここでは、勢いが止まらずに (注2)ギャラリー:美術品の展示場 (注3)対峙する:向き合う",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "Aは一つ買ってみることがアート収集につながると考え、Bは心を動かされたらすぐに買ったほうがよいと考えている。"
+        },
+        {
+          "id": 2,
+          "text": "Aは最初に買った作品がその後のアート収集に影響すると考え、Bはアートを理解するには買うことが欠かせないと考えている。"
+        },
+        {
+          "id": 3,
+          "text": "Aは市場価値の高いものを買うことが重要だと考え、Bは作品が好きだと思う理由をよく考えてから買うことが大切だと考えている。"
+        },
+        {
+          "id": 4,
+          "text": "Aは買うほどではないと思った作品でも買うことが重要だと考え、Bは作品を選ぶときの基準を高く設定することが大切だと考えている。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q19",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m11",
+      "order": 19,
+      "source_num": 64,
+      "prompt_text": "64. アートの価値について、A とB が共通して述べていることは何か",
+      "prompt_html": "64. アートの価値について、A とB が共通して述べていることは何か",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "<b>B</b> 真にアートの価値が分かる用になるためには、やはり、買うと言うステッブに至らないといけないと思う。実際に買って自分のものにしてこそ、本当にわかってくるものだ。自分がお金を出して手に入れたものだからこそ、愛着も出てくるだろうし、身近において毎日みていることで、いろんな刺激を受けていくはずだ。 （中略）\n数万円にしろ、数万円にしろ、いくらかのお金を出して買うんだから、それに見合うだけのものかどうかをしっかり吟味すること。ギャラリー（注2）で作品と対峙（注3）して、これ、おもしろいな、とか、好きだなと心を動かされる作品に出会えたら、さらに、どうして自分はこれが好きなのか、一歩踏み込んでその理由を考えてみることだ。\n大切なのは、自分にとって、これは充分な価値のあるものだと思えるような、自分自身の基準を持つということである。\n<div style=\"text-align:right\">（小山登美夫 『その絵、いくら? 現代アートの相場がわかる』による）</div>（注1）堰を切ったように：ここでは、勢いが止まらずに （注2）ギャラリー：美術品の展示場 （注3）対峙する：向き合う",
+        "text_plain": "B 真にアートの価値が分かる用になるためには、やはり、買うと言うステッブに至らないといけないと思う。実際に買って自分のものにしてこそ、本当にわかってくるものだ。自分がお金を出して手に入れたものだからこそ、愛着も出てくるだろうし、身近において毎日みていることで、いろんな刺激を受けていくはずだ。 (中略)\n数万円にしろ、数万円にしろ、いくらかのお金を出して買うんだから、それに見合うだけのものかどうかをしっかり吟味すること。ギャラリー(注2)で作品と対峙(注3)して、これ、おもしろいな、とか、好きだなと心を動かされる作品に出会えたら、さらに、どうして自分はこれが好きなのか、一歩踏み込んでその理由を考えてみることだ。\n大切なのは、自分にとって、これは充分な価値のあるものだと思えるような、自分自身の基準を持つということである。\n(小山登美夫 『その絵、いくら? 現代アートの相場がわかる』による)(注1)堰を切ったように:ここでは、勢いが止まらずに (注2)ギャラリー:美術品の展示場 (注3)対峙する:向き合う",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "アートの価値と、市場価値は連動している。"
+        },
+        {
+          "id": 2,
+          "text": "アートの価値と、買い続けることで分かるものである。"
+        },
+        {
+          "id": 3,
+          "text": "アートの価値とは、買い手の価値観で決まるものである。"
+        },
+        {
+          "id": 4,
+          "text": "アートの価値は、多くの人に共有される価値観によって決められる。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q20",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m12",
+      "order": 20,
+      "source_num": 65,
+      "prompt_text": "65. ツバメが人家の軒先に巣をつくる理由として適当なのはどれか。",
+      "prompt_html": "65. ツバメが人家の軒先に巣をつくる理由として適当なのはどれか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "眺めていると、東京の空には意外にたくさんの鳥が飛んでいる。カラスやスズメばかりではない。カモメもいるし、僕には種類のよくわからない鳥もいる。それらは町人や人家に「適応」した都市鳥ではなく、野生の鳥である。そのような鳥が、コンクリートのビルの上を何事もないように飛び、何の屈託もなく、ビルの一角にとまる。まるで森や林の木の枝にとまるように。（中略）\nツバメが人家の軒先に巣をつくるのは、スズメを避けるためだということを明らかにした研究がある。スズメはふだんはあまり人間を恐れないが、ひなを育てるときは人間を避ける。だから、人がひんぱんに出入りする店先などには巣をかけない。ツバメはそれを利用する。そういう店先の軒に巣をつくれば、嫌なスズメはやってこない。昔、ツバメがたくさん巣をかけると、店は繁盛するといわれた。話は逆であって、繁盛している店にツバメが集まってくるのである。\n今、大都市にはツバメがめっきりすくなくなった。かつてのように、どの通りを歩いていても、子育てのために餌を持ち帰るツバメが飛び交う姿は見られなくなった。おそらくツバメたちは、町そのもののつくりや、人間の存在が嫌いになったのではないだろう。町が人工的にきれいになりすぎて、餌にする虫があまりにも減ってしまったので、町ではひなも育てられなくなったから、都会には棲ま（注1）なくなったのである。\nこういう事例を見ていると、自然保護とか自然との共生ということについて、尐し考え直す必要があるのではないか、という気がしてくる。\n<u>多くの動物たちはわれわれが思っていたよりもずっとしたたかである</u>。自分たちの生活の基盤になる条件さえそろっていれば、たとえその条件が人工のものであとうとも、そしてそこをたくさんの人間がうろうろしていようとも、平気で棲みついてしまう。カラスやツバメのように、人間がいることをむしろ利用しているものだって、けっして尐ないとはいえない。都市周辺で急速に増えつつあるタヌキやキツネもその例である。人間がいるおかげで豊富な食物がたやすく手にはいるようになった。命がけで食物を探す必要はなくなったのだ。けれど、都市化によってツバメは餌を失った。モンシロチョウ（注2）は日なたを失った。そうなったら出ていく他はない。\n水面に浮いた生活するアメンボは、水が汚かろうと富栄養化していようと一向にかまわない。彼らにとって重要なのは、水の表面張力だけである。たとえ化学的に無害な物質によってでも、水の表面張力が低下すれば、彼らは溺れてしまう。\nやたらと動物たちに遠慮することはないのかもしれないが、それぞれの動物にとってのこのキー・ポイントは侵してはならない。\n<div style=\"text-align:right\">（日高敏隆『春の数えかた』による）</div>\n（注1）棲む：住む（注2）モンシロチョウ：チョウの一種類 （注3）アメンボ：昆虫の名前\n（注４）富栄養化：栄養のある物質がたまり、小さい生物が異常発生する状態になること",
+        "text_plain": "眺めていると、東京の空には意外にたくさんの鳥が飛んでいる。カラスやスズメばかりではない。カモメもいるし、僕には種類のよくわからない鳥もいる。それらは町人や人家に「適応」した都市鳥ではなく、野生の鳥である。そのような鳥が、コンクリートのビルの上を何事もないように飛び、何の屈託もなく、ビルの一角にとまる。まるで森や林の木の枝にとまるように。(中略)\nツバメが人家の軒先に巣をつくるのは、スズメを避けるためだということを明らかにした研究がある。スズメはふだんはあまり人間を恐れないが、ひなを育てるときは人間を避ける。だから、人がひんぱんに出入りする店先などには巣をかけない。ツバメはそれを利用する。そういう店先の軒に巣をつくれば、嫌なスズメはやってこない。昔、ツバメがたくさん巣をかけると、店は繁盛するといわれた。話は逆であって、繁盛している店にツバメが集まってくるのである。\n今、大都市にはツバメがめっきりすくなくなった。かつてのように、どの通りを歩いていても、子育てのために餌を持ち帰るツバメが飛び交う姿は見られなくなった。おそらくツバメたちは、町そのもののつくりや、人間の存在が嫌いになったのではないだろう。町が人工的にきれいになりすぎて、餌にする虫があまりにも減ってしまったので、町ではひなも育てられなくなったから、都会には棲ま(注1)なくなったのである。\nこういう事例を見ていると、自然保護とか自然との共生ということについて、尐し考え直す必要があるのではないか、という気がしてくる。\n多くの動物たちはわれわれが思っていたよりもずっとしたたかである。自分たちの生活の基盤になる条件さえそろっていれば、たとえその条件が人工のものであとうとも、そしてそこをたくさんの人間がうろうろしていようとも、平気で棲みついてしまう。カラスやツバメのように、人間がいることをむしろ利用しているものだって、けっして尐ないとはいえない。都市周辺で急速に増えつつあるタヌキやキツネもその例である。人間がいるおかげで豊富な食物がたやすく手にはいるようになった。命がけで食物を探す必要はなくなったのだ。けれど、都市化によってツバメは餌を失った。モンシロチョウ(注2)は日なたを失った。そうなったら出ていく他はない。\n水面に浮いた生活するアメンボは、水が汚かろうと富栄養化していようと一向にかまわない。彼らにとって重要なのは、水の表面張力だけである。たとえ化学的に無害な物質によってでも、水の表面張力が低下すれば、彼らは溺れてしまう。\nやたらと動物たちに遠慮することはないのかもしれないが、それぞれの動物にとってのこのキー・ポイントは侵してはならない。\n(日高敏隆『春の数えかた』による)\n(注1)棲む:住む(注2)モンシロチョウ:チョウの一種類 (注3)アメンボ:昆虫の名前\n(注4)富栄養化:栄養のある物質がたまり、小さい生物が異常発生する状態になること",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "人家の軒先では、ツバメが子育てに必要な餌を得ることができるから"
+        },
+        {
+          "id": 2,
+          "text": "人家の軒先は、店の軒先ほど人の出入りがひんぱんではないから"
+        },
+        {
+          "id": 3,
+          "text": "ツバメの天敵であるスズメが、常に人間を恐れて近寄らないから"
+        },
+        {
+          "id": 4,
+          "text": "ツバメの嫌うスズメが、人のいるところではひなを育てないから"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q21",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m12",
+      "order": 21,
+      "source_num": 66,
+      "prompt_text": "66. 筆者によると大都市でツバメが尐なくなったのはなぜか。",
+      "prompt_html": "66. 筆者によると大都市でツバメが尐なくなったのはなぜか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "眺めていると、東京の空には意外にたくさんの鳥が飛んでいる。カラスやスズメばかりではない。カモメもいるし、僕には種類のよくわからない鳥もいる。それらは町人や人家に「適応」した都市鳥ではなく、野生の鳥である。そのような鳥が、コンクリートのビルの上を何事もないように飛び、何の屈託もなく、ビルの一角にとまる。まるで森や林の木の枝にとまるように。（中略）\nツバメが人家の軒先に巣をつくるのは、スズメを避けるためだということを明らかにした研究がある。スズメはふだんはあまり人間を恐れないが、ひなを育てるときは人間を避ける。だから、人がひんぱんに出入りする店先などには巣をかけない。ツバメはそれを利用する。そういう店先の軒に巣をつくれば、嫌なスズメはやってこない。昔、ツバメがたくさん巣をかけると、店は繁盛するといわれた。話は逆であって、繁盛している店にツバメが集まってくるのである。\n今、大都市にはツバメがめっきりすくなくなった。かつてのように、どの通りを歩いていても、子育てのために餌を持ち帰るツバメが飛び交う姿は見られなくなった。おそらくツバメたちは、町そのもののつくりや、人間の存在が嫌いになったのではないだろう。町が人工的にきれいになりすぎて、餌にする虫があまりにも減ってしまったので、町ではひなも育てられなくなったから、都会には棲ま（注1）なくなったのである。\nこういう事例を見ていると、自然保護とか自然との共生ということについて、尐し考え直す必要があるのではないか、という気がしてくる。\n<u>多くの動物たちはわれわれが思っていたよりもずっとしたたかである</u>。自分たちの生活の基盤になる条件さえそろっていれば、たとえその条件が人工のものであとうとも、そしてそこをたくさんの人間がうろうろしていようとも、平気で棲みついてしまう。カラスやツバメのように、人間がいることをむしろ利用しているものだって、けっして尐ないとはいえない。都市周辺で急速に増えつつあるタヌキやキツネもその例である。人間がいるおかげで豊富な食物がたやすく手にはいるようになった。命がけで食物を探す必要はなくなったのだ。けれど、都市化によってツバメは餌を失った。モンシロチョウ（注2）は日なたを失った。そうなったら出ていく他はない。\n水面に浮いた生活するアメンボは、水が汚かろうと富栄養化していようと一向にかまわない。彼らにとって重要なのは、水の表面張力だけである。たとえ化学的に無害な物質によってでも、水の表面張力が低下すれば、彼らは溺れてしまう。\nやたらと動物たちに遠慮することはないのかもしれないが、それぞれの動物にとってのこのキー・ポイントは侵してはならない。\n<div style=\"text-align:right\">（日高敏隆『春の数えかた』による）</div>\n（注1）棲む：住む（注2）モンシロチョウ：チョウの一種類 （注3）アメンボ：昆虫の名前\n（注４）富栄養化：栄養のある物質がたまり、小さい生物が異常発生する状態になること",
+        "text_plain": "眺めていると、東京の空には意外にたくさんの鳥が飛んでいる。カラスやスズメばかりではない。カモメもいるし、僕には種類のよくわからない鳥もいる。それらは町人や人家に「適応」した都市鳥ではなく、野生の鳥である。そのような鳥が、コンクリートのビルの上を何事もないように飛び、何の屈託もなく、ビルの一角にとまる。まるで森や林の木の枝にとまるように。(中略)\nツバメが人家の軒先に巣をつくるのは、スズメを避けるためだということを明らかにした研究がある。スズメはふだんはあまり人間を恐れないが、ひなを育てるときは人間を避ける。だから、人がひんぱんに出入りする店先などには巣をかけない。ツバメはそれを利用する。そういう店先の軒に巣をつくれば、嫌なスズメはやってこない。昔、ツバメがたくさん巣をかけると、店は繁盛するといわれた。話は逆であって、繁盛している店にツバメが集まってくるのである。\n今、大都市にはツバメがめっきりすくなくなった。かつてのように、どの通りを歩いていても、子育てのために餌を持ち帰るツバメが飛び交う姿は見られなくなった。おそらくツバメたちは、町そのもののつくりや、人間の存在が嫌いになったのではないだろう。町が人工的にきれいになりすぎて、餌にする虫があまりにも減ってしまったので、町ではひなも育てられなくなったから、都会には棲ま(注1)なくなったのである。\nこういう事例を見ていると、自然保護とか自然との共生ということについて、尐し考え直す必要があるのではないか、という気がしてくる。\n多くの動物たちはわれわれが思っていたよりもずっとしたたかである。自分たちの生活の基盤になる条件さえそろっていれば、たとえその条件が人工のものであとうとも、そしてそこをたくさんの人間がうろうろしていようとも、平気で棲みついてしまう。カラスやツバメのように、人間がいることをむしろ利用しているものだって、けっして尐ないとはいえない。都市周辺で急速に増えつつあるタヌキやキツネもその例である。人間がいるおかげで豊富な食物がたやすく手にはいるようになった。命がけで食物を探す必要はなくなったのだ。けれど、都市化によってツバメは餌を失った。モンシロチョウ(注2)は日なたを失った。そうなったら出ていく他はない。\n水面に浮いた生活するアメンボは、水が汚かろうと富栄養化していようと一向にかまわない。彼らにとって重要なのは、水の表面張力だけである。たとえ化学的に無害な物質によってでも、水の表面張力が低下すれば、彼らは溺れてしまう。\nやたらと動物たちに遠慮することはないのかもしれないが、それぞれの動物にとってのこのキー・ポイントは侵してはならない。\n(日高敏隆『春の数えかた』による)\n(注1)棲む:住む(注2)モンシロチョウ:チョウの一種類 (注3)アメンボ:昆虫の名前\n(注4)富栄養化:栄養のある物質がたまり、小さい生物が異常発生する状態になること",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "森や林が失われたから"
+        },
+        {
+          "id": 2,
+          "text": "巣をつくりにくくなったから"
+        },
+        {
+          "id": 3,
+          "text": "カラスやスズメが増えたから"
+        },
+        {
+          "id": 4,
+          "text": "食物を得るのが難しくなったから"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q22",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m12",
+      "order": 22,
+      "source_num": 67,
+      "prompt_text": "67. 多くの動物たちはわれわれが思っていたよりもずっとしたたかであるとあるが、どのような点でしたたかだと筆者は考えているか。",
+      "prompt_html": "67. <u>多くの動物たちはわれわれが思っていたよりもずっとしたたかである</u>とあるが、どのような点でしたたかだと筆者は考えているか。",
+      "target_word": "多くの動物たちはわれわれが思っていたよりもずっとしたたかである",
+      "images": [],
+      "passage": {
+        "text_html": "眺めていると、東京の空には意外にたくさんの鳥が飛んでいる。カラスやスズメばかりではない。カモメもいるし、僕には種類のよくわからない鳥もいる。それらは町人や人家に「適応」した都市鳥ではなく、野生の鳥である。そのような鳥が、コンクリートのビルの上を何事もないように飛び、何の屈託もなく、ビルの一角にとまる。まるで森や林の木の枝にとまるように。（中略）\nツバメが人家の軒先に巣をつくるのは、スズメを避けるためだということを明らかにした研究がある。スズメはふだんはあまり人間を恐れないが、ひなを育てるときは人間を避ける。だから、人がひんぱんに出入りする店先などには巣をかけない。ツバメはそれを利用する。そういう店先の軒に巣をつくれば、嫌なスズメはやってこない。昔、ツバメがたくさん巣をかけると、店は繁盛するといわれた。話は逆であって、繁盛している店にツバメが集まってくるのである。\n今、大都市にはツバメがめっきりすくなくなった。かつてのように、どの通りを歩いていても、子育てのために餌を持ち帰るツバメが飛び交う姿は見られなくなった。おそらくツバメたちは、町そのもののつくりや、人間の存在が嫌いになったのではないだろう。町が人工的にきれいになりすぎて、餌にする虫があまりにも減ってしまったので、町ではひなも育てられなくなったから、都会には棲ま（注1）なくなったのである。\nこういう事例を見ていると、自然保護とか自然との共生ということについて、尐し考え直す必要があるのではないか、という気がしてくる。\n<u>多くの動物たちはわれわれが思っていたよりもずっとしたたかである</u>。自分たちの生活の基盤になる条件さえそろっていれば、たとえその条件が人工のものであとうとも、そしてそこをたくさんの人間がうろうろしていようとも、平気で棲みついてしまう。カラスやツバメのように、人間がいることをむしろ利用しているものだって、けっして尐ないとはいえない。都市周辺で急速に増えつつあるタヌキやキツネもその例である。人間がいるおかげで豊富な食物がたやすく手にはいるようになった。命がけで食物を探す必要はなくなったのだ。けれど、都市化によってツバメは餌を失った。モンシロチョウ（注2）は日なたを失った。そうなったら出ていく他はない。\n水面に浮いた生活するアメンボは、水が汚かろうと富栄養化していようと一向にかまわない。彼らにとって重要なのは、水の表面張力だけである。たとえ化学的に無害な物質によってでも、水の表面張力が低下すれば、彼らは溺れてしまう。\nやたらと動物たちに遠慮することはないのかもしれないが、それぞれの動物にとってのこのキー・ポイントは侵してはならない。\n<div style=\"text-align:right\">（日高敏隆『春の数えかた』による）</div>\n（注1）棲む：住む（注2）モンシロチョウ：チョウの一種類 （注3）アメンボ：昆虫の名前\n（注４）富栄養化：栄養のある物質がたまり、小さい生物が異常発生する状態になること",
+        "text_plain": "眺めていると、東京の空には意外にたくさんの鳥が飛んでいる。カラスやスズメばかりではない。カモメもいるし、僕には種類のよくわからない鳥もいる。それらは町人や人家に「適応」した都市鳥ではなく、野生の鳥である。そのような鳥が、コンクリートのビルの上を何事もないように飛び、何の屈託もなく、ビルの一角にとまる。まるで森や林の木の枝にとまるように。(中略)\nツバメが人家の軒先に巣をつくるのは、スズメを避けるためだということを明らかにした研究がある。スズメはふだんはあまり人間を恐れないが、ひなを育てるときは人間を避ける。だから、人がひんぱんに出入りする店先などには巣をかけない。ツバメはそれを利用する。そういう店先の軒に巣をつくれば、嫌なスズメはやってこない。昔、ツバメがたくさん巣をかけると、店は繁盛するといわれた。話は逆であって、繁盛している店にツバメが集まってくるのである。\n今、大都市にはツバメがめっきりすくなくなった。かつてのように、どの通りを歩いていても、子育てのために餌を持ち帰るツバメが飛び交う姿は見られなくなった。おそらくツバメたちは、町そのもののつくりや、人間の存在が嫌いになったのではないだろう。町が人工的にきれいになりすぎて、餌にする虫があまりにも減ってしまったので、町ではひなも育てられなくなったから、都会には棲ま(注1)なくなったのである。\nこういう事例を見ていると、自然保護とか自然との共生ということについて、尐し考え直す必要があるのではないか、という気がしてくる。\n多くの動物たちはわれわれが思っていたよりもずっとしたたかである。自分たちの生活の基盤になる条件さえそろっていれば、たとえその条件が人工のものであとうとも、そしてそこをたくさんの人間がうろうろしていようとも、平気で棲みついてしまう。カラスやツバメのように、人間がいることをむしろ利用しているものだって、けっして尐ないとはいえない。都市周辺で急速に増えつつあるタヌキやキツネもその例である。人間がいるおかげで豊富な食物がたやすく手にはいるようになった。命がけで食物を探す必要はなくなったのだ。けれど、都市化によってツバメは餌を失った。モンシロチョウ(注2)は日なたを失った。そうなったら出ていく他はない。\n水面に浮いた生活するアメンボは、水が汚かろうと富栄養化していようと一向にかまわない。彼らにとって重要なのは、水の表面張力だけである。たとえ化学的に無害な物質によってでも、水の表面張力が低下すれば、彼らは溺れてしまう。\nやたらと動物たちに遠慮することはないのかもしれないが、それぞれの動物にとってのこのキー・ポイントは侵してはならない。\n(日高敏隆『春の数えかた』による)\n(注1)棲む:住む(注2)モンシロチョウ:チョウの一種類 (注3)アメンボ:昆虫の名前\n(注4)富栄養化:栄養のある物質がたまり、小さい生物が異常発生する状態になること",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "都会であっても森や林があれば巣を作る"
+        },
+        {
+          "id": 2,
+          "text": "生きるための条件が整えば都会で生活する"
+        },
+        {
+          "id": 3,
+          "text": "都会であっても餌がなければ命がけで探す"
+        },
+        {
+          "id": 4,
+          "text": "人間を避けることができれば、都会に棲みつく"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q23",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m12",
+      "order": 23,
+      "source_num": 68,
+      "prompt_text": "68. この文章で筆者が言いたいことは何か。",
+      "prompt_html": "68. この文章で筆者が言いたいことは何か。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "眺めていると、東京の空には意外にたくさんの鳥が飛んでいる。カラスやスズメばかりではない。カモメもいるし、僕には種類のよくわからない鳥もいる。それらは町人や人家に「適応」した都市鳥ではなく、野生の鳥である。そのような鳥が、コンクリートのビルの上を何事もないように飛び、何の屈託もなく、ビルの一角にとまる。まるで森や林の木の枝にとまるように。（中略）\nツバメが人家の軒先に巣をつくるのは、スズメを避けるためだということを明らかにした研究がある。スズメはふだんはあまり人間を恐れないが、ひなを育てるときは人間を避ける。だから、人がひんぱんに出入りする店先などには巣をかけない。ツバメはそれを利用する。そういう店先の軒に巣をつくれば、嫌なスズメはやってこない。昔、ツバメがたくさん巣をかけると、店は繁盛するといわれた。話は逆であって、繁盛している店にツバメが集まってくるのである。\n今、大都市にはツバメがめっきりすくなくなった。かつてのように、どの通りを歩いていても、子育てのために餌を持ち帰るツバメが飛び交う姿は見られなくなった。おそらくツバメたちは、町そのもののつくりや、人間の存在が嫌いになったのではないだろう。町が人工的にきれいになりすぎて、餌にする虫があまりにも減ってしまったので、町ではひなも育てられなくなったから、都会には棲ま（注1）なくなったのである。\nこういう事例を見ていると、自然保護とか自然との共生ということについて、尐し考え直す必要があるのではないか、という気がしてくる。\n<u>多くの動物たちはわれわれが思っていたよりもずっとしたたかである</u>。自分たちの生活の基盤になる条件さえそろっていれば、たとえその条件が人工のものであとうとも、そしてそこをたくさんの人間がうろうろしていようとも、平気で棲みついてしまう。カラスやツバメのように、人間がいることをむしろ利用しているものだって、けっして尐ないとはいえない。都市周辺で急速に増えつつあるタヌキやキツネもその例である。人間がいるおかげで豊富な食物がたやすく手にはいるようになった。命がけで食物を探す必要はなくなったのだ。けれど、都市化によってツバメは餌を失った。モンシロチョウ（注2）は日なたを失った。そうなったら出ていく他はない。\n水面に浮いた生活するアメンボは、水が汚かろうと富栄養化していようと一向にかまわない。彼らにとって重要なのは、水の表面張力だけである。たとえ化学的に無害な物質によってでも、水の表面張力が低下すれば、彼らは溺れてしまう。\nやたらと動物たちに遠慮することはないのかもしれないが、それぞれの動物にとってのこのキー・ポイントは侵してはならない。\n<div style=\"text-align:right\">（日高敏隆『春の数えかた』による）</div>\n（注1）棲む：住む（注2）モンシロチョウ：チョウの一種類 （注3）アメンボ：昆虫の名前\n（注４）富栄養化：栄養のある物質がたまり、小さい生物が異常発生する状態になること",
+        "text_plain": "眺めていると、東京の空には意外にたくさんの鳥が飛んでいる。カラスやスズメばかりではない。カモメもいるし、僕には種類のよくわからない鳥もいる。それらは町人や人家に「適応」した都市鳥ではなく、野生の鳥である。そのような鳥が、コンクリートのビルの上を何事もないように飛び、何の屈託もなく、ビルの一角にとまる。まるで森や林の木の枝にとまるように。(中略)\nツバメが人家の軒先に巣をつくるのは、スズメを避けるためだということを明らかにした研究がある。スズメはふだんはあまり人間を恐れないが、ひなを育てるときは人間を避ける。だから、人がひんぱんに出入りする店先などには巣をかけない。ツバメはそれを利用する。そういう店先の軒に巣をつくれば、嫌なスズメはやってこない。昔、ツバメがたくさん巣をかけると、店は繁盛するといわれた。話は逆であって、繁盛している店にツバメが集まってくるのである。\n今、大都市にはツバメがめっきりすくなくなった。かつてのように、どの通りを歩いていても、子育てのために餌を持ち帰るツバメが飛び交う姿は見られなくなった。おそらくツバメたちは、町そのもののつくりや、人間の存在が嫌いになったのではないだろう。町が人工的にきれいになりすぎて、餌にする虫があまりにも減ってしまったので、町ではひなも育てられなくなったから、都会には棲ま(注1)なくなったのである。\nこういう事例を見ていると、自然保護とか自然との共生ということについて、尐し考え直す必要があるのではないか、という気がしてくる。\n多くの動物たちはわれわれが思っていたよりもずっとしたたかである。自分たちの生活の基盤になる条件さえそろっていれば、たとえその条件が人工のものであとうとも、そしてそこをたくさんの人間がうろうろしていようとも、平気で棲みついてしまう。カラスやツバメのように、人間がいることをむしろ利用しているものだって、けっして尐ないとはいえない。都市周辺で急速に増えつつあるタヌキやキツネもその例である。人間がいるおかげで豊富な食物がたやすく手にはいるようになった。命がけで食物を探す必要はなくなったのだ。けれど、都市化によってツバメは餌を失った。モンシロチョウ(注2)は日なたを失った。そうなったら出ていく他はない。\n水面に浮いた生活するアメンボは、水が汚かろうと富栄養化していようと一向にかまわない。彼らにとって重要なのは、水の表面張力だけである。たとえ化学的に無害な物質によってでも、水の表面張力が低下すれば、彼らは溺れてしまう。\nやたらと動物たちに遠慮することはないのかもしれないが、それぞれの動物にとってのこのキー・ポイントは侵してはならない。\n(日高敏隆『春の数えかた』による)\n(注1)棲む:住む(注2)モンシロチョウ:チョウの一種類 (注3)アメンボ:昆虫の名前\n(注4)富栄養化:栄養のある物質がたまり、小さい生物が異常発生する状態になること",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "都会を去った動物たちが再び人間と共生できるような対策を立てる必要がある"
+        },
+        {
+          "id": 2,
+          "text": "都会での生活は動物にとって実は利点が多いということを認識する必要がある"
+        },
+        {
+          "id": 3,
+          "text": "自然との共生を考える際には、動物の生存に必須の条件を尊重すべきである"
+        },
+        {
+          "id": 4,
+          "text": "動物たちの生活を守るために環境汚染を防止し、自然を保護すべきである"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q24",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m13",
+      "order": 24,
+      "source_num": 69,
+      "prompt_text": "69. 次の四人のうち、現段階でアイデア部門の特定課題の応募条件を満たしているのは誰か。",
+      "prompt_html": "69. 次の四人のうち、現段階でアイデア部門の特定課題の応募条件を満たしているのは誰か。\n<a><img alt=\"DeThiTiengNhat\" src=\"/image/201112N101.png\"/></a>",
+      "target_word": null,
+      "images": [
+        "/image/201112N101.png"
+      ],
+      "passage": {
+        "text_html": "<center><b>生活便利化協会</b>\n2012「生活を便利にする機器・道具」コンテスト</center>\n<b>募集案内</b>\n<b>1． 部門・参加資格</b>\n①開発部門 \n　　企業、高校生以上の一般市民を対象に、せいかつを便利にするオリジナルな機器を募集します。 ②アイデア部門（特定課題と自由課題） \n中学生以上の一般市民を対象に、便利な道具のアイデアを募集します。\n特定課題：片手で簡単に操作できる道具のアイデア\n自由課題：「生活を便利にする道具」に関するアイデアで、特定課題に該当しないものなら何でもかもいません。\n<b>2． 応募</b>\n①応募方法 \n開発部門の応あわかる募には、機器の実物の動きや使い方がわかるような動画が必要です。 アイデア部門の応募には、アイデアが具体的にイメージできるようなイラストが必要です. 応募はすべて生活便利化協会のホームページ（http://www.benrika.com/）からいってください。. 応募フォームに必要事頄を記入の上、必要なものを添付して送信してください。. 応募フォームに添付できないものは郵送してください（送付先はホームページ参照）。\n②　応募期間 2012年6月15日 ― 7月15日\n<b>3．選考方法</b>\n開発部門は、独創性のほか、実用性、有効性、コストパフォーマンスを基準に審査します. 一次審査は実物の動画を含めた書類審査、二次審査は模型および書類審査です。\n<b>４．発表・表彰</b><br/>\n2012年8月にホームページ上で入賞作品を公表し、応募者にも結果を通知します。\n開発部門の入賞作品は、「2012生活便利化フォーラム東京」で表彰・展示され、デモンストレーションも行われます。アイデア部門の入賞作品は，同フォーラムで表彰され、試作品されます。",
+        "text_plain": "生活便利化協会\n2012「生活を便利にする機器・道具」コンテスト\n募集案内\n1. 部門・参加資格\n1開発部門 \n  企業、高校生以上の一般市民を対象に、せいかつを便利にするオリジナルな機器を募集します。 2アイデア部門(特定課題と自由課題) \n中学生以上の一般市民を対象に、便利な道具のアイデアを募集します。\n特定課題:片手で簡単に操作できる道具のアイデア\n自由課題:「生活を便利にする道具」に関するアイデアで、特定課題に該当しないものなら何でもかもいません。\n2. 応募\n1応募方法 \n開発部門の応あわかる募には、機器の実物の動きや使い方がわかるような動画が必要です。 アイデア部門の応募には、アイデアが具体的にイメージできるようなイラストが必要です. 応募はすべて生活便利化協会のホームページ(http://www.benrika.com/)からいってください。. 応募フォームに必要事頄を記入の上、必要なものを添付して送信してください。. 応募フォームに添付できないものは郵送してください(送付先はホームページ参照)。\n2 応募期間 2012年6月15日 ― 7月15日\n3.選考方法\n開発部門は、独創性のほか、実用性、有効性、コストパフォーマンスを基準に審査します. 一次審査は実物の動画を含めた書類審査、二次審査は模型および書類審査です。\n4.発表・表彰\n2012年8月にホームページ上で入賞作品を公表し、応募者にも結果を通知します。\n開発部門の入賞作品は、「2012生活便利化フォーラム東京」で表彰・展示され、デモンストレーションも行われます。アイデア部門の入賞作品は,同フォーラムで表彰され、試作品されます。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "山田さん"
+        },
+        {
+          "id": 2,
+          "text": "鈴木さん"
+        },
+        {
+          "id": 3,
+          "text": "チェンさん"
+        },
+        {
+          "id": 4,
+          "text": "川村さん"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201112_p3_q25",
+      "level": "N1",
+      "exam_id": "201112",
+      "mondai_id": "reading_m13",
+      "order": 25,
+      "source_num": 70,
+      "prompt_text": "70. 前川さんは、小さい子供を乗せたまま階段をスムーズに上り下りできる仕組みを持ったベビーカーの実物を見て審査してもらいたいと思っているが、前川さんはどの部門に応募するのが適切化。また、応募の段階で必ず提出しなければならないものは何か。",
+      "prompt_html": "70. 前川さんは、小さい子供を乗せたまま階段をスムーズに上り下りできる仕組みを持ったベビーカーの実物を見て審査してもらいたいと思っているが、前川さんはどの部門に応募するのが適切化。また、応募の段階で必ず提出しなければならないものは何か。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "<center><b>生活便利化協会</b>\n2012「生活を便利にする機器・道具」コンテスト</center>\n<b>募集案内</b>\n<b>1． 部門・参加資格</b>\n①開発部門 \n　　企業、高校生以上の一般市民を対象に、せいかつを便利にするオリジナルな機器を募集します。 ②アイデア部門（特定課題と自由課題） \n中学生以上の一般市民を対象に、便利な道具のアイデアを募集します。\n特定課題：片手で簡単に操作できる道具のアイデア\n自由課題：「生活を便利にする道具」に関するアイデアで、特定課題に該当しないものなら何でもかもいません。\n<b>2． 応募</b>\n①応募方法 \n開発部門の応あわかる募には、機器の実物の動きや使い方がわかるような動画が必要です。 アイデア部門の応募には、アイデアが具体的にイメージできるようなイラストが必要です. 応募はすべて生活便利化協会のホームページ（http://www.benrika.com/）からいってください。. 応募フォームに必要事頄を記入の上、必要なものを添付して送信してください。. 応募フォームに添付できないものは郵送してください（送付先はホームページ参照）。\n②　応募期間 2012年6月15日 ― 7月15日\n<b>3．選考方法</b>\n開発部門は、独創性のほか、実用性、有効性、コストパフォーマンスを基準に審査します. 一次審査は実物の動画を含めた書類審査、二次審査は模型および書類審査です。\n<b>４．発表・表彰</b><br/>\n2012年8月にホームページ上で入賞作品を公表し、応募者にも結果を通知します。\n開発部門の入賞作品は、「2012生活便利化フォーラム東京」で表彰・展示され、デモンストレーションも行われます。アイデア部門の入賞作品は，同フォーラムで表彰され、試作品されます。",
+        "text_plain": "生活便利化協会\n2012「生活を便利にする機器・道具」コンテスト\n募集案内\n1. 部門・参加資格\n1開発部門 \n  企業、高校生以上の一般市民を対象に、せいかつを便利にするオリジナルな機器を募集します。 2アイデア部門(特定課題と自由課題) \n中学生以上の一般市民を対象に、便利な道具のアイデアを募集します。\n特定課題:片手で簡単に操作できる道具のアイデア\n自由課題:「生活を便利にする道具」に関するアイデアで、特定課題に該当しないものなら何でもかもいません。\n2. 応募\n1応募方法 \n開発部門の応あわかる募には、機器の実物の動きや使い方がわかるような動画が必要です。 アイデア部門の応募には、アイデアが具体的にイメージできるようなイラストが必要です. 応募はすべて生活便利化協会のホームページ(http://www.benrika.com/)からいってください。. 応募フォームに必要事頄を記入の上、必要なものを添付して送信してください。. 応募フォームに添付できないものは郵送してください(送付先はホームページ参照)。\n2 応募期間 2012年6月15日 ― 7月15日\n3.選考方法\n開発部門は、独創性のほか、実用性、有効性、コストパフォーマンスを基準に審査します. 一次審査は実物の動画を含めた書類審査、二次審査は模型および書類審査です。\n4.発表・表彰\n2012年8月にホームページ上で入賞作品を公表し、応募者にも結果を通知します。\n開発部門の入賞作品は、「2012生活便利化フォーラム東京」で表彰・展示され、デモンストレーションも行われます。アイデア部門の入賞作品は,同フォーラムで表彰され、試作品されます。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "アイデア部門の自由課題に応募し、作品のイラストを提出する。"
+        },
+        {
+          "id": 2,
+          "text": "アイデアぶもんの自由課題に応募し、模型とイラストを提出する。"
+        },
+        {
+          "id": 3,
+          "text": "開発部門に応募し、実物の動きなどがわかるような動画を提出する。"
+        },
+        {
+          "id": 4,
+          "text": "開発部門に応募し、実物の動きなどを記録した動画と実物を提出する。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    }
+  ]
+}

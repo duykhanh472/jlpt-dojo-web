@@ -1,0 +1,4777 @@
+{
+  "level": "N3",
+  "mondai_info": {
+    "mondai_id": "vocab_m4",
+    "section": "vocabulary",
+    "section_name_vi": "Từ vựng (文字・語彙)",
+    "mondai_num": 4,
+    "name_jp": "類義語",
+    "name_vi": "Từ đồng nghĩa / Gần nghĩa",
+    "description": "Chọn từ hoặc cụm từ có ý nghĩa tương đương hoặc gần nhất với phần gạch chân.",
+    "target_per_exam": 5,
+    "relative_path": "vocabulary/mondai_04_paraphrases.json"
+  },
+  "total_questions": 140,
+  "questions": [
+    {
+      "id": "n3_201007_p1_q26",
+      "level": "N3",
+      "exam_id": "201007",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 今回の仕事はとてもきつい。",
+      "prompt_html": "26. 今回の仕事はとても<u>きつい</u>。",
+      "target_word": "きつい",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "大変だ"
+        },
+        {
+          "id": 2,
+          "text": "簡単だ"
+        },
+        {
+          "id": 3,
+          "text": "つまらない"
+        },
+        {
+          "id": 4,
+          "text": "おもしろい"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201007_p1_q27",
+      "level": "N3",
+      "exam_id": "201007",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. 今日はとてもくたびれた。",
+      "prompt_html": "27. 今日はとても<u>くたびれた</u>。",
+      "target_word": "くたびれた",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "いそがしかった"
+        },
+        {
+          "id": 2,
+          "text": "つかれた"
+        },
+        {
+          "id": 3,
+          "text": "はずかしかった"
+        },
+        {
+          "id": 4,
+          "text": "こまった"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201007_p1_q28",
+      "level": "N3",
+      "exam_id": "201007",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 休みが明けたら、また連絡します。",
+      "prompt_html": "28. 休みが<u>明けたら</u>、また連絡します。",
+      "target_word": "明けたら",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "とれたら"
+        },
+        {
+          "id": 2,
+          "text": "きまったら"
+        },
+        {
+          "id": 3,
+          "text": "おわったら"
+        },
+        {
+          "id": 4,
+          "text": "はじまったら"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201007_p1_q29",
+      "level": "N3",
+      "exam_id": "201007",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. この店はいつも混雑している。",
+      "prompt_html": "29. この店はいつも<u>混雑している</u>。",
+      "target_word": "混雑している",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "客があまりいない"
+        },
+        {
+          "id": 2,
+          "text": "品物があまりない"
+        },
+        {
+          "id": 3,
+          "text": "客がたくさんいる"
+        },
+        {
+          "id": 4,
+          "text": "品物がたくさんある"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201007_p1_q30",
+      "level": "N3",
+      "exam_id": "201007",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. このスポーツのルールは単純だ。",
+      "prompt_html": "30. このスポーツのルールは<u>単純</u>だ。",
+      "target_word": "単純",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "よく知られている"
+        },
+        {
+          "id": 2,
+          "text": "わかりやすい"
+        },
+        {
+          "id": 3,
+          "text": "あまり知られていない"
+        },
+        {
+          "id": 4,
+          "text": "わかりにくい"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q26",
+      "level": "N3",
+      "exam_id": "201107",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. わたしは妻と一緒に通勤しています。",
+      "prompt_html": "26. わたしは妻と一緒に<u>通勤</u>しています。",
+      "target_word": "通勤",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "仕事に行って"
+        },
+        {
+          "id": 2,
+          "text": "勉強に行って"
+        },
+        {
+          "id": 3,
+          "text": "買い物に行って"
+        },
+        {
+          "id": 4,
+          "text": "散歩に行って"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q27",
+      "level": "N3",
+      "exam_id": "201107",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. とてもおそろしい経験をした。",
+      "prompt_html": "27. とても<u>おそろしい</u>経験をした。",
+      "target_word": "おそろしい",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "たのしい"
+        },
+        {
+          "id": 2,
+          "text": "うれしい"
+        },
+        {
+          "id": 3,
+          "text": "はずかしい"
+        },
+        {
+          "id": 4,
+          "text": "こわい"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q28",
+      "level": "N3",
+      "exam_id": "201107",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 先生にわけを話した。",
+      "prompt_html": "28. 先生に<u>わけ</u>を話した。",
+      "target_word": "わけ",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "アイディア"
+        },
+        {
+          "id": 2,
+          "text": "ルール"
+        },
+        {
+          "id": 3,
+          "text": "理由"
+        },
+        {
+          "id": 4,
+          "text": "秘密"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q29",
+      "level": "N3",
+      "exam_id": "201107",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 最近、この川は水がヘった気がする。",
+      "prompt_html": "29. 最近、この川は水が<u>ヘった</u>気がする。",
+      "target_word": "ヘった",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "多くなった"
+        },
+        {
+          "id": 2,
+          "text": "少なくなった"
+        },
+        {
+          "id": 3,
+          "text": "きれいになった"
+        },
+        {
+          "id": 4,
+          "text": "きたなくなった"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q30",
+      "level": "N3",
+      "exam_id": "201107",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 実験がうまくいかなかったので、やりなおした。",
+      "prompt_html": "30. 実験がうまくいかなかったので、<u>やりなおした</u>。",
+      "target_word": "やりなおした",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "やり方を調べた"
+        },
+        {
+          "id": 2,
+          "text": "やり方を教わった"
+        },
+        {
+          "id": 3,
+          "text": "もう一度やった"
+        },
+        {
+          "id": 4,
+          "text": "やるのを途中でやめた"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201112_p1_q26",
+      "level": "N3",
+      "exam_id": "201112",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26  それがこの辞書の欠点なんです。",
+      "prompt_html": "26  それがこの辞書の<u>欠点</u>なんです。",
+      "target_word": "欠点",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "すきなところ"
+        },
+        {
+          "id": 2,
+          "text": "いいところ"
+        },
+        {
+          "id": 3,
+          "text": "きらいなところ"
+        },
+        {
+          "id": 4,
+          "text": "わるいところ"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201112_p1_q27",
+      "level": "N3",
+      "exam_id": "201112",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27  彼が留学したのは、大学卒業の翌年です。",
+      "prompt_html": "27  彼が留学したのは、大学卒業の<u>翌年</u>です。",
+      "target_word": "翌年",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "前の前の年"
+        },
+        {
+          "id": 2,
+          "text": "次の次の年"
+        },
+        {
+          "id": 3,
+          "text": "前の年"
+        },
+        {
+          "id": 4,
+          "text": "次の年"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201112_p1_q28",
+      "level": "N3",
+      "exam_id": "201112",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28  来週の会議のスケジュールについて連絡があった。",
+      "prompt_html": "28  来週の会議の<u>スケジュール</u>について連絡があった。",
+      "target_word": "スケジュール",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "準備"
+        },
+        {
+          "id": 2,
+          "text": "予定"
+        },
+        {
+          "id": 3,
+          "text": "場所"
+        },
+        {
+          "id": 4,
+          "text": "資料"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201112_p1_q29",
+      "level": "N3",
+      "exam_id": "201112",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29  彼にはらくな仕事を頼んだ。",
+      "prompt_html": "29  彼には<u>らくな</u>仕事を頼んだ。",
+      "target_word": "らくな",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "だいじな"
+        },
+        {
+          "id": 2,
+          "text": "こまかい"
+        },
+        {
+          "id": 3,
+          "text": "かんたんな"
+        },
+        {
+          "id": 4,
+          "text": "あたらしい"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201112_p1_q30",
+      "level": "N3",
+      "exam_id": "201112",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30  田中さんからさっき電話がありましたよ。",
+      "prompt_html": "30  田中さんから<u>さっき</u>電話がありましたよ。",
+      "target_word": "さっき",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ずっと前に"
+        },
+        {
+          "id": 2,
+          "text": "少し前に"
+        },
+        {
+          "id": 3,
+          "text": "何回か4)"
+        },
+        {
+          "id": 4,
+          "text": "何回も"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201207_p1_q26",
+      "level": "N3",
+      "exam_id": "201207",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26  これらのやり方には、共通点があります。",
+      "prompt_html": "26  これらのやり方には、<u>共通点</u>があります。",
+      "target_word": "共通点",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "悪いところ"
+        },
+        {
+          "id": 2,
+          "text": "いいところ"
+        },
+        {
+          "id": 3,
+          "text": "違うところ"
+        },
+        {
+          "id": 4,
+          "text": "同じところ"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201207_p1_q27",
+      "level": "N3",
+      "exam_id": "201207",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27  書類をみんなで整理した。",
+      "prompt_html": "27  書類をみんなで<u>整理した</u>。",
+      "target_word": "整理した",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "数えた"
+        },
+        {
+          "id": 2,
+          "text": "片付けた"
+        },
+        {
+          "id": 3,
+          "text": "運んだ"
+        },
+        {
+          "id": 4,
+          "text": "探した"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201207_p1_q28",
+      "level": "N3",
+      "exam_id": "201207",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28  田中さんはぜったいに来ると思います。",
+      "prompt_html": "28  田中さんは<u>ぜったいに</u>来ると思います。",
+      "target_word": "ぜったいに",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "すぐに"
+        },
+        {
+          "id": 2,
+          "text": "たぶん"
+        },
+        {
+          "id": 3,
+          "text": "かならず"
+        },
+        {
+          "id": 4,
+          "text": "あとから"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201207_p1_q29",
+      "level": "N3",
+      "exam_id": "201207",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29  このことは、ないしょにしてください。",
+      "prompt_html": "29  このことは、<u>ないしょにして</u>ください。",
+      "target_word": "ないしょにして",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "だれにも話さないで"
+        },
+        {
+          "id": 2,
+          "text": "いろいろな人に話して"
+        },
+        {
+          "id": 3,
+          "text": "早く忘れて"
+        },
+        {
+          "id": 4,
+          "text": "忘れないで"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201207_p1_q30",
+      "level": "N3",
+      "exam_id": "201207",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30  このCD の中で一番気に入っている曲はこれです。",
+      "prompt_html": "30  このCD の中で一番<u>気に入っている</u>曲はこれです。",
+      "target_word": "気に入っている",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "人気がある"
+        },
+        {
+          "id": 2,
+          "text": "よく覚えている"
+        },
+        {
+          "id": 3,
+          "text": "好きな"
+        },
+        {
+          "id": 4,
+          "text": "楽しい"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201212_p1_q26",
+      "level": "N3",
+      "exam_id": "201212",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 何度失敗しても、彼女はあきらめなかった。",
+      "prompt_html": "26. 何度失敗しても、彼女は<u>あきらめなかった</u>。",
+      "target_word": "あきらめなかった",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "気にしなかった"
+        },
+        {
+          "id": 2,
+          "text": "やめようとしなかった"
+        },
+        {
+          "id": 3,
+          "text": "怒らなかった"
+        },
+        {
+          "id": 4,
+          "text": "謝るうとしなかった"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201212_p1_q27",
+      "level": "N3",
+      "exam_id": "201212",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. あのスーパーは、年中、セールをしている。",
+      "prompt_html": "27. あのスーパーは、<u>年中</u>、セールをしている。",
+      "target_word": "年中",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "最近"
+        },
+        {
+          "id": 2,
+          "text": "ときどき"
+        },
+        {
+          "id": 3,
+          "text": "いつも"
+        },
+        {
+          "id": 4,
+          "text": "前から"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201212_p1_q28",
+      "level": "N3",
+      "exam_id": "201212",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 相手の選手にポールをうばわれてしまった。",
+      "prompt_html": "28. 相手の選手にポールをうばわれてしまった。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "入れられて"
+        },
+        {
+          "id": 2,
+          "text": "止められて"
+        },
+        {
+          "id": 3,
+          "text": "打たれて"
+        },
+        {
+          "id": 4,
+          "text": "取られて"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201212_p1_q29",
+      "level": "N3",
+      "exam_id": "201212",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. もう会議が始まっていますから、そっと中に入ってください。",
+      "prompt_html": "29. もう会議が始まっていますから、<u>そっと</u>中に入ってください。",
+      "target_word": "そっと",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "後ろから"
+        },
+        {
+          "id": 2,
+          "text": "急いで"
+        },
+        {
+          "id": 3,
+          "text": "静かに"
+        },
+        {
+          "id": 4,
+          "text": "一人ずつ"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201212_p1_q30",
+      "level": "N3",
+      "exam_id": "201212",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. まぶしくてポスターの字がよく見えない。",
+      "prompt_html": "30. <u>まぶしくて</u>ポスターの字がよく見えない。",
+      "target_word": "まぶしくて",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "明るずぎて"
+        },
+        {
+          "id": 2,
+          "text": "遠すぎて"
+        },
+        {
+          "id": 3,
+          "text": "薄すぎて"
+        },
+        {
+          "id": 4,
+          "text": "小さすぎて"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201307_p1_q26",
+      "level": "N3",
+      "exam_id": "201307",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. これと同じサイズの皿はありますか",
+      "prompt_html": "26. これと同じ<u>サイズ</u>の皿はありますか",
+      "target_word": "サイズ",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "大きさ"
+        },
+        {
+          "id": 2,
+          "text": "値段"
+        },
+        {
+          "id": 3,
+          "text": "色"
+        },
+        {
+          "id": 4,
+          "text": "形"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201307_p1_q27",
+      "level": "N3",
+      "exam_id": "201307",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. サラダはもう注文しましたか。",
+      "prompt_html": "27. サラダはもう<u>注文しましたか</u>。",
+      "target_word": "注文しましたか",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "作りましたか"
+        },
+        {
+          "id": 2,
+          "text": "たのみましたか"
+        },
+        {
+          "id": 3,
+          "text": "食べましたか"
+        },
+        {
+          "id": 4,
+          "text": "はこびましたか"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201307_p1_q28",
+      "level": "N3",
+      "exam_id": "201307",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. すみませんが、もう一回たしかめてくれませんか。",
+      "prompt_html": "28. すみませんが、もう一回<u>たしかめて</u>くれませんか。",
+      "target_word": "たしかめて",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "コピーして"
+        },
+        {
+          "id": 2,
+          "text": "メモして"
+        },
+        {
+          "id": 3,
+          "text": "メールして"
+        },
+        {
+          "id": 4,
+          "text": "チェックして"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201307_p1_q29",
+      "level": "N3",
+      "exam_id": "201307",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 山田さんはこのごろ忙しそうですね。",
+      "prompt_html": "29. 山田さんは<u>このごろ</u>忙しそうですね。",
+      "target_word": "このごろ",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ずっと"
+        },
+        {
+          "id": 2,
+          "text": "いつも"
+        },
+        {
+          "id": 3,
+          "text": "まだ"
+        },
+        {
+          "id": 4,
+          "text": "さいきん"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201307_p1_q30",
+      "level": "N3",
+      "exam_id": "201307",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. さっきからあの子ばかりしゃべっている。",
+      "prompt_html": "30. さっきからあの子ばかり<u>しゃべって</u>いる。",
+      "target_word": "しゃべって",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "騒いで"
+        },
+        {
+          "id": 2,
+          "text": "話して"
+        },
+        {
+          "id": 3,
+          "text": "答えて"
+        },
+        {
+          "id": 4,
+          "text": "遊んで"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201312_p1_q26",
+      "level": "N3",
+      "exam_id": "201312",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 高橋さんの家はキッチンが広くていいですね。",
+      "prompt_html": "26. 高橋さんの家は<u>キッチン</u>が広くていいですね。",
+      "target_word": "キッチン",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "玄関"
+        },
+        {
+          "id": 2,
+          "text": "台所"
+        },
+        {
+          "id": 3,
+          "text": "部屋"
+        },
+        {
+          "id": 4,
+          "text": "廊下"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201312_p1_q27",
+      "level": "N3",
+      "exam_id": "201312",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. 机の位置を確認しておいてください。",
+      "prompt_html": "27. 机の<u>位置</u>を確認しておいてください。",
+      "target_word": "位置",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "値段"
+        },
+        {
+          "id": 2,
+          "text": "場所"
+        },
+        {
+          "id": 3,
+          "text": "数"
+        },
+        {
+          "id": 4,
+          "text": "色"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201312_p1_q28",
+      "level": "N3",
+      "exam_id": "201312",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. その商品は売り切れた。",
+      "prompt_html": "28. その商品は<u>売り切れた</u>。",
+      "target_word": "売り切れた",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "全部売れた"
+        },
+        {
+          "id": 2,
+          "text": "全部売れなかった"
+        },
+        {
+          "id": 3,
+          "text": "だんだん売れなくなってきた"
+        },
+        {
+          "id": 4,
+          "text": "よく売れるようになってきた"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201312_p1_q29",
+      "level": "N3",
+      "exam_id": "201312",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 今度、わけを教えてください。",
+      "prompt_html": "29. 今度、<u>わけ</u>を教えてください。",
+      "target_word": "わけ",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "計画"
+        },
+        {
+          "id": 2,
+          "text": "意見"
+        },
+        {
+          "id": 3,
+          "text": "規則"
+        },
+        {
+          "id": 4,
+          "text": "理由"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201312_p1_q30",
+      "level": "N3",
+      "exam_id": "201312",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30 今からアンケートを回収します。",
+      "prompt_html": "30 今からアンケートを<u>回収</u>します。",
+      "target_word": "回収",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "渡す"
+        },
+        {
+          "id": 2,
+          "text": "贈る"
+        },
+        {
+          "id": 3,
+          "text": "集める"
+        },
+        {
+          "id": 4,
+          "text": "始める"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201407_p1_q26",
+      "level": "N3",
+      "exam_id": "201407",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 山口さんならさっき帰りましたよ。",
+      "prompt_html": "26. 山口さんなら<u>さっき</u>帰りましたよ。",
+      "target_word": "さっき",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "すぐに"
+        },
+        {
+          "id": 2,
+          "text": "ずっと前に"
+        },
+        {
+          "id": 3,
+          "text": "やっと"
+        },
+        {
+          "id": 4,
+          "text": "少し前に"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201407_p1_q27",
+      "level": "N3",
+      "exam_id": "201407",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. 隣の部屋からおかしな音が聞こえる。",
+      "prompt_html": "27. 隣の部屋から<u>おかしな</u>音が聞こえる。",
+      "target_word": "おかしな",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "いろいろな"
+        },
+        {
+          "id": 2,
+          "text": "にぎやかな"
+        },
+        {
+          "id": 3,
+          "text": "へんな"
+        },
+        {
+          "id": 4,
+          "text": "大きな"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201407_p1_q28",
+      "level": "N3",
+      "exam_id": "201407",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. あれから約1週間たちました。",
+      "prompt_html": "28. あれから約1週間<u>たちました</u>。",
+      "target_word": "たちました",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "過ぎました"
+        },
+        {
+          "id": 2,
+          "text": "かかりました"
+        },
+        {
+          "id": 3,
+          "text": "待ちました"
+        },
+        {
+          "id": 4,
+          "text": "続けました"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201407_p1_q29",
+      "level": "N3",
+      "exam_id": "201407",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 山本さんはあわてて出ていきましたよ。",
+      "prompt_html": "29. 山本さんは<u>あわてて</u>出ていきましたよ。",
+      "target_word": "あわてて",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "困ったようすで"
+        },
+        {
+          "id": 2,
+          "text": "急いだようすで"
+        },
+        {
+          "id": 3,
+          "text": "疲れたようすで"
+        },
+        {
+          "id": 4,
+          "text": "怒ったようすで"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201407_p1_q30",
+      "level": "N3",
+      "exam_id": "201407",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 道がカープしているので、気をつけてください。",
+      "prompt_html": "30. 道が<u>カープしている</u>ので、気をつけてください。",
+      "target_word": "カープしている",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "曲がっている"
+        },
+        {
+          "id": 2,
+          "text": "坂になっている"
+        },
+        {
+          "id": 3,
+          "text": "暗くなっている"
+        },
+        {
+          "id": 4,
+          "text": "狭くなっている"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201412_p1_q26",
+      "level": "N3",
+      "exam_id": "201412",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26.  この仕事はきついです。",
+      "prompt_html": "26.  この仕事は<u>きつい</u>です。",
+      "target_word": "きつい",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "簡単"
+        },
+        {
+          "id": 2,
+          "text": "つまらない"
+        },
+        {
+          "id": 3,
+          "text": "楽しい"
+        },
+        {
+          "id": 4,
+          "text": "大変"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201412_p1_q27",
+      "level": "N3",
+      "exam_id": "201412",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27.  それはいい案ですね。",
+      "prompt_html": "27.  それはいい<u>案</u>ですね。",
+      "target_word": "案",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "チャンス"
+        },
+        {
+          "id": 2,
+          "text": "サービス"
+        },
+        {
+          "id": 3,
+          "text": "アイデア"
+        },
+        {
+          "id": 4,
+          "text": "ニュース"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201412_p1_q28",
+      "level": "N3",
+      "exam_id": "201412",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 昨日は本当にくたびれた。",
+      "prompt_html": "28. 昨日は本当に<u>くたびれた</u>。",
+      "target_word": "くたびれた",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "疲れた"
+        },
+        {
+          "id": 2,
+          "text": "困った"
+        },
+        {
+          "id": 3,
+          "text": "眠かった"
+        },
+        {
+          "id": 4,
+          "text": "恥ずかしかった"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201412_p1_q29",
+      "level": "N3",
+      "exam_id": "201412",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29.  荷物の重さは、約 10キロでした。",
+      "prompt_html": "29.  荷物の重さは、<u>約 10キロ</u>でした。",
+      "target_word": "約 10キロ",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "10キロ以上"
+        },
+        {
+          "id": 2,
+          "text": "10キロ以下"
+        },
+        {
+          "id": 3,
+          "text": "ちょうど10キロ"
+        },
+        {
+          "id": 4,
+          "text": "だいたい10キロ"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201412_p1_q30",
+      "level": "N3",
+      "exam_id": "201412",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30.  山田さんはこの機械の使い方を指導しています。",
+      "prompt_html": "30.  山田さんはこの機械の使い方を<u>指導</u>しています。",
+      "target_word": "指導",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "考えています"
+        },
+        {
+          "id": 2,
+          "text": "習っています"
+        },
+        {
+          "id": 3,
+          "text": "教えています"
+        },
+        {
+          "id": 4,
+          "text": "調べています"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201507_p1_q26",
+      "level": "N3",
+      "exam_id": "201507",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 小林部長にはすべて報告しました。",
+      "prompt_html": "26. 小林部長には<u>すべて</u>報告しました。",
+      "target_word": "すべて",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "最初に"
+        },
+        {
+          "id": 2,
+          "text": "全部"
+        },
+        {
+          "id": 3,
+          "text": "もう"
+        },
+        {
+          "id": 4,
+          "text": "だいたい"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201507_p1_q27",
+      "level": "N3",
+      "exam_id": "201507",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. 何か別の手段はありますか。",
+      "prompt_html": "27. 何か別の<u>手段</u>はありますか。",
+      "target_word": "手段",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "アイディア"
+        },
+        {
+          "id": 2,
+          "text": "サービス"
+        },
+        {
+          "id": 3,
+          "text": "やり方"
+        },
+        {
+          "id": 4,
+          "text": "お知らせ"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201507_p1_q28",
+      "level": "N3",
+      "exam_id": "201507",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 昨日は本当にくたびれた。",
+      "prompt_html": "28. 昨日は本当に<u>くたびれた</u>。",
+      "target_word": "くたびれた",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "疲れた"
+        },
+        {
+          "id": 2,
+          "text": "困った"
+        },
+        {
+          "id": 3,
+          "text": "眠かった"
+        },
+        {
+          "id": 4,
+          "text": "恥ずかしかった"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201507_p1_q29",
+      "level": "N3",
+      "exam_id": "201507",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 中村さんたちはずっとだまって仕事をしていた。",
+      "prompt_html": "29. 中村さんたちはずっと<u>だまって</u>仕事をしていた。",
+      "target_word": "だまって",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "座らずに"
+        },
+        {
+          "id": 2,
+          "text": "休まずに"
+        },
+        {
+          "id": 3,
+          "text": "何も食べずに"
+        },
+        {
+          "id": 4,
+          "text": "何も言わずに"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201507_p1_q30",
+      "level": "N3",
+      "exam_id": "201507",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 薬を飲んだら、熱は次第に下がってきた。",
+      "prompt_html": "30. 薬を飲んだら、熱は<u>次第に</u>下がってきた。",
+      "target_word": "次第に",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "すぐに"
+        },
+        {
+          "id": 2,
+          "text": "どんどん"
+        },
+        {
+          "id": 3,
+          "text": "やっと"
+        },
+        {
+          "id": 4,
+          "text": "少しずつ"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201512_p1_q26",
+      "level": "N3",
+      "exam_id": "201512",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 山本さんが得意な料理は何ですか。",
+      "prompt_html": "26. 山本さんが<u>得意</u>な料理は何ですか。",
+      "target_word": "得意",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "つくってみたい"
+        },
+        {
+          "id": 2,
+          "text": "食べたい"
+        },
+        {
+          "id": 3,
+          "text": "一番好きな"
+        },
+        {
+          "id": 4,
+          "text": "上手にできる"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201512_p1_q27",
+      "level": "N3",
+      "exam_id": "201512",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. わたしの弟は短気です。",
+      "prompt_html": "27. わたしの弟は<u>短気</u>です。",
+      "target_word": "短気",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "すぐ忘れます"
+        },
+        {
+          "id": 2,
+          "text": "すぐ怒ります"
+        },
+        {
+          "id": 3,
+          "text": "すぐ泣きます"
+        },
+        {
+          "id": 4,
+          "text": "すぐ心配します"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201512_p1_q28",
+      "level": "N3",
+      "exam_id": "201512",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 小林さんは、その話を疑っているようだ。",
+      "prompt_html": "28. 小林さんは、その話を<u>疑っているようだ</u>。",
+      "target_word": "疑っているようだ",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "本当ではないと思っている"
+        },
+        {
+          "id": 2,
+          "text": "本当だと思っている"
+        },
+        {
+          "id": 3,
+          "text": "よく知らない"
+        },
+        {
+          "id": 4,
+          "text": "よく知っている"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201512_p1_q29",
+      "level": "N3",
+      "exam_id": "201512",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 機会があれば、やってみたいです。",
+      "prompt_html": "29. <u>機会</u>があれば、やってみたいです。",
+      "target_word": "機会",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "サービス"
+        },
+        {
+          "id": 2,
+          "text": "アルバイト"
+        },
+        {
+          "id": 3,
+          "text": "チャンス"
+        },
+        {
+          "id": 4,
+          "text": "アイディア"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201512_p1_q30",
+      "level": "N3",
+      "exam_id": "201512",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 田中さんはあいかわらず忙しいらしいよ。",
+      "prompt_html": "30. 田中さんは<u>あいかわらず</u>忙しいらしいよ。",
+      "target_word": "あいかわらず",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "前と同じで"
+        },
+        {
+          "id": 2,
+          "text": "前と違って"
+        },
+        {
+          "id": 3,
+          "text": "わたしと同じで"
+        },
+        {
+          "id": 4,
+          "text": "わたしと違って"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201607_p1_q26",
+      "level": "N3",
+      "exam_id": "201607",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. このきまりについて、みなさんはどう思いますか。",
+      "prompt_html": "26. この<u>きまり</u>について、みなさんはどう思いますか。",
+      "target_word": "きまり",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "料金"
+        },
+        {
+          "id": 2,
+          "text": "技術"
+        },
+        {
+          "id": 3,
+          "text": "結果"
+        },
+        {
+          "id": 4,
+          "text": "規則"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201607_p1_q27",
+      "level": "N3",
+      "exam_id": "201607",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. 一人でこの山に登るのは不安だ。",
+      "prompt_html": "27. 一人でこの山に登るのは<u>不安</u>だ。",
+      "target_word": "不安",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "心配だ"
+        },
+        {
+          "id": 2,
+          "text": "寂しい"
+        },
+        {
+          "id": 3,
+          "text": "危険だ"
+        },
+        {
+          "id": 4,
+          "text": "つまらない"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201607_p1_q28",
+      "level": "N3",
+      "exam_id": "201607",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. リーさんは日本の絵画をまなんでいるそうです。",
+      "prompt_html": "28. リーさんは日本の絵画を<u>まなんでいる</u>そうです。",
+      "target_word": "まなんでいる",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "紹介している"
+        },
+        {
+          "id": 2,
+          "text": "たくさん飾っている"
+        },
+        {
+          "id": 3,
+          "text": "勉強している"
+        },
+        {
+          "id": 4,
+          "text": "たくさん持っている"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201607_p1_q29",
+      "level": "N3",
+      "exam_id": "201607",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 教室には人がまったくいなかった。",
+      "prompt_html": "29. 教室には人が<u>まったく</u>いなかった。",
+      "target_word": "まったく",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "あまり"
+        },
+        {
+          "id": 2,
+          "text": "ぜんぜん"
+        },
+        {
+          "id": 3,
+          "text": "まだ"
+        },
+        {
+          "id": 4,
+          "text": "もう"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201607_p1_q30",
+      "level": "N3",
+      "exam_id": "201607",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 今日の講演会は延期になった。",
+      "prompt_html": "30. 今日の講演会は<u>延期になった</u>。",
+      "target_word": "延期になった",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "後の別の日にやることになった"
+        },
+        {
+          "id": 2,
+          "text": "始まるのが予定より早くなった"
+        },
+        {
+          "id": 3,
+          "text": "終わるのが予定より遅くなった"
+        },
+        {
+          "id": 4,
+          "text": "後の別の日に続けることになった"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201612_p1_q26",
+      "level": "N3",
+      "exam_id": "201612",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 水の表面がかがやいています。",
+      "prompt_html": "26. 水の表面が<u>かがやいて</u>います。",
+      "target_word": "かがやいて",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "止まって"
+        },
+        {
+          "id": 2,
+          "text": "揺れて"
+        },
+        {
+          "id": 3,
+          "text": "汚れて"
+        },
+        {
+          "id": 4,
+          "text": "光って"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201612_p1_q27",
+      "level": "N3",
+      "exam_id": "201612",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. その知らせを聞いたとき、わたしはとてもがっかりした。",
+      "prompt_html": "27. その知らせを聞いたとき、わたしはとても<u>がっかりした</u>。",
+      "target_word": "がっかりした",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "残念だと思った"
+        },
+        {
+          "id": 2,
+          "text": "うれしかった"
+        },
+        {
+          "id": 3,
+          "text": "驚いた"
+        },
+        {
+          "id": 4,
+          "text": "安心した"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201612_p1_q28",
+      "level": "N3",
+      "exam_id": "201612",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 留学生活に不安は当然ありました。",
+      "prompt_html": "28. 留学生活に不安は<u>当然</u>ありました。",
+      "target_word": "当然",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "いろいろ"
+        },
+        {
+          "id": 2,
+          "text": "少し"
+        },
+        {
+          "id": 3,
+          "text": "もちろん"
+        },
+        {
+          "id": 4,
+          "text": "いつも"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201612_p1_q29",
+      "level": "N3",
+      "exam_id": "201612",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. パーティーの料理があまりました。",
+      "prompt_html": "29. パーティーの料理が<u>あまりました</u>。",
+      "target_word": "あまりました",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "多すぎて残りました。"
+        },
+        {
+          "id": 2,
+          "text": "少し足りませんでした"
+        },
+        {
+          "id": 3,
+          "text": "とてもおいしかったです"
+        },
+        {
+          "id": 4,
+          "text": "そんなにおいしくなかったです"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201612_p1_q30",
+      "level": "N3",
+      "exam_id": "201612",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. ここは横断禁止です。",
+      "prompt_html": "30. ここは<u>横断禁止</u>です。",
+      "target_word": "横断禁止",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "座ってはいけません"
+        },
+        {
+          "id": 2,
+          "text": "走ってはいけません"
+        },
+        {
+          "id": 3,
+          "text": "渡ってはいけません"
+        },
+        {
+          "id": 4,
+          "text": "入ってはいけません"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201707_p1_q26",
+      "level": "N3",
+      "exam_id": "201707",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 絶対会いに来てくださいね。",
+      "prompt_html": "26. <u>絶対</u>会いに来てくださいね。",
+      "target_word": "絶対",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "いつでも"
+        },
+        {
+          "id": 2,
+          "text": "すぐに"
+        },
+        {
+          "id": 3,
+          "text": "また"
+        },
+        {
+          "id": 4,
+          "text": "必ず"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201707_p1_q27",
+      "level": "N3",
+      "exam_id": "201707",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. 山口さんは逆のほうに行きましたよ。",
+      "prompt_html": "27. 山口さんは<u>逆</u>のほうに行きましたよ。",
+      "target_word": "逆",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "反対"
+        },
+        {
+          "id": 2,
+          "text": "外"
+        },
+        {
+          "id": 3,
+          "text": "遠"
+        },
+        {
+          "id": 4,
+          "text": "奥"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201707_p1_q28",
+      "level": "N3",
+      "exam_id": "201707",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. みんな木村さんの話を信じている",
+      "prompt_html": "28. みんな木村さんの話を<u>信じている</u>",
+      "target_word": "信じている",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "面白いと思っている"
+        },
+        {
+          "id": 2,
+          "text": "面白くないと思っている"
+        },
+        {
+          "id": 3,
+          "text": "本当だと思っている"
+        },
+        {
+          "id": 4,
+          "text": "本当じゃないと思っている"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201707_p1_q29",
+      "level": "N3",
+      "exam_id": "201707",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 今日の実験はおしまいです。",
+      "prompt_html": "29. 今日の実験は<u>おしまい</u>です。",
+      "target_word": "おしまい",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "終わり"
+        },
+        {
+          "id": 2,
+          "text": "初めて"
+        },
+        {
+          "id": 3,
+          "text": "簡単"
+        },
+        {
+          "id": 4,
+          "text": "成功"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201707_p1_q30",
+      "level": "N3",
+      "exam_id": "201707",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. まぶしくて看板の字がよく見えません。",
+      "prompt_html": "30. <u>まぶしくて</u>看板の字がよく見えません。",
+      "target_word": "まぶしくて",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "小さすぎて"
+        },
+        {
+          "id": 2,
+          "text": "暗すぎて"
+        },
+        {
+          "id": 3,
+          "text": "稼すぎて"
+        },
+        {
+          "id": 4,
+          "text": "明るすぎて"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201712_p1_q26",
+      "level": "N3",
+      "exam_id": "201712",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 前田さんも協力してください。",
+      "prompt_html": "26. 前田さんも<u>協力して</u>ください。",
+      "target_word": "協力して",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "急いで、"
+        },
+        {
+          "id": 2,
+          "text": "決めて"
+        },
+        {
+          "id": 3,
+          "text": "手伝って"
+        },
+        {
+          "id": 4,
+          "text": "がんばって"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201712_p1_q27",
+      "level": "N3",
+      "exam_id": "201712",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. この仕事のスケジュールを教えてください。",
+      "prompt_html": "27. この仕事の<u>スケジュール</u>を教えてください。",
+      "target_word": "スケジュール",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "規則"
+        },
+        {
+          "id": 2,
+          "text": "やり方"
+        },
+        {
+          "id": 3,
+          "text": "結果"
+        },
+        {
+          "id": 4,
+          "text": "予定"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201712_p1_q28",
+      "level": "N3",
+      "exam_id": "201712",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 食事代は約1万円でした。",
+      "prompt_html": "28. 食事代は<u>約1万円</u>でした。",
+      "target_word": "約1万円",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "だいたい1万円"
+        },
+        {
+          "id": 2,
+          "text": "ちょうど1万円"
+        },
+        {
+          "id": 3,
+          "text": "1万円以上"
+        },
+        {
+          "id": 4,
+          "text": "1万円以下"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201712_p1_q29",
+      "level": "N3",
+      "exam_id": "201712",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29.  高橋さんにどなられた。",
+      "prompt_html": "29.  高橋さんに<u>どなられた</u>。",
+      "target_word": "どなられた",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "大声で怒られた"
+        },
+        {
+          "id": 2,
+          "text": "小声で怒られた"
+        },
+        {
+          "id": 3,
+          "text": "大声で笑われた"
+        },
+        {
+          "id": 4,
+          "text": "小声で笑われた"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201712_p1_q30",
+      "level": "N3",
+      "exam_id": "201712",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 中島さんはあらゆる質問に丁寧に答えた。",
+      "prompt_html": "30. 中島さんは<u>あらゆる</u>質問に丁寧に答えた。",
+      "target_word": "あらゆる",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "一つの"
+        },
+        {
+          "id": 2,
+          "text": "全部の"
+        },
+        {
+          "id": 3,
+          "text": "難しい"
+        },
+        {
+          "id": 4,
+          "text": "簡単な"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201807_p1_q26",
+      "level": "N3",
+      "exam_id": "201807",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 旅行中は団体で移動した。",
+      "prompt_html": "26. 旅行中は<u>団体</u>で移動した。",
+      "target_word": "団体",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "一人で"
+        },
+        {
+          "id": 2,
+          "text": "グループで"
+        },
+        {
+          "id": 3,
+          "text": "歩いて"
+        },
+        {
+          "id": 4,
+          "text": "タクシーで"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201807_p1_q27",
+      "level": "N3",
+      "exam_id": "201807",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. ここではしゃべらないでください。",
+      "prompt_html": "27. ここでは<u>しゃべらないで</u>ください。",
+      "target_word": "しゃべらないで",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "騒がないで"
+        },
+        {
+          "id": 2,
+          "text": "食べないで"
+        },
+        {
+          "id": 3,
+          "text": "遊ばないで"
+        },
+        {
+          "id": 4,
+          "text": "話さないで"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201807_p1_q28",
+      "level": "N3",
+      "exam_id": "201807",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 今日は退屈だった。",
+      "prompt_html": "28. 今日は<u>退屈だった</u>。",
+      "target_word": "退屈だった",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "楽しかった"
+        },
+        {
+          "id": 2,
+          "text": "つまらなかった"
+        },
+        {
+          "id": 3,
+          "text": "忙しかった"
+        },
+        {
+          "id": 4,
+          "text": "静かだった"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201807_p1_q29",
+      "level": "N3",
+      "exam_id": "201807",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. このレストランは、多少うるさいが、料理はおいしい。",
+      "prompt_html": "29. このレストランは、<u>多少</u>うるさいが、料理はおいしい。",
+      "target_word": "多少",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "いつも"
+        },
+        {
+          "id": 2,
+          "text": "とても"
+        },
+        {
+          "id": 3,
+          "text": "ちょっと"
+        },
+        {
+          "id": 4,
+          "text": "ときどき"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201807_p1_q30",
+      "level": "N3",
+      "exam_id": "201807",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 子どもたちがこちらに駆けてきた。",
+      "prompt_html": "30. 子どもたちがこちらに<u>駆けてきた</u>。",
+      "target_word": "駆けてきた",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "走ってきた"
+        },
+        {
+          "id": 2,
+          "text": "登ってきた"
+        },
+        {
+          "id": 3,
+          "text": "入ってきた"
+        },
+        {
+          "id": 4,
+          "text": "集まってきた"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201812_p1_q26",
+      "level": "N3",
+      "exam_id": "201812",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 山口さんに指導してもらいました。",
+      "prompt_html": "26. 山口さんに<u>指導して</u>もらいました。",
+      "target_word": "指導して",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "教えて"
+        },
+        {
+          "id": 2,
+          "text": "探して"
+        },
+        {
+          "id": 3,
+          "text": "調べて"
+        },
+        {
+          "id": 4,
+          "text": "決めて"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201812_p1_q27",
+      "level": "N3",
+      "exam_id": "201812",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. もっとトレーニングをしたほうがいい。",
+      "prompt_html": "27. もっと<u>トレーニング</u>をしたほうがいい。",
+      "target_word": "トレーニング",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "準備"
+        },
+        {
+          "id": 2,
+          "text": "競争"
+        },
+        {
+          "id": 3,
+          "text": "質問"
+        },
+        {
+          "id": 4,
+          "text": "練習"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201812_p1_q28",
+      "level": "N3",
+      "exam_id": "201812",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. どんな手段があるか考えてみた。",
+      "prompt_html": "28. どんな<u>手段</u>があるか考えてみた。",
+      "target_word": "手段",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "連絡"
+        },
+        {
+          "id": 2,
+          "text": "楽しみ"
+        },
+        {
+          "id": 3,
+          "text": "やり方"
+        },
+        {
+          "id": 4,
+          "text": "理由"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201812_p1_q29",
+      "level": "N3",
+      "exam_id": "201812",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. リーさんは日本語がぺらぺらです。",
+      "prompt_html": "29. リーさんは日本語が<u>ぺらぺら</u>です。",
+      "target_word": "ぺらぺら",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "あまり書けません"
+        },
+        {
+          "id": 2,
+          "text": "上手に書けます"
+        },
+        {
+          "id": 3,
+          "text": "あまり話せません"
+        },
+        {
+          "id": 4,
+          "text": "上手に話せます"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201812_p1_q30",
+      "level": "N3",
+      "exam_id": "201812",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. その歌手はようやく有名になった。",
+      "prompt_html": "30. その歌手は<u>ようやく</u>有名になった。",
+      "target_word": "ようやく",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "とても"
+        },
+        {
+          "id": 2,
+          "text": "やっと"
+        },
+        {
+          "id": 3,
+          "text": "なぜか"
+        },
+        {
+          "id": 4,
+          "text": "やっぱり"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201907_p1_q26",
+      "level": "N3",
+      "exam_id": "201907",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26.倉庫を整理した。",
+      "prompt_html": "26．倉庫を<u>整理</u>した。",
+      "target_word": "整理",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "調べた"
+        },
+        {
+          "id": 2,
+          "text": "借りた"
+        },
+        {
+          "id": 3,
+          "text": "片づけた"
+        },
+        {
+          "id": 4,
+          "text": "直した"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201907_p1_q27",
+      "level": "N3",
+      "exam_id": "201907",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27.とてもおかしな話を聞きました。",
+      "prompt_html": "27．とても<u>おかし</u>な話を聞きました。",
+      "target_word": "おかし",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "怖い"
+        },
+        {
+          "id": 2,
+          "text": "有名な"
+        },
+        {
+          "id": 3,
+          "text": "うれしい"
+        },
+        {
+          "id": 4,
+          "text": "変な"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201907_p1_q28",
+      "level": "N3",
+      "exam_id": "201907",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28.早く済ませてください。",
+      "prompt_html": "28．早く<u>済ませて</u>ください。",
+      "target_word": "済ませて",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "使わせて"
+        },
+        {
+          "id": 2,
+          "text": "終わらせて"
+        },
+        {
+          "id": 3,
+          "text": "見せて"
+        },
+        {
+          "id": 4,
+          "text": "帰らせて"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201907_p1_q29",
+      "level": "N3",
+      "exam_id": "201907",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29.このパソコンには何か欠点はありますか。",
+      "prompt_html": "29．このパソコンには何か<u>欠点</u>はありますか。",
+      "target_word": "欠点",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "よくないところ"
+        },
+        {
+          "id": 2,
+          "text": "いいところ"
+        },
+        {
+          "id": 3,
+          "text": "好きなところ"
+        },
+        {
+          "id": 4,
+          "text": "好きじゃないところ"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201907_p1_q30",
+      "level": "N3",
+      "exam_id": "201907",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30.先生に言われたことをそのまま書きました。",
+      "prompt_html": "30．先生に言われたことを<u>そのまま</u>書きました。",
+      "target_word": "そのまま",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "何も変えないで"
+        },
+        {
+          "id": 2,
+          "text": "自分の言葉で"
+        },
+        {
+          "id": 3,
+          "text": "急いで"
+        },
+        {
+          "id": 4,
+          "text": "すこし後で"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201912_p1_q26",
+      "level": "N3",
+      "exam_id": "201912",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 鈴木さんへ感謝の手紙を送った。",
+      "prompt_html": "26. 鈴木さんへ<u>感謝</u>の手紙を送った。",
+      "target_word": "感謝",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "お願い"
+        },
+        {
+          "id": 2,
+          "text": "お礼"
+        },
+        {
+          "id": 3,
+          "text": "お見舞い"
+        },
+        {
+          "id": 4,
+          "text": "お知らせ"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201912_p1_q27",
+      "level": "N3",
+      "exam_id": "201912",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. 子どもたちはキッチンにいます。",
+      "prompt_html": "27. 子どもたちは<u>キッチン</u>にいます。",
+      "target_word": "キッチン",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "廊下"
+        },
+        {
+          "id": 2,
+          "text": "居間"
+        },
+        {
+          "id": 3,
+          "text": "玄関"
+        },
+        {
+          "id": 4,
+          "text": "台所"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201912_p1_q28",
+      "level": "N3",
+      "exam_id": "201912",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28.  不安なので、私は行かないことにした。",
+      "prompt_html": "28. <u> 不安な</u>ので、私は行かないことにした。",
+      "target_word": "不安な",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "時間がない"
+        },
+        {
+          "id": 2,
+          "text": "お金がない"
+        },
+        {
+          "id": 3,
+          "text": "危険な"
+        },
+        {
+          "id": 4,
+          "text": "心配な"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201912_p1_q29",
+      "level": "N3",
+      "exam_id": "201912",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. おなかがぺこぺこだ。",
+      "prompt_html": "29. おなかが<u>ぺこぺこ</u>だ。",
+      "target_word": "ぺこぺこ",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "痛い"
+        },
+        {
+          "id": 2,
+          "text": "すいている"
+        },
+        {
+          "id": 3,
+          "text": "かゆい"
+        },
+        {
+          "id": 4,
+          "text": "いっぱい"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201912_p1_q30",
+      "level": "N3",
+      "exam_id": "201912",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 兄は黙ってずっと漫画を読んでいる。",
+      "prompt_html": "30. 兄は<u>黙って</u>ずっと漫画を読んでいる。",
+      "target_word": "黙って",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "何も話さないで"
+        },
+        {
+          "id": 2,
+          "text": "何も食べないで"
+        },
+        {
+          "id": 3,
+          "text": "勉強しないで"
+        },
+        {
+          "id": 4,
+          "text": "寝ないで"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202012_p1_q26",
+      "level": "N3",
+      "exam_id": "202012",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 今回の仕事はとてもきつい。",
+      "prompt_html": "26. 今回の仕事はとても<u>きつい</u>。",
+      "target_word": "きつい",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "おもしろい"
+        },
+        {
+          "id": 2,
+          "text": "簡単だ"
+        },
+        {
+          "id": 3,
+          "text": "つまらない"
+        },
+        {
+          "id": 4,
+          "text": "大変だ"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202012_p1_q27",
+      "level": "N3",
+      "exam_id": "202012",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. 今日はとてもくたびれた。",
+      "prompt_html": "27. 今日はとても<u>くたびれた</u>。",
+      "target_word": "くたびれた",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "いそがしかった。"
+        },
+        {
+          "id": 2,
+          "text": "はずかしかった"
+        },
+        {
+          "id": 3,
+          "text": "つかれた"
+        },
+        {
+          "id": 4,
+          "text": "こまった"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202012_p1_q28",
+      "level": "N3",
+      "exam_id": "202012",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 休みが明けたら、また連絡します。",
+      "prompt_html": "28. 休みが<u>明けたら</u>、また連絡します。",
+      "target_word": "明けたら",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "きまったら"
+        },
+        {
+          "id": 2,
+          "text": "とれたら"
+        },
+        {
+          "id": 3,
+          "text": "おわったら"
+        },
+        {
+          "id": 4,
+          "text": "はじまったら"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202012_p1_q29",
+      "level": "N3",
+      "exam_id": "202012",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. この店はいつも混雑している。",
+      "prompt_html": "29. この店はいつも<u>混雑している</u>。",
+      "target_word": "混雑している",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "客がたくさんいる。"
+        },
+        {
+          "id": 2,
+          "text": "品物があまりない"
+        },
+        {
+          "id": 3,
+          "text": "客があまりいない"
+        },
+        {
+          "id": 4,
+          "text": "品物がたくさんある"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202012_p1_q30",
+      "level": "N3",
+      "exam_id": "202012",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. このスポーツのルールは単純だ。",
+      "prompt_html": "30. このスポーツのルールは<u>単純だ</u>。",
+      "target_word": "単純だ",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "よく知られている"
+        },
+        {
+          "id": 2,
+          "text": "わかりやすい"
+        },
+        {
+          "id": 3,
+          "text": "あまり知られていない"
+        },
+        {
+          "id": 4,
+          "text": "わかりにくい"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202107_p1_q26",
+      "level": "N3",
+      "exam_id": "202107",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 今日の会議ではさまざまな意見が出た。",
+      "prompt_html": "26. 今日の会議では<u>さまざま</u>な意見が出た。",
+      "target_word": "さまざま",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "とくべつ"
+        },
+        {
+          "id": 2,
+          "text": "すばらしい"
+        },
+        {
+          "id": 3,
+          "text": "いろいろな"
+        },
+        {
+          "id": 4,
+          "text": "あたらしい"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202107_p1_q27",
+      "level": "N3",
+      "exam_id": "202107",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. できるだけ早めに報告してください。",
+      "prompt_html": "27. できるだけ早めに<u>報告して</u>ください。",
+      "target_word": "報告して",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "頼んで"
+        },
+        {
+          "id": 2,
+          "text": "知らせて"
+        },
+        {
+          "id": 3,
+          "text": "尋ねて"
+        },
+        {
+          "id": 4,
+          "text": "探して"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202107_p1_q28",
+      "level": "N3",
+      "exam_id": "202107",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 山田さんは絶対に来ると思います。",
+      "prompt_html": "28. 山田さんは<u>絶対に</u>来ると思います。",
+      "target_word": "絶対に",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "あとで"
+        },
+        {
+          "id": 2,
+          "text": "すぐに"
+        },
+        {
+          "id": 3,
+          "text": "たぶん"
+        },
+        {
+          "id": 4,
+          "text": "かならず"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202107_p1_q29",
+      "level": "N3",
+      "exam_id": "202107",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. この話はおしまいです。",
+      "prompt_html": "29. この話は<u>おしまい</u>です。",
+      "target_word": "おしまい",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "おわり"
+        },
+        {
+          "id": 2,
+          "text": "すごい"
+        },
+        {
+          "id": 3,
+          "text": "はじめて"
+        },
+        {
+          "id": 4,
+          "text": "おもしろい"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202107_p1_q30",
+      "level": "N3",
+      "exam_id": "202107",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 先週、学校をサボってしまった。",
+      "prompt_html": "30. 先週、学校を<u>サボって</u>しまった。",
+      "target_word": "サボって",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "病気になって学校を辞めてしまった。"
+        },
+        {
+          "id": 2,
+          "text": "病気になって学校を休んでしまった。"
+        },
+        {
+          "id": 3,
+          "text": "遊びたくて学校を辞めてしまった。"
+        },
+        {
+          "id": 4,
+          "text": "遊びたくて、学校を休んでしまった。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202112_p1_q26",
+      "level": "N3",
+      "exam_id": "202112",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26) 昨日見た映画は退屈だった。",
+      "prompt_html": "26) 昨日見た映画は<u>退屈だった</u>。",
+      "target_word": "退屈だった",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "めずらしかった"
+        },
+        {
+          "id": 2,
+          "text": "つまらなかった"
+        },
+        {
+          "id": 3,
+          "text": "おかしかった"
+        },
+        {
+          "id": 4,
+          "text": "おもしろかった"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202112_p1_q27",
+      "level": "N3",
+      "exam_id": "202112",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27) 危険なので絶対にふれないでくだきい。",
+      "prompt_html": "27) 危険なので絶対に<u>ふれないで</u>くだきい。",
+      "target_word": "ふれないで",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "座らないで"
+        },
+        {
+          "id": 2,
+          "text": "走らないで"
+        },
+        {
+          "id": 3,
+          "text": "触らないで"
+        },
+        {
+          "id": 4,
+          "text": "休まないで"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202112_p1_q28",
+      "level": "N3",
+      "exam_id": "202112",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28) それはとてもいい機会だと思います。",
+      "prompt_html": "28) それはとてもいい<u>機会</u>だと思います。",
+      "target_word": "機会",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "プレゼント"
+        },
+        {
+          "id": 2,
+          "text": "アイディア"
+        },
+        {
+          "id": 3,
+          "text": "パーティー"
+        },
+        {
+          "id": 4,
+          "text": "チャンス"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202112_p1_q29",
+      "level": "N3",
+      "exam_id": "202112",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29) 今回の仕事は、いつもよりきつかった。",
+      "prompt_html": "29) 今回の仕事は、いつもより<u>きつかった</u>。",
+      "target_word": "きつかった",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "大変だった"
+        },
+        {
+          "id": 2,
+          "text": "簡単だった"
+        },
+        {
+          "id": 3,
+          "text": "楽しかった"
+        },
+        {
+          "id": 4,
+          "text": "長かった"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202112_p1_q30",
+      "level": "N3",
+      "exam_id": "202112",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30) なぜ私のこたえが違うのか、友達の説明を聞いて納得した。",
+      "prompt_html": "30) なぜ私のこたえが違うのか、友達の説明を聞いて<u>納得した</u>。",
+      "target_word": "納得した",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "少し分かった"
+        },
+        {
+          "id": 2,
+          "text": "とてもよく分かった"
+        },
+        {
+          "id": 3,
+          "text": "もう一度考えた"
+        },
+        {
+          "id": 4,
+          "text": "何度も考えた"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202207_p1_q25",
+      "level": "N3",
+      "exam_id": "202207",
+      "order": 25,
+      "source_num": 25,
+      "prompt_text": "25. ふだんとおなじようにやってください。",
+      "prompt_html": "25. <u>ふだん</u>とおなじようにやってください。",
+      "target_word": "ふだん",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "みんな"
+        },
+        {
+          "id": 2,
+          "text": "昔"
+        },
+        {
+          "id": 3,
+          "text": "いつも"
+        },
+        {
+          "id": 4,
+          "text": "例"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202207_p1_q26",
+      "level": "N3",
+      "exam_id": "202207",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. あの人は短気だ。",
+      "prompt_html": "26. あの人は<u>短気</u>だ。",
+      "target_word": "短気",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "すぐ怒る"
+        },
+        {
+          "id": 2,
+          "text": "すぐ謝る"
+        },
+        {
+          "id": 3,
+          "text": "すぐ驚く"
+        },
+        {
+          "id": 4,
+          "text": "すぐ喜ぶ"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202207_p1_q27",
+      "level": "N3",
+      "exam_id": "202207",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. 12時にグラウンドに来てください。",
+      "prompt_html": "27. 12時に<u>グラウンド</u>に来てください。",
+      "target_word": "グラウンド",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "屋上"
+        },
+        {
+          "id": 2,
+          "text": "体育館"
+        },
+        {
+          "id": 3,
+          "text": "公園"
+        },
+        {
+          "id": 4,
+          "text": "運動場"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202207_p1_q28",
+      "level": "N3",
+      "exam_id": "202207",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 私のおいは東京に住んでいます。",
+      "prompt_html": "28. 私の<u>おい</u>は東京に住んでいます。",
+      "target_word": "おい",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "姉の息子"
+        },
+        {
+          "id": 2,
+          "text": "姉の娘"
+        },
+        {
+          "id": 3,
+          "text": "父の弟"
+        },
+        {
+          "id": 4,
+          "text": "父の妹"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202207_p1_q29",
+      "level": "N3",
+      "exam_id": "202207",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. もっとくわしく説明してください。",
+      "prompt_html": "29. もっと<u>くわしく</u>説明してください。",
+      "target_word": "くわしく",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "早く"
+        },
+        {
+          "id": 2,
+          "text": "細かく"
+        },
+        {
+          "id": 3,
+          "text": "簡単に"
+        },
+        {
+          "id": 4,
+          "text": "熱心に"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202212_p1_q26",
+      "level": "N3",
+      "exam_id": "202212",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26) もう少し時間をあたえようと思う 。",
+      "prompt_html": "26) もう少し時間を<u>あたえよう</u>と思う 。",
+      "target_word": "あたえよう",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "あげよう"
+        },
+        {
+          "id": 2,
+          "text": "もらおう"
+        },
+        {
+          "id": 3,
+          "text": "作ろう"
+        },
+        {
+          "id": 4,
+          "text": "使おう"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202212_p1_q27",
+      "level": "N3",
+      "exam_id": "202212",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27) ここは車がずいぶん多いですね。",
+      "prompt_html": "27) ここは車が<u>ずいぶん</u>多いですね。",
+      "target_word": "ずいぶん",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "最も"
+        },
+        {
+          "id": 2,
+          "text": "非常に"
+        },
+        {
+          "id": 3,
+          "text": "まあまあ"
+        },
+        {
+          "id": 4,
+          "text": "やっぱり"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202212_p1_q28",
+      "level": "N3",
+      "exam_id": "202212",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28) 荷物は、指定の場所に置いてください 。",
+      "prompt_html": "28) 荷物は、<u>指定</u>の場所に置いてください 。",
+      "target_word": "指定",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "決められた"
+        },
+        {
+          "id": 2,
+          "text": "空いている"
+        },
+        {
+          "id": 3,
+          "text": "近くの"
+        },
+        {
+          "id": 4,
+          "text": "ほかの"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202212_p1_q29",
+      "level": "N3",
+      "exam_id": "202212",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29) 山田さんの話を聞くまでは不安だった。",
+      "prompt_html": "29) 山田さんの話を聞くまでは<u>不安</u>だった。",
+      "target_word": "不安",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "賛成"
+        },
+        {
+          "id": 2,
+          "text": "大変"
+        },
+        {
+          "id": 3,
+          "text": "心配"
+        },
+        {
+          "id": 4,
+          "text": "反対"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202212_p1_q30",
+      "level": "N3",
+      "exam_id": "202212",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30) スケジュールは川井さんに聞いてください 。",
+      "prompt_html": "30) <u>スケジュール</u>は川井さんに聞いてください 。",
+      "target_word": "スケジュール",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "行き方"
+        },
+        {
+          "id": 2,
+          "text": "理由"
+        },
+        {
+          "id": 3,
+          "text": "やり方"
+        },
+        {
+          "id": 4,
+          "text": "予定"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202307_p1_q26",
+      "level": "N3",
+      "exam_id": "202307",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26) その部屋にある家具のサイズを聞いてきてください。",
+      "prompt_html": "26) その部屋にある家具の<u>サイズ</u>を聞いてきてください。",
+      "target_word": "サイズ",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "重さ"
+        },
+        {
+          "id": 2,
+          "text": "数"
+        },
+        {
+          "id": 3,
+          "text": "形"
+        },
+        {
+          "id": 4,
+          "text": "大きさ"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202307_p1_q27",
+      "level": "N3",
+      "exam_id": "202307",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27) この部分を暗記してください。",
+      "prompt_html": "27) この部分を<u>暗記して</u>ください。",
+      "target_word": "暗記して",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "読んで"
+        },
+        {
+          "id": 2,
+          "text": "書いて"
+        },
+        {
+          "id": 3,
+          "text": "覚えて"
+        },
+        {
+          "id": 4,
+          "text": "教えて"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202307_p1_q28",
+      "level": "N3",
+      "exam_id": "202307",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28) 伊藤さんは魚を料理するのが得意なようだ。",
+      "prompt_html": "28) 伊藤さんは魚を料理するのが<u>得意な</u>ようだ。",
+      "target_word": "得意な",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "あまり好きじゃない"
+        },
+        {
+          "id": 2,
+          "text": "あまり上手じゃない"
+        },
+        {
+          "id": 3,
+          "text": "とても好きな"
+        },
+        {
+          "id": 4,
+          "text": "とても上手な"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202307_p1_q29",
+      "level": "N3",
+      "exam_id": "202307",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29) 誰にでも欠点はあると思う。",
+      "prompt_html": "29) 誰にでも<u>欠点</u>はあると思う。",
+      "target_word": "欠点",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "つまらないところ"
+        },
+        {
+          "id": 2,
+          "text": "よくないところ"
+        },
+        {
+          "id": 3,
+          "text": "間違えるとこ"
+        },
+        {
+          "id": 4,
+          "text": "忘れること"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202307_p1_q30",
+      "level": "N3",
+      "exam_id": "202307",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30) そんなにどならないでください。",
+      "prompt_html": "30) そんなに<u>どならないで</u>ください。",
+      "target_word": "どならないで",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "大声で怒らないで"
+        },
+        {
+          "id": 2,
+          "text": "強く押さないで"
+        },
+        {
+          "id": 3,
+          "text": "たくさん食べないで"
+        },
+        {
+          "id": 4,
+          "text": "早く歩かないで"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202312_p1_q26",
+      "level": "N3",
+      "exam_id": "202312",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 皆さん、 避難してください。",
+      "prompt_html": "26. 皆さん、 <u>避難</u>してください。",
+      "target_word": "避難",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ならんで"
+        },
+        {
+          "id": 2,
+          "text": "入って"
+        },
+        {
+          "id": 3,
+          "text": "にげて"
+        },
+        {
+          "id": 4,
+          "text": "急いで"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202312_p1_q27",
+      "level": "N3",
+      "exam_id": "202312",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. 何かいい案はありませんか。",
+      "prompt_html": "27. 何かいい<u>案</u>はありませんか。",
+      "target_word": "案",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ルール"
+        },
+        {
+          "id": 2,
+          "text": "アイデア"
+        },
+        {
+          "id": 3,
+          "text": "メニュー"
+        },
+        {
+          "id": 4,
+          "text": "サービス"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202312_p1_q28",
+      "level": "N3",
+      "exam_id": "202312",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 私が何を言っても、 彼はずっとだまっていた。",
+      "prompt_html": "28. 私が何を言っても、 彼はずっと<u>だまって</u>いた。",
+      "target_word": "だまって",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "話さなかった"
+        },
+        {
+          "id": 2,
+          "text": "おこ"
+        },
+        {
+          "id": 3,
+          "text": "笑わなかった"
+        },
+        {
+          "id": 4,
+          "text": "怒らなかった"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202312_p1_q29",
+      "level": "N3",
+      "exam_id": "202312",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. このやり方がベストだ。",
+      "prompt_html": "29. このやり方が<u>ベストだ</u>。",
+      "target_word": "ベストだ",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "最もよい"
+        },
+        {
+          "id": 2,
+          "text": "最もよくない"
+        },
+        {
+          "id": 3,
+          "text": "最も難しい"
+        },
+        {
+          "id": 4,
+          "text": "最も難しくない"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202312_p1_q30",
+      "level": "N3",
+      "exam_id": "202312",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. お店の人が配達してくれた。",
+      "prompt_html": "30. お店の人が<u>配達</u>してくれた。",
+      "target_word": "配達",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "組み立てて"
+        },
+        {
+          "id": 2,
+          "text": "手伝って"
+        },
+        {
+          "id": 3,
+          "text": "貸して"
+        },
+        {
+          "id": 4,
+          "text": "届けて"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202407_p1_q26",
+      "level": "N3",
+      "exam_id": "202407",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26) この商品は売り切れました。",
+      "prompt_html": "26) この商品は<u>売り切れました</u>。",
+      "target_word": "売り切れました",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ほとんど売れました"
+        },
+        {
+          "id": 2,
+          "text": "全然売れました"
+        },
+        {
+          "id": 3,
+          "text": "あまり売れませんでした"
+        },
+        {
+          "id": 4,
+          "text": "全然売れませんでした"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202407_p1_q27",
+      "level": "N3",
+      "exam_id": "202407",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27) あそこは道がカーブしていますので、気をつけてください。",
+      "prompt_html": "27) あそこは道が<u>カーブして</u>いますので、気をつけてください。",
+      "target_word": "カーブして",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "狭くなって"
+        },
+        {
+          "id": 2,
+          "text": "曲がって"
+        },
+        {
+          "id": 3,
+          "text": "込んで"
+        },
+        {
+          "id": 4,
+          "text": "暗くなった"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202407_p1_q28",
+      "level": "N3",
+      "exam_id": "202407",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28) 今夜は家に誰もいないから退屈だ。",
+      "prompt_html": "28) 今夜は家に誰もいないから<u>退屈</u>だ。",
+      "target_word": "退屈",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "つまらない"
+        },
+        {
+          "id": 2,
+          "text": "怖い"
+        },
+        {
+          "id": 3,
+          "text": "さびしい"
+        },
+        {
+          "id": 4,
+          "text": "忙しい"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202407_p1_q29",
+      "level": "N3",
+      "exam_id": "202407",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29) テレビで紹介された店にさっそく行った。",
+      "prompt_html": "29) テレビで紹介された店に<u>さっそく</u>行った。",
+      "target_word": "さっそく",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "初めて"
+        },
+        {
+          "id": 2,
+          "text": "やっと"
+        },
+        {
+          "id": 3,
+          "text": "たまに"
+        },
+        {
+          "id": 4,
+          "text": "すぐに"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202407_p1_q30",
+      "level": "N3",
+      "exam_id": "202407",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30) このズボンはゆるいので、 別のズボンが欲しい。",
+      "prompt_html": "30) このズボンは<u>ゆるい</u>ので、 別のズボンが欲しい。",
+      "target_word": "ゆるい",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "古い"
+        },
+        {
+          "id": 2,
+          "text": "小さい"
+        },
+        {
+          "id": 3,
+          "text": "大きい"
+        },
+        {
+          "id": 4,
+          "text": "薄い"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202412_p1_q26",
+      "level": "N3",
+      "exam_id": "202412",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. あしたまでに検討しておきます。",
+      "prompt_html": "26. あしたまでに<u>検討して</u>おきます。",
+      "target_word": "検討して",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "よく考えて"
+        },
+        {
+          "id": 2,
+          "text": "よく探して"
+        },
+        {
+          "id": 3,
+          "text": "よく読んで"
+        },
+        {
+          "id": 4,
+          "text": "よく数えて"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202412_p1_q27",
+      "level": "N3",
+      "exam_id": "202412",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. 来週、 ここで企業の説明会があります。",
+      "prompt_html": "27. 来週、 ここで<u>企業</u>の説明会があります。",
+      "target_word": "企業",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "旅行"
+        },
+        {
+          "id": 2,
+          "text": "会社"
+        },
+        {
+          "id": 3,
+          "text": "大学"
+        },
+        {
+          "id": 4,
+          "text": "建物"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202412_p1_q28",
+      "level": "N3",
+      "exam_id": "202412",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. ちょっとバックしてください。",
+      "prompt_html": "28. ちょっと<u>バックして</u>ください。",
+      "target_word": "バックして",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "前に進んで"
+        },
+        {
+          "id": 2,
+          "text": "後ろに下がって"
+        },
+        {
+          "id": 3,
+          "text": "横に動いて"
+        },
+        {
+          "id": 4,
+          "text": "そこで止まって"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202412_p1_q29",
+      "level": "N3",
+      "exam_id": "202412",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 鈴木さんは一流の選手です。",
+      "prompt_html": "29. 鈴木さんは<u>一流の</u>選手です。",
+      "target_word": "一流の",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "かっこいい"
+        },
+        {
+          "id": 2,
+          "text": "普通の"
+        },
+        {
+          "id": 3,
+          "text": "人気がある"
+        },
+        {
+          "id": 4,
+          "text": "素晴らしい"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_202412_p1_q30",
+      "level": "N3",
+      "exam_id": "202412",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 田中さんがようやく来てくれました。",
+      "prompt_html": "30. 田中さんが<u>ようやく</u>来てくれました。",
+      "target_word": "ようやく",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "笨に"
+        },
+        {
+          "id": 2,
+          "text": "すぐに"
+        },
+        {
+          "id": 3,
+          "text": "やっと"
+        },
+        {
+          "id": 4,
+          "text": "初めて"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    }
+  ]
+}

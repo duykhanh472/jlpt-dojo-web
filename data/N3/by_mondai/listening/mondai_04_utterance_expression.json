@@ -1,0 +1,4037 @@
+{
+  "level": "N3",
+  "mondai_info": {
+    "mondai_id": "listening_m4",
+    "section": "listening",
+    "section_name_vi": "Nghe hiểu (聴解)",
+    "mondai_num": 4,
+    "name_jp": "発話表現",
+    "name_vi": "Biểu đạt ngữ cảnh (Nhìn tranh mũi tên)",
+    "description": "Nhìn tranh minh họa có mũi tên chỉ vào nhân vật và chọn câu nói phù hợp nhất.",
+    "target_per_exam": 4,
+    "relative_path": "listening/mondai_04_utterance_expression.json"
+  },
+  "total_questions": 108,
+  "questions": [
+    {
+      "id": "n3_201007_p4_q16",
+      "level": "N3",
+      "exam_id": "201007",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番<br/><img src=\"image/201007N34-1.jpg\"/>",
+      "target_word": null,
+      "images": [
+        "image/201007N34-1.jpg"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 1番会社で後輩が先に帰ります。 後輩に何と言いますか。\n1 お世話になりました。\n2 お疲れ様。3 お先に失礼します。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Lll1Uuqjnpz3GyddGlIxAlXVBigT2d2N/preview",
+        "audio_drive_id": "1Lll1Uuqjnpz3GyddGlIxAlXVBigT2d2N"
+      }
+    },
+    {
+      "id": "n3_201007_p4_q17",
+      "level": "N3",
+      "exam_id": "201007",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<br/><img src=\"image/201007N34-2.jpg\"/>",
+      "target_word": null,
+      "images": [
+        "image/201007N34-2.jpg"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 前の人のハンカチを拾いました。 何と言いますか。\n1 ハンカチ、 どうぞ。\n2 ハンカチ、要りますか。3 ハンカチ、 落としましたよ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Lll1Uuqjnpz3GyddGlIxAlXVBigT2d2N/preview",
+        "audio_drive_id": "1Lll1Uuqjnpz3GyddGlIxAlXVBigT2d2N"
+      }
+    },
+    {
+      "id": "n3_201007_p4_q18",
+      "level": "N3",
+      "exam_id": "201007",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番<br/><img src=\"image/201007N34-3.jpg\"/>",
+      "target_word": null,
+      "images": [
+        "image/201007N34-3.jpg"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 辞書を忘れたので、クラスメートに借りたいです。 何と言いますか。\n1 辞書、 貸してくれない。\n2 辞書、貸しましょう。3 辞書、 どうですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Lll1Uuqjnpz3GyddGlIxAlXVBigT2d2N/preview",
+        "audio_drive_id": "1Lll1Uuqjnpz3GyddGlIxAlXVBigT2d2N"
+      }
+    },
+    {
+      "id": "n3_201007_p4_q19",
+      "level": "N3",
+      "exam_id": "201007",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番<br/><img src=\"image/201007N34-4.jpg\"/>",
+      "target_word": null,
+      "images": [
+        "image/201007N34-4.jpg"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 自分たちの写真を撮ってもらいたいので、 近くの人に頼みます。 何と言いますか。 1 写真を撮っていただけませんか。2 写真を撮らせていただけませんか。\n3 写真を撮ってもいいですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Lll1Uuqjnpz3GyddGlIxAlXVBigT2d2N/preview",
+        "audio_drive_id": "1Lll1Uuqjnpz3GyddGlIxAlXVBigT2d2N"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q16",
+      "level": "N3",
+      "exam_id": "201107",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番<img src=\"image/201107N32.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201107N32.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 先輩が忙しそうなので、手伝いたいです。先輩になんと言いますか。 1 あのう、手伝ってくれませんか。2 あのう、手伝いましょうか。 3 あのう、手伝いませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q17",
+      "level": "N3",
+      "exam_id": "201107",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<img src=\"image/201107N33.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201107N33.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 試験に合格したので、先生に伝えたいです。先生に何といいますか。 1 今回はおめでとうございます。 2 今度合格なさいました。 3 おかげさまで、試験に受かりました。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q18",
+      "level": "N3",
+      "exam_id": "201107",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番<img src=\"image/201107N34.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201107N34.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 友たちと食事をしています。醤油を使いたいです、友たちになんと言いますか。 1 醤油、とろうか。\n2 醤油、とってくれない? 3 醤油、とってもいいよ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q19",
+      "level": "N3",
+      "exam_id": "201107",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番<img src=\"image/201107N35.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201107N35.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社でお客さんを部屋に案内しました。なんと言いますか。 1 どうぞおかけください。2 座らせていただきます。 3 席をお取りしましょうか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201112_p4_q16",
+      "level": "N3",
+      "exam_id": "201112",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番<img src=\"image/201112N34.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201112N34.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 先輩が荷物をたくさん持っていて、大変そうです。なんと言いますか。 1 ひとつ運んでもらえませんか。2 手伝ったらいかがですか。 3 お持ちしましょうか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/13GKOH4emQ9t2PxLMFCVdg6qkVh3u8Qxk/preview",
+        "audio_drive_id": "13GKOH4emQ9t2PxLMFCVdg6qkVh3u8Qxk"
+      }
+    },
+    {
+      "id": "n3_201112_p4_q17",
+      "level": "N3",
+      "exam_id": "201112",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<img src=\"image/201112N35.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201112N35.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 机の上に友だちの帽子があります。なんといいますか。 1 帽子、忘れてるんじゃない。 2 帽子、持って行かないで。 3 帽子、置いておかないと。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/13GKOH4emQ9t2PxLMFCVdg6qkVh3u8Qxk/preview",
+        "audio_drive_id": "13GKOH4emQ9t2PxLMFCVdg6qkVh3u8Qxk"
+      }
+    },
+    {
+      "id": "n3_201112_p4_q18",
+      "level": "N3",
+      "exam_id": "201112",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番<img src=\"image/201112N36.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201112N36.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 病院に先生のお見舞いに行きました。なんと言いますか。 1 お見舞いにいらっしゃいませんか。 2 あのう、具合はいかがですか。 3 よく来てくださいました。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/13GKOH4emQ9t2PxLMFCVdg6qkVh3u8Qxk/preview",
+        "audio_drive_id": "13GKOH4emQ9t2PxLMFCVdg6qkVh3u8Qxk"
+      }
+    },
+    {
+      "id": "n3_201112_p4_q19",
+      "level": "N3",
+      "exam_id": "201112",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番<img src=\"image/201112N37.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201112N37.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会議の時間に間に合わないので、会社に電話をします。なんと言いますか。 1 あのう、すこし早く着くと思います。\n2 あのう、すこし急いでくれませんか。 3 あのう、すこし遅れそうなんですが。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/13GKOH4emQ9t2PxLMFCVdg6qkVh3u8Qxk/preview",
+        "audio_drive_id": "13GKOH4emQ9t2PxLMFCVdg6qkVh3u8Qxk"
+      }
+    },
+    {
+      "id": "n3_201207_p4_q16",
+      "level": "N3",
+      "exam_id": "201207",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番<br/><img src=\"image/201207N31.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201207N31.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 先生がたくさん荷物を持っています。何と言いますか。 1 先生、お持ちしましょうか。2 先生、持って差し上げますか。 3 先生、持ってもらいたいですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1EgR8ftrP1mvzGj6ECPi3Bpoy7FOrJDne/preview",
+        "audio_drive_id": "1EgR8ftrP1mvzGj6ECPi3Bpoy7FOrJDne"
+      }
+    },
+    {
+      "id": "n3_201207_p4_q17",
+      "level": "N3",
+      "exam_id": "201207",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<br/><img src=\"image/201207N32.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201207N32.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: コヒーを注文したのに、 紅茶がきました。何と言いますか、 1 これはコヒーというより紅茶ですか。2 あのう、コヒーを頼んだはずですけど...。 3 どういうわけで、紅茶を持ってきましたが、"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1EgR8ftrP1mvzGj6ECPi3Bpoy7FOrJDne/preview",
+        "audio_drive_id": "1EgR8ftrP1mvzGj6ECPi3Bpoy7FOrJDne"
+      }
+    },
+    {
+      "id": "n3_201207_p4_q18",
+      "level": "N3",
+      "exam_id": "201207",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番<br/><img src=\"image/201207N33.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201207N33.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 先生の本を見たいです。何と言いますか。 1 この本、見ていただけませんか。2 この本、見せてもよろしいですか。 3 この本、見せていただけませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1EgR8ftrP1mvzGj6ECPi3Bpoy7FOrJDne/preview",
+        "audio_drive_id": "1EgR8ftrP1mvzGj6ECPi3Bpoy7FOrJDne"
+      }
+    },
+    {
+      "id": "n3_201207_p4_q19",
+      "level": "N3",
+      "exam_id": "201207",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番<br/><img src=\"image/201207N34.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201207N34.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 公園の花壇に入っている人に注意したいです。何と言いますか。 1 花壇に入っちゃだめですよ。2 花壇に入っちゃったんじゃないですか 3 花壇に入らなきゃいけませんよ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1EgR8ftrP1mvzGj6ECPi3Bpoy7FOrJDne/preview",
+        "audio_drive_id": "1EgR8ftrP1mvzGj6ECPi3Bpoy7FOrJDne"
+      }
+    },
+    {
+      "id": "n3_201212_p4_q16",
+      "level": "N3",
+      "exam_id": "201212",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番<img src=\"image/201212N33.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201212N33.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 友だちが本を読んでいます。何の本か知りたいです。何と言いますか。 1 何か読むものある? 1 2 本、読んでみたら?3 何読んでるの?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1S8k0ENAKPyS5L0FHRC9d5xEBIgI_EVvp/preview",
+        "audio_drive_id": "1S8k0ENAKPyS5L0FHRC9d5xEBIgI_EVvp"
+      }
+    },
+    {
+      "id": "n3_201212_p4_q17",
+      "level": "N3",
+      "exam_id": "201212",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<img src=\"image/201212N34.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201212N34.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 友だちの家でトイレに行きたいです。何と言いますか。 1 トイレに行ってきたらどう? 2 手を洗ってきたところだけど。 3 トイレを借りてもいい?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1S8k0ENAKPyS5L0FHRC9d5xEBIgI_EVvp/preview",
+        "audio_drive_id": "1S8k0ENAKPyS5L0FHRC9d5xEBIgI_EVvp"
+      }
+    },
+    {
+      "id": "n3_201212_p4_q18",
+      "level": "N3",
+      "exam_id": "201212",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番<img src=\"image/201212N35.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201212N35.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会議で、みんなに机の上の資料を見てもらいたいです。何と言いますか。 1 資料をごらんください。 2 資料を拝見します。 3 資料を見せてくださいますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1S8k0ENAKPyS5L0FHRC9d5xEBIgI_EVvp/preview",
+        "audio_drive_id": "1S8k0ENAKPyS5L0FHRC9d5xEBIgI_EVvp"
+      }
+    },
+    {
+      "id": "n3_201212_p4_q19",
+      "level": "N3",
+      "exam_id": "201212",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番<img src=\"image/201212N36.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201212N36.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 約束の時間より早く着いたので、ここで待ちたいです。何と言いますか。 1 あのう、ここで待っていただいてもいいですか。2 あのう、ここで待たせていただけませんか。3 あのう、ここで待ったらいかがでしょうか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1S8k0ENAKPyS5L0FHRC9d5xEBIgI_EVvp/preview",
+        "audio_drive_id": "1S8k0ENAKPyS5L0FHRC9d5xEBIgI_EVvp"
+      }
+    },
+    {
+      "id": "n3_201307_p4_q16",
+      "level": "N3",
+      "exam_id": "201307",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番<br/><img src=\"image/201307N36.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201307N36.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学を卒業しました。お世話になった先生にあいさつをします。何と言いますか。 1 卒業できたら嬉しいです。 2 卒業をおめでとうございます。 3 おかげさまで卒業できました。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1FjjqFxfhGPctwfiySxvBUQJj3Kd_vgy4/preview",
+        "audio_drive_id": "1FjjqFxfhGPctwfiySxvBUQJj3Kd_vgy4"
+      }
+    },
+    {
+      "id": "n3_201307_p4_q17",
+      "level": "N3",
+      "exam_id": "201307",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<br/><img src=\"image/201307N37.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201307N37.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: レストランで客の注文を聞きます。何と言いますか。 1 何になさいますか。 2 いただきましょうか。3 いつ伺いましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1FjjqFxfhGPctwfiySxvBUQJj3Kd_vgy4/preview",
+        "audio_drive_id": "1FjjqFxfhGPctwfiySxvBUQJj3Kd_vgy4"
+      }
+    },
+    {
+      "id": "n3_201307_p4_q18",
+      "level": "N3",
+      "exam_id": "201307",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番<br/><img src=\"image/201307N38.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201307N38.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: \n映画館で席が空いているかどうか聞きます。何と言いますか。 1 ちょっとあけましょうか。 2 ここ、どなたかいらっしゃいますか。 3 あのう、座っていただけませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1FjjqFxfhGPctwfiySxvBUQJj3Kd_vgy4/preview",
+        "audio_drive_id": "1FjjqFxfhGPctwfiySxvBUQJj3Kd_vgy4"
+      }
+    },
+    {
+      "id": "n3_201307_p4_q19",
+      "level": "N3",
+      "exam_id": "201307",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番<br/><img src=\"image/201307N39.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201307N39.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 机の上の資料が見たいです。長に何と言いますか。\n1 その資料をお借りできますか。 2 その資料を持ちましょうか。 3 その資料をご覧ください。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1FjjqFxfhGPctwfiySxvBUQJj3Kd_vgy4/preview",
+        "audio_drive_id": "1FjjqFxfhGPctwfiySxvBUQJj3Kd_vgy4"
+      }
+    },
+    {
+      "id": "n3_201312_p4_q16",
+      "level": "N3",
+      "exam_id": "201312",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番<br/><img src=\"image/201312N39.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201312N39.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: \nお客さんはペンを持っていません。ベンを貸します。何と言いますか。 (1) このペン、お使いください。 (2) このペン、貸していただきます。 (3)このペン、持っていらっしゃいますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/156uRuVJl7zs5WN4HNamlL-Df6-CUV_9n/preview",
+        "audio_drive_id": "156uRuVJl7zs5WN4HNamlL-Df6-CUV_9n"
+      }
+    },
+    {
+      "id": "n3_201312_p4_q17",
+      "level": "N3",
+      "exam_id": "201312",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<br/><img src=\"image/201312N310.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201312N310.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: お婆さんの荷物が、高いところにあります。荷物を取ってあげたいです。なんと言いますか。 (1)取ってくれますか。 (2)手伝うはずですよ。 (3)下ろしましょうか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/156uRuVJl7zs5WN4HNamlL-Df6-CUV_9n/preview",
+        "audio_drive_id": "156uRuVJl7zs5WN4HNamlL-Df6-CUV_9n"
+      }
+    },
+    {
+      "id": "n3_201312_p4_q18",
+      "level": "N3",
+      "exam_id": "201312",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番<br/><img src=\"image/201312N311.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201312N311.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 佐藤部長に会いに行きました。受付の人に何といいますか。\n(1)佐藤部長とお約束しましょうか。 (2)佐藤部長は、いらっしゃいますか。 (3)佐藤部長に、お会いになりますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/156uRuVJl7zs5WN4HNamlL-Df6-CUV_9n/preview",
+        "audio_drive_id": "156uRuVJl7zs5WN4HNamlL-Df6-CUV_9n"
+      }
+    },
+    {
+      "id": "n3_201312_p4_q19",
+      "level": "N3",
+      "exam_id": "201312",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番<br/><img src=\"image/201312N312.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201312N312.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: ここで、写真を撮ってはいけません。友達に注意します。なんと言いますか。 (1)撮るなって書いてあるよ。 (2) 撮りなさいって言ってるよ。 (3)撮らなきゃいけないんだって。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/156uRuVJl7zs5WN4HNamlL-Df6-CUV_9n/preview",
+        "audio_drive_id": "156uRuVJl7zs5WN4HNamlL-Df6-CUV_9n"
+      }
+    },
+    {
+      "id": "n3_201407_p4_q16",
+      "level": "N3",
+      "exam_id": "201407",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番<br/><img src=\"image/201407N31.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201407N31.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 結婚するので、部長に知らせます。何と言いますか? 1. 結婚されるそうですよ。 2. 結婚式には、必ず伺います。 3. 今度結婚することになりました。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1rMDC2iksDJfXJnSCiP6DHdJljzgF7COJ/preview",
+        "audio_drive_id": "1rMDC2iksDJfXJnSCiP6DHdJljzgF7COJ"
+      }
+    },
+    {
+      "id": "n3_201407_p4_q17",
+      "level": "N3",
+      "exam_id": "201407",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<br/><img src=\"image/201407N32.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201407N32.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: エレベーターが動いていません。後から来た人に何と言いますか 1.お先に失礼します。 2. 動かないでくださいね。 3.今、使えないようですよ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1rMDC2iksDJfXJnSCiP6DHdJljzgF7COJ/preview",
+        "audio_drive_id": "1rMDC2iksDJfXJnSCiP6DHdJljzgF7COJ"
+      }
+    },
+    {
+      "id": "n3_201407_p4_q18",
+      "level": "N3",
+      "exam_id": "201407",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番<br/><img src=\"image/201407N33.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201407N33.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 友達のコートのボタンがありません。友達に何と言いますか。 1. ボタン、取れてるよ。 2. ボタン、これなんじゃない。 3. ボタン、もらっとくね。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1rMDC2iksDJfXJnSCiP6DHdJljzgF7COJ/preview",
+        "audio_drive_id": "1rMDC2iksDJfXJnSCiP6DHdJljzgF7COJ"
+      }
+    },
+    {
+      "id": "n3_201407_p4_q19",
+      "level": "N3",
+      "exam_id": "201407",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番<br/><img src=\"image/201407N34.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201407N34.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 図書館です。イヤホンの音がうるさいかどうか聞きたいです。隣の人に何と言いますか。 1. 音、大きくしましょうか? 2.音、気になりますか? 3.音、きちんと聞こえますか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1rMDC2iksDJfXJnSCiP6DHdJljzgF7COJ/preview",
+        "audio_drive_id": "1rMDC2iksDJfXJnSCiP6DHdJljzgF7COJ"
+      }
+    },
+    {
+      "id": "n3_201412_p4_q16",
+      "level": "N3",
+      "exam_id": "201412",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番<br/><img src=\"image/201412N36.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201412N36.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: お客さんを工場の中に連れて行きます。なんといいますか。\n1. これからお伺いします。 2.では、ご案内します。 3. こちらを見学させてください。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1N6_xgn7Y6Irsy0hMmbayfG8L3Dvoimjj/preview",
+        "audio_drive_id": "1N6_xgn7Y6Irsy0hMmbayfG8L3Dvoimjj"
+      }
+    },
+    {
+      "id": "n3_201412_p4_q17",
+      "level": "N3",
+      "exam_id": "201412",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<br/><img src=\"image/201412N37.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201412N37.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 道で前を歩いている人のマフラーを拾いました。なんといいますか。\n1. マフラー、落としましたよ。 2. マフラーがおいてありますよ。 3. マフラーを忘れてしまったんですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1N6_xgn7Y6Irsy0hMmbayfG8L3Dvoimjj/preview",
+        "audio_drive_id": "1N6_xgn7Y6Irsy0hMmbayfG8L3Dvoimjj"
+      }
+    },
+    {
+      "id": "n3_201412_p4_q18",
+      "level": "N3",
+      "exam_id": "201412",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番<br/><img src=\"image/201412N38.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201412N38.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 後輩が郵便局へ行きます。他の書類も郵便で送ってほしいです。なんといいますか。 1. この書類、持ってってあげようか。 2.これもついでに出して来てくれない? 3. こっちの書類も一緒にお願いしない?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1N6_xgn7Y6Irsy0hMmbayfG8L3Dvoimjj/preview",
+        "audio_drive_id": "1N6_xgn7Y6Irsy0hMmbayfG8L3Dvoimjj"
+      }
+    },
+    {
+      "id": "n3_201412_p4_q19",
+      "level": "N3",
+      "exam_id": "201412",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番<br/><img src=\"image/201412N39.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201412N39.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 飛行機の中です。ペンを使いたいですが、持っていません。なんといいますか。1. よかったら、ペンお貸ししましょうか。 2.すみませんが、ペンをお使いください。 3. あのう、ペンをお借りできますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1N6_xgn7Y6Irsy0hMmbayfG8L3Dvoimjj/preview",
+        "audio_drive_id": "1N6_xgn7Y6Irsy0hMmbayfG8L3Dvoimjj"
+      }
+    },
+    {
+      "id": "n3_201512_p4_q16",
+      "level": "N3",
+      "exam_id": "201512",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番<br/><img src=\"image/201512N31.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201512N31.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: コンビニの機械で映画のチケットを予約します。使い方が分かりません。店員に何と言いますか。 1. 予約したらどうですか。 \n2. 予約はどうすればいいんですか。 3. どうやって予約するのか教えましょうか"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/18c_CRKaOSxSnAXBCyyT3zZHrcoaP0nrb/preview",
+        "audio_drive_id": "18c_CRKaOSxSnAXBCyyT3zZHrcoaP0nrb"
+      }
+    },
+    {
+      "id": "n3_201512_p4_q17",
+      "level": "N3",
+      "exam_id": "201512",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<br/><img src=\"image/201512N32.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201512N32.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: レストランで、自分が注文していない料理が来ました。何と言いますか。 1. それは食べないつもりなんですが。 2. えっと、違う料理にします。 \n3. それ、頼んでないんですけど。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/18c_CRKaOSxSnAXBCyyT3zZHrcoaP0nrb/preview",
+        "audio_drive_id": "18c_CRKaOSxSnAXBCyyT3zZHrcoaP0nrb"
+      }
+    },
+    {
+      "id": "n3_201512_p4_q18",
+      "level": "N3",
+      "exam_id": "201512",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番<br/><img src=\"image/201512N33.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201512N33.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 通りたいですが、狭くて通れません。何と言いますか。 1. あのう、ちょっと通してもらえますか。 2. 後ろを通ったほうがいいですか。 3. すみません、こっちを通ってほしいんですが。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/18c_CRKaOSxSnAXBCyyT3zZHrcoaP0nrb/preview",
+        "audio_drive_id": "18c_CRKaOSxSnAXBCyyT3zZHrcoaP0nrb"
+      }
+    },
+    {
+      "id": "n3_201512_p4_q19",
+      "level": "N3",
+      "exam_id": "201512",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番<br/><img src=\"image/201512N34.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201512N34.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: ここにバイクは止められません。友達に注意します。何と言いますか。\n1. ここに置いちゃいけないんじゃない 2. ここに駐車しなくちゃね。 3. ここに止めろって書いてあるよ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/18c_CRKaOSxSnAXBCyyT3zZHrcoaP0nrb/preview",
+        "audio_drive_id": "18c_CRKaOSxSnAXBCyyT3zZHrcoaP0nrb"
+      }
+    },
+    {
+      "id": "n3_201607_p4_q16",
+      "level": "N3",
+      "exam_id": "201607",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番<br/><img src=\"image/201607N32.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201607N32.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 机の上に友達の傘があります。友達はいま帰るところです。何と言いますか。 1.傘、忘れてるよ。 2.傘、持ってこなかったの。 3.傘、ここに置いたら。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1idN2Yvzh1aiFcgpOcx-epi0ivrDoIq3U/preview",
+        "audio_drive_id": "1idN2Yvzh1aiFcgpOcx-epi0ivrDoIq3U"
+      }
+    },
+    {
+      "id": "n3_201607_p4_q17",
+      "level": "N3",
+      "exam_id": "201607",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<br/><img src=\"image/201607N31.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201607N31.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 写真を撮ってほしいです。近くにいる人に何と言いますか。 1. すみません、写真を撮っていただけませんか。 2.あのう、写真を撮ってもよろしいですか。 3.よければ、写真をお撮りしましょうか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1idN2Yvzh1aiFcgpOcx-epi0ivrDoIq3U/preview",
+        "audio_drive_id": "1idN2Yvzh1aiFcgpOcx-epi0ivrDoIq3U"
+      }
+    },
+    {
+      "id": "n3_201607_p4_q18",
+      "level": "N3",
+      "exam_id": "201607",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番<br/><img src=\"image/201607N33.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201607N33.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: おしゃれな店を見つけました。友達を誘って、一緒に入りたいです。何と言いますか。 1. ここ、行かなきゃいけない。 2.ここ、この前入ったよね。 3.ここ、ちょっと見て行かない。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1idN2Yvzh1aiFcgpOcx-epi0ivrDoIq3U/preview",
+        "audio_drive_id": "1idN2Yvzh1aiFcgpOcx-epi0ivrDoIq3U"
+      }
+    },
+    {
+      "id": "n3_201607_p4_q19",
+      "level": "N3",
+      "exam_id": "201607",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番<br/><img src=\"image/201607N34.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201607N34.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 辞書を忘れたので、友達の辞書を借りたいです。何と言いますか。 1.ぜひ、その辞書使って。\n2.その辞書、ちょっと使わせてもらってもいい。 3.その辞書、使ってみるといいよ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1idN2Yvzh1aiFcgpOcx-epi0ivrDoIq3U/preview",
+        "audio_drive_id": "1idN2Yvzh1aiFcgpOcx-epi0ivrDoIq3U"
+      }
+    },
+    {
+      "id": "n3_201612_p4_q16",
+      "level": "N3",
+      "exam_id": "201612",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番<br/><img src=\"image/201612n31.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201612n31.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 約束の時間に少し遅れました。友達に何と言いますか。 1.待たせてごめん。 2. 急がせちゃってごめん。 3.ごめん、お先に。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1jdXM-tLxU257Gqy4zLXE4svCVpFGgygT/preview",
+        "audio_drive_id": "1jdXM-tLxU257Gqy4zLXE4svCVpFGgygT"
+      }
+    },
+    {
+      "id": "n3_201612_p4_q17",
+      "level": "N3",
+      "exam_id": "201612",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<br/><img src=\"image/201612n32.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201612n32.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 観光の案内をしています。建物を見てもらいたいです。何と言いますか。 1. こちらでお目にかかります。 2.こちらをご覧ください。 3.お見せくださいますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1jdXM-tLxU257Gqy4zLXE4svCVpFGgygT/preview",
+        "audio_drive_id": "1jdXM-tLxU257Gqy4zLXE4svCVpFGgygT"
+      }
+    },
+    {
+      "id": "n3_201612_p4_q18",
+      "level": "N3",
+      "exam_id": "201612",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番<br/><img src=\"image/201612n33.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201612n33.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 荷物を受け取ります。サインするところがわかりません。何と言いますか。 1. どこにサインが書いてありますか。 2.どこでサインを渡しましょうか。 3.どこにサインをすればいいですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1jdXM-tLxU257Gqy4zLXE4svCVpFGgygT/preview",
+        "audio_drive_id": "1jdXM-tLxU257Gqy4zLXE4svCVpFGgygT"
+      }
+    },
+    {
+      "id": "n3_201612_p4_q19",
+      "level": "N3",
+      "exam_id": "201612",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番<br/><img src=\"image/201612n34.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201612n34.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 今日はあまりおなかがすいていません。ご飯を普通より少なくしてほしいです。何と言いますか。 1. ご飯、少なすぎるんですけど。 2.ご飯、あと少しほしいです。 3.ご飯、少なめでお願いします。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1jdXM-tLxU257Gqy4zLXE4svCVpFGgygT/preview",
+        "audio_drive_id": "1jdXM-tLxU257Gqy4zLXE4svCVpFGgygT"
+      }
+    },
+    {
+      "id": "n3_201707_p4_q16",
+      "level": "N3",
+      "exam_id": "201707",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番 <img src=\"image/201707N32.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201707N32.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: パソコンが使えなくて、後輩が困っています。後輩に何といいますか。 1. 使い方、教えようか。 2. これ、教えてくれる。 3. 使ってもいいよ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1cazAwINRgoWqEMFZ5k26Lio6T6zB4n2m/preview",
+        "audio_drive_id": "1cazAwINRgoWqEMFZ5k26Lio6T6zB4n2m"
+      }
+    },
+    {
+      "id": "n3_201707_p4_q17",
+      "level": "N3",
+      "exam_id": "201707",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番 <img src=\"image/201707N33.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201707N33.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: アレルギーで卵が食べられません。ケーキに卵が入っているかどうか知りたいです。店の人に何といいますか。 \n1. 卵を入れなくていいですか。 2.このケーキは卵を使っていますか。 3. 卵を食べなきゃならないんですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1cazAwINRgoWqEMFZ5k26Lio6T6zB4n2m/preview",
+        "audio_drive_id": "1cazAwINRgoWqEMFZ5k26Lio6T6zB4n2m"
+      }
+    },
+    {
+      "id": "n3_201707_p4_q18",
+      "level": "N3",
+      "exam_id": "201707",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番 <img src=\"image/201707N34.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201707N34.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 書類に部長のサインがほしいです。部長に何といいますか。 1. サインをもらってきてくださいませんか。\n 2. こちらにサインをいただきたいんですが。 3. どちらにサインをいたしましょうか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1cazAwINRgoWqEMFZ5k26Lio6T6zB4n2m/preview",
+        "audio_drive_id": "1cazAwINRgoWqEMFZ5k26Lio6T6zB4n2m"
+      }
+    },
+    {
+      "id": "n3_201707_p4_q19",
+      "level": "N3",
+      "exam_id": "201707",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番 <img src=\"image/201707N35.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201707N35.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 電車に乗ります。出発しそうです。友達に何といいますか。 1. ねえ、急がないと。 2. さっき、出発したところだよ。 3.もう行っちゃったね。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1cazAwINRgoWqEMFZ5k26Lio6T6zB4n2m/preview",
+        "audio_drive_id": "1cazAwINRgoWqEMFZ5k26Lio6T6zB4n2m"
+      }
+    },
+    {
+      "id": "n3_201712_p4_q16",
+      "level": "N3",
+      "exam_id": "201712",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番 <img src=\"image/201712N341.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201712N341.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 自分たちの写真を撮ってほしいです。近くにいる人に何と言いますか。 1. あのう、写真をとってもよろしいでしょうか。 \n2. あのう、写真をとっていただけませんか。 3. あのう、写真をおとりしましょうか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1aOrSmYBjvgdIXzTDGQKrth5fFroz_QK3/preview",
+        "audio_drive_id": "1aOrSmYBjvgdIXzTDGQKrth5fFroz_QK3"
+      }
+    },
+    {
+      "id": "n3_201712_p4_q17",
+      "level": "N3",
+      "exam_id": "201712",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番 <img src=\"image/201712N342.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201712N342.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 友だちが教室を出ます。椅子のところに友だちの傘があります。何と言いますか。 1. ねえ、車忘れてるんじゃない? 2.ねえ、もっていかないでよ。 3.ねえ、単おいておかない?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1aOrSmYBjvgdIXzTDGQKrth5fFroz_QK3/preview",
+        "audio_drive_id": "1aOrSmYBjvgdIXzTDGQKrth5fFroz_QK3"
+      }
+    },
+    {
+      "id": "n3_201712_p4_q18",
+      "level": "N3",
+      "exam_id": "201712",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番 <img src=\"image/201712N343.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201712N343.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 店に入りましたが、店員がいません。店員を呼びたいです。何と言いますか。 1. すみませんが、どちらさまでしょうか。 2.あのう、こちらはいかがですか。 3. すみません、どなたかいらっしゃいませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1aOrSmYBjvgdIXzTDGQKrth5fFroz_QK3/preview",
+        "audio_drive_id": "1aOrSmYBjvgdIXzTDGQKrth5fFroz_QK3"
+      }
+    },
+    {
+      "id": "n3_201712_p4_q19",
+      "level": "N3",
+      "exam_id": "201712",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番 <img src=\"image/201712N344.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201712N344.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会議が終わりました。女の人が片付けているパソコンを今から使います。何と言いますか。 1. 片付けていってくれませんか。 2.そのままにしておいてください。 3. パソコンを使ってもらえますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1aOrSmYBjvgdIXzTDGQKrth5fFroz_QK3/preview",
+        "audio_drive_id": "1aOrSmYBjvgdIXzTDGQKrth5fFroz_QK3"
+      }
+    },
+    {
+      "id": "n3_201807_p4_q16",
+      "level": "N3",
+      "exam_id": "201807",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番 <br/><img src=\"image/1807n31.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/1807n31.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: レストランで客に注文を聞きます。客に何といいますか。 1.注文を聞いてもらえますか。 2.ご注文はお決まりになりましたか。 3.注文してもよろしいですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1j21-Ks9um5pjF7OizAzmMShBDsDCqRx0/preview",
+        "audio_drive_id": "1j21-Ks9um5pjF7OizAzmMShBDsDCqRx0"
+      }
+    },
+    {
+      "id": "n3_201807_p4_q17",
+      "level": "N3",
+      "exam_id": "201807",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<br/><img src=\"image/1807n32.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/1807n32.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 公園で鳥に食べ物をやってはいけません。友達たちが食べ物をやっているの で、注意します。何といいますか。 1.食べ物、やっちゃだめだよ。 2.食べ物、気をつけてやってね。 3.食べ物、やるなって書いてないよ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1j21-Ks9um5pjF7OizAzmMShBDsDCqRx0/preview",
+        "audio_drive_id": "1j21-Ks9um5pjF7OizAzmMShBDsDCqRx0"
+      }
+    },
+    {
+      "id": "n3_201807_p4_q18",
+      "level": "N3",
+      "exam_id": "201807",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番<br/><img src=\"image/1807n33.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/1807n33.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 客に工場を案内します。何といいますか。 1.工場の中を案内していただきます。 2.工場の中をご案内します。 3.工場の中の案内をお願いします。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1j21-Ks9um5pjF7OizAzmMShBDsDCqRx0/preview",
+        "audio_drive_id": "1j21-Ks9um5pjF7OizAzmMShBDsDCqRx0"
+      }
+    },
+    {
+      "id": "n3_201807_p4_q19",
+      "level": "N3",
+      "exam_id": "201807",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番<br/><img src=\"image/1807n34.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/1807n34.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 友達みんなの写真を撮ります。みんなにカメラのほうを見てほしいです。何とい いますか。 1.ねえ、写真を撮って。 2.僕、写ってる。 3.みんな、こっちむいて"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1j21-Ks9um5pjF7OizAzmMShBDsDCqRx0/preview",
+        "audio_drive_id": "1j21-Ks9um5pjF7OizAzmMShBDsDCqRx0"
+      }
+    },
+    {
+      "id": "n3_201812_p4_q16",
+      "level": "N3",
+      "exam_id": "201812",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "１番 <br/><img src=\"image/1812N3Nghe5-1.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/1812N3Nghe5-1.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 駐車場がとても込んでいます。車が止められるかどうかわかりません。係の人に、何と言いますか。 1.あのう、空いているとこ、ありませんか。 2.あのう、ここに車をおくことにしませんか。 3.あのう、ちょっと止まってもらえませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1iEoxyn7ZAi3cWzXzpFxdL3S5JhZbEm3j/preview",
+        "audio_drive_id": "1iEoxyn7ZAi3cWzXzpFxdL3S5JhZbEm3j"
+      }
+    },
+    {
+      "id": "n3_201812_p4_q17",
+      "level": "N3",
+      "exam_id": "201812",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番 <br/><img src=\"image/1812N3Nghe5-2.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/1812N3Nghe5-2.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 友達のうちに見たことがないゲームがあります。今、借りてやりたいです。何と言いますか。 1.ねえ、これもらいたいんだけど。 2.ねえ、ゲームやるんじゃない。 3.ねえ、このゲームやってみたい。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1iEoxyn7ZAi3cWzXzpFxdL3S5JhZbEm3j/preview",
+        "audio_drive_id": "1iEoxyn7ZAi3cWzXzpFxdL3S5JhZbEm3j"
+      }
+    },
+    {
+      "id": "n3_201812_p4_q18",
+      "level": "N3",
+      "exam_id": "201812",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番 <br/><img src=\"image/1812N3Nghe5-3.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/1812N3Nghe5-3.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: コンビニの機械で、コンサートのチケットを予約します。使い方がわかりません。 店員に何と言いますか。 1.どうやって予約するのか教えましょうか。 2.予約はどうすればいいんですか。 3. チケット予約したらどうでしょうか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1iEoxyn7ZAi3cWzXzpFxdL3S5JhZbEm3j/preview",
+        "audio_drive_id": "1iEoxyn7ZAi3cWzXzpFxdL3S5JhZbEm3j"
+      }
+    },
+    {
+      "id": "n3_201812_p4_q19",
+      "level": "N3",
+      "exam_id": "201812",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番 <br/><img src=\"image/1812N3Nghe5-4.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/1812N3Nghe5-4.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 昨日、授業を休んだので、友達のノートをコピーしたいです。何と言いますか。 1.悪いんだけど、昨日のノート、コピーさせて。 2.あのう、実は、ノート、コピーするんだって。 3.ねえ、このノート、コピーしたかったらいいよ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1iEoxyn7ZAi3cWzXzpFxdL3S5JhZbEm3j/preview",
+        "audio_drive_id": "1iEoxyn7ZAi3cWzXzpFxdL3S5JhZbEm3j"
+      }
+    },
+    {
+      "id": "n3_201907_p4_q16",
+      "level": "N3",
+      "exam_id": "201907",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番<br/><img src=\"image/201907N3-41.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201907N3-41.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 友達が車椅子で坂を登るので、手伝いたいです。友達に何と言いますか。1.車椅子、押してもらえる?\n2.車椅子、押そうか。3.車椅子、押すのをやめようか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1rON5eKzTvijw0eQ8VmV5Pu5MDjka-xhD/preview",
+        "audio_drive_id": "1rON5eKzTvijw0eQ8VmV5Pu5MDjka-xhD"
+      }
+    },
+    {
+      "id": "n3_201907_p4_q17",
+      "level": "N3",
+      "exam_id": "201907",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<br/><img src=\"image/201907N3-42.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201907N3-42.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 工場は危ないので、ヘルメットが必要です。後輩に注意します。何と言いますか。1.ヘルメット、かぶらないと。2.ヘルメットはそこに戻して。3.ヘルメット、要らないよ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1rON5eKzTvijw0eQ8VmV5Pu5MDjka-xhD/preview",
+        "audio_drive_id": "1rON5eKzTvijw0eQ8VmV5Pu5MDjka-xhD"
+      }
+    },
+    {
+      "id": "n3_201907_p4_q18",
+      "level": "N3",
+      "exam_id": "201907",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番<br/><img src=\"image/201907N3-43.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201907N3-43.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 客がいて、通れません。客に何と言いますか。\n1.すみません、通していただけますか。2.どうぞ、お通りください。3.通してくださって、ありがとうございます。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1rON5eKzTvijw0eQ8VmV5Pu5MDjka-xhD/preview",
+        "audio_drive_id": "1rON5eKzTvijw0eQ8VmV5Pu5MDjka-xhD"
+      }
+    },
+    {
+      "id": "n3_201907_p4_q19",
+      "level": "N3",
+      "exam_id": "201907",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番<br/><img src=\"image/201907N3-44.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201907N3-44.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 友達の服にケーキのクリームがつきそうです。友達に何と言いますか。1.クリーム、つけなくちゃ。2.クリーム、まだついてるよ。3.クリーム、ついちゃうよ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1rON5eKzTvijw0eQ8VmV5Pu5MDjka-xhD/preview",
+        "audio_drive_id": "1rON5eKzTvijw0eQ8VmV5Pu5MDjka-xhD"
+      }
+    },
+    {
+      "id": "n3_201912_p4_q16",
+      "level": "N3",
+      "exam_id": "201912",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番 <img src=\"image/201912N34.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201912N34.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 電車で友だちにかばんを網棚に置くようにアドバイスします。何と言いますか。\n1.上のかばんのほうがいい?\n2.かばん、載せたら?\n3.かばん、網棚に置くつもり?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Sf0mbuJCnWrLiLK_oGy_omVu9_bJn76Z/preview",
+        "audio_drive_id": "1Sf0mbuJCnWrLiLK_oGy_omVu9_bJn76Z"
+      }
+    },
+    {
+      "id": "n3_201912_p4_q17",
+      "level": "N3",
+      "exam_id": "201912",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番 <img src=\"image/201912N35.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201912N35.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 柔道の教室を見つけました。練習の様子が見たいです。何と言いますか。\n1.練習を見てくださるんですか。\n2.練習をご覧になってください。\n3.練習を見学させていただけませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Sf0mbuJCnWrLiLK_oGy_omVu9_bJn76Z/preview",
+        "audio_drive_id": "1Sf0mbuJCnWrLiLK_oGy_omVu9_bJn76Z"
+      }
+    },
+    {
+      "id": "n3_201912_p4_q18",
+      "level": "N3",
+      "exam_id": "201912",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番 <img src=\"image/201912N36.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201912N36.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: オフィスでおしゃべりをしてうるさい人がいます。注意します。何んと言いますか。\n1.あのう、小さい声で話してもらいたいんですけど。\n2.あのう、うるさくしてしまって、すみません。\n3.あのう、静かにしたほうがいいでしょうか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Sf0mbuJCnWrLiLK_oGy_omVu9_bJn76Z/preview",
+        "audio_drive_id": "1Sf0mbuJCnWrLiLK_oGy_omVu9_bJn76Z"
+      }
+    },
+    {
+      "id": "n3_201912_p4_q19",
+      "level": "N3",
+      "exam_id": "201912",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番 <img src=\"image/201912N37.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201912N37.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 駐車場で止められるところを探しています。今、出そうな車を見つけました。何んと言いますか。\n1.そこ、空くんじゃない?\n2.そこに、車はないそうだよ。\n3.そこには、止まってる?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Sf0mbuJCnWrLiLK_oGy_omVu9_bJn76Z/preview",
+        "audio_drive_id": "1Sf0mbuJCnWrLiLK_oGy_omVu9_bJn76Z"
+      }
+    },
+    {
+      "id": "n3_202012_p4_q16",
+      "level": "N3",
+      "exam_id": "202012",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番 <img src=\"image/202012N341.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202012N341.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 自己紹介をします。何と言いますか。\n1.佐藤をお呼びします。\n2.佐藤と申します。\n3.佐藤だとおっしゃっています。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1q_ZVB_UGbSzZNDnxjGDXdO3x1r3AfNtk/preview",
+        "audio_drive_id": "1q_ZVB_UGbSzZNDnxjGDXdO3x1r3AfNtk"
+      }
+    },
+    {
+      "id": "n3_202012_p4_q17",
+      "level": "N3",
+      "exam_id": "202012",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番 <img src=\"image/202012N342.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202012N342.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 外出していましたが、会社に帰ってきました。何と言いますか。\n1.これから外出します。\n2.今戻りました。\n3.どうぞ、お気をつけて。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1q_ZVB_UGbSzZNDnxjGDXdO3x1r3AfNtk/preview",
+        "audio_drive_id": "1q_ZVB_UGbSzZNDnxjGDXdO3x1r3AfNtk"
+      }
+    },
+    {
+      "id": "n3_202012_p4_q18",
+      "level": "N3",
+      "exam_id": "202012",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番 <img src=\"image/202012N343.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202012N343.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 友達がケーキを出してくれました。甘いものが好きではありません。友達に何と言いますか。\n1.甘いものは嫌いじゃないんだ。\n2.甘いものほど好きなものはないんだ。\n3.甘いものはちょっと苦手なんだ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1q_ZVB_UGbSzZNDnxjGDXdO3x1r3AfNtk/preview",
+        "audio_drive_id": "1q_ZVB_UGbSzZNDnxjGDXdO3x1r3AfNtk"
+      }
+    },
+    {
+      "id": "n3_202012_p4_q19",
+      "level": "N3",
+      "exam_id": "202012",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番 <img src=\"image/202012N344.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202012N344.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 工場です。後輩に一緒に機械を運んでもらいたいです。何と言いますか。1.良かったら、一緒に運ぶよ。\n2.これ、運ぶから、そっち持って、\n3.運ぶのを手伝ってやろうか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1q_ZVB_UGbSzZNDnxjGDXdO3x1r3AfNtk/preview",
+        "audio_drive_id": "1q_ZVB_UGbSzZNDnxjGDXdO3x1r3AfNtk"
+      }
+    },
+    {
+      "id": "n3_202107_p4_q16",
+      "level": "N3",
+      "exam_id": "202107",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番<br/><img src=\"image/202107n3-41.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202107n3-41.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: お世話になっていた先生に久ぶりに会いました。 何と言いますか。1 ご苦労様です。\n2 お待ち度様です3 ご無沙汰しております。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/19pWlCTuSfRIdufiMggX2XeAaQw7wEuFm/preview",
+        "audio_drive_id": "19pWlCTuSfRIdufiMggX2XeAaQw7wEuFm"
+      }
+    },
+    {
+      "id": "n3_202107_p4_q17",
+      "level": "N3",
+      "exam_id": "202107",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<br/><img src=\"image/202107n3-42.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202107n3-42.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 友達のジャケットのボタンがありません。 何と言いますか。1 あれ、 ボタン取れてるよ。2 あれ、 ボタン落ちそうだよ。3 あれ、ボタン取らないと。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/19pWlCTuSfRIdufiMggX2XeAaQw7wEuFm/preview",
+        "audio_drive_id": "19pWlCTuSfRIdufiMggX2XeAaQw7wEuFm"
+      }
+    },
+    {
+      "id": "n3_202107_p4_q18",
+      "level": "N3",
+      "exam_id": "202107",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番<br/><img src=\"image/202107n3-43.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202107n3-43.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: ここで写真を撮ってはいけません。友達に注意します。何と言いますか。\n1 撮るなって書いてあるよ。2 撮りなさいって言ってるよ。3 撮らなきゃいけないんだって。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/19pWlCTuSfRIdufiMggX2XeAaQw7wEuFm/preview",
+        "audio_drive_id": "19pWlCTuSfRIdufiMggX2XeAaQw7wEuFm"
+      }
+    },
+    {
+      "id": "n3_202107_p4_q19",
+      "level": "N3",
+      "exam_id": "202107",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番<br/><img src=\"image/202107n3-44.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202107n3-44.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 部長から明日ゴルフに行こうと誘われました。一緒に行きます。部長に何と言いますか。\n1 ぜひ、いらっしゃってください。2 また誘っていただけますか。3 ご一緒させてください。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/19pWlCTuSfRIdufiMggX2XeAaQw7wEuFm/preview",
+        "audio_drive_id": "19pWlCTuSfRIdufiMggX2XeAaQw7wEuFm"
+      }
+    },
+    {
+      "id": "n3_202112_p4_q16",
+      "level": "N3",
+      "exam_id": "202112",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番<br/><img src=\"image/202112N311.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202112N311.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 机を運びたいのですが、とても重いです。友達に何と言いますか。1 手伝ってくれる。2 手伝おうか。3 手伝ってもいいよ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1_iNunba4SIgsm6VP4kVy5grWkgfOOvNq/preview",
+        "audio_drive_id": "1_iNunba4SIgsm6VP4kVy5grWkgfOOvNq"
+      }
+    },
+    {
+      "id": "n3_202112_p4_q17",
+      "level": "N3",
+      "exam_id": "202112",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<br/><img src=\"image/202112N312.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202112N312.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: お菓子を作りました。食べてもらいたいです。何と言いますか。1 これ、召し上がってください。2 では、食べさせてください。3 どうぞ、お作りください。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1_iNunba4SIgsm6VP4kVy5grWkgfOOvNq/preview",
+        "audio_drive_id": "1_iNunba4SIgsm6VP4kVy5grWkgfOOvNq"
+      }
+    },
+    {
+      "id": "n3_202112_p4_q18",
+      "level": "N3",
+      "exam_id": "202112",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番<br/><img src=\"image/202112N313.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202112N313.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: もう遅い時間です。店が空いているか店員に聞きます。何と言いますか。1 買い物は終わったんですか。2 もう店に入られますか。3 まだやってますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1_iNunba4SIgsm6VP4kVy5grWkgfOOvNq/preview",
+        "audio_drive_id": "1_iNunba4SIgsm6VP4kVy5grWkgfOOvNq"
+      }
+    },
+    {
+      "id": "n3_202112_p4_q19",
+      "level": "N3",
+      "exam_id": "202112",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番<br/><img src=\"image/202112N314.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202112N314.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: コンビニの機械でコンサートのチケットを予約します。使い方がわかりません。店員に何と言いますか。1 どうやって予約するのかを教えましようか。2 予約はどうすればいいんですか。\n3 チケットを予約したら、どうでしょうか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1_iNunba4SIgsm6VP4kVy5grWkgfOOvNq/preview",
+        "audio_drive_id": "1_iNunba4SIgsm6VP4kVy5grWkgfOOvNq"
+      }
+    },
+    {
+      "id": "n3_202207_p4_q16",
+      "level": "N3",
+      "exam_id": "202207",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: ストランでスプーンが使いたいですが、ありません。店員に何と言いますか。1\nあのスプーン、 いただけますか。2 あのう、スプーン、 お使えください。3 あのう、スプーン、 いりません。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1g12aYJeu1oAdQgLQlIxFbPf-UO25wOYL/preview",
+        "audio_drive_id": "1g12aYJeu1oAdQgLQlIxFbPf-UO25wOYL"
+      }
+    },
+    {
+      "id": "n3_202207_p4_q17",
+      "level": "N3",
+      "exam_id": "202207",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 店で友達がTシャツを探しています。友達に良さそうなTシャツを見つけました。何と言いますか。1 これ、着てみていい? 2 これ、買うのやめたら?3 これ、いいんじゃない?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1g12aYJeu1oAdQgLQlIxFbPf-UO25wOYL/preview",
+        "audio_drive_id": "1g12aYJeu1oAdQgLQlIxFbPf-UO25wOYL"
+      }
+    },
+    {
+      "id": "n3_202207_p4_q18",
+      "level": "N3",
+      "exam_id": "202207",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: テストを返してもらえました。 先生の点数の計算に間違いがありました。何と言いますか。1 あのう、間違っている ころを教えてください。2 あのう、点数の計算、もうやり直しません。3 あのう、点数の合計が合っていないと思うんですけど。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1g12aYJeu1oAdQgLQlIxFbPf-UO25wOYL/preview",
+        "audio_drive_id": "1g12aYJeu1oAdQgLQlIxFbPf-UO25wOYL"
+      }
+    },
+    {
+      "id": "n3_202207_p4_q19",
+      "level": "N3",
+      "exam_id": "202207",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 来月、初めの一週間、休みを取りたいです。課長に何と言いますか。1 来月、初めの一週間、休んでもらえませんか。2 来月、初めの一週間、休ませていただけませんか。3 来月、初めの一週間、休みをあげてください。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1g12aYJeu1oAdQgLQlIxFbPf-UO25wOYL/preview",
+        "audio_drive_id": "1g12aYJeu1oAdQgLQlIxFbPf-UO25wOYL"
+      }
+    },
+    {
+      "id": "n3_202212_p4_q16",
+      "level": "N3",
+      "exam_id": "202212",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番<br/><img src=\"image/202212N32.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202212N32.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 先輩の家に遊びに来て、今帰ります。先輩に帰る前の挨拶をします。なんと言いますか。1 行って参ります。2 お邪魔しました。3 お気を付けてお帰りください。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1xdPnimX_gVMWcG8Os4Zng242_e93x8W1/preview",
+        "audio_drive_id": "1xdPnimX_gVMWcG8Os4Zng242_e93x8W1"
+      }
+    },
+    {
+      "id": "n3_202212_p4_q17",
+      "level": "N3",
+      "exam_id": "202212",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<br/><img src=\"image/202212N33.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202212N33.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 荷物を持っていて、手が使えません。部屋に入りたいです。なんと言いますか。1 あっ、ドア、ちょっと押さえててくれる?2 あっ、ドア、 閉めてくれない?3 あっ、ドア、 開けようか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1xdPnimX_gVMWcG8Os4Zng242_e93x8W1/preview",
+        "audio_drive_id": "1xdPnimX_gVMWcG8Os4Zng242_e93x8W1"
+      }
+    },
+    {
+      "id": "n3_202212_p4_q18",
+      "level": "N3",
+      "exam_id": "202212",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番<br/><img src=\"image/202212N34.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202212N34.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 用事があるので、自分だけ早く店を出ます。友達に\nなんと言いますか。1 先に行ってもいいよ。2 ゆっくりしてっていい?3 ごめん、もう行かなきゃ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1xdPnimX_gVMWcG8Os4Zng242_e93x8W1/preview",
+        "audio_drive_id": "1xdPnimX_gVMWcG8Os4Zng242_e93x8W1"
+      }
+    },
+    {
+      "id": "n3_202212_p4_q19",
+      "level": "N3",
+      "exam_id": "202212",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番<br/><img src=\"image/202212N35.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202212N35.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: スポーツクラブの会員になりたいと思っています。その前に見学したいです。 なんと言いますか。1 見学していただけますか。2 見学させて てほしいんですが。3 見学すればいいですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1xdPnimX_gVMWcG8Os4Zng242_e93x8W1/preview",
+        "audio_drive_id": "1xdPnimX_gVMWcG8Os4Zng242_e93x8W1"
+      }
+    },
+    {
+      "id": "n3_202307_p4_q16",
+      "level": "N3",
+      "exam_id": "202307",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番<br/><img src=\"image/202307N3-5.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202307N3-5.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女:友達が瓶の蓋を開けることができません。開けてあげたいです。何と言いますか。1.私がやろうか?2.開けてくれない?3.手伝わないの?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1_V8k0drvQyyTIucANx07xzyHwZmA4FkS/preview",
+        "audio_drive_id": "1_V8k0drvQyyTIucANx07xzyHwZmA4FkS"
+      }
+    },
+    {
+      "id": "n3_202307_p4_q17",
+      "level": "N3",
+      "exam_id": "202307",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<br/><img src=\"image/202307N3-6.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202307N3-6.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: お客さんが来ました。社長を呼びに行く間、ここにいてほしいです。何と言いますか。1.こちらでお待ちください2.お着きになりました3.呼んでいただけますか"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1_V8k0drvQyyTIucANx07xzyHwZmA4FkS/preview",
+        "audio_drive_id": "1_V8k0drvQyyTIucANx07xzyHwZmA4FkS"
+      }
+    },
+    {
+      "id": "n3_202307_p4_q18",
+      "level": "N3",
+      "exam_id": "202307",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番<br/><img src=\"image/202307N3-7.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202307N3-7.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 喫茶店で注文したコーヒーがなかなか来ません。何と言いますか。1.あの、コーヒーもういただいたんですけど・・・2.あの、コーヒーまだでしょうか?3.あの、コーヒー注文しますか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1_V8k0drvQyyTIucANx07xzyHwZmA4FkS/preview",
+        "audio_drive_id": "1_V8k0drvQyyTIucANx07xzyHwZmA4FkS"
+      }
+    },
+    {
+      "id": "n3_202307_p4_q19",
+      "level": "N3",
+      "exam_id": "202307",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番<br/><img src=\"image/202307N3-8.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202307N3-8.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 友達が壁に絵を掛けています。まっすぐではないので教えます。何と言いますか。1.絵を掛けなくちゃ2.まっすぐじゃなかったら教えて3.斜めになってるよ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1_V8k0drvQyyTIucANx07xzyHwZmA4FkS/preview",
+        "audio_drive_id": "1_V8k0drvQyyTIucANx07xzyHwZmA4FkS"
+      }
+    },
+    {
+      "id": "n3_202312_p4_q16",
+      "level": "N3",
+      "exam_id": "202312",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番<br/><img src=\"image/202312N3-2.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202312N3-2.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 高校のクラス会で、卒業後久しぶりに先生に会いました。何と言いますか。1.会えるのを楽しみにしています。2.ご無沙汰しております。3.初めてお目にかかります。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1pNqagtekFUmN1rXaNYILgukTwBOiTEC6/preview",
+        "audio_drive_id": "1pNqagtekFUmN1rXaNYILgukTwBOiTEC6"
+      }
+    },
+    {
+      "id": "n3_202312_p4_q17",
+      "level": "N3",
+      "exam_id": "202312",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<br/><img src=\"image/202312N3-3.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202312N3-3.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 友達が教室を出るところです。椅子に友達の上着があります。何と言いますか。1.上着、置いていったら?2.上着、取ってくれる?3.上着、忘れてるよ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1pNqagtekFUmN1rXaNYILgukTwBOiTEC6/preview",
+        "audio_drive_id": "1pNqagtekFUmN1rXaNYILgukTwBOiTEC6"
+      }
+    },
+    {
+      "id": "n3_202312_p4_q18",
+      "level": "N3",
+      "exam_id": "202312",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番<br/><img src=\"image/202312N3-4.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202312N3-4.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 靴の踵が取れてしまいました。店の人に修理してもらいたいです。何と言いますか。1.あの、この靴、直して欲しいんですが。2.あの、この靴、修理しましょうか。3.あの、この靴、いただけますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1pNqagtekFUmN1rXaNYILgukTwBOiTEC6/preview",
+        "audio_drive_id": "1pNqagtekFUmN1rXaNYILgukTwBOiTEC6"
+      }
+    },
+    {
+      "id": "n3_202312_p4_q19",
+      "level": "N3",
+      "exam_id": "202312",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番<br/><img src=\"image/202312N3-5.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202312N3-5.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 友達から折紙を習っています。ここまでの折り方が正しいかどうか聞きたいです。何と言いますか。\n1.ちょっと折ってみて。2.折紙、ある?3.これでいい?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1pNqagtekFUmN1rXaNYILgukTwBOiTEC6/preview",
+        "audio_drive_id": "1pNqagtekFUmN1rXaNYILgukTwBOiTEC6"
+      }
+    },
+    {
+      "id": "n3_202407_p4_q16",
+      "level": "N3",
+      "exam_id": "202407",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番<br/><img src=\"image/202407N302.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202407N302.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 休みの間、友達の家に泊めてもらいました。帰る時、友達の両親に挨拶します。何と言いますか。1.お世話になりました\n2.お邪魔します3.気をつけて帰ってください"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1mER7oIAkYqPK_BeVl5ZhV_N9wD-ZYuHa/preview",
+        "audio_drive_id": "1mER7oIAkYqPK_BeVl5ZhV_N9wD-ZYuHa"
+      }
+    },
+    {
+      "id": "n3_202407_p4_q17",
+      "level": "N3",
+      "exam_id": "202407",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<br/><img src=\"image/202407N303.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202407N303.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: カフェで窓側の席が空きました。席を変われるかどうか聞きたいです。店員に何と言いますか。1.あの席に変わってもらえますか?2.窓側の席に座らないといけませんか?3.あっちの席に移れますか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1mER7oIAkYqPK_BeVl5ZhV_N9wD-ZYuHa/preview",
+        "audio_drive_id": "1mER7oIAkYqPK_BeVl5ZhV_N9wD-ZYuHa"
+      }
+    },
+    {
+      "id": "n3_202407_p4_q18",
+      "level": "N3",
+      "exam_id": "202407",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番<br/><img src=\"image/202407N304.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202407N304.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 靴の紐を結びたいです。アイスクリームがあるので結べません。友達に何と言いますか。1.紐、結ぼうか?2.これ、持っててもらえる?3.アイスクリーム、ちょっとくれる?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1mER7oIAkYqPK_BeVl5ZhV_N9wD-ZYuHa/preview",
+        "audio_drive_id": "1mER7oIAkYqPK_BeVl5ZhV_N9wD-ZYuHa"
+      }
+    },
+    {
+      "id": "n3_202407_p4_q19",
+      "level": "N3",
+      "exam_id": "202407",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番<br/><img src=\"image/202407N305.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/202407N305.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 雨です。課長が傘を持っていません。何と言いますか。1.傘、お使いになりませんか?2.傘、貸していただけますか?3.傘、お預かりしましょうか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1mER7oIAkYqPK_BeVl5ZhV_N9wD-ZYuHa/preview",
+        "audio_drive_id": "1mER7oIAkYqPK_BeVl5ZhV_N9wD-ZYuHa"
+      }
+    },
+    {
+      "id": "n3_202412_p4_q16",
+      "level": "N3",
+      "exam_id": "202412",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番<br/><img height=\"200\" src=\"image/202412N32.png\" with=\"200\"/>",
+      "target_word": null,
+      "images": [
+        "image/202412N32.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: おいしいお菓子を買って来ました。会社の人にあげます。何と言いますか。1.お味はいかがですか?2.では、いただきますね 3.1つ召し上がりませんか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/13W3h2NNbYHBcsDhCnqbAFJ0uNNjQFWkA/preview",
+        "audio_drive_id": "13W3h2NNbYHBcsDhCnqbAFJ0uNNjQFWkA"
+      }
+    },
+    {
+      "id": "n3_202412_p4_q17",
+      "level": "N3",
+      "exam_id": "202412",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<br/><img height=\"200\" src=\"image/202412N33.png\" with=\"200\"/>",
+      "target_word": null,
+      "images": [
+        "image/202412N33.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 映画館で自分の席に他の人が座っています。何と言いますか。1.あの、隣空いてますか?2.あの、ここ私の席なんですけど・・・3.あの、どうぞ座ってください"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/13W3h2NNbYHBcsDhCnqbAFJ0uNNjQFWkA/preview",
+        "audio_drive_id": "13W3h2NNbYHBcsDhCnqbAFJ0uNNjQFWkA"
+      }
+    },
+    {
+      "id": "n3_202412_p4_q18",
+      "level": "N3",
+      "exam_id": "202412",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番<br/><img height=\"200\" src=\"image/202412N34.png\" with=\"200\"/>",
+      "target_word": null,
+      "images": [
+        "image/202412N34.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 友達のネクタイにカレーがつきそうです。教えたいです。何と言いますか。1.あ、つけなくちゃ 2.あ、ついちゃうよ3.あ、ついたら教えて"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/13W3h2NNbYHBcsDhCnqbAFJ0uNNjQFWkA/preview",
+        "audio_drive_id": "13W3h2NNbYHBcsDhCnqbAFJ0uNNjQFWkA"
+      }
+    },
+    {
+      "id": "n3_202412_p4_q19",
+      "level": "N3",
+      "exam_id": "202412",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番<br/><img height=\"200\" src=\"image/202412N35.png\" with=\"200\"/>",
+      "target_word": null,
+      "images": [
+        "image/202412N35.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: はさみが使いたいですが、持っていません。先輩に何と言いますか。1.あの、はさみをちょっとお借りできますか?2.はさみ、お返ししましょうか?3.すみません、はさみを使っていただきたいんですが・・・"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/13W3h2NNbYHBcsDhCnqbAFJ0uNNjQFWkA/preview",
+        "audio_drive_id": "13W3h2NNbYHBcsDhCnqbAFJ0uNNjQFWkA"
+      }
+    }
+  ]
+}

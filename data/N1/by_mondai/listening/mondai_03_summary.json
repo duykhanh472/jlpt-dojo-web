@@ -1,0 +1,5309 @@
+{
+  "level": "N1",
+  "mondai_info": {
+    "mondai_id": "listening_m3",
+    "section": "listening",
+    "section_name_vi": "Nghe hiểu (聴解)",
+    "mondai_num": 3,
+    "name_jp": "概要理解",
+    "name_vi": "Hiểu khái quát vấn đề",
+    "description": "Không có câu hỏi in sẵn, nghe toàn bộ bài nói/phỏng vấn và nắm bắt chủ đề chính.",
+    "target_per_exam": 6,
+    "relative_path": "listening/mondai_03_summary.json"
+  },
+  "total_questions": 136,
+  "questions": [
+    {
+      "id": "n1_201107_p4_q14",
+      "level": "N1",
+      "exam_id": "201107",
+      "order": 14,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでレポーターが話しています。F:はい。こちら、レポーターの山本です。今、私が来ているこの地域には、桜歌舞伎という伝統芸能があります。300年以上の歴史があり、 長く人々に親しまれてきたのですが、実は、この伝統芸能、後継者不足で、一度存続が危ぶまれたことがあるんです。そのとき立ち上がったのが、なんと、この町の高校に通う高校生たちだったのです。 伝統芸能を継承し、歴史を受け続いでいこうと、 放課後、練習を重ねています。伝統芸能の衰退が珍しくない中で、この高校生の奮闘振りに、町でも、これが町の活性化に繋がらないか考え始めたようです。レポーターは主に何について伝えていますか。1. 伝統芸能の魅力2. 伝統芸能の継承3. 地域の歴史4. 地域の活性化"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1qzUdszTMVD6kVJ9upCLtHJUkujkpj9cW/preview",
+        "audio_drive_id": "1qzUdszTMVD6kVJ9upCLtHJUkujkpj9cW"
+      }
+    },
+    {
+      "id": "n1_201107_p4_q15",
+      "level": "N1",
+      "exam_id": "201107",
+      "order": 15,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で先生がある国について話しています。 M: この国は、今、経済の転換期を迎えています。 この国の経済発展を支えているのは、地下に埋蔵されている豊富な天然資源です。 しかし、 埋蔵されている資源には限りがあります。 また、このまま資源の輸出だけに依存していると、資源価格の変動によって、 経済情勢が大きく左右 されてしまいます。 そこで政府は、資源の輸出で得られた豊富な外貨をもとに、 新しい産業を育成する計画を立てています。先生はこの国の何について話していますか。1.今後の経済政策2. 資源価格の変動3.地下資源の埋蔵量4.資源の輸出促進"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1qzUdszTMVD6kVJ9upCLtHJUkujkpj9cW/preview",
+        "audio_drive_id": "1qzUdszTMVD6kVJ9upCLtHJUkujkpj9cW"
+      }
+    },
+    {
+      "id": "n1_201107_p4_q16",
+      "level": "N1",
+      "exam_id": "201107",
+      "order": 16,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで男の人が話しています。M: 私たちの周りには、毎日、いろんな音が溢れていますが、スーパーや飲食店に行ったとき、店の中に流れている音楽を意識したことがありますか? ほとんどの人は特に気にしていないと思います。ある調査によると、ゆっくりした音楽を流した場合と、テンポの速い音楽を流した場合とでは、客の行動に差があることがわかりました。スーパーなどでは、ゆっくりした音楽を流したときのほうが、客が店の中にいる時間が長くなり、売上が伸びるんだそうです。反対に、行列ができるような混んでいる飲食店では、テンポの速い音楽を流すことで、客の回転を速くすることができるんだそうです。男の人はどのようなテーマで話をしていますか。1.生活の中の騒音2.騒音と音楽の違い3.音楽と客の行動の関係4. 店の雰囲気と音楽"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1qzUdszTMVD6kVJ9upCLtHJUkujkpj9cW/preview",
+        "audio_drive_id": "1qzUdszTMVD6kVJ9upCLtHJUkujkpj9cW"
+      }
+    },
+    {
+      "id": "n1_201107_p4_q17",
+      "level": "N1",
+      "exam_id": "201107",
+      "order": 17,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで農業の専門家がキノコについて話しています。F:キノコにはたくさんの種類がありますが、今日はその代表格であるシイタケについてお話ししたいと思います。 シイタケは炒め物や鍋物など、様々な料理に使われていますが、どのように栽培するかは、あまり知られていないかもしれません。質の良いシイタケを収穫するには木を使う方法が良いでしょう。 えー、シイタケはシイタケ菌を木に植えつけ、乾燥を避け、十分な湿度を保つと生えてきます。生育には10度から30度の間を保つことが必要とされるので、春か秋が適した季節と言えます。 生えてから2週間程度で収穫できる大きさになるでしょう。専門家の話のテーマはなんですか。\n1.質のいいシイタケの選び方2. シイタケの育て方3. シイタケの調理方法4. シイタケの保存方法"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1qzUdszTMVD6kVJ9upCLtHJUkujkpj9cW/preview",
+        "audio_drive_id": "1qzUdszTMVD6kVJ9upCLtHJUkujkpj9cW"
+      }
+    },
+    {
+      "id": "n1_201107_p4_q18",
+      "level": "N1",
+      "exam_id": "201107",
+      "order": 18,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の授業で先生が話しています。M:ええ、今日は初回なので、今学期の授業内容について簡単に説明します。この授業では最新の科学技術に注目します。と言っても、科学技術を難しくとらえるのではなく、生活の中でどのように役立っているか見ていきます。例えば、最近ニュースなどで高齢化社会の問題が取り上げられていますね。日本の場合、2055年には65歳以上の高齢者が人口の40%を超えると予測されていますが、その時に、介護や福祉を担う労働力をどう確保するかが問題です。えー、そこで、高齢者の暮らしを支えると期待されているのが現在開発中の介護ロボットです。最新の科 学技術は、私たちの生活に深く結びついているのです。えー、では今日は、このようなロボットに使われている技術について見てみたいと思います。今学期の授業のテーマはどのようなことですか。1. 科学の最新理論2.生活に役立つ科学技術3.高齢化社会の問題4.介護ロボットの開発の課題"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1qzUdszTMVD6kVJ9upCLtHJUkujkpj9cW/preview",
+        "audio_drive_id": "1qzUdszTMVD6kVJ9upCLtHJUkujkpj9cW"
+      }
+    },
+    {
+      "id": "n1_201107_p4_q19",
+      "level": "N1",
+      "exam_id": "201107",
+      "order": 19,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会議で女の人が男の人に意見を聞いています。F: では、新しい店舗の設置とメニュー価格の値上げについてご意見をお願いします。M:まず、新店舗の設置についてですが、私は積極的に行くべきだと考えます。この地区には競合するレストランがいくつもあるので、避けたほうがいいという考え方もできると思いますが、駅前の開発事業なども進んでいますので、メニューやサービスで差別化を図れば、お客の獲得は見込める地域だと考えます。で、もう一つの議題の、コストの上昇によるメニュー価格の値上げについては、昨今の景気の動向を考慮すれば、むしろ価格を抑えて、ほかの会社の店舗との差別化を図るべきだと思います。 男の人はどう考えていますか。1.店舗の新設にも値上げには賛成。2.店舗の新設にも値上げにも反対。3. 店舗の新設は賛成、値上げは反対。4. 店舗の新設は反対、値上げは賛成。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1qzUdszTMVD6kVJ9upCLtHJUkujkpj9cW/preview",
+        "audio_drive_id": "1qzUdszTMVD6kVJ9upCLtHJUkujkpj9cW"
+      }
+    },
+    {
+      "id": "n1_201212_p4_q14",
+      "level": "N1",
+      "exam_id": "201212",
+      "order": 14,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社の会議で男の人が話しています。男:昨日午後四時十分、当社のオンラインショップがダウンしました、原因は新たに取り扱いを始めた有名店の限定チョコレートの販売開始直後、予想以上の人気で、処理能力を超えるアクセスが集中したためです。通常、お客様は商品を選択した後、配送先を指定するのですが、この配送先の画面にアクセスできない。または、画面が表示されるまでに時間がかかるなどの障害が発生しました。五時半には復旧しましたが、これまでに50件強の苦情がありました。幸い、注文件数には大きな影響はありませんでしたが、販売方法の改善が必要かどうかについては現在検討中です。男の人はオンラインショップの何について報告していますか。1.売り上げが下がったこと2.販売システムで問題が起きたこと3.取り扱い商品の在庫が不足したこと4.配送方法の改善が必要なこと"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1oG_YyXH0rRR-SrHZuSK5I9CekVHBmMWH/preview",
+        "audio_drive_id": "1oG_YyXH0rRR-SrHZuSK5I9CekVHBmMWH"
+      }
+    },
+    {
+      "id": "n1_201212_p4_q15",
+      "level": "N1",
+      "exam_id": "201212",
+      "order": 15,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 駅前で市議会議員が演説をしています。男:皆さん、佐倉市の公園についてどのようにお考えでしょうか。緑ある公園は子供の健全な遊び場、市民の憩いの場として必要不可欠です。町の中に緑を配置することで生活も潤います。これらは小規模公園でも賄うことができますが、都市環境の向上を考えた場合、小学校の校庭程度の大規模公園が必要です。大規模公園はそれだけではなく、災害時の避難場所として、また、町の資産価値を高めるためにも欠かすことはできないのです。しかし、残念ながら、わが佐倉市にはこのような役割を担う公園がありません。駅前の工場跡地は絶好の場所だと考えます。議員は何を主張していますか。1.今ある公園の価値を高めること2.小さい公園を増やすこと3.大きい公園を作ること4.小学校の校庭を広くすること"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1oG_YyXH0rRR-SrHZuSK5I9CekVHBmMWH/preview",
+        "audio_drive_id": "1oG_YyXH0rRR-SrHZuSK5I9CekVHBmMWH"
+      }
+    },
+    {
+      "id": "n1_201212_p4_q16",
+      "level": "N1",
+      "exam_id": "201212",
+      "order": 16,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 講演会で女の人が話しています。女:これは私の知人のアメリカ人の話なんですが、彼はラジオを聞いて、あの司会者はいい人だとか、このタレントは美しい日本語を話すとか言って、何人かの話し手をひいきにしています。ところが、実は日本語がほとんどわからないんです。通常私たちが誰かの話を聞くときは、相手が話したことの意味を把握することに集中しますが、単語や文法から意味を見いだせない彼にしてみれば、話す声こそが唯一の情報源なのです。そして、これは話されている内容を普段、私達が単語とか文法から考えてしまい、話している声に含まれている情報をあまり意識していないということを、改めて考えさせてくれているように思えます。女の人は何について話していますか。1.声の出し方と職業の関係2.声が持つ情報の大切さ3.美しい言葉遣いの必要性4.発言内容を理解することの重要性"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1oG_YyXH0rRR-SrHZuSK5I9CekVHBmMWH/preview",
+        "audio_drive_id": "1oG_YyXH0rRR-SrHZuSK5I9CekVHBmMWH"
+      }
+    },
+    {
+      "id": "n1_201212_p4_q17",
+      "level": "N1",
+      "exam_id": "201212",
+      "order": 17,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 新商品の企画会議で、部長が話しています。男:売れる商品を開発するにはね、経験とか技術力とか、そういったものだけじゃ十分じゃないんだよ。いい商品が生み出せるかどうかは、お客様をいかによく見ているかってことにかかってるといっても過言じゃない。ええ、例えば、印鑑やスタンプ、これにはどっちが上か目印がついてるけど、もし目印がなかったら、印鑑を押す時、向きがわからないでしょう。これはほとんどの人が印鑑やスタンプを押す時、必ず向きを確かめるという行動を見て開発したそうなんだ。こんなとこに開発のヒントは転がってるんだよ。つねにこういう視点を頭に置いて、商品開発ってのをすすめていきたいよね。部長は何について話していますか。1消費者の意見を聞くことの大切さ2商品開発の経験を積むことの大切さ3技術力を上げることの大切さ4消費者の行動を観察することの大切さ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1oG_YyXH0rRR-SrHZuSK5I9CekVHBmMWH/preview",
+        "audio_drive_id": "1oG_YyXH0rRR-SrHZuSK5I9CekVHBmMWH"
+      }
+    },
+    {
+      "id": "n1_201212_p4_q18",
+      "level": "N1",
+      "exam_id": "201212",
+      "order": 18,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで女のアナウンサーが会社の経営について社長にインタビューしています。女:今日は、株式会社コヤマの小山社長にお越しいただき、お話を伺います。社長、よろしくお願い致します。男:こちらこそ、よろしくお願い致します。女:社長は大学を卒業すると同時に、この会社を立ち上げられたそうですね。この不況の中でも、売上げをどんどん伸ばしていらっしゃいますが、会社が成功するためには、何が必要なんでしょうか。\n男:そうですね。チャンスを逃さない努力といったところでしょうか。こう言うと、よく誤解されるのですが、チャンスがあれば、思い切って突っ走れと言っているのではありません。何がチャンスであるかをしっかりと見極め、実行に移すべきか、的確に判断しなければならず、そのためには、日頃から、つねに情報を収集、分析する必要があるのです。また、リスクもしっかりと考慮しなければなりません。女:なるほど。日頃から、努力されているんですね。男:念入りの調査に基づいて、現状を客観的に見ることが出来れば、大きなチャンスをものにできるのです。思いつきと思い切りのよさだけででは、会社の経営というものはいずれ行き詰まるのではないでしょうか。もちろん、条件によっては、どんなにすばらしいアイデアでも実行に移さないという決断をすることもあります。そういう意味での思い切りのよさは必要かもしれませんね。\n社長は会社の経営について、何が重要だと言っていますか。1.失敗を恐れないこと2.状況を客観的に分析すること3.すばやく決断すること4.いいアイディアを生み出すこと"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1oG_YyXH0rRR-SrHZuSK5I9CekVHBmMWH/preview",
+        "audio_drive_id": "1oG_YyXH0rRR-SrHZuSK5I9CekVHBmMWH"
+      }
+    },
+    {
+      "id": "n1_201307_p4_q13",
+      "level": "N1",
+      "exam_id": "201307",
+      "order": 13,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで女のアナウンサーが話しています。せっかく買った植物を出張や旅行で留守にした際に、枯らしてしまったという話を聞きます。留守中に植木の世話を頼めるような近所付き合いがあるに越したことはないのですが、なかなかそうもいきませんよね。留守がちだから、ペットどころか、植物もだめ。そんな都会人の悩みを解消しようと、ある園芸店がプラントシッターという新たなサービスを始めました。ペットを預かるように、植物を預かったり、客の家まで水やりに行くというものです。私が知っている限り、園芸店でこのような取り組みをしている店はほかにありません。専門店ならではの細やかな対応で、新しい顧客獲得につなげていきたいと意気込んでいます。 女のアナウンサーは何について話していますか。 1 植物を育てることの難しさ2 ペットが飼えない住宅事情3 都会の人間関係4 ある園芸店の新たな取り組み"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YYpS-mMxgFGrpt58Uj_1Vwyy4-EecGmU/preview",
+        "audio_drive_id": "1YYpS-mMxgFGrpt58Uj_1Vwyy4-EecGmU"
+      }
+    },
+    {
+      "id": "n1_201307_p4_q14",
+      "level": "N1",
+      "exam_id": "201307",
+      "order": 14,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーがコメンテーターに意見を聞いています。\n女:今回若者にターゲット絞った新しいパソコンが発売されました。田中さん、今回お使いになってみたそうですが、いかがでしたか。 男:悪くなかったですよ。色もカラフルで、この色の選択が自由にできるというのも、個性を大切にする今の若者にはぴったりではないでしょうか。今の若い人は、機能性は言うまでもありませんが、デザイン性もかなり重視していますからね。でもね、分割で毎月少しずつ払う方法があるといっても、若者向けということであれば、価格はもっと抑える必要があったんじゃないでしょうかね。購入者層の年齢をもう少し上に設定していたら、この価格でまったく問題ないと思いますが。 男の人は、新しいパソコンは若者にとってどうだと言っていますか。 1 デザインもよく、値段も適当だ2 デザインはよいが、値段は適当でない 3 デザインはあまりよくないが、値段は適当だ4 デザインもあまりよくなく、値段も適当でない"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YYpS-mMxgFGrpt58Uj_1Vwyy4-EecGmU/preview",
+        "audio_drive_id": "1YYpS-mMxgFGrpt58Uj_1Vwyy4-EecGmU"
+      }
+    },
+    {
+      "id": "n1_201307_p4_q15",
+      "level": "N1",
+      "exam_id": "201307",
+      "order": 15,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 男の人と女の人が話しています。 男:卒業してから、もう3年か。 女:そうだね。こうやって話すのも久しぶりだね。男:まだ同じ会社で頑張ってるんだって、すぐ辞めるかと思ってたけど。 女:うん。もう少し大きい会社にと思って、色々探してみたんだけどね。結局。 男:働き出したころは、嫌になったら、自分で会社作っちゃおうって確かそんなこと言ってたよね。女:そうだっけ?男:でも、悪くないんでしょう、給料。女:どうかな。今の会社でどれだけ頑張っても、大手の7割ってところかな。男:じゃ、やっぱりいつかは転職するつもり。女:うん、ここにいても、自分が成長できない気がしたら、考えようと思ってたけど、私もまだまだ一人前ってわけじゃないから、まずはもっと勉強しなくちゃ。男:へえ、君なら、給料が高かったら、業界変えてても転職するんだと思ってた。 女:いや、さすがにそれはきついよ。今はあまり軽率な行動はとらないようにしようと思ってる。男:そっか女の人は仕事について今後どうしようと思っていますか。1 自分で新しい会社を作る2 給料の高い会社で働く3 今の会社でしばらく働き続ける4 新しい業界で働く"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YYpS-mMxgFGrpt58Uj_1Vwyy4-EecGmU/preview",
+        "audio_drive_id": "1YYpS-mMxgFGrpt58Uj_1Vwyy4-EecGmU"
+      }
+    },
+    {
+      "id": "n1_201307_p4_q16",
+      "level": "N1",
+      "exam_id": "201307",
+      "order": 16,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで男の人が話しています。男:皆さん、動物の世界の時間です。動物の生活圏は水中、空、陸など様々ですが、そこでどのような生活を送っているのでしょうか。つねに水の中を自由に泳ぎ回っているマグロ、空を飛び回っているアホウドリ。このような生き物は、人間のように活動を停止しなくても、水中や空を移動しながら眠ることができるんです。左右の脳を交互に休ませることによって、継続的な活動を可能にしているんですね。また、草原に住むキリンなどの草食動物は、天敵から襲われないように、浅い眠りを保ち、完全に脳の活動を停止することはありません。一方、自分より強い天敵を持たないライオンは狩りをする以外の時間はのんびり寝て過ごしています。動物によってかなり違いますよね。 男の人は主に何について話していますか。 1 動物の生活圏 2 動物の脳の進化 3 動物の睡眠の取り方4 動物と天敵の関係"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YYpS-mMxgFGrpt58Uj_1Vwyy4-EecGmU/preview",
+        "audio_drive_id": "1YYpS-mMxgFGrpt58Uj_1Vwyy4-EecGmU"
+      }
+    },
+    {
+      "id": "n1_201307_p4_q17",
+      "level": "N1",
+      "exam_id": "201307",
+      "order": 17,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで女の人が話しています。近くの公園で先週あたりから、たくさんのひまわりが咲き出しました。そうしたら、 い物途中の人が足を止めてひまわりを見て、ひまわりきれいですねって話しているんです。花が咲いてやっとひまわりに気がついた人が多いんですね。実はこのひまわり、町内会で子どもたちも参加して種を撒いたんです。もうずいぶん前のことになりますけど、花は咲いてなくても、ひまわりは前からそこにあったんです。そして、皆が水をやったりして、ずっと大切に世話をしてきた。これは、スポーツや勉強でも同じじゃないでしょうか。大輪の花を咲かせるという成果を得るためには、ずっと前に種を撒いて、長い間見えないところで努力をし続けなきゃならないんです。 女の人が伝えたいことはなんですか。 1 結果を出すためには地道な努力が必要。2 公園の美化には地域ぐるみの協力が必要。3 植物を育てるには、日々の手入れが大切。4 スポーツや勉強も結果を出すことが大切。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YYpS-mMxgFGrpt58Uj_1Vwyy4-EecGmU/preview",
+        "audio_drive_id": "1YYpS-mMxgFGrpt58Uj_1Vwyy4-EecGmU"
+      }
+    },
+    {
+      "id": "n1_201307_p4_q18",
+      "level": "N1",
+      "exam_id": "201307",
+      "order": 18,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で、女の人と男の人が話しています。 女:部長、お呼びでしょうか。 男:うん。新しい部署はどう。グループリーダーを任されるのは初めてだよね。 女:はい。プロジェクトの方向性を決定していく立場なので、とてもやりがいがあります。 男:そうか。君は入社当時からとにかく突っ走ってたからね。その頃から君のアイディアは斬新というか奇抜というか、注目されてたし。 女:お褒めに預かり、光栄です。 男:ただね、言うまでもないと思うけど、リーダーってのは自分の意見を通すことよりも部下の意見を吸い上げることに神経を使わなきゃいけないよね。 女:はあ。 男:もちろん、上司に言われるままに行動する部下にも問題があるわけだけど、上司が突っ走るタイプだと、意見を出しにくいとこもあると思うんだよね。 女:はあ、私はどんどん意見を出すように言ってるんですが。 男:まあ、君みたいに積極的なタイプの社員ばかりじゃないからね。言葉で言うだけでなく、そういう雰囲気づくりも大事だよ。 男の人はなんのために女の人を呼びましたか。 1 新しい部署に移動させるため。2 斬新なアイディアを褒めるため。3 仕事の進め方について助言するため。4 プロジェクトについて意見を聞くため。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YYpS-mMxgFGrpt58Uj_1Vwyy4-EecGmU/preview",
+        "audio_drive_id": "1YYpS-mMxgFGrpt58Uj_1Vwyy4-EecGmU"
+      }
+    },
+    {
+      "id": "n1_201312_p4_q14",
+      "level": "N1",
+      "exam_id": "201312",
+      "order": 14,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社の会議で男の人が話しています。 \n本社ビルの屋上で木や花を育てはじめて5年がたちました。都会の小さなオアシスとして、社員だけでなく、お客さまや近隣の方にも喜ばれています。このたび、この屋上の一部をレンタル農園として近隣住民の方々に貸し出すというアイディアが出て、話が進んでいます。つきましては、まずは社員で実験的に野菜を育ててみようと思っておりまして、今日からメンバーを募ります。農業の経験がある人も、興味はあるけどという初心者も歓迎です。 男の人は何について話していますか。 1. ビルの屋上を利用する際の規則2. レンタル農園の貸し出し方法3. 野菜を作る社員の募集4. 農業について学ぶ研修"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1RQShWdmMWDm8BE6133FsPu1MIGwebrY1/preview",
+        "audio_drive_id": "1RQShWdmMWDm8BE6133FsPu1MIGwebrY1"
+      }
+    },
+    {
+      "id": "n1_201312_p4_q15",
+      "level": "N1",
+      "exam_id": "201312",
+      "order": 15,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ホテルの経営会議で、女の人が経営の改善について話しています。宿泊客が減少し、業績が落ち込んでいる今、経営の改善が必要です。そこで、提案したいのが、ホテル内にある直営レストランの見直しです。このレストランは、朝食時以外はほとんど客の利用がなく、維持費ばかりかかり、経営の負担になっております。レストラン改装などによる客の増加に期待するよりも、飲食専門の会社と提携し、経費を抑えるほうが得策だと考えます。たとえば、1階のレストランをファミリーレストランに委託し、宿泊客には朝食クーポンを渡して、そこを利用してもらうというのはどうでしょうか。これなら、直営レストランがなくとも、サービスの低下にはなりませんし、委託先にとっても、ホテルの利用客が確実に自分の店の客になるので、双方にメリットがあるといえます。 女の人は、何を提案していますか。 1. レストランの改装2. 直営レストランの設置 3. 飲食専門の会社への業務委託4. 宿泊客へのサービスの改善"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1RQShWdmMWDm8BE6133FsPu1MIGwebrY1/preview",
+        "audio_drive_id": "1RQShWdmMWDm8BE6133FsPu1MIGwebrY1"
+      }
+    },
+    {
+      "id": "n1_201312_p4_q16",
+      "level": "N1",
+      "exam_id": "201312",
+      "order": 16,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 講演会で、男の人が話しています。ええ、山川村で行われている山祭りは鎌倉時代に始まった伝統的なお祭りですが、ここ何年かは、つねに存続の危機がかれてきました。その主な原因として、指摘されてきたのは、資金不足と人手不足です。資金のほうは、ここ数年で観光業が軌道に乗ってきたことなどもあり、めどが立っているようですが、村の過疎化はいっこうに歯止めがかからず、祭りの次の担い手となる若者が不足しています。このような状況だと、5年後10年後の存続が難しいというのが現状です。男の人は主に何について話していますか。 1. 伝統的な祭りの歴史2. 祭りの存続にかかわる問題点 3. 祭りを利用した観光客の誘致 4. 祭りを中止した理由"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1RQShWdmMWDm8BE6133FsPu1MIGwebrY1/preview",
+        "audio_drive_id": "1RQShWdmMWDm8BE6133FsPu1MIGwebrY1"
+      }
+    },
+    {
+      "id": "n1_201312_p4_q17",
+      "level": "N1",
+      "exam_id": "201312",
+      "order": 17,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビの経済番組で、レポーターが話しています。今話題のこちらの店では、コーヒーや紅茶を飲みながら、本をじっくり選び、購入することができます。店内の客の大半は女性です。実はこちらでは、店内の本棚やテーブルなどにも値札がついていて、インテリアを購入することもできます。まるで家具の販売店のようです。インターネットが普及し、小説や漫画もインターネットで購入できてしまう現在、町の書店は生き残りをかけ、様々な工夫を余儀なくされています。こちらでは、女性にターゲットを絞り、お茶を飲みながら本を選べるという新しい売り方を打ち出し、少しでも店に足を運んでほしいと努力をしているわけです。レポーターは何について話していますか。 \n1. 女性向けの家具の売り方2. 女性が購入する本の傾向3. インターネットで本を売るための工夫4. ある書店の販売戦略"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1RQShWdmMWDm8BE6133FsPu1MIGwebrY1/preview",
+        "audio_drive_id": "1RQShWdmMWDm8BE6133FsPu1MIGwebrY1"
+      }
+    },
+    {
+      "id": "n1_201312_p4_q18",
+      "level": "N1",
+      "exam_id": "201312",
+      "order": 18,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで男の人が話しています。希少価値の高い金属を希少金属といいますが、現在新たな鉱山開発に頼らずに、希少金属を確保する方法が模索されています。その中でも、特に注目されているのが、廃棄された携帯電話などから回収する方法です。実は、携帯電話などの電子機器には希少金属が多く含まれているのです。専門家の試算によると、日本国内にある電子機器などに使われている希少金属の中には、世界の埋蔵量の1割を超えるものもあるそうです。電子機器からの再利用はコストが非常に高いのですが、天然資源には限りがあるわけで、積極的にこうした取り組みを進めていくべきだと思います。 男の人は何について話していますか。 1. 希少金属のリサイクル2. 希少金属の鉱山開発3. 世界の希少金属の埋蔵量4. 希少金属の廃棄処理"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1RQShWdmMWDm8BE6133FsPu1MIGwebrY1/preview",
+        "audio_drive_id": "1RQShWdmMWDm8BE6133FsPu1MIGwebrY1"
+      }
+    },
+    {
+      "id": "n1_201407_p4_q14",
+      "level": "N1",
+      "exam_id": "201407",
+      "order": 14,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で女の学生と男の学生がある科目について話しています。\n女:先輩、去年「世界の言語」っていう科目とってましたよね。どうでしたか? 男:うーん。話しは専門的すぎて二年生には難しいし、先生は厳しいしさ。発表やら、レポートやら次々あって、あのときは、ちょっと後悔したね。女:やっぱりそうなんですか。そんなうわさ聞くんで、どうしようか迷っちゃって。 男:まあ、だけど、あそこであれやっといたからこそ、三年生の専門的な授業についててってるんだと思うんだよね。 女:へえ、そうですか。男:結局、先に苦しむか後に苦しむかだね。この科目先にとっとけば、後々楽になると思うよ。 女:ありがとうございました。考えてみます。 男の学生はこの科目についてどう言っていますか。 1. 難しいので、選択しないほうがよい 2. 難しいが、後で役に立つ 3. 易しいが、選択しないほうがよい4. 易しいし、後で役に立っ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1F8hEUTbwLuicIjwMpH-cHshy1pk3PCsP/preview",
+        "audio_drive_id": "1F8hEUTbwLuicIjwMpH-cHshy1pk3PCsP"
+      }
+    },
+    {
+      "id": "n1_201407_p4_q15",
+      "level": "N1",
+      "exam_id": "201407",
+      "order": 15,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の人と男の人が話しています。 女:ねえ、今話題の「山に生きて」って舞台、見た 男:見た見た。昨日行ったんだけど、込んでたよ。 \n女:終演の林一郎、すごかったよね。この前、「風に乗って」って作品にも出てたけど。あれと同じ人とは思えなかったわ。 男:そうだね。前回は純粋で傷つきやすい青年って感じだったじゃない?ちょっとおどおどしてて。でも、今回は堂々としてて。衣装のせいもあるのかな、体まで、大きく見えた。 女:そうそう。歩き方からして違ってたもん。やっぱりプロの俳優ってすごいよね。 男:そうだね。監督も絶賛してるみたいで、次の作品にもぜひって言ってるんだって。女:これからますます目が離せないね。 二人は何について話していますか。 1. 舞台のストーリー2. 舞台の衣装3. 俳優の性格4. 俳優の演技力"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1F8hEUTbwLuicIjwMpH-cHshy1pk3PCsP/preview",
+        "audio_drive_id": "1F8hEUTbwLuicIjwMpH-cHshy1pk3PCsP"
+      }
+    },
+    {
+      "id": "n1_201407_p4_q16",
+      "level": "N1",
+      "exam_id": "201407",
+      "order": 16,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の食堂で女の学生と男の学生が話しています。 女:この間本で読んだんだけど、面白い研究があるんだよ。ペットの写真と飼い主の写真をバラバラに置いて、第三者に飼い主とペットの組み合わせを選んでもらうと、偶然とは思えない確率で当たるんだって。不思議だよね。 男:ああ、それ、僕も知ってる。ペットも長く一緒にいると、顔が似てくるっていう人がいるけど、僕、そうじゃないと思うんだよね。 女:えっ?違うの?男:その実験からはペットの顔が変わったのか飼い主の顔が変わったのかはわからないよね。 女:ああ、うん。 男:そもそも飼いはじめたときには似てなかったってことが証明されてないし、その時点で飼い主の選択が働いているわけだからさ。飼っているうちに似てきたってわけじゃなくて最初からってことなんだと思うんだよね。 女:おお、なるほどね。 男の学生はペットと飼い主の外見について、どのように考えていますか。 1. ペットが飼い主に似てくる2. 飼い主がペットに似てくる 3. ペットと飼い主の外見には関連性がない4. 人は自分に似たペットを選んで飼う"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1F8hEUTbwLuicIjwMpH-cHshy1pk3PCsP/preview",
+        "audio_drive_id": "1F8hEUTbwLuicIjwMpH-cHshy1pk3PCsP"
+      }
+    },
+    {
+      "id": "n1_201407_p4_q17",
+      "level": "N1",
+      "exam_id": "201407",
+      "order": 17,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビのニュースでアナウンサーが話しています。\n男:少子化が進み、一家族あたりの子供の数が減ると、家計に占める教育費の割合も下がると思われますが、そうとも言えないようです。教育研究所の調査結果によると、家計に占める教育費の割合はここ数年右肩上がりの状況が続いています。中でも、特に増加率が高いものは小さい子供、特に幼児にかける教育費です。これは小さい頃から子供に習い事をさせる家庭が増えていることが背景にあるようです。習い事の中でも特に人気なのは水泳、英語、音楽などで、月々払う月謝も増加傾向にあります。それに加えて、有名私立小学校受験する子供の数が年々増えつづけていることも一因となっているようです。 アナウンサーは何について話していますか。 1. 少子化による教育費の減少 2. 家計に占める幼児の教育費の増加 3. 人気のある幼児の習い事 4. 有名私立小学校の人気の高さ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1F8hEUTbwLuicIjwMpH-cHshy1pk3PCsP/preview",
+        "audio_drive_id": "1F8hEUTbwLuicIjwMpH-cHshy1pk3PCsP"
+      }
+    },
+    {
+      "id": "n1_201407_p4_q18",
+      "level": "N1",
+      "exam_id": "201407",
+      "order": 18,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで男の人が話しています。男:日本は四方を海に囲まれていることから、動物性たんぱく質の摂取を魚に頼ってきました。ところが、食の欧米化とともに、最近は年々消費量が減ってきています。そこで、水産加工業に携わる人々はもっと魚を食べてもらいたいという思いで、さまざまな提案をしています。その試みの一つが、ファストフードならぬファストフィッシュです。例えば、あらかじめ骨や皮が取り除いてあったり、野菜と一緒にレンジで加熱するだけで調理できるものが出てきました。このような商品は今海外にも輸出されるようになりました。 男の人は主に何について話していますか。 1. 日本と外国の魚の食べ方の比較 2. 魚の消費量が減った理由 3. 魚の伝統的な調理方法 4. 魚の消費量を増やす工夫"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1F8hEUTbwLuicIjwMpH-cHshy1pk3PCsP/preview",
+        "audio_drive_id": "1F8hEUTbwLuicIjwMpH-cHshy1pk3PCsP"
+      }
+    },
+    {
+      "id": "n1_201407_p4_q19",
+      "level": "N1",
+      "exam_id": "201407",
+      "order": 19,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーが話しています。女:最近は郊外に進出している大型スーパーの影響で、昔からある商店街は買い物客が減り、経営が苦しいところが増えています。このような状況の中、緑町の商店街ではユニークな試みを始めました。今月から緑町商店街が緑マネーというこの町の商店でだけ使えるお金の制度を作りました。これは、例えば、お年寄りが子供たちに昔話を聞かせるとか、公園の清掃をするといったボランティア活動をするともらいます。町の人はボランティア活動で緑マネーをもらうことができ、「緑マネー」が使える商店街の店では、客を呼び込むことができます。今後、この「緑マネー」が普及し、お客が増えることを地元では期待しています。 アナウンサーの話のテーマは何ですか。1. 大型スーパーの進出2. 子供のボランティア活動3. 商店街に客を呼ぶ取り組み4. 緑マネーの課題"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1F8hEUTbwLuicIjwMpH-cHshy1pk3PCsP/preview",
+        "audio_drive_id": "1F8hEUTbwLuicIjwMpH-cHshy1pk3PCsP"
+      }
+    },
+    {
+      "id": "n1_201412_p4_q14",
+      "level": "N1",
+      "exam_id": "201412",
+      "order": 14,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで女の人が話しています。水族館にはいろんな種類の魚や海の生物がいますが、イカは見たことありますか。見たことがないという人はほとんどじゃないでしょうか。水族館にいてもよさそうですが、実際はイカを飼育しているところは少ないんだそうです。イカは神経質なので、小さい音にも反応して、墨を吐いて、水を黒くしてしまうというんです。それだと、鑑賞するのには不向きですよね。もともと寿命も短く、一年ぐらいしか生きないそうです。水族館が敬遠するのも分かりますね。 女の人は何について話していますか。1. イカを飼育する水族館が少ない理由2. イカを鑑賞する時の注意点3. イカを水族館で飼うという取り組み4. 水族館のイカが長生きしない原因"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1AX9qwrRbXfqHYLHYe_t-RlvJpn8SJ_5V/preview",
+        "audio_drive_id": "1AX9qwrRbXfqHYLHYe_t-RlvJpn8SJ_5V"
+      }
+    },
+    {
+      "id": "n1_201412_p4_q15",
+      "level": "N1",
+      "exam_id": "201412",
+      "order": 15,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の留学生向けの就職説明会で男の人が話しています。\n男: 就職課の佐藤です。就職課では皆さんのように、日本での就職を考えている留学生の支援に力を入れています。ええ、このところ特に留学生の採用を考えている企業が増えていますが、日本で就職しようと考えているなら企業側がどんなことを求めているのかを知っておく必要があります。語学ができる人材がほしいのは当然ですが、もっとも期待されているのが日本人だけの集団では出てこないような発想ができることです。生まれ育った国で培われた感性、それから日本での留学中異文化の中で養われた感覚へ、そういったものを活かして活躍してほしいということなんです。 男の人が何について話していますか。 1. 大学の就職支援の内容2. 就職のための語学学習の必要性。3.日本企業が留学生に望むこと4. 留学生が就職しやすい企業"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1AX9qwrRbXfqHYLHYe_t-RlvJpn8SJ_5V/preview",
+        "audio_drive_id": "1AX9qwrRbXfqHYLHYe_t-RlvJpn8SJ_5V"
+      }
+    },
+    {
+      "id": "n1_201412_p4_q16",
+      "level": "N1",
+      "exam_id": "201412",
+      "order": 16,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで男の人が在宅勤務について話しています。\n最近、在宅勤務つまり出勤せずに自宅で働くシステムを導入する企業が少しずつ増えています。在宅勤務の制度を導入することで、人材を有。効に活用できるというメリットがあります。ただ在宅勤務の人に対しても勤務時間の管理や健康管理を、\n通常の勤務の人と同じように行う必要があります。つまり、導入に当たっては、労働者が決まった労働時間を守って働いているか、職場から孤立した環境で精神的にストレスを感じていないかなどを、雇用者側が管理していくことが求められます。 \n在宅勤務についてどんなことを話していますか。 1. 導入した会社の事例2. 会社が留意すべきこと 3. 働く人のメリット4. 働く人のストレスの解消方法"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1AX9qwrRbXfqHYLHYe_t-RlvJpn8SJ_5V/preview",
+        "audio_drive_id": "1AX9qwrRbXfqHYLHYe_t-RlvJpn8SJ_5V"
+      }
+    },
+    {
+      "id": "n1_201412_p4_q17",
+      "level": "N1",
+      "exam_id": "201412",
+      "order": 17,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の授業で先生が話しています。今日は井上次郎の小説一「夏の日」を取り上げます。この小説は、今から七十年以上前に書かれた作品ですが、発表された当時の社会的な出来事や世の中の様子、さらに風俗などを理解した上で読むと大変楽しめます。たとえば同時の社会では、女性がスーツを着ることはほとんどありませんでした。この小説の中である女性がスーツを着ていると書かれている箇所がありますが、この表現からはかなりの社会的地位のあるということが分かるんです。知らなければ見過ごしてしまう描写ですが、これを知っていれば、理解がずいぶん変わるはずです。今日はこういった基礎知識を講義したいと思います。 今日の授業でこのあと主に何について勉強しますか。1. この小説に描かれている時代の背景2. この小説の歴史的な意義3. 働く女性の服装の歴史4. 小説を書くための基礎知識"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1AX9qwrRbXfqHYLHYe_t-RlvJpn8SJ_5V/preview",
+        "audio_drive_id": "1AX9qwrRbXfqHYLHYe_t-RlvJpn8SJ_5V"
+      }
+    },
+    {
+      "id": "n1_201412_p4_q18",
+      "level": "N1",
+      "exam_id": "201412",
+      "order": 18,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 講演会で農家の男の人が話しています。私はこの地域で長年農業の活性化に取り組んできましたが、農家の高齢化が進んで農業の担い手が減る一方なんです。家が農家で土地があっ たとしても、体力と根筋が必要な大変な仕事ですから、後継者になろうとなかなか思ってくれないんです。人々の暮らしを支える農業という仕 事はやりがいがあって魅力的だとよく言われますが、やりがいだけでは...まあ、なんといっても、自分と家族の生活もありますからね。それなりに収入がなければ続きません。ただ実際は農作物の収穫が天候に左右される不安定な側面もあって、十分な収入を得るのはなかなか難しいんです。 男の人は何について話していますか。 1. 農業の活性化のための取り組み 3. 農家における暮らしの変化2. 農業の後継者が減少している理由が4. 農業の収入を増やす方法"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1AX9qwrRbXfqHYLHYe_t-RlvJpn8SJ_5V/preview",
+        "audio_drive_id": "1AX9qwrRbXfqHYLHYe_t-RlvJpn8SJ_5V"
+      }
+    },
+    {
+      "id": "n1_201412_p4_q19",
+      "level": "N1",
+      "exam_id": "201412",
+      "order": 19,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の授業で先生が話しています。秋になると、木の葉が赤や黄色に染まりますね。これは植物の葉が枯れて落ちる前に起こる現象で、老化現象の一種なんです。気温が低くなる秋には植物の活動が鈍くなります。この時葉の付け面に特殊な細胞の素ができて、その部分から葉が落ちやすくなるんです。気温が低くなるまでには、葉で作られた糖分は木全体に行き渡るようになっているんですが、この細胞の素ができると、それができなくなって、糖分が葉にたまっていくんです。そして、そのたまった糖分が色素に変わるわけです。 先生は何について話していますか。 1. 植物の健康状態を知る方法2. 植物が枯れないようにする方法3.木の葉が栄養を作り出す仕組み4. 木の葉が色づく仕組み"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1AX9qwrRbXfqHYLHYe_t-RlvJpn8SJ_5V/preview",
+        "audio_drive_id": "1AX9qwrRbXfqHYLHYe_t-RlvJpn8SJ_5V"
+      }
+    },
+    {
+      "id": "n1_201507_p4_q14",
+      "level": "N1",
+      "exam_id": "201507",
+      "order": 14,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで男の人が話しています。男: 猫が喉をごろごろと鳴らしながら気持ちよさそうに寝ている姿はかわいらしくて、見ているだけで癒されます。これは、母猫が子猫を安心させるためによく出す音なんですが、他にも気分がいい時や、リラックスしているときも鳴らしています。でも実は、体調が悪いときにもこの音を出していると言われているんですよ。猫は骨折しても他の動物と比べて、倍以上の速さで回復するそうですが、その秘密ももしかしたら、この音を出すことと関係があるのかもしれないという話を聞いたことがあります。私はこのごろごろには他にも何か特別な力があるのではないかと思っているんです。 男の人は何について話していますか。 1. 猫が人にもたらす癒し2. 猫の愛情表現の方法 3. 猫が出す喉の音 4 . 猫の回復の速さ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1eH-YhmkjPSLyKsV4JjOkoS6L7x5v09NM/preview",
+        "audio_drive_id": "1eH-YhmkjPSLyKsV4JjOkoS6L7x5v09NM"
+      }
+    },
+    {
+      "id": "n1_201507_p4_q15",
+      "level": "N1",
+      "exam_id": "201507",
+      "order": 15,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで男の人が話しています。男:えー、このクリップトメールは創立以来わが社でずっと販売してきた商品ですが、ある年を境に、売れ上げが一気に跳ね上がったんです。デザインの改良や、科学の見直しもなかったときのことでしたので、一体どうしたのか見当もつかなかったのですが、消費者アンケートの結果からあることが分かりました。受験を控えたお子さんを持つ親が、受験を前に食卓に勝てそうな名前の食べ物、例えば、豚カツなどを並べるというようなことをしますが、私どもの「トメール」もその親子さんの気持ちにお応えできたようです。「落ちる」のを「とめ~る」、なるほどなと、せめてもの親心がクチコミとなってネット上で広がったわけなんですね。 男は何について話していますか。1. 商品が急に売れ出した理由2. 商品開発の裏話3. 商品デザインを改良したきっかけ4. 開発者が商品に込めた気持ち"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1eH-YhmkjPSLyKsV4JjOkoS6L7x5v09NM/preview",
+        "audio_drive_id": "1eH-YhmkjPSLyKsV4JjOkoS6L7x5v09NM"
+      }
+    },
+    {
+      "id": "n1_201507_p4_q16",
+      "level": "N1",
+      "exam_id": "201507",
+      "order": 16,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで、サッカー選手が話しています。「えー、私はこの度、現役生活に終止符を打つことにいたしました。昨年、試合中に負傷してしまい、大きな手術を受けました。必死のリハビリが実って、今シーズン終盤には何とか試合に出場することができ、最後は、チーム悲願の優勝を果たすことができました。チームとしては最高の結果を得て、この上ない感動は味わいましたが、個人的に満足のいくプレーができたといえば、そうではありません。自身が納得のいくプレーができなくなった以上、今後継続していくことは難しいと感じました。怪我をして辛かったときに、支えてくれたファンやスタッフの方々、チームメート、そして家族には、感謝の気持ちでいっぱいです。」 サッカー選手は主に、何について話していますか。 1. 怪我が治って、復帰できた喜び2. 優勝したときの感動3.引退を決意した経緯4.選手を支える人々の大切さ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1eH-YhmkjPSLyKsV4JjOkoS6L7x5v09NM/preview",
+        "audio_drive_id": "1eH-YhmkjPSLyKsV4JjOkoS6L7x5v09NM"
+      }
+    },
+    {
+      "id": "n1_201507_p4_q17",
+      "level": "N1",
+      "exam_id": "201507",
+      "order": 17,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で、女の学生と男の学生が話しています。 女:このまえ、大学院に行くか、就職するか迷ってるって言ってたけど、進路、どうするか決めた? 男:それがさあ、先輩に「大学院に行こうかと思ってるんですけど」って相談したら「就職するのが嫌なだけじゃないのか」って言われてさあ、最初はそんなことあるもんかってちょっとむっとしたんだけど、いろいろ話してたら、先輩に言われたこと、案外当たってるかもって思ってきて。 \n女:そうなんだ。 男:うん。周りが就職活動をし始めたから、焦ってきちゃって、でも、流されないぞって思って、自分なりにしっかり考えたつもりだったんだ。けど、結局嫌なことを先延ばしにしてただけだなあって。 女:うーん。 男:今大学院に行く必要があるのかとか、行くにしても、なにを研究したいのかっていうのは、二の次になってたし、将来どんな仕事がしたいあのかってのも、ちゃんと考えてたわけではじゃないことに気がついたんだ。 女:そっか、じゃあ、振り出しに戻っちゃったね。 \n男:そうでもないよ。今自分が何を考えなきゃいけないかがはっきりしたから、大いなる進歩さ。女:うーん。 男の学生はいま進路についてどう思っていますか。 1. 大学院に行きたいが就職する。 2. 就職したいが大学院に行く。 3. 就職した後で大学院に行く。 4. 進学か就職かもっとよく考えたい"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1eH-YhmkjPSLyKsV4JjOkoS6L7x5v09NM/preview",
+        "audio_drive_id": "1eH-YhmkjPSLyKsV4JjOkoS6L7x5v09NM"
+      }
+    },
+    {
+      "id": "n1_201507_p4_q18",
+      "level": "N1",
+      "exam_id": "201507",
+      "order": 18,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで専門家が話しています。女:現在、若い世代では共働きの家庭も多く、出産後働きつづける女性が増え、労働と育児の両立という問題に直面している人が少なくありません。また、今後高齢化が進むと、働きながら家族の介護をする人が増えることも懸念されます。こういった問題は長時間労働が状態化している企業があることや有給休暇を積極的に取得しない人がいるという現状をなんとかしなければ、解決は難しいと考えます。最近では、企業が出産、育児、介護など、各種休業制度を設けていますが、制度を導入するだけでは、十分とはいえません。企業や労働者が置かれいてるこうした現状をしっかりと見直す時期に来ているのではないでしょうか。 専門家が言いたいことはなんですか。 1 女性の社会進出を支援すべきだ2 若い世代も介護の重要性を認識すべきだ 3 介護や保育を担う人材を育成すべきだ4 現在の労働のあり方を改善すべきだ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1eH-YhmkjPSLyKsV4JjOkoS6L7x5v09NM/preview",
+        "audio_drive_id": "1eH-YhmkjPSLyKsV4JjOkoS6L7x5v09NM"
+      }
+    },
+    {
+      "id": "n1_201507_p4_q19",
+      "level": "N1",
+      "exam_id": "201507",
+      "order": 19,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 経済研究所のセミナーでデータ分析の専門家が話しています。\n男:えー、企業は自社における仕入れや売り上げる記録など様々なデータを蓄積してますが、データは数値そのままでは何ら意味を持ちません。私たちの仕事はそれぞれの数値の関連性を分析し、企業にとって有益となる新たな可能性を示すことです。データの分析結果を呈示する際は、普段データを目にすることがない人でもよく理解でき、活用できるよう、見せ方を工夫する必要があります。例えば、客が一度の買い物で購入する商品の関連性が分かるように、図で示すことがありますが、線の濃淡やグラフの種類等、資格的にはわかりやすくするだけでも、入荷料なり、陳列方法なりの改善点に気づくことができるんですよ。データから数値以外の物まで読み取ることができるよう加工を施す。それが我々の使命と考えています。 専門家は主に何について話していますか。 1.分析結果の提示方法の重要性 2.分析結果の解釈の多様性 3. 企業に蓄積されたデータの種類 4. データを加工することの難しさ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1eH-YhmkjPSLyKsV4JjOkoS6L7x5v09NM/preview",
+        "audio_drive_id": "1eH-YhmkjPSLyKsV4JjOkoS6L7x5v09NM"
+      }
+    },
+    {
+      "id": "n1_201512_p4_q14",
+      "level": "N1",
+      "exam_id": "201512",
+      "order": 14,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで女の人が話しています。女: 最近、家やオフイスに防災用ヘルメットを置くところが増えていますが、保管場所に困っている人も多いのではないでしょうか。そんな中、人気を集めている商品があります。\nある防災用品メーカーが開発した折りたたみ式のヘルメットです。独自に開発した樹脂素材が使われていて、強度はそのままで、折り畳みが可能となっています。軽くて組み立てるのも簡単です。昨年は八万個以上も売れたそうです。 女の人は何について話していますか。 1. 防災用品の適切な保管場所 2. 新しい防災用品の開発の苦労3. 新しいヘルメットの販売方法 4. ある防災用ヘルメットの特徴"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1RTWUWDzv2v897JswCKoaV18qHIeNt4mm/preview",
+        "audio_drive_id": "1RTWUWDzv2v897JswCKoaV18qHIeNt4mm"
+      }
+    },
+    {
+      "id": "n1_201512_p4_q15",
+      "level": "N1",
+      "exam_id": "201512",
+      "order": 15,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーが話しています。男: この十年、海外に留学する日本人学生が減少しています。若者が海外との交流に消極的になっているからだという声も聞かれます。しかし、これには、学費の値上げをする留学先が増えたことや、就職活動を開始する時期に間に合わず、留学が就職活動において不利になる場合もあることも影響しています。また、採用の際、海外経験の有無を重視しない企業が少なくないことなどもあるようです。となれば、一概に若者が消極的になったせいだとも言えません。こうした実情もあるのです。 アナウンサーは、何について話していますか。 1. 留学する日本人学生が減っている原因2.日本への留学生を増やす計画 3. 若者に留学に興味を持たせる方法4.海外で就職することの難しさ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1RTWUWDzv2v897JswCKoaV18qHIeNt4mm/preview",
+        "audio_drive_id": "1RTWUWDzv2v897JswCKoaV18qHIeNt4mm"
+      }
+    },
+    {
+      "id": "n1_201512_p4_q16",
+      "level": "N1",
+      "exam_id": "201512",
+      "order": 16,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオでアナウンサーが話しています。 男:夏は海や山といった行楽地にお出かけになる機会も多いと思いますが、雷に注意することが必要な季節です。ごろごろといった音が聞こえたら、いかに小さい音であれ、まだ大丈夫だと過信せず、すぐに避難する必要があります。え、雷は高いビルや木などに落ちる性質があるので、木などへは近寄らず、すぐに屋内に入るようにします。もし、海や山などにいて、適切な避難場所がない場合には、高い木などのそばから離れて低い姿勢を取ることが大切です。アナウンサーは何について話していますか。 1. 雷が発生しやすい地域 2. 雷による被害 3. 雷が発生する仕組み4. 雷が発生した場合の対処法"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1RTWUWDzv2v897JswCKoaV18qHIeNt4mm/preview",
+        "audio_drive_id": "1RTWUWDzv2v897JswCKoaV18qHIeNt4mm"
+      }
+    },
+    {
+      "id": "n1_201512_p4_q17",
+      "level": "N1",
+      "exam_id": "201512",
+      "order": 17,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の授業で先生が話しています。女:皆さんは、人と会話をしているときに、思わず相手と同時に話をし始めてしまった経験はありませんか。そんなとき、皆さんはすぐに話を止めて、「どうぞ」と譲り合うのではないでしょうか。しかし、どの社会にでもいえることでしょうか。とある少数民族はこのようなとき、話を止めず、お互いに延々としゃべり続けるといいます。それでは、会話は成り立っていないと考える人も多くいるでしょう。しかし、その少数民族の社会においては、互いに同時に話し続けることが当たり前の日常なのです。 先生が伝えたいことは何ですか。 1.会話のトラブルは避けたほうがいい2. ある少数民族の会話の仕方はすばらしい 3. 会話の仕方は社会によって異なるものだ4. 会話では相手の話を聞くべきだ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1RTWUWDzv2v897JswCKoaV18qHIeNt4mm/preview",
+        "audio_drive_id": "1RTWUWDzv2v897JswCKoaV18qHIeNt4mm"
+      }
+    },
+    {
+      "id": "n1_201512_p4_q18",
+      "level": "N1",
+      "exam_id": "201512",
+      "order": 18,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビのニュース番組でアナウンサーが話しています。 男:桜町といえば、山の斜面に畑が広がるのどかな風景が有名です。しかし農家は後継者不足で高齢化が進み、この傾斜地での作業は負担が大きいため、雑草が伸びたまま、手入れされない畑も多く見られました。そこで桜町では、近くの無人島のヤギを連れてきて畑に放牧し、雑草を除去することにしました。このヤギは、島に人がいなくなった後、野生化して、島の貴重な植物を食べ、生態系を破壊する恐れがあったため、いい機会だったというわけです。桜町では、野生のいのししによる農作物の被害も増えていましたが、草むらがなくなったことで、警戒心の強いいのししは身を隠す場所を失って、寄り付かなくなったそうです。 何についてのニュースですか。 \n1. 農家の後継者不足を解消する方法2. 農家の作業にヤギを活用している例 3. 家畜による農作物被害の増加4. いのししによる生態系の破壊"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1RTWUWDzv2v897JswCKoaV18qHIeNt4mm/preview",
+        "audio_drive_id": "1RTWUWDzv2v897JswCKoaV18qHIeNt4mm"
+      }
+    },
+    {
+      "id": "n1_201512_p4_q19",
+      "level": "N1",
+      "exam_id": "201512",
+      "order": 19,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで女の人が話しています。女:日本では、雪が多いいくつかの地域で、春先のよく晴れた日に、長く愛用した着物の生地を雪の上にさらすということが百年ほど前まで行われていました。太陽の熱で溶け出した雪が水蒸気になり、それが太陽の日差しに当ることにより化学反応が起こって、汗の染みなどが消え、染められた布の色が蘇るんだそうです。昔、洗剤などがまだない頃、着物を綺麗にするすべがないかと工夫を重ねた人々が、自然環境を活かして生み出したものです。着物を着ることが少なくなった現在でも、一部の人によって行われているそうです。着物を着るという習慣の中で培われてきた知恵を感じることができます。 女の人は何について話していますか。 1. 着物の染みを取る伝統的な方法2. 雪の日に着物が汚れないための工夫3. 伝統的な着物の柄の美しさ4. 着物を綺麗に保存することの難しさ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1RTWUWDzv2v897JswCKoaV18qHIeNt4mm/preview",
+        "audio_drive_id": "1RTWUWDzv2v897JswCKoaV18qHIeNt4mm"
+      }
+    },
+    {
+      "id": "n1_201607_p4_q14",
+      "level": "N1",
+      "exam_id": "201607",
+      "order": 14,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の学生と男の学生が話しています。 女:ね、中山くん、大学の近くの一軒家に住んでるんだってね。実家じゃなかったよね。 \n男:うん。石田さんという人のところなんだけどね。「異世代ホームシェア」っていって、一人暮らしのお年寄りが学生向けに部屋を安く提供してくれてるんだ。いわゆる「下宿」だね。 \n女:へぇー。お年寄りのところに下宿ってどんな感じ? 男:うん、生活リズムが違うし、お風呂に入る時間が遅いとか、電気はこまめに消してほしいとか、いろいろうるさく注意されることもあるけど。 \n女:へええ。男性:でも石田さん多趣味で博学だから、いろんなこと知ってて、話聞いてると気がついたら深夜になってるってこともあるんだ。退屈しないよ。 \n女:ふんー、私だったら他人と生活するのは気をつかっちゃうなあ。 男:まあ、それなりにね。でも、石田さんにしても、他人のぼくが入ってきたわけだし、お互い様だから。 \n女:そっか。 男の学生は、今住んでいる家での生活について、どう思っていますか。 1. 気をつかってばかりで居心地がよくない\n2. 気をつかうこともあるが悪くはない 3. 気をつかうこともなく満足している4. 気をつかうことはないが退屈だ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ynw7WnlF5DuBYNIBSMpWgp1NszQC0U_M/preview",
+        "audio_drive_id": "1ynw7WnlF5DuBYNIBSMpWgp1NszQC0U_M"
+      }
+    },
+    {
+      "id": "n1_201607_p4_q15",
+      "level": "N1",
+      "exam_id": "201607",
+      "order": 15,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでスポーツコメンテーターが話しています。\n男:プロのスポーツ選手は日頃からバランスのよい食事を意識し、なみなみならぬ努力とトレーニングを重ねることで、強くしなやかな肉体を手に入れていますが、中でもトップクラスの選手は肉体面に加え、\n「ここぞ」という緊迫した場面で平静を保つことができる強さをもっています。観客がかたずをのんで見守るような場面でも動じることなく本来の力が発揮できる内面の強さ、\n試合でよい結果を出すにはこの点に特化したトレーニングが不可欠です。これは試合の結果を大きく左右する要素だといえるでしょう。 スポーツコメンテーターは主に何について話していますか。\n 1. 日々の食事内容が試合に与える影響2. 強くしなやかな体の作り方 3. 精神力を養うことの重要性4. 緊張を解くためのトレーニング方法"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ynw7WnlF5DuBYNIBSMpWgp1NszQC0U_M/preview",
+        "audio_drive_id": "1ynw7WnlF5DuBYNIBSMpWgp1NszQC0U_M"
+      }
+    },
+    {
+      "id": "n1_201607_p4_q16",
+      "level": "N1",
+      "exam_id": "201607",
+      "order": 16,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で社長が話しています。\nわが社は加工食品メーカーとして、開業以来、お客様に喜んでいただける商品作りに取り込んでいますが、さらに広く多くの方にわが社の味を知っていただくため、\n海外に進出する構想を長年持ち続けてきました。一時期業績が振るわず実現が危ぶまれたこともありましたが、ようやく来年度、海外工場建設に着手できる見込みとなりました。 \n現地での人員の確保や教育、販路の新規開拓など課題は山積していますが、現地工場でも品質を損なうことのないよう、これまでどおり質の高い商品を生産し、販売していきたいと思います。 \n社長は主に何について話していますか。 \n1. 新たに展開する海外事業2. 質の高い商品の開発3. 来年度発売する新商品4. 来年度の業績見込み"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ynw7WnlF5DuBYNIBSMpWgp1NszQC0U_M/preview",
+        "audio_drive_id": "1ynw7WnlF5DuBYNIBSMpWgp1NszQC0U_M"
+      }
+    },
+    {
+      "id": "n1_201607_p4_q17",
+      "level": "N1",
+      "exam_id": "201607",
+      "order": 17,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで女の人が話しています。\n女:みなさんは、日々の生活の中で頑張っていることはありますか。勉強や仕事、あるいは貯金などさまざまだと思います。何事も高い目標 を掲げ、諦めることなく、それに向かって努力すれば、それだけ自分にかえってくるものも大きいのは確かです。反面、過度に行うと、視野が狭くなったり、バランスを崩すこともあります。たとえば、貯金するために、日々頑張って節約をしているという方がいらっしゃるかもしれませんが、行き過ぎると、周りからけちで付き合いにくい人だと思われてしまうこともあります。このような点を考慮しつつ、目標に向かって頑 張ることで、よりよい生活が送れるのだと思います。女の人が言いたいことは何ですか。 1. 何をやるにも全力で取り組むべきだ 2.何をやるにも目標を高めにしたほうがいいです3. 何をやるにも行き過ぎないことが大切だ4. 何をやるにも諦めが肝心だ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ynw7WnlF5DuBYNIBSMpWgp1NszQC0U_M/preview",
+        "audio_drive_id": "1ynw7WnlF5DuBYNIBSMpWgp1NszQC0U_M"
+      }
+    },
+    {
+      "id": "n1_201607_p4_q18",
+      "level": "N1",
+      "exam_id": "201607",
+      "order": 18,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでコメンテーターが国立公園について話しています。女:国立公園にしてされている桜高原が今、危機に直面しています。これまで、自然保護の観点から、地元の西山市によって、立ち入り人数や時間の規制がなされてきましたが、この制約の厳しさから、訪れる人が激減し、それによって、地元の人々の関心までもが薄れてきているのです。桜高原では、これまで地元の非営利団体がボランティアを募って清掃活動を行うなど、積極的に保護活動に取り組んできましたが、ここ数年は、人が集まらず、以前のような活動ができなくなっているそうです。 保護か公開か、二者択一ではなく、何のための公開か、その目的を再確認し、\n管理、運営のあり方を見直すことが急務ではないでしょうか。自治体の対応が期待されます。コメンテーターが言いたいことは何ですか。 1. 訪れる人を増やすために宣伝をするべきだ2. 現在の規制内容を再考するべきだ3. 自然保護の規制を厳格にするべきだ4. 自然保護活動は自治体に任せるべきだ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ynw7WnlF5DuBYNIBSMpWgp1NszQC0U_M/preview",
+        "audio_drive_id": "1ynw7WnlF5DuBYNIBSMpWgp1NszQC0U_M"
+      }
+    },
+    {
+      "id": "n1_201612_p4_q14",
+      "level": "N1",
+      "exam_id": "201612",
+      "order": 14,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 衣服の専門学校の授業で先生が話しています。 皆さんは服装を決める時、天気や出かける場所だけではなく、気分で服装を選ぶこともあると思います。また、反対に身につけた服装や小物により一日を気分よく過ごせることもあるでしょう。実際に高齢者が装いに変化を付けファッションに気を配ることで気持ちが前向きになったという研究結果があります。また、怪我が原因で入院し、リハビリ治療が必要な患者が治療の一環として普段とは異なる華やかな服装にしたところ心に張りが生まれ、リハビリ意欲が増したという報告もあります。このようなことがいま注目されています。 先生の話のテーマはなんですか? 1. 服装を選ぶ際の判断基準2. おしゃれをすることが心理状態にもたらす効果3. 高齢者のおしゃれに対する関心の高さ4. リハビリを行いやすい服装"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Uq7kO9tHvPNKPsAVJrvJRM8_TJDqwj5J/preview",
+        "audio_drive_id": "1Uq7kO9tHvPNKPsAVJrvJRM8_TJDqwj5J"
+      }
+    },
+    {
+      "id": "n1_201612_p4_q15",
+      "level": "N1",
+      "exam_id": "201612",
+      "order": 15,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで女の人が話しています。 最近は珍しい外来種の動物や虫などを飼う人も多いようです。外来種とはもともと生きていた地域から異なる地域へ、人の移動に伴って運ばれてきた生き物のことを言います。このような外来種のペットを最後まで世話をしきれずに、安易に捨てる人が増えています。それらが野生化して繁殖した結果、日本固有の生き物とえさばや住む場所を巡って争ったり、それまでになかった病気が広がり、生態系に深刻な影響をもたらしたりしているんです。生き物は責任を持って飼い、日本固有の生き物や日本の生態系を守っていきたいものです。 女の人は何について話していますか。 1. 外来種を飼う人が増えている理由2 .外来種が繁殖しやすい地域 3. 外来種がもたらした病気の種類4. 外来種のペットが野生化したことによる問題"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Uq7kO9tHvPNKPsAVJrvJRM8_TJDqwj5J/preview",
+        "audio_drive_id": "1Uq7kO9tHvPNKPsAVJrvJRM8_TJDqwj5J"
+      }
+    },
+    {
+      "id": "n1_201612_p4_q16",
+      "level": "N1",
+      "exam_id": "201612",
+      "order": 16,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで博物館の人が話しています。歴史博物館の館内改装に際し、力を注いだのは当館のメインとなっている百年前の町並みを紹介するフロアです。当時の町並みを成功に再現した模型は改装以前から展示しておりましたが、この模型にスポットライトを用いて、通りや建物、人物などを際立たせるという演出を試みました。更に、本物らしさを追求して、色や明るさ、照らす角度に変化を持たせることにより、昼夜の変化を描いております。当時の人々の暮らしぶりに思いを馳せていただけるようにできたかと思っています。 博物館の人は何について話していますか。 1. 百年前の建物の特徴2. 模型を精巧に作る難しさ 3. 展示物にあてる照明の工夫4. 昔の人々の暮らしを展示する目的"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Uq7kO9tHvPNKPsAVJrvJRM8_TJDqwj5J/preview",
+        "audio_drive_id": "1Uq7kO9tHvPNKPsAVJrvJRM8_TJDqwj5J"
+      }
+    },
+    {
+      "id": "n1_201612_p4_q17",
+      "level": "N1",
+      "exam_id": "201612",
+      "order": 17,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでレポーターが話しています。ここアサヒ町は葡萄の産地として知られています。おいしい葡萄と豊かな自然を求めて、観光客が数多く訪れています。また、この地は音楽家を多数輩出したことでも知られています。音楽に関係の深いこの町ですが、最近は葡萄の期にこの土地で作られた曲を聞かせているそうなんです。そもそも農作業の合間に曲を聴いていた農家の人たちが、ふっと成長が早まりはしないかと思いつき、以後続けているそうです。この方策の効果については、適当な振動が枝の成長を促進する可能性があるとのことです。心地よい音色は農作業の疲れも癒してくれそうですね。 レポーターは何について伝えていますか。 1. 術萄の栽培に必要な条件2. 観光客を増やすための方策3. 音楽を用いた街の栽培の試み4. 作業の疲れを癒すのに適した音楽"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Uq7kO9tHvPNKPsAVJrvJRM8_TJDqwj5J/preview",
+        "audio_drive_id": "1Uq7kO9tHvPNKPsAVJrvJRM8_TJDqwj5J"
+      }
+    },
+    {
+      "id": "n1_201612_p4_q18",
+      "level": "N1",
+      "exam_id": "201612",
+      "order": 18,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで医者が話しています。年を重ねるにつれて、体の様々な所に老化の症状が現れます。日も例外ではありません。レンズの役割をしている部分の弾力性が低下すると、この部分の厚みを変えることが難しくなり、目のピントを調節する機能が徐々に衰えます。近くの物がぼやけて見えるようになり無理して見ようとすることで、目が疲れやすくなります。目の調節機能の衰えを止める方法はありませんが、日の筋肉を鍛え、血液の流れをよくすることで目の疲れの症状を緩和することができます。また、目に負担をかけないためにも、必要に応じてメガネを掛けるなどするとよいでしょう。医者は何について話しています。 1. 目の老化現象とその対処のしかた2. 目が疲れた時の症状3. 目の健康状態をチェックする方法4.症状にあったメガネの選び方"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Uq7kO9tHvPNKPsAVJrvJRM8_TJDqwj5J/preview",
+        "audio_drive_id": "1Uq7kO9tHvPNKPsAVJrvJRM8_TJDqwj5J"
+      }
+    },
+    {
+      "id": "n1_201612_p4_q19",
+      "level": "N1",
+      "exam_id": "201612",
+      "order": 19,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 講演会で男の人が話しています。私は長年鮭の生態を調査研究してきました。鮭は川で生まれ、遠く離れた海で育ち、また生まれた川に帰って産卵し、その一生を終えます。 川にはその川ごとの特有の匂いがあります。これまでの調査から鮭は川に帰る際、一つは川の匂いを頼りとしていることがあきらかになっています。しかし、雄は何千キロも離れた海まで移動するため、川の匂いだけを頼りにしているとは考えにくいのです。まだ明らかにされていないこともありますが。太陽の位置をもとに、現在の位置を把握するなど、いくつかのことを併用していると考えられています。 男の人は主に何について話しています。 1.鮭が川から海へ移動する理由2.鮭が生まれた所に戻る方法 3.誰が好む川の匂いの特徴4.誰が育つ川の環境を保護する必要性"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Uq7kO9tHvPNKPsAVJrvJRM8_TJDqwj5J/preview",
+        "audio_drive_id": "1Uq7kO9tHvPNKPsAVJrvJRM8_TJDqwj5J"
+      }
+    },
+    {
+      "id": "n1_201707_p4_q13",
+      "level": "N1",
+      "exam_id": "201707",
+      "order": 13,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で、女の学生と男の学生が話しています。 \n女:テレビで見たんだけどね、変わった病院があるみたいだよ。美術館みたいに、廊下にも病室にも絵がかけてあって、病室の壁も白じゃなくて、オレンジやピンクなんだって。 \n男:へえ、そんな病院があるんだ。 女:うん。職員からは、そんなことに使うお金があったら、医療機器をもっと充実させてほしいって声もあるらしいけど、患者さんからの評判にはいいみたいで、確かに、映像を見てると、表情がいきいきしてるなあって思った。 \n男:へえ。 女:ほかにもね、院内で、患者も参加して、演奏会やファッションショーを開いたり、医療行為以外の形で、他者さんたちが元気になるようないろんな活動をしてるらしいよ。 \n男:えっ。他者も出るわけ?僕だったら、それがストレスになりそう。 女:はじめは尻ごみしてた人も心待ちにするようになるんだって。 \n女の学生はこの病院の取り組みについて、どのように言っていますか。 1. 患者の気持ちが明るくなってよい 2. 医療機器の充実につながってよい\n3. 患者参加型の治療は逆効果だ4. 治療としての効果は期待できない"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1lrm5pRSknrqHyFhyX1BTCe-LOZIgN5ht/preview",
+        "audio_drive_id": "1lrm5pRSknrqHyFhyX1BTCe-LOZIgN5ht"
+      }
+    },
+    {
+      "id": "n1_201707_p4_q14",
+      "level": "N1",
+      "exam_id": "201707",
+      "order": 14,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで男の人が話しています。\n男:よく行くすし屋の主人が言ってたんですけど、あっ、この店は仕事帰りのサラリーマンでいつもにぎわってるんですけどね。お店に来る最近の若い人たちは仕事以外で上司と付き合いたくないっていう人が多いらしいんですよ。まあ、仕事の後で食事などに一緒に行きたくないってことですよね。あと、年賀状のやり取りなんかも、極力したくないらしいですよ。\nプライベートな話をすることもないようで、私もその店で、 上司と部下らしき人が一緒に来ているのを見たことがありますけど、あの人たちも、言葉は悪いですけど、上司としぶしぶ付き合ってるってこ となんですかね。 \n男の人は何について話していますか。 1. サラリーマンに人気のお店2. 退社後のサラリーマンの時間の使い方 3. 職場におけるコミュニケーションの大切さは 4.今の若者の上司との付き合い方"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1lrm5pRSknrqHyFhyX1BTCe-LOZIgN5ht/preview",
+        "audio_drive_id": "1lrm5pRSknrqHyFhyX1BTCe-LOZIgN5ht"
+      }
+    },
+    {
+      "id": "n1_201707_p4_q15",
+      "level": "N1",
+      "exam_id": "201707",
+      "order": 15,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで専門家が話しています。\n女:日本には、農村地域などに屋敷林といって、家の周りに植えられた人工的な林があります。強い季節風から家屋を守ったり、枝や幹を木材として、生活の中で使ったりという機能がありました。\nしかし、人々の暮らしが近代化するのに伴い、その必要性は徐々に薄れ、町の開発などによって、減少してきました。各地に残っている屋敷林は、現代では、緑の豊かさやその地域の代表的な景観として価値のあるものとなっています。 \n専門家は何について話していますか。 1. 屋敷林の役割の変化2. 屋敷林を保存する活動 3. 地域による屋敷林の特徴\n4. 屋敷林の跡地の利用法"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1lrm5pRSknrqHyFhyX1BTCe-LOZIgN5ht/preview",
+        "audio_drive_id": "1lrm5pRSknrqHyFhyX1BTCe-LOZIgN5ht"
+      }
+    },
+    {
+      "id": "n1_201707_p4_q16",
+      "level": "N1",
+      "exam_id": "201707",
+      "order": 16,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社の会議で、女の人と部長が話しています。 女:今度出す清涼飲料水の宣伝用ポスターの案は今お話ししたとおりなんですが、部長いかがでしょうか。 \n男:このポスターの言葉、広告としてはおもしろいし、若者の心もつかむだろうけどね。確かに、今回の新商品は若者を意識して、ラベルも開発してきたんだけど、ポスターをここまで若者寄りにしていいんだろうか。 \n女:はあ。 男:売り上げを考えると、若者に寄りすぎず、広告はもう少し幅広い層を意識した表現のほうがいいんじゃないかな。そうしないと、売り上げ目標の達成は難しいと思うんだ。 \n女:そうですか。 男: 商品のラベルとも印象が違いすぎるしね。もしこの表現にするなら、商品のラベルなんかも、もっと若者向けにかえていくぐらいじゃないとだめだと思うけど。今からそれが可能かというとね。 \n女:確かに、そうですね。 部長はどのような意見ですか。 1. ポスターと商品のラベルを変更する 2. ポスターも商品のラベルも変更しない\n 3. ポスターは変更するが、商品のラベルは変更しない4. ポスターは変更しないが、商品のラベルは変更する"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1lrm5pRSknrqHyFhyX1BTCe-LOZIgN5ht/preview",
+        "audio_drive_id": "1lrm5pRSknrqHyFhyX1BTCe-LOZIgN5ht"
+      }
+    },
+    {
+      "id": "n1_201707_p4_q17",
+      "level": "N1",
+      "exam_id": "201707",
+      "order": 17,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 5番:ラジオでアナウンサーが話しています。\n女:ペットを飼う一人暮らしの高齢者が増えており、家族のように頼りにしている人も多いようです。一方で、飼い主が急に入院などをしなければならなくなった場合、預け先などに困るというようなケースも増えています。\nこのような事情を背景に、現在様々な取り組みが始まっています。ある地域では、ボランティアが散歩や餌やりを代行したり、獣医がペットを飼う高齢者世帯を定期的に訪問し、ペットの診察を行ったりしているそうです。 \nアナウンサーは何について話していますか。 1. ペットを飼う高齢者の割合2. ペットを長生きさせる工夫 3. 獣医が不足している地域の状況\n4. ペットを飼う高齢者への支援体制"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1lrm5pRSknrqHyFhyX1BTCe-LOZIgN5ht/preview",
+        "audio_drive_id": "1lrm5pRSknrqHyFhyX1BTCe-LOZIgN5ht"
+      }
+    },
+    {
+      "id": "n1_201707_p4_q18",
+      "level": "N1",
+      "exam_id": "201707",
+      "order": 18,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビである会社の人事部長が話しています。\n女:日本では正規雇用の場合、副業を禁止している会社が多いんですが、わが社では、社員に多角的な視点を持ってもらおうと、2年前から、本業以外に仕事を持つことを推奨しています。\n今や社員の三分の二が、退社後や週末になんらかの仕事にかかわっています。多様な経験をしていることで、以前と比較して、会議で自発的かつ活発に意見が出されるようになり、業績の向上にもつながっていると思います。\nまた個人個人が時間というものの価値を自覚したことで、残業時間も削減されました。 部長は何について話していますか。 1. 副業を禁止する理由\n2.副業が本業にもたらす効果 3.労働者の権利を守る取り組み4. 労働時間を削減する努力"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1lrm5pRSknrqHyFhyX1BTCe-LOZIgN5ht/preview",
+        "audio_drive_id": "1lrm5pRSknrqHyFhyX1BTCe-LOZIgN5ht"
+      }
+    },
+    {
+      "id": "n1_201712_p4_q13",
+      "level": "N1",
+      "exam_id": "201712",
+      "order": 13,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで緑市の職員が話しています。 女:緑市ではここ数年、伝統的な建築技法で作られた古い民家を購入したり、借りたりする人が急増しています。家の外観や構造を維持しつつ、 中を改築して、住居や店舗などにするんですね。古い建築物には独特な味がありますし、放置されていた空き家が再生することで、防犯上の不 安も解消されます。また将来的には、そのような民家が多い地域で、昔の町並みを復元し、それを観光資源として、町を活性化させることも検 討しています。改築にはそれなりに手間もかかりますが、それを上回るものがあると言えそうです。 市の職員は、何について話していますか。 \n1. 古い民家を改築しないで保存する意義\n2. 古い民家の住みやすさ 3. 古い民家を再利用するメリット\n4. 古い民家を再生することの難しさ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Erm74o6LLt9e95ufoAXgHrzyJ7EPxaLa/preview",
+        "audio_drive_id": "1Erm74o6LLt9e95ufoAXgHrzyJ7EPxaLa"
+      }
+    },
+    {
+      "id": "n1_201712_p4_q14",
+      "level": "N1",
+      "exam_id": "201712",
+      "order": 14,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 電話で女の人と男の人が話しています。 女:はい。青空自動車の伊藤です。 男:もしもし、いつもお世話になっております。太陽製作所の渡辺です。 \n女:あ、渡辺さん、お世話になっております。 男:昨日ご注文いただきました部品の納期と価格の件でご連絡しました。実は、このところの原材料や原油価格の高騰で、部品の生産が難航していまして。大変申し訳ありませんが、今月中旬という納期のご希望にはお応えできそうにないんですが。 \n女:そうですか。 男:ただ、めどは立ちつつありますので、今月末にはお届けできそうです。それから、取引価格の値引きのご要望ですが。 女:はい。 \n男:こちらも、原材料費が値上がりしているため、大変厳しい状況ではございますが、納期の件、ご了承いただけましたら、ご希望通りを取引させていただきます。 \n女:わかりました。では社内で検討して、後ほどご連絡いたします。男の人は、部品の納期と価格について、何と言っていますか。 1. 納期も価格も希望に応えられる\n2.納期も価格も希望に応えられない3. 納期だけ希望に応えられる4. 価格だけ希望に応えられる"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Erm74o6LLt9e95ufoAXgHrzyJ7EPxaLa/preview",
+        "audio_drive_id": "1Erm74o6LLt9e95ufoAXgHrzyJ7EPxaLa"
+      }
+    },
+    {
+      "id": "n1_201712_p4_q15",
+      "level": "N1",
+      "exam_id": "201712",
+      "order": 15,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで女の人が話しています。\n女: 日本では古くから「ツバメが低く飛ぶと雨が降る」と言われてきました。今でこそ、これは科学的に明らかになっていますが、あっ、つ まり、雨雲が近づき、湿度が上がると。ツバメのえさとなる羽虫が高く飛べなくなるためなんですね。\nでも、まだ気象学もない時代に、目の前の自然現象から一定の法則を見出す当時の人の力には、感心させられます。昔は、天候や天気が人におよぼす影響が今より大きかったことも理由なのでしょうが。\n微かな変調から真実を発見する能力の高さは現代の私たちとは大違いですね。 女の人が伝えたいことは何ですか。 1. 気象学の進歩の速さ\n2. 昔の人の観察力の鋭さ 3.気候や天気が生物に与える影響\n4. 言い伝えを検証することの大切さ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Erm74o6LLt9e95ufoAXgHrzyJ7EPxaLa/preview",
+        "audio_drive_id": "1Erm74o6LLt9e95ufoAXgHrzyJ7EPxaLa"
+      }
+    },
+    {
+      "id": "n1_201712_p4_q16",
+      "level": "N1",
+      "exam_id": "201712",
+      "order": 16,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で先生が話しています。\n男:昆虫の中には、例えば、蝶や蜂、蛾など、幼虫のころと成長した後で、その形態が大きく異なるものがいます。これらの昆虫は、幼虫の時は、括れのない長い胴体に短い足といった原始的で単純な外見をしているのですが、これは、成長するための栄養を体内にできるだけ多く取り込み、蓄えるのにとても適した形なのです。\nしかし、いったん成長し、生殖能力が備わると、今度は繁殖が生存の目的となるため、交配相手を有利に探せるよう、より広い範囲を移動することができる羽を手に入れるというわけです。 先生の話のテーマはなんですか。 1. 昆虫の種類による移動範囲の違い\n2.昆虫の成長に必要な栄養 3. 昆虫の繁殖の仕方4. 昆虫の形の変化とその理由"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Erm74o6LLt9e95ufoAXgHrzyJ7EPxaLa/preview",
+        "audio_drive_id": "1Erm74o6LLt9e95ufoAXgHrzyJ7EPxaLa"
+      }
+    },
+    {
+      "id": "n1_201712_p4_q17",
+      "level": "N1",
+      "exam_id": "201712",
+      "order": 17,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 新入社員の研修会で、講師が話しています。\n女:小売店の多くでは、客が店の中をどのように歩くかを意識して、店内のレイアウトを決めています。例えば、スーパーの多くでは、客に店内を一周歩かせるために、入り口から壁ぞいにぐるっと購買率が高い食品を陳列しています。そうすることで、客は自然と長い距離を歩くことになり、\n目的以外の商品も目にしたり手に取ったりする機会が増え、それが購入の促進につながるのです。これはスーパーに限ったことではなく、ええ、例えば、家電販売店でも同様のことが言えますが、家電販売店の場合は、スーパーとは多少異なり、客の関心が高い商品を店の入り口から遠い奥に置くことで、\n売り上げアップを図っているところが多く見受けられます。講師の話のテーマはなんですか。 1. 収益を上げるための商品の配置\n2. 買い物をしやすくするための店の工夫 3. 購買率が高い商品の見分け方\n4. スーパーと家電販売店の接客の違い"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Erm74o6LLt9e95ufoAXgHrzyJ7EPxaLa/preview",
+        "audio_drive_id": "1Erm74o6LLt9e95ufoAXgHrzyJ7EPxaLa"
+      }
+    },
+    {
+      "id": "n1_201712_p4_q18",
+      "level": "N1",
+      "exam_id": "201712",
+      "order": 18,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 学の授業で先生が話しています。\n男:ええ、生活排水などによって海に過度な栄養成分が流入すると、微生物の増殖が進み、海水の汚染が進行します。そこで、微生物増殖の抑制が重要なんですが、その助けとなっているのが、かきという貝です。\nフライにしたり、鍋料理に入れるとおいしいですよね。かきは海中の微生物を主な餌としていて、海水を体内に取り込んでは、餌を演しとり、澄んだ水を吐き出すんです。一匹につき、一日 200リットルもの海水を濾過するので、濁った海水の掃除屋としてかきを養殖している地域もあります。\nまあ、こういう環境で育ったかきは、食用には向かないそうですがね。 先生は、何について話していますか。 1. かきの成育に適した水質\n2.かきによる水質改善作用 3. かきの養殖に必要な水の量\n4. 微生物の増殖によるかきの危機"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Erm74o6LLt9e95ufoAXgHrzyJ7EPxaLa/preview",
+        "audio_drive_id": "1Erm74o6LLt9e95ufoAXgHrzyJ7EPxaLa"
+      }
+    },
+    {
+      "id": "n1_201807_p4_q13",
+      "level": "N1",
+      "exam_id": "201807",
+      "order": 13,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話しています。 女:見て見て。昨日新しいスカーフを買ったの。 \n男:おお、きれいな色だね。 女:ありがとう。週末に街を歩いてて見つけて、つい買っちゃった。 \n男:衝動買いしたのか。要らないもの買って、後悔したりしたことない? \n女:うん、実は、直感で選んだ服ほど長く着てるんだよね。いろいろ考えてから買うこともあるんだけど、そういうのはそこまで愛着がわかないっていうか。 \n男:そういわれると、ぼくも思い当たることあるなあ。 女:その場で即断できちゃうものって、それだけひきつけるパワーがあるんじゃない。人にも一目ぼれというか、会った瞬間に何か感じる人っているでしょう。それと同じ。\n 女の人が言いたいことは何ですか。 1. 必要がないものを買うと後悔する\n2.急いで買うと失敗する 3. 迷わずに買ったものは飽きない\n4. よく考えて買ったものは長く使える"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/18E3XpOvsln01_oPyv9XfJxKTQ3-YMLGl/preview",
+        "audio_drive_id": "18E3XpOvsln01_oPyv9XfJxKTQ3-YMLGl"
+      }
+    },
+    {
+      "id": "n1_201807_p4_q14",
+      "level": "N1",
+      "exam_id": "201807",
+      "order": 14,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーが話しています。\n女:トラックに生鮮食料品や雑貨などを載せて移動しながら販売する移動式サービスがありますね。買い物に不便な場所などで非常に喜ばれていますが。\n実はいくつかの銀行でも同様のサービスを始めています。トラックにATMの機械を積んで窓口業務をする人もいっしょに移動するのです。\nもともとは災害時の対応として始められたものでしたが、銀行のない地域に住んでいる人の不便だという声を受けて、\n災害時以外にも、銀行のない地域を回るようにしたとのことです。今まだ限られた地域での運用ですが、これらの銀行としては、サービスを向上させ、ほかの銀行との差別化を図りたいと考えているそうです。\nアナウンサーは何について話していますか。\n1.いろいろな移動式サービスの種類  2. 災害に備えた地域の取り組み 3. 銀行が移動式サービスを始めたこと\n4. 銀行同士の競争が激しくなっていること"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/18E3XpOvsln01_oPyv9XfJxKTQ3-YMLGl/preview",
+        "audio_drive_id": "18E3XpOvsln01_oPyv9XfJxKTQ3-YMLGl"
+      }
+    },
+    {
+      "id": "n1_201807_p4_q15",
+      "level": "N1",
+      "exam_id": "201807",
+      "order": 15,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでみどり市の市長が話しています\n男:わがみどり市の桜並木は多くの観光客が訪れる大切な観光資源です。ところが、昨年の春より、一部の桜に病気が発生しています。何とか伐採せずにすむ方法を模索しておりましたが、ほかの木への感染が予想以上にはやく、対応が後手に回ってしまいました。毎年開催している桜祭りも、今年は中止を検討しています。新しく木を植えるためにも、木を切ることは避けられないと考えております。 \n市長は何について話していますか。 1. 桜祭りに来る客を増やすための対策\n2. 桜の木の病気に対する対応 3. 桜の木を切ることに反対する運動\n4. 桜の木を新たに植える取り組み"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/18E3XpOvsln01_oPyv9XfJxKTQ3-YMLGl/preview",
+        "audio_drive_id": "18E3XpOvsln01_oPyv9XfJxKTQ3-YMLGl"
+      }
+    },
+    {
+      "id": "n1_201807_p4_q16",
+      "level": "N1",
+      "exam_id": "201807",
+      "order": 16,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で先生が話しています。\n男:麦は昔から世界各地で様々な食品の原料として使われてきました。最近ある研究チームが世界各地の野生の麦と栽培されている麦のDNA の配列を比較しました。その結果現在世界で栽培されている麦がヨーロッパとアフリカに挟まれた地域の野生の品種に近いことを突き止めました。\nもともと野生の麦は実が落ちやすく栽培には向かないのですが、実が落ちにくい突然変異の麦がこの地域で生まれ、それが世界各地で栽培 されるようになったと考えられます。\n先生は何について話していますか。 1. 現在栽培されている麦の始まり\n2. に関する研究の展望 3. 麦を分類する方法\n4. 麦の突然変異の仕組み"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/18E3XpOvsln01_oPyv9XfJxKTQ3-YMLGl/preview",
+        "audio_drive_id": "18E3XpOvsln01_oPyv9XfJxKTQ3-YMLGl"
+      }
+    },
+    {
+      "id": "n1_201807_p4_q17",
+      "level": "N1",
+      "exam_id": "201807",
+      "order": 17,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 取引先の会社で広告代理店の女の人がプレゼンテーションをしています。\n女:このたびは御社の広告キャンペンをお任せいただきまして、ありがとうございます。来期はウェブを中心に行う方向でお考えとのことでしたが、私どもとしましては、この商品の購入者が多く利用するメディアを中心にしたキャンペンをご提案したいと思います。\nウェブは、またはテレビコマーシャルも効果的な広告媒体ではあります。ただ御社の商品を利用している方の多くは高齢の方です。ほかの世帯に比べて、新聞をよく読んでいます。\nもちろん予算を分配してウェブやテレビコマーシャルを制作すろことも考えられますが、限られた予算を集中させたほうが効果を期待できると思います。\n女の人は広告についてどのようにすべきだと言っていますか。 1. ウェブを中心に行うべきだ\n2.ウェブとテレビで行うべきだ 3. 新聞とウェブとテレビで行うべきだ\n4. 新聞に絞って行うべきだ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/18E3XpOvsln01_oPyv9XfJxKTQ3-YMLGl/preview",
+        "audio_drive_id": "18E3XpOvsln01_oPyv9XfJxKTQ3-YMLGl"
+      }
+    },
+    {
+      "id": "n1_201807_p4_q18",
+      "level": "N1",
+      "exam_id": "201807",
+      "order": 18,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 動物保護団体のイベントで男の人が話しています。\n男:犬を引き取りたいけど、自分が年をとっていて、いつまで面倒を見られるかわからないから無理だと、嘆くのを聞きますが、そんなことはないと思うのです。\n私は犬が大好きで、これまでこちらの団体から十匹以上を引き取ってきました。皆捨てられて保護された犬たちです。私も70 をすぎ、何匹も面倒を見ることはできませんから、いつも一匹ずつ向き合っています。\nなのに、なぜ10匹もと思われますよね。それは高齢や病気の犬を選んで引き取っているからです。もちろんかわいい子犬を見て引き取りたいと思ったことはあります。\nでも、70 をすぎた私が子犬を引き取ったら、その犬がまた一人ぼっちになる可能性もありますからね。そんな無責任なことはできません。それなら、私でもしっかりと役割を果たせる犬をもらいたい、そういうことです。\n男の人が言いたいことは何ですか。 1. 無責任に犬を捨ててはいけない\n2.高齢者に合った動物保護の仕方がある 3. 子犬も高齢の犬も同様に保護すべきだ\n4.犬は高齢者に癒しを与えてくれる"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/18E3XpOvsln01_oPyv9XfJxKTQ3-YMLGl/preview",
+        "audio_drive_id": "18E3XpOvsln01_oPyv9XfJxKTQ3-YMLGl"
+      }
+    },
+    {
+      "id": "n1_201812_p4_q13",
+      "level": "N1",
+      "exam_id": "201812",
+      "order": 13,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": null,
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/15nWp08qaacSbjlMqjTCdINASwokksN2p/preview",
+        "audio_drive_id": "15nWp08qaacSbjlMqjTCdINASwokksN2p"
+      }
+    },
+    {
+      "id": "n1_201812_p4_q14",
+      "level": "N1",
+      "exam_id": "201812",
+      "order": 14,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": null,
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/15nWp08qaacSbjlMqjTCdINASwokksN2p/preview",
+        "audio_drive_id": "15nWp08qaacSbjlMqjTCdINASwokksN2p"
+      }
+    },
+    {
+      "id": "n1_201812_p4_q15",
+      "level": "N1",
+      "exam_id": "201812",
+      "order": 15,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/15nWp08qaacSbjlMqjTCdINASwokksN2p/preview",
+        "audio_drive_id": "15nWp08qaacSbjlMqjTCdINASwokksN2p"
+      }
+    },
+    {
+      "id": "n1_201812_p4_q16",
+      "level": "N1",
+      "exam_id": "201812",
+      "order": 16,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/15nWp08qaacSbjlMqjTCdINASwokksN2p/preview",
+        "audio_drive_id": "15nWp08qaacSbjlMqjTCdINASwokksN2p"
+      }
+    },
+    {
+      "id": "n1_201812_p4_q17",
+      "level": "N1",
+      "exam_id": "201812",
+      "order": 17,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/15nWp08qaacSbjlMqjTCdINASwokksN2p/preview",
+        "audio_drive_id": "15nWp08qaacSbjlMqjTCdINASwokksN2p"
+      }
+    },
+    {
+      "id": "n1_201812_p4_q18",
+      "level": "N1",
+      "exam_id": "201812",
+      "order": 18,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": null,
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/15nWp08qaacSbjlMqjTCdINASwokksN2p/preview",
+        "audio_drive_id": "15nWp08qaacSbjlMqjTCdINASwokksN2p"
+      }
+    },
+    {
+      "id": "n1_201907_p4_q13",
+      "level": "N1",
+      "exam_id": "201907",
+      "order": 13,
+      "source_num": 1,
+      "prompt_text": "1 番",
+      "prompt_html": "1 番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の先生が授業で話しています。 女:コンピューターが話し言葉を瞬時に他の言語に翻訳してくれる音声翻訳技術が向上し、外国語ができなくても、異なる言語を話す人とのコミュニケーションが可能になってきました。では、こんな時代に外国語を学ぼうという人はいるのでしょうか。他の言語を学ぶことはその文化を知ること。ひいては、自分の言葉や文化を捉え直すきっかけともなります。未知の言語に触れて初めて気づくことも多いでしょう。機械任せにせず、学 んだ言葉でコミュニケーションが取れることは、喜びであり、人生を豊かにしてくれるものです。\n先生は何について話していますか。 1 音声翻訳技術の可能性\n2 コミュニケーションカの高め方 3 外国語を学ぶことの意味 4 自分の言葉を見直すことの重要性"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1My3wVIne3td6VA5YGNLXmQ3IoFMn7WY1/preview",
+        "audio_drive_id": "1My3wVIne3td6VA5YGNLXmQ3IoFMn7WY1"
+      }
+    },
+    {
+      "id": "n1_201907_p4_q14",
+      "level": "N1",
+      "exam_id": "201907",
+      "order": 14,
+      "source_num": 2,
+      "prompt_text": "2 番",
+      "prompt_html": "2 番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 留守番電話に、自動車の修理会社の人からメッセージが入っています。 男:森田カーツの渡辺です。ご依頼のあったお車のエアコンの修理の件でお電話しました。状 態を確認しまして、やはり一部部品を取り替えることになりましたが。あいにく在庫を切らしておりまして、メーカーから取り寄せております。ええ、お車の状態も確認させていただきましたが、エンジンやタイヤなどのコンディションは良好(りょうこう)でした。先日、あさっての午前中にお引渡しとご案内しましたが、部品が届くまであと数日かかる見込みです。改めてご連絡差し上げます。 \nこのメッセージで言いたいことは何ですか。 1車の修理が完了した 2 車に修理が必要なところが見つかった 3 車の修理完了が予定より遅れる 4 部品を交換してもいいか教えてほしい"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1My3wVIne3td6VA5YGNLXmQ3IoFMn7WY1/preview",
+        "audio_drive_id": "1My3wVIne3td6VA5YGNLXmQ3IoFMn7WY1"
+      }
+    },
+    {
+      "id": "n1_201907_p4_q15",
+      "level": "N1",
+      "exam_id": "201907",
+      "order": 15,
+      "source_num": 3,
+      "prompt_text": "3 番",
+      "prompt_html": "3 番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで、レポータが市役所の男の人にインタビューをしています。 \n女:今日は川田市で移住者への支援を担当していらっしゃる鈴木さんにお話を伺います。川田市に移住してくる人が増えているそうですが、 男:ええ、人口減少の解決策として、十年前から、県外から川田市に移住してくる人を積極的に支援しているんですが。最近は、三十代から四十代の方が、ご家族で移住してくるケースが増えてきています。 \n女:そうですか。 男:以前は地方移住というと、退職後、田舎でのんびり暮らしたいという人が多かったんですが。今は就業を希望する人が多く、移住後の仕事を見つけられるかどうかが課題となっています。移住してよかったと思っていただくには、経済的に安定した生活が必要ですから。 \n女:確かにそうですね。 男:市としても、さまざまな面からサポートをしています。川田市のような経済規模の小さいところでは、業種(ぎょうしゅ)や職種に限りはありますが、積極的に仕事を斡旋(あっせん)しています。飲食店などご自身で起業するケースも少なくないです。そういう方には、地元の生産者や商店街の方を紹介したりすることもあります。 \n女:へえ、そうなんですか。地元の活性化にも繋がりそうですね。 男の人は何について話していますか。 1川田市の人口減少による経済への影響 2 川田市の移住する人のための支援策 3 川田市の移住する人の高齢化 4 川田市への移住者に適した仕事"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1My3wVIne3td6VA5YGNLXmQ3IoFMn7WY1/preview",
+        "audio_drive_id": "1My3wVIne3td6VA5YGNLXmQ3IoFMn7WY1"
+      }
+    },
+    {
+      "id": "n1_201907_p4_q16",
+      "level": "N1",
+      "exam_id": "201907",
+      "order": 16,
+      "source_num": 4,
+      "prompt_text": "4 番",
+      "prompt_html": "4 番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 市民講座で講師が話しています。 女:まだ食べられるのに捨てられてしまう食品を食品ロスといいます。流通プロセスや各過程 で大量に発生していて、今大きな問題となっています。食品メーカーやスーパーなども、この問題に真剣に取り組んでいますが。その対策の一つが賞味期間の長期化です。賞味期間が短いために売れ残ったり、廃棄されたりすることを防ごうというのです。メーカーは食品の劣化の元凶となる酸素を排除しようと、食品の製造工程に工夫をしたり、容器を改良したりしています。また、スーパーなどでは、賞味期限間近の商品を格安で販売し、売残りが出ないようにしているところも増えています。 \n講師は何について話していますか\n1食品ロスを防ぐための企業の努力 2賞味期間に対する消買者の意識 3酸素が食品を劣化させる仕組み 4 新しい食品容器の開発"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1My3wVIne3td6VA5YGNLXmQ3IoFMn7WY1/preview",
+        "audio_drive_id": "1My3wVIne3td6VA5YGNLXmQ3IoFMn7WY1"
+      }
+    },
+    {
+      "id": "n1_201907_p4_q17",
+      "level": "N1",
+      "exam_id": "201907",
+      "order": 17,
+      "source_num": 5,
+      "prompt_text": "5 番",
+      "prompt_html": "5 番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 講演会で男の人が話しています。 男:山林は自然のまま放置するのではなく、木を適切に伐採したり、保護したり、常時手入れをする必要がありますが、近年林業に従事する人が高齢化しています。林業の仕事は地道で危険も伴うイメージがあるため、後継者が見つからないという現状があり、このままでは衰退していくことが懸念されます。林業のイメージを変え、魅力を広くアピールしていくことが今後の課題でしょう。林業を支える若者を増やし、育成していく必要があります。 \n男の人は何について話していますか。 1山林を管理する方法 2 林業における人材確保の必要性 3 林業の後継者育成の方法 4 若者にとっての林業の魅力"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1My3wVIne3td6VA5YGNLXmQ3IoFMn7WY1/preview",
+        "audio_drive_id": "1My3wVIne3td6VA5YGNLXmQ3IoFMn7WY1"
+      }
+    },
+    {
+      "id": "n1_201907_p4_q18",
+      "level": "N1",
+      "exam_id": "201907",
+      "order": 18,
+      "source_num": 6,
+      "prompt_text": "6 番",
+      "prompt_html": "6 番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーが東電機という会社について話しています。 女:電機メーカーの東電機がパソコン事業のすべてを業務提携している西山に移行する方針を打ち出しました。東電機は五年前、パソコンの開発製造で急成長中の西山と業務提携を開始しました。以来、パソコンの製造は西山の工場に委託してきましたが、今回、パソコンの経営戦略は西山のほうが優れていると判断し、製造だけでなく、新製品の企画から販売までのすべてを西山に委(ゆだ)ねる方針です。東電機としては今まで弱点(じゃくてん)だった海外向けパ ソコンの開発も、西山のノーハウで加速したい考えです。 \nアナウンサーは東電機の何について話していますか。1 新製品の販売開始 2 業務提携している会社との合併 3 パソコン事業の方針転換 4海外でのパソコンの製造"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1My3wVIne3td6VA5YGNLXmQ3IoFMn7WY1/preview",
+        "audio_drive_id": "1My3wVIne3td6VA5YGNLXmQ3IoFMn7WY1"
+      }
+    },
+    {
+      "id": "n1_201912_p4_q13",
+      "level": "N1",
+      "exam_id": "201912",
+      "order": 13,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで女の人が話しています。女:近年、海外に出かける若者が以前より減っているそうです。アルバイト代やボーナスをもらっても将来に備えて貯金する堅「実派が多いとか。計画的でいいと思いますが、ちょっと残念な気がします。私は20代のころ、一年かけて世界一周旅行に出かけ ました。体一つで言葉も宗教も違う、いわゆる異文化の中に飛び込んでいったんです。見るもの、出会う人、すべでが新鮮でわくわくする一方、コミュニケーションを取ることの難しさも痛感したものです。こうした若い時の異文化体験は人を大きく成長させ、その後の人生の糧となります。若い人には、将来の自分に投資してほしいと思います。女の人が若い人に伝いたいことはどのようなことですか。1.将来に備えて貯蓄するべきだ2.確実な投資の方法を学ぶべきだ3.若い時の外国語学習は大切だ4.若い時の異文化体験は大切だ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1unSTrjDEvaZHEOQdQbrDjHk65A6oI69M/preview",
+        "audio_drive_id": "1unSTrjDEvaZHEOQdQbrDjHk65A6oI69M"
+      }
+    },
+    {
+      "id": "n1_201912_p4_q14",
+      "level": "N1",
+      "exam_id": "201912",
+      "order": 14,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の人と女の人が話しています。男:僕、ニュースはいつもインターネットのニュースサイトで見てたんだけど。たまに駅で朝刊を買って読んでるうちに、新聞に目覚めちゃって、十年ぶりに今はうちでとってるんだ。女:へえ。インターネットのほうが、すぐ記事を検索できるし、便利じゃない?男:まあ、そういう側面もあると思うけど、ある時、自分から見ようとしないニュースの中に、見落としとか思わぬ拾い物があるんじゃないかって思って、紙面だといくつもの記事が同時に見渡せるし、片隅にふと気になるニュースを見つけたりして、記事のほうから目に飛び込んでくるっていうか。女:確かに、インターネットのニュースサイトだと、記事とのそういう出会い方はね。男:それに、各紙が情報の審議に責任をもって発信しているわけだから、ネットの情報がすべて信頼できないとまでは言わないけど、その点もね。男の人は何について話していますか。1.改めて新聞を読むことにしたわけ2.インターネットニュースの便利さ3.毎日、新聞を読むことの大切さ4.おすすめのニュースサイト"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1unSTrjDEvaZHEOQdQbrDjHk65A6oI69M/preview",
+        "audio_drive_id": "1unSTrjDEvaZHEOQdQbrDjHk65A6oI69M"
+      }
+    },
+    {
+      "id": "n1_201912_p4_q15",
+      "level": "N1",
+      "exam_id": "201912",
+      "order": 15,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオでアナウンサーが話しています。女:海の歌や、真冬のレストランなどの流行歌で知られる田中一郎さんが亡くなりました。89歳でした。田中さんは多くの歌手に作品を提供し、かつかつの流行歌を生み出しました。まさに言葉の芸術家でした。作品はどれも力強く、言葉の一つ一つが人々に勇気や希望を与えてくれました。その作品はこれからも多くの人々に歌え継がれていくことでしょう。何についてのニュースでしたか。1.作詞家が亡くなったこと2.作詞家の一生3.流行歌の歌詞4.流行歌の特徴"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1unSTrjDEvaZHEOQdQbrDjHk65A6oI69M/preview",
+        "audio_drive_id": "1unSTrjDEvaZHEOQdQbrDjHk65A6oI69M"
+      }
+    },
+    {
+      "id": "n1_201912_p4_q16",
+      "level": "N1",
+      "exam_id": "201912",
+      "order": 16,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーが人工知能の専門家にインタビューをしています。女:最近、人工知能という言葉をよく耳にするようになりました。人工知能というのは大量のデータを蓄積した機械に推論、学習など人間の知能の働きに近い能力を持たせようとするものですが。男:ええ、製造物流から高齢者の介護まで幅広く役立てられてますし、危険な現場での作業なんかも人工知能を搭載したロボットが行ったりしてますね。女:家庭で組み立てられるコミュニケーションロボットも話題になりましたよね。男:ええ、人工知能が家族一人一人を認識し、会話によって、家族のことを理解し、成長していくというものですね。暮らしを便利にする上では、車のカーナビや自動走行なんかもそうで、生活の身近なところにも入ってきてます。話のテーマはなんですか。1.人工知能はどのように活用されているのか2.人工知能はどうして必要なのか3.人工知能は今後どうなっていくのか4.人工知能はどんな問題を抱えているのか"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1unSTrjDEvaZHEOQdQbrDjHk65A6oI69M/preview",
+        "audio_drive_id": "1unSTrjDEvaZHEOQdQbrDjHk65A6oI69M"
+      }
+    },
+    {
+      "id": "n1_201912_p4_q17",
+      "level": "N1",
+      "exam_id": "201912",
+      "order": 17,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで女の人が話しています。女:歴女っていう言葉を知っていますか。最近、歴史好きの女性を歴女って呼ぶんです。ほかにも、登山が好きな女性を山ガール、相撲好きを相撲女子って、それらの趣味は男性が好むものだと認識されていたからそこに進出していた女性たちをわざわざガールとか女子とかつけて呼ぶんでしょうね。今、このなになに女子っていう言葉がどんどん増えてきているように思います。逆に料理男子とか編み物男子とか、なになに男子っていう言葉もいろいろ出てきてこちらも進出してきてるようです。おそらく、何年か先にはこの女子や男子というのも不要になるんでしょうね。女の人が言いたいことはなんですか。\n1.歴史が趣味だという女性が増えていること2.男性より、女性のほうが趣味が多いこと3.趣味に男女差がなくなってきていること4.趣味を持つ男性が少なくなったこと"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1unSTrjDEvaZHEOQdQbrDjHk65A6oI69M/preview",
+        "audio_drive_id": "1unSTrjDEvaZHEOQdQbrDjHk65A6oI69M"
+      }
+    },
+    {
+      "id": "n1_201912_p4_q18",
+      "level": "N1",
+      "exam_id": "201912",
+      "order": 18,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオでアナウンサーが話しています。女:春の訪れとともに山に積もった雪が溶け始めると、残った雪と山肌が馬の形や鳥の形など様々の模様を作り出します。これを「雪形」と呼びます。「雪形」が見える地域では、昔から、馬が現れたら、田植えをするころだというように作物を作る目安にしてきました。このほかにも、農家の人々が目安とするものとして花の開花などがあります。地域によって目安にする花の種類は異なりますが、それらの花が咲くのを見て、野菜の種を蒔くなどしてきたそうです。「雪形」も、花の開花も、気温などの条件に左右されており、昔から、自然の変化をうまく取り入れ、作物を作ってきたのです。アナウンサーは何について話していますか。1.雪が積もった山の美しさ\n2.天候と作物のできの関係3.雪が花の開花に及ぼす影響4.農作業の時期を見極める知恵"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1unSTrjDEvaZHEOQdQbrDjHk65A6oI69M/preview",
+        "audio_drive_id": "1unSTrjDEvaZHEOQdQbrDjHk65A6oI69M"
+      }
+    },
+    {
+      "id": "n1_202107_p4_q14",
+      "level": "N1",
+      "exam_id": "202107",
+      "order": 14,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 建築事務所で男の人と女の人が話しています。男:小林さん、どう?この間契約したお客さんの家の設計、進んでる?女:それが、困ってるんです。家のイメージがまだ固まっていらっしゃらないみたいで・・・。具体的に決めようとしてもなかなか話が進まなくて・・・男:ふーん。んー、じゃ例えば、小林さんはどんな朝ご飯を食べたい?普段食べてるのじゃなくて、理想な朝ご飯。女:え?突然ですね。そうですね、和食がいいです。白いご飯と味噌汁に焼き魚とか。男:それをどんな部屋で食べたい?女:んー、朝日をたっぷり浴びながら食べたいですね。食卓は大きな窓に面した場所にあると\nいいですね。緑も見えると最高だな。あ、そうか。男:うん、ちょっと角度を変えた質問を投げかけてみると、もっと具体的に考えやすくなるんじゃないかな。女:なるほど、ありがとうございます。男の人は何について話していますか。1.客の希望を聞き出す方法2.理想の家の条件3.食事をする部屋の設計4.新しい家で食べたい朝ご飯"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1gt_mOvRgvzwg6pPh1Do1estWSOJfwgPe/preview",
+        "audio_drive_id": "1gt_mOvRgvzwg6pPh1Do1estWSOJfwgPe"
+      }
+    },
+    {
+      "id": "n1_202107_p4_q15",
+      "level": "N1",
+      "exam_id": "202107",
+      "order": 15,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで女のアナウンサーがりんご農園の男の人にインタビューをしています。女:こちらの農園のりんごは品質の高さに定評があり、生産量も安定していると伺いましたが、何か特別なことがあるんですか。男:やっぱり1番は天候でしょうね。1年の平均気温が10度前後、年間降水量が少ないといったりんご栽培に適した条件を満たしてるんですよ。女:なるほど。でもそういった天候の場所は他にもあると思うんですが・・・男:あとはここの土地ですね。砂利や砂の混じった土壌なので、りんご栽培に向いているんです。うちはそういう条件が整った山の斜面を広い面積で持ってるっていうのはありますね。女:なるほど。男:りんごは作り過ぎると価格が下がるし、量が少ないと需要に応えられない。ビジネスとして考えると、なかなか計画通りにいかないのが難しいところです。うちでは栽培技術の改良にも取り組み、更に安定した量が出荷できるようになってきました。男の人は何について話していますか。1.この農園の歴史2.この農園の将来の経営プラン3.りんご栽培の新しい技術4.りんご栽培がうまくいっている要因"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1gt_mOvRgvzwg6pPh1Do1estWSOJfwgPe/preview",
+        "audio_drive_id": "1gt_mOvRgvzwg6pPh1Do1estWSOJfwgPe"
+      }
+    },
+    {
+      "id": "n1_202107_p4_q16",
+      "level": "N1",
+      "exam_id": "202107",
+      "order": 16,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビの情報番組で女の人が話しています。女:睡眠は記憶に似ているとよく言われます。覚えていなければならないことはすぐ忘れてしまうのに忘れたいことはなかなか忘れられない。眠ってはいけない時には居眠りしそうになるのに眠らなくてはいけないと思うと、どんどん目が冴えてくる。こういうことはよくあること\nです。でも実は目を閉じて静かにしていれば、それだけで体を休めることができるのです。ですから、ことさら眠る必要はないのだと気持ちを楽にすることが重要なのです。そうしていると不思議と眠くなるものなんですよね。女の人はどんなことについて話していますか。1.記憶力を高める方法について2.記憶力と睡眠の違いについて3.睡眠を促す工夫について4.睡眠を妨げる環境について"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1gt_mOvRgvzwg6pPh1Do1estWSOJfwgPe/preview",
+        "audio_drive_id": "1gt_mOvRgvzwg6pPh1Do1estWSOJfwgPe"
+      }
+    },
+    {
+      "id": "n1_202107_p4_q17",
+      "level": "N1",
+      "exam_id": "202107",
+      "order": 17,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで大学の先生が話しています。女:私は海沿いのカニがよく捕れる町で生まれ育ちました。カニの生態にも興味を持ちましたが、港の缶詰工場で大量に廃棄されるカニの殻を見て、有効利用できないかと考えるようになりました。カニの殻の主成分には傷を治したり、皮膚を健康に保ったりする効用があります。ただ、水に溶けにくいことが難点で、薬などへの利用は実現されていませんでした。私は試行\n錯誤の末、殻を煮て、不要な成分を取り除き、細かく粉砕することで加工できるようにしました。現在は企業と協力して、薬や化粧品など、様々な製品への利用法を研究しています。今年はカニの収穫量も多いので研究も進みそうです。先生は何について話していますか。1.カニの缶詰を作る技術2.カニの殻の成分の活用3.カニの生態を調査する難しさ4.カニの収穫量を高める研究"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1gt_mOvRgvzwg6pPh1Do1estWSOJfwgPe/preview",
+        "audio_drive_id": "1gt_mOvRgvzwg6pPh1Do1estWSOJfwgPe"
+      }
+    },
+    {
+      "id": "n1_202107_p4_q18",
+      "level": "N1",
+      "exam_id": "202107",
+      "order": 18,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでサッカー選手が話しています。男:えー、私はこの度、現役生活に終止符を打つことにいたしました。昨年、試合中に負傷してしまい、大きな手術を受けました。必死のリハビリが実って、今シーズン終盤には何とか試合に出場することができ、最後はチーム悲願の優勝を果たすことができました。チームとしては最高の結果を得て、この上ない感動を味わいましたが、個人的に満足のいくプレーができたかといえば、そうではありません。自身が納得のいくプレーができなくなった以上、今後継続していくことは難しいと感じました。怪我をして辛かった時に支えてくれたファンやスタッフの方々、チームメイト、そして家族には感謝の気持ちでいっぱいです。サッカー選手は主に何について話していますか。1.怪我が治って復帰できた喜び2.優勝した時の感動3.引退を決意した経緯\n4.選手を支える人々の大切さ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1gt_mOvRgvzwg6pPh1Do1estWSOJfwgPe/preview",
+        "audio_drive_id": "1gt_mOvRgvzwg6pPh1Do1estWSOJfwgPe"
+      }
+    },
+    {
+      "id": "n1_202107_p4_q19",
+      "level": "N1",
+      "exam_id": "202107",
+      "order": 19,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ホテルの経営会議で女の人が経営の改善について話しています。女:宿泊客が減少し、業績が落ち込んでいる今、経営の改善が必要です。そこで提案したいの\nがホテル内にある直営レストランの見直しです。このレストランは朝食時以外は、ほとんど客の利用がなく、維持費ばかりかかり、経営の負担になっております。レストラン改装などによる客の増加に期待するよりも飲食専門の会社と提携し、 経費を抑える方が得策だと考えます。例えば、1階のレストランをファミリーレストランに委託し、宿泊客には朝食クーポンを渡して、そこを利用してもらうというのはどうでしょうか。これなら直営レストランがなくともサービスの低下にはなりませんし、委託先にとってもホテルの利用客が確実に自分の店の客になるので、双方にメリットがあると言えます。女の人は何を提案していますか。1.レストランの改装2.直営レストランの設置3.飲食専門の会社への業務委託4.宿泊客へのサービスの改善"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1gt_mOvRgvzwg6pPh1Do1estWSOJfwgPe/preview",
+        "audio_drive_id": "1gt_mOvRgvzwg6pPh1Do1estWSOJfwgPe"
+      }
+    },
+    {
+      "id": "n1_202112_p4_q14",
+      "level": "N1",
+      "exam_id": "202112",
+      "order": 14,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学院の授業で先生が話しています。男:今、宇宙で科学の実験をする技術者を募集しています。採用されたら、宇宙に滞在し、実験なとを担当する予定です。応募者が大学院を修了していて、訓練に必要な科学知識と技術力があり、他のメンバーとのコミュニケーション能力が高く、チームとして仕事を行うために、協調性と適応性が必要とのことです。先生は何について話しましたか。1 実験の内容について2 訓練の内容について3 宇宙に滞在する期間について4 応募者に求められる能力について"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1UHC6gO1oSr5JMiFPQEqGvZiaCeyUMNTg/preview",
+        "audio_drive_id": "1UHC6gO1oSr5JMiFPQEqGvZiaCeyUMNTg"
+      }
+    },
+    {
+      "id": "n1_202112_p4_q15",
+      "level": "N1",
+      "exam_id": "202112",
+      "order": 15,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーが話しています。女:山川市は、近年、テレビアニメの舞台となったことで、県外から訪れる人が増えています。観光客の数はこの一年で5倍にもなりました。地域に大きな経済効果をもたらしましたが、一方で、週末は観光客で市内の路線バスは満員となり、道路も渋滞という状況が長く続いています。また、中には、アニメのモデルとなった美しい川を訪れて、遊泳禁止の場所で泳ぐ、河原で花火やばバーベキューをしてゴミを片付けずに帰るといった人がいます。このような状況に対し、市民から苦情の声が寄せられ、市としても、頭を抱えているてということです。アナウンサーは何について話していますか。1 観光客の増加で生じた問題2 観光客を呼び込むための試み3 観光客と市民の交流4 観光客から寄せられた苦情"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1UHC6gO1oSr5JMiFPQEqGvZiaCeyUMNTg/preview",
+        "audio_drive_id": "1UHC6gO1oSr5JMiFPQEqGvZiaCeyUMNTg"
+      }
+    },
+    {
+      "id": "n1_202112_p4_q16",
+      "level": "N1",
+      "exam_id": "202112",
+      "order": 16,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 講演会で建築家が話しています。\n男:昔は、個人の家にも親戚や地域の集めりを行えるような広い部屋がよくありました。玄関を入ってすぐの場所に、客を通す部屋があることも一般的でした。その後、生活様式や社会の変化に伴っさて、新築の際に、そのような部屋を設けることはかなり少なくなりました。最近は、同じ家に住む家族の絆を大切にしたいと考える人が大きくなり、部屋と部屋の仕切りがない間取りにすることが増えています。お互いの時間を尊重しつつも、家族の気配を感じながら、過ごせるような住宅が多くなっています。1 建築家は何について話していますか。2 地域による住宅の違い3 客を迎える部屋の造り4 人々が家で過ごす時間の増加"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1UHC6gO1oSr5JMiFPQEqGvZiaCeyUMNTg/preview",
+        "audio_drive_id": "1UHC6gO1oSr5JMiFPQEqGvZiaCeyUMNTg"
+      }
+    },
+    {
+      "id": "n1_202112_p4_q17",
+      "level": "N1",
+      "exam_id": "202112",
+      "order": 17,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで男の人が話しています。男:雪やこんこ、犬は喜び、庭かけ回る。猫はこたつで丸くなる。と歌うにも歌われていますが、犬はどうして雪が降ると、大喜びしてかけ回るんでしょう。実は、犬は雪だけじゃなくて、家にお客さんが来てもはしゃぎますし。長く雨の日が続いてようやく晴れた日にも大はしゃぎします。つまり、環境が変わった時や、何か新しいできごとが起きた時、気分がこうようするのです。犬は私たちから見て、ちょっとしたことにもオーバーに反応すると言えるでしょう。男の人は主に何について話しましたか。1 犬と猫の歌2 犬の行動\n3 犬と人の関係4 犬と天気の関係"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1UHC6gO1oSr5JMiFPQEqGvZiaCeyUMNTg/preview",
+        "audio_drive_id": "1UHC6gO1oSr5JMiFPQEqGvZiaCeyUMNTg"
+      }
+    },
+    {
+      "id": "n1_202112_p4_q18",
+      "level": "N1",
+      "exam_id": "202112",
+      "order": 18,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで女のアナウンサーと映画監督が話しています。\n女:今回の映画を拝見して感じたことなんですが、映画の中で使われている日常の生活音がとても印象的でした。男:はい、その点は全体を通してこだわったところです。僕もこの映画の主人公のように、18の時に、田舎から東京に出てきたんですけど。初めて家族から離れて、周りにだれも喋り人がいない寂しさに襲われたんです。そんな時、近所の人たちの笑い声や、子どもの遊んでる声とかにすごく癒されたんですよ。女:都会で一人暮らしをしていると、どうしても孤独になりがちですよね。男:そうなんです。 そういう時に聞こてくる人の血が通った音っていうのは聞く側を癒してくれる力があると思うんです。女:一方で現実では隣の家の騒音がトラブルになることもありますよね。男:えー。自分の気持ちが落ち込んでる時は、隣から聞こえてくる掃除機の音とか、煩いなあと思うこともあります。だから、意図的にそういうシーンも入れました。女:それもまたリアルで生きている人間がうまく表現されているところですね。男:そう評価していただいてありがたいです。生活音なんて些細なものだけど、それによって、人と人がつながっているんですよね。まあ、この映画を見終わった後、 音の先にだれかが生きているんだなと、なんとなく感じてもらえたら、それで満足です。映画監督は何について話していますか。1 映画の効果音の作り方2 映画作りでこだわったところ3 登場人物の人間関係4 映画のあらすじ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1UHC6gO1oSr5JMiFPQEqGvZiaCeyUMNTg/preview",
+        "audio_drive_id": "1UHC6gO1oSr5JMiFPQEqGvZiaCeyUMNTg"
+      }
+    },
+    {
+      "id": "n1_202112_p4_q19",
+      "level": "N1",
+      "exam_id": "202112",
+      "order": 19,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社の会議で社長が社員に話しています。女:今日は全国の支店長の皆さんに集まっていただきました。えー、最近の経済不況の中、我が社は安定した売り上げを維持していて、商品開発に力を注いできた成果が出ていると言えます。しかしながら、少子高齢化が進んでいる現状では、今後、国内市場が縮小することは回避しがたいと考えられます。実際、今年度の売り上げが予想したほどには伸びなかったことにその兆しが現れたと言えます。さらなる成長には市場の開拓が急務であると考え、海外展開を行うことにしました。そのための新しいチームも発足させます。それについては、この後説明があります。各支店の人員体制にも関わりますのでよろしくお願いします。社長は何について話していますか。1 経営が悪化した原因2 国内向けの商品の開発3 今年の売り上げの予想4 今後の授業展開の方針"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1UHC6gO1oSr5JMiFPQEqGvZiaCeyUMNTg/preview",
+        "audio_drive_id": "1UHC6gO1oSr5JMiFPQEqGvZiaCeyUMNTg"
+      }
+    },
+    {
+      "id": "n1_202207_p4_q14",
+      "level": "N1",
+      "exam_id": "202207",
+      "order": 14,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーの男の人が文具メーカーの女の人にインタビューしています。男:文具メーカーの競争が激しい中、こちらの会社の文具はユニークで人気があるそうですね。女:おかげさまで。特にノートやペンの開発に力を入れています。ベテラン社員が中心になって商品の企画と開発を行っていた時期が長かったんですが、5年前から入社間もない社員のアイデアも積極的に取り入れようということになりました。そこで開発チームに新入社員を入れ、新入社員に企画案を出してもらうことにしました。経験が浅いため、発想するものの中には実現不可能だったり、一見くだらないと思えるものも多いんですが、その発想に対して、みんなで一緒に意見を出し合うことによって良いものに発展することもあります。文具メーカーの女の人は何について話していますか?1 今後開発予定の商品2 ベテラン社員の企画力の高さ3 売れる文具に必要な条件4 新商品を生み出す方法"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1M1_tjfKXp8SxOu0ykrBse-sTUxBxiOMg/preview",
+        "audio_drive_id": "1M1_tjfKXp8SxOu0ykrBse-sTUxBxiOMg"
+      }
+    },
+    {
+      "id": "n1_202207_p4_q15",
+      "level": "N1",
+      "exam_id": "202207",
+      "order": 15,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で部長が話しています。部長:この度、わが社では本の要約サイトが利用できるように法人契約を結ぶことになりました。これは本の内容を短く要約して提供してくれるサービスです。社員のみなさんはサイト内の本の要約が読み放題となるわけです。サービスの対象となる本は、主にビジネスや政治経済関連のもので、一冊分の内容が、4千字程度にまとめられています。つまり一冊につき、10分ほどで概要が分かります。営業先でお客様からのご要望を伺う際に、ビジネスに関する知識や、最新の情報が不足していると、せっかくのビジネスチャンスを逃すばかりか、お客様の信頼まで失いかねません。幅広い意識は武器だとこころえ、活用しましょう。部長は何について話していますか?1 人気がある本の要約サイト2 客へ提供する新しいサービス3 効率的に仕事を進める方法4 要約サービスの利用の勧め"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1M1_tjfKXp8SxOu0ykrBse-sTUxBxiOMg/preview",
+        "audio_drive_id": "1M1_tjfKXp8SxOu0ykrBse-sTUxBxiOMg"
+      }
+    },
+    {
+      "id": "n1_202207_p4_q16",
+      "level": "N1",
+      "exam_id": "202207",
+      "order": 16,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の就職説明会で、大学の女の職員がある会社の人事担当の人にインタビューしています。女:森川産業、人事課の中山さんにお話を伺います。さっそくですが採用試験のグループディスカッションについてお話を伺いたいと思います。男:弊社ではチームで仕事を進めることが多く、チームワークが大事になってくるため、二次試験でグループディスカッションを行っています。女:二次試験では具体的に学生のどのような点を見ているのでしょうか。男:一次試験の書類選考では分かりにくい集団の中でどんな役割を果たす人なのかを見ています。人間性やリーダーシップ、協調性などです。女:そうですか。男:グループディスカッションでは自分にとって詳しくない分野のテーマに当たることもあるかと思います。でも、私たちは学生の知識や専門性より、集団で結論を出すまでの過程を重視しています。女:では、テーマについて詳しくなくても心配する必要はないと。男:そうですね。たとえ自分が詳しくない分野でも、グループとして最高の結果を出すために自分には何ができるのかを考えてほしいと思っています。女:自分の役割を考えて、チームに貢献する姿勢というのは社会に出てから大切ですからね。今日は貴重なお話、ありがとうございました。人事担当の人は何について話していますか?1  採用選考の過程で重視していること2 入社前に勉強してほしいこと3 最近の就職希望者の傾向4 チームでの結果の出し方"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1M1_tjfKXp8SxOu0ykrBse-sTUxBxiOMg/preview",
+        "audio_drive_id": "1M1_tjfKXp8SxOu0ykrBse-sTUxBxiOMg"
+      }
+    },
+    {
+      "id": "n1_202207_p4_q17",
+      "level": "N1",
+      "exam_id": "202207",
+      "order": 17,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 講演会で消費者問題の専門家が話しています。男:近年、日本でもインターネット上で不用品などの売買取引をするオークションサイドなどが普及しています。一般の人も気軽に出品でき、定価よりも安い値段で手に入れられることが多いためです。その一方で、人気のある商品を買い占めて、高額で別の人に売るという転売を行ったりする場合があります。特に高額転売に関しては、一部の商品以外は現在取り締まる法律がありません。サイト側の自主規制に委ねられていますが、十分とは言えません。他にも、出品に関するガイドラインが十分整備されていないことや、受け渡し方法の取り決めなど、早急な改善が必要です。専門家はオークションサイトの何について話していますか?1 買い手にとってのメリット2 売買における禁止事項3 新しくなったガイドライン4 運営上の課題"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1M1_tjfKXp8SxOu0ykrBse-sTUxBxiOMg/preview",
+        "audio_drive_id": "1M1_tjfKXp8SxOu0ykrBse-sTUxBxiOMg"
+      }
+    },
+    {
+      "id": "n1_202207_p4_q18",
+      "level": "N1",
+      "exam_id": "202207",
+      "order": 18,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ガラス瓶の製造業のシンポジウムで、ある会社の女の社員が話しています。女:ガラス瓶は近年消費者の需要が低下し、30年前と比較するとほぼ半減しています。現在でもシニア世代は食品や化粧品の容器としてガラス瓶の高級感を重視する傾向がありますが、若い世代はプラスチック素材より高価で扱いにくいガラス瓶を敬遠しがちです。こうしたガラス瓶に触れる機会が少ない世代がシニアになると、需要は更に落ち込むと予想されます。この年代にも魅力を知ってもらえるよう、これからはガラス瓶をインテリアとして用いるなど、容器以外の用途で楽しむ方法を提案し、新しい価値を持つ商品作りに挑戦していくべきではないでしょうか?女の社員はガラス瓶についてどんな話をしていますか?1 今の若者に対する需要の開拓2 素材自体の利点3 容器としての利用価値の高さ4 現在のシニア世代のニーズの拡大"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1M1_tjfKXp8SxOu0ykrBse-sTUxBxiOMg/preview",
+        "audio_drive_id": "1M1_tjfKXp8SxOu0ykrBse-sTUxBxiOMg"
+      }
+    },
+    {
+      "id": "n1_202207_p4_q19",
+      "level": "N1",
+      "exam_id": "202207",
+      "order": 19,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 学の授業で先生が話しています。先生:今日は地球温暖化、特に日本の気温上昇と気候の変化について考えます。大気中に含まれる水蒸気量は、気温の上昇とともに増加します。近頃では、温暖化の影響によって、水蒸気を多く含む湿った大気が発生しやすくなっています。この湿った大気が極端に冷たい所に流れ込むと、大雪が起こりやすくなります。この現象が起こるのは、一部の山岳地域や内陸部に限られているのですが、それによる被害が出ており、近々政府もその対策に乗り出すとのことです。先生は、何について話していますか。1 温暖化の原因が分かったこと2 温暖化によって雪が降らなくなること3 温暖化で雪の量が増えるメカニズム4 温暖化に対する政府の対策"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1M1_tjfKXp8SxOu0ykrBse-sTUxBxiOMg/preview",
+        "audio_drive_id": "1M1_tjfKXp8SxOu0ykrBse-sTUxBxiOMg"
+      }
+    },
+    {
+      "id": "n1_202212_p4_q12",
+      "level": "N1",
+      "exam_id": "202212",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 文房具の会社で社長が話しています。このところ新たなヒット商品が出せていません。既存の商品の売り上げは順調ですが、会社が飛躍するためには、新しいものを生み出す必要があります。伝統にしがみつかず、これまでにないものを提案することは新しい文化の創造だと言っても過言ではありません。みなさん、批判を恐れずにどんどん挑戦してください。今はパソコンで文章を書くことが当たり前になっていますが、昔は文字を書くといえば手だったわけです。つまり、今の当たり前は、昔は奇抜なものだったかもしれません。周囲に驚かれるようなものこそ、会社にとっては宝なので\nす。質問:社長が言いたいことはなんですか。\n1.会社の業績を回復させてほしい。2.会社の伝統を大事にしてほしい。3.新しいアイディアを出してほしい。4.新しく開発した商品をヒットさせてほしい。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1W6wQ9mnOXHUc3GGtAsN221hi0Rjay8EG/preview",
+        "audio_drive_id": "1W6wQ9mnOXHUc3GGtAsN221hi0Rjay8EG"
+      }
+    },
+    {
+      "id": "n1_202212_p4_q13",
+      "level": "N1",
+      "exam_id": "202212",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーが俳優にインタビューしています。女:今日は現在公開中の映画『虹の山』に出演されている河本シンジさんにお話を伺います。河本さん、今回は山での撮影が多かったそうですが、何かご苦労ありましたか?男:標高の高い場所での撮影ということで、体調管理には気を遣いましたね。無事に体調を崩さずに撮影を終えることができてほっとしました。女:そうですか。河本さんは主人公の登山家を取材するカメラマンの役、ですね?男:はい。この役は、始めは山の知識がほとんどない設定なんですが、実は僕自身は登山が大好きで。女:あっ、そうなんですか。男:ええ。最初にお話しをいただいた時から山での撮影を楽しみにしていたぐらいです。なので、山に慣れていないように振る舞うところは不自然にならないように特に意識しました。女:なるほど。男:それから登山家の方々に伺った話も参考にして、登山の魅力が伝わるように、ということを心がけました。女:そうですか。質問:俳優は何について話していますか。1.今回の役を引き受けた経緯。2.役を演じる上で気をつけたこと。3.山での撮影の面白さ。4.登山家との交流の思い出。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1W6wQ9mnOXHUc3GGtAsN221hi0Rjay8EG/preview",
+        "audio_drive_id": "1W6wQ9mnOXHUc3GGtAsN221hi0Rjay8EG"
+      }
+    },
+    {
+      "id": "n1_202212_p4_q14",
+      "level": "N1",
+      "exam_id": "202212",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオでサッカー選手が話しています。ピアノを弾くのが趣味だっていうと驚かれるんですが、子どもの頃 7、8 年習ってて、結構弾けるんですよ。他の楽器でもそうかもしれませんが、ピアノを引くのって意外に運動に通じるところがあるんです。集中力が求められますし、リズム感とか体全体で表現する感覚みたいなものが活性化されるというか、聞いてる時、どうすれば上達するかって考えながらやっていて、その点でもサッカーと通じるところがあるなと思います。野球選手にもピアノ習ってることがプレーに役立ってるって言ってる方がいましたね。問題:この選手は何について話していますか。1.スポーツ選手に人気の趣味。2.ピアノを習い始めたきっかけ。3.ピアノが上達する練習方法。4.ピアノ演奏がスポーツと共通する点。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1W6wQ9mnOXHUc3GGtAsN221hi0Rjay8EG/preview",
+        "audio_drive_id": "1W6wQ9mnOXHUc3GGtAsN221hi0Rjay8EG"
+      }
+    },
+    {
+      "id": "n1_202212_p4_q15",
+      "level": "N1",
+      "exam_id": "202212",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 講演会で医者が話しています。テレビなどでよく健康法や長生きの秘訣が紹介されますね。体にいいある食材を毎日食べるなど、誰にでも\n簡単にできる、と言って紹介されるものも多いです。試すこと自体は悪くありません。ただ、患者さんと話してるとそういった健康法が誰にでも効果があると思ってる方が多いと感じます。栄養の偏りや運動不足、あるいは\n元々の体質など、健康を損なう原因は人によって違います。ですから、例えば何かの栄養をとることが勧められていても、すでに十分に足りてる栄養だったら取る必要はないわけです。テレビなどで取り上げられているも\nのでも、自分の状態に合ったものかどうかを見極めることが健康への第一歩なんです。問題:医者は何について話していますか。1.テレビで紹介された健康法の効果。2.誰にでも効果がある健康法。3.健康法を取り入れる際の注意点。4.長生きしている人の体の特徴。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1W6wQ9mnOXHUc3GGtAsN221hi0Rjay8EG/preview",
+        "audio_drive_id": "1W6wQ9mnOXHUc3GGtAsN221hi0Rjay8EG"
+      }
+    },
+    {
+      "id": "n1_202212_p4_q16",
+      "level": "N1",
+      "exam_id": "202212",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: ある市の議会で議員が話しています。東地区では高層マンションの建設が計画されており、それに伴って、今後、学齢期の子どもが増えることが見込まれます。東地区の東小学校では、現在の教室数では対応できなくなると予想されています。また、校舎が築 50 年を経過しており、地震対策など必ずしも万全とはいえません。IT 特別教室などの設備の拡充も必要になっています。こうした点を踏まえ、早急に建て直すことが求められます。市の財政も潤沢とは言えませんが、未来を担う子どもたちの教育は最優先課題と考え、会計費用を来年度予算に計上することを提案する次第です。問題:議員が言いたいことはなんですか。1.東地区の将来の子どもの数を予測するべきだ。2.東小学校を建て替えるべきだ。3.教育内容を改革するべきだ。4.市の予算を削減するべきだ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1W6wQ9mnOXHUc3GGtAsN221hi0Rjay8EG/preview",
+        "audio_drive_id": "1W6wQ9mnOXHUc3GGtAsN221hi0Rjay8EG"
+      }
+    },
+    {
+      "id": "n1_202307_p4_q12",
+      "level": "N1",
+      "exam_id": "202307",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の人と男の人が話しています。女:中田さん、今年町内会の役員やってるんですか?この間の街の夏祭りで係をやってましたよね?男:うん、そう。町のゴミ拾い活動とか防災訓練とか、他の役員のみんなと協力して進めているよ。町について新しい発見があるし、それまで知らなかったような人とも話せるようになるからいい刺激になってるよ。女:そうですか。男:新しいマンションが増えてる地域なんかでは前より近所付き合いは減っちゃったって聞くけどね。この辺はみんな町内会の活動にも協力的だよ。夏祭り、木村さん家族で来てたよね?女:はい、賑わってましたね。男:あれもポスター貼ったり、会場の準備したり、いろいろ町内会でやって。まあ、苦労することもあるんだけど来てくれた人たちが喜んでくれるとやっぱりうれしいんだよね。\n男の人は何について話してますか?1.町内会の役員のやりがい2.町内会の祭りの面白さ3.町内の人々の交流の減少4.町内会での新しい取り組み"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1_MgyLfv4mwx33lL4BI9G5cePF_UDzGzK/preview",
+        "audio_drive_id": "1_MgyLfv4mwx33lL4BI9G5cePF_UDzGzK"
+      }
+    },
+    {
+      "id": "n1_202307_p4_q13",
+      "level": "N1",
+      "exam_id": "202307",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで旅館の社長が話しています。女:地方によっていろいろな方言が話されています。しかし、観光業、特に地元以外のお客様が多い旅館やホテルなどでは方言の使用を控えるというところも多いです。私どもの旅館では、以前から接客時にお客様に楽しんでいただくためにこの地方の方言を使っていますが、方言は暖かい感じがすると好評です。ただ、方言だとお客様に通じない時もあり、言い換えたりするなど工夫が必要ですが、様々な方に方言を楽しんでいただきたいですね。社長は方言についてどのように考えていますか。1.方言の使用は客へのもてなしの1つだ2.客に対して方言の使用は控えるべきだ3.客の出身地の方言で話したい4.客にこの地方の方言を使ってもらいたい"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1_MgyLfv4mwx33lL4BI9G5cePF_UDzGzK/preview",
+        "audio_drive_id": "1_MgyLfv4mwx33lL4BI9G5cePF_UDzGzK"
+      }
+    },
+    {
+      "id": "n1_202307_p4_q14",
+      "level": "N1",
+      "exam_id": "202307",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーの女の人がボクシングの選手にインタビューしています。女:ボクシングの山下選手に伺います。昨日の試合は残念でしたが、ご本人としてはいかがでしたか男:そうですね。初めは相手選手からの連続のパンチがすごかったんですけど、応援してくれてるみんなに自分の倒れる姿を絶対見せたくないと思って踏ん張りました。女:最後までよく耐えましたね。男:結果、審判の判定で敗れはしましたけど、いくつかいいパンチも当たりましたし、最後まで攻める姿勢は貫けたんじゃないかと思っています。女:地元やジムの練習仲間もたくさん応援に来ていました。山下選手の戦う姿を見て勇気や希望をもらったという方も多いと思います。男:はい。次の試合も粘り強く、さらに勝ちにつながるよう頑張りたいと思います。皆さん応援ありがとうございました。選手は昨日の試合についてどうだったと言っていますか。1.全く攻めることが出来なかった2.最後は諦めてしまった3.結果を含め、全てうまくいった4.諦めずに戦い抜いた"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1_MgyLfv4mwx33lL4BI9G5cePF_UDzGzK/preview",
+        "audio_drive_id": "1_MgyLfv4mwx33lL4BI9G5cePF_UDzGzK"
+      }
+    },
+    {
+      "id": "n1_202307_p4_q15",
+      "level": "N1",
+      "exam_id": "202307",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで農家の人が話しています。男:うちは梨農家です。この地域で栽培されている梨の品種はどれも甘くてみずみずしいのに加えて、大きさも一般の梨の2倍ぐらいあります。この地域ではどの農園でも土作りにはこだわっています。うちも土作りにもこだわっていますが、それだけでなく、実の1つ1つに栄養が十分に行き渡るように育てています。梨の花が咲いた後、幹から伸びる枝を整えて、枝の先が上向きになるようにしていくんです。そうすると力の養分が上に向かって上がっていくようになって1つ1つの実が多く甘く育つんです。お陰様で消費者の皆様に喜んでいただいています。農家の人は何について話していますか。1.梨を作るようになったきっかけ2.品種ごとの梨の特徴3.梨を栽培しながら感じる楽しさ4.いい梨を作るための栽培の工夫"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1_MgyLfv4mwx33lL4BI9G5cePF_UDzGzK/preview",
+        "audio_drive_id": "1_MgyLfv4mwx33lL4BI9G5cePF_UDzGzK"
+      }
+    },
+    {
+      "id": "n1_202307_p4_q16",
+      "level": "N1",
+      "exam_id": "202307",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 市民講座で気象予報士の人が話しています。男:日本初の天気予報が発表されたのは1884年、現在に比べると当時の観測データは限られ\nたもので、予報もかなり大まかなものでした。日本の天気予報が進化したのは1950年以降で、54年には気象レーダーが初めて日本でも完成し、59年にはコンピューターが導入されました。1970年代になると、日本全国約1300カ所に降水量を計測する機器が設置され、気象衛星を\n打ち上げられて多くのデータが集まるようになりました。今ではスーパーコンピューターが活躍し、予報の精度も上がりました。それらデータに加えて経験豊かな予報士が過去に得た知識を踏まえ、予報を出しています気象予報士は主に何について話していますか1.天気予報の重要性2.天気予報の発展3.天気予報の活用4.天気予報に必要な知識と経験"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1_MgyLfv4mwx33lL4BI9G5cePF_UDzGzK/preview",
+        "audio_drive_id": "1_MgyLfv4mwx33lL4BI9G5cePF_UDzGzK"
+      }
+    },
+    {
+      "id": "n1_202312_p4_q12",
+      "level": "N1",
+      "exam_id": "202312",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで男の人が話しています。男:レストランではよくBGMがかかっていますよね。BGMは店の雰囲気を演出するという役割を果たしてる\nだけじゃないんです。ある実験では異なるジャンルのBGMが流れる部屋で客に様々な料理を食べてもらったところ、スパイスの効いた料理はジャズよりロックの方が辛く感じる。テンポが速い音楽の中で食べると酸味を強く感じるなど、BGMによって料理の味の感じ方が変わるという結果が出ました。また、和食の場合、ジャズを流すとおいしく感じられるという報告もあるそうです。レストランに行った時、どんな曲がかかっているのか気にかけてみるのも面白いかもしれませんね。男の人は何について話していますか。1.音楽が味覚に与える影響2.料理をおいしく感じる音楽の音量3.どんな料理にも合う音楽4.レストランで客に好まれる音楽"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/10jlFR7HJr_I-avuH-78sX3erNhElTamq/preview",
+        "audio_drive_id": "10jlFR7HJr_I-avuH-78sX3erNhElTamq"
+      }
+    },
+    {
+      "id": "n1_202312_p4_q13",
+      "level": "N1",
+      "exam_id": "202312",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーの女の人と専門家がアリについて話しています。女:今日は私たちの身近にいる昆虫、アリについてお話を伺います。男:えー、アリの巣の中には大量のアリが住んでいます。アリというと朝から晩までせっせと働く、働きアリをイメージされる方が多いと思いますが、実はアリがみんな働き者というわけではないんです。女:とおっしゃいますと?男:本来は巣の中で集団で子供を育て、エサを運んだり、敵の侵入に備えたりしているんですが、それは多くの働きアリのことで、中には働かずにエサだけ食べているアリもいるんです。女:はぁ、そんなアリもいるんですか。男:ええ、ところがですね、アリの巣から働きアリを除去すると、怠けていたアリが働きアリになって働き出すんです。彼らがいるおかげで働いているアリが大量に死ぬようなことが起こっても、アリの巣の機能が停止せずにいられるんです。女:なるほど。男:働かないアリがいるのにも意味があるんですね。専門家は何について話していますか。1.アリが働かなくなるタイミング2.働くアリの割合が増える理由3.アリが巣の機能を維持する仕組み4.働くアリと働かないアリの強さの違い"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/10jlFR7HJr_I-avuH-78sX3erNhElTamq/preview",
+        "audio_drive_id": "10jlFR7HJr_I-avuH-78sX3erNhElTamq"
+      }
+    },
+    {
+      "id": "n1_202312_p4_q14",
+      "level": "N1",
+      "exam_id": "202312",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでレポーターが話しています。男:私は今、文房具の展示会会場に来ています。会場の特設コーナーに並んでいる色とりどりの紙、触った感じ、ザラっとしていて独特の風合いがあるんです。この紙、原料は何だと思いますか?野菜をすり潰してその繊維で作られたものなんです。野菜は規格外などの理由で約20%が廃棄処分となるそうです。そこで桜市で\n食品廃棄の削減に取り組むNGOと製紙会社、地元の農家さんがこれを何とか使えないかということで共同で商品化されたそうです。当初はいろいろとうまくいかないこともあったそうですが、試行錯誤を重ね、今回の商品化に至ったということです。レポーターは何について話していますか。1.原料によって紙の色が異なる理由2.紙をリサイクルする方法3.廃棄野菜を利用した紙作り4.野菜が規格外となる基準"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/10jlFR7HJr_I-avuH-78sX3erNhElTamq/preview",
+        "audio_drive_id": "10jlFR7HJr_I-avuH-78sX3erNhElTamq"
+      }
+    },
+    {
+      "id": "n1_202312_p4_q15",
+      "level": "N1",
+      "exam_id": "202312",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 講演会で宇宙科学の専門家が話しています。現在、気象衛星や通信衛星など、たくさんの人工衛星が地球の周りをまわっていますが、役目を終えた人工衛星やロケットの機体の一部なども地球の周りをたくさん漂っています。これらは人工衛星に衝突する事故も起きていて、人類の宇宙での活動に支障をきたすことが今後ますます危惧されます。宇宙というと人工衛星やロケットの打ち上げが注目されがちですが、地球の周りにあるこれらのものをいかに除去するか、ということも近年の課題となっています。専門家は何について話していますか。1.人工衛星の役割2.宇宙で起きる事故の頻度3.ロケット開発技術の進歩\n4.宇宙に漂う不要な物体への懸念"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/10jlFR7HJr_I-avuH-78sX3erNhElTamq/preview",
+        "audio_drive_id": "10jlFR7HJr_I-avuH-78sX3erNhElTamq"
+      }
+    },
+    {
+      "id": "n1_202312_p4_q16",
+      "level": "N1",
+      "exam_id": "202312",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビのニュース番組でアナウンサーが話しています。男:過疎化による児童数の減少で3年前に閉校したあおい村の小学校の校舎が先月、宿泊施設としてよみがえりました。建物を改修して温泉施設も造り、人気となっています。かつての教室には畳が入れられ、研修や会議に使用できる部屋も備えられています。運営を担う村は、「宿泊だけでなく村にある滝や渓谷へハイキングに来た人の休憩場所など、多様な目的で利用してほしい、地元住民と外部から訪れた人との交流拠点としての役割も期待している」と話しています。また、村では都会からの移住者を受け入れる政策も進める予定\nで、この施設の利用を通して移住希望者が増えればと願っているとのことです。アナウンサーはこの村の何について話していますか。1.小学校の新しい校舎の建設2.廃止された学校の校舎の活用3.住民と観光客の交流イベント4.移住の希望者が増えた理由"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/10jlFR7HJr_I-avuH-78sX3erNhElTamq/preview",
+        "audio_drive_id": "10jlFR7HJr_I-avuH-78sX3erNhElTamq"
+      }
+    },
+    {
+      "id": "n1_202407_p4_q12",
+      "level": "N1",
+      "exam_id": "202407",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオでアナウンサーが話しています。女:大学生の学生寮に注目が再び集まっています。40年前は学生寮に入る人が大半でしたが、だんだんとルールが厳しく、息苦しいという理由で避けられ、一人暮らしのアパートの人気が\n高まりました。しかし、最近の寮は楽器練習用の部屋など教養施設を充実させたりと魅力的になっています。寮に入りたいという人が定員を超え、抽選までしている寮もあります。また、食事付き、職員が常駐の寮もあり、初めて一人暮らしをする学生にとってはいつも頼れる大人がいるという安全面の利点、食事の提供があることも安心感に繋がっているようです。アナウンサーは主に何について話していますか。1.学生寮のルールの変化2.学生寮の人気が復活した理由3.一人暮らしの学生が心配していること4.一人暮らしの学生に人気がある食事"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/15ZpgVjoce3221FMfe5PzPR6l18QSRO7W/preview",
+        "audio_drive_id": "15ZpgVjoce3221FMfe5PzPR6l18QSRO7W"
+      }
+    },
+    {
+      "id": "n1_202407_p4_q13",
+      "level": "N1",
+      "exam_id": "202407",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ビジネスセミナーで社長が話しています。女:えー、私は種を蒔くという言葉が好きです。「大きな花を咲かせたいと思うならまず、種を蒔くことだ。そして芽が出るまで待つことも楽しめ」と会社経営をしていた亡き父が教えてくれました。普段は無口でほとんど話さない人だったんですが、私が最初の事業でつまずいた時、そう声をかけてくれました。私は学生時代からいくつもの事業を手掛けていますが、リスクもありますし、うまくいかないこともあります。そんな時、いつも父の言葉に励まされてきました。これからも新たな土地を耕し、種を蒔き続けていこうと思っています。社長は何について話していますか。1.自分にとっての心の支え2.父から引き継いだ事業3.起業する時のリスク4.会社を始めたきっかけ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/15ZpgVjoce3221FMfe5PzPR6l18QSRO7W/preview",
+        "audio_drive_id": "15ZpgVjoce3221FMfe5PzPR6l18QSRO7W"
+      }
+    },
+    {
+      "id": "n1_202407_p4_q14",
+      "level": "N1",
+      "exam_id": "202407",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオでカーテンのメーカーの人が話しています。女:日光が部屋を入るのを遮ったり、外から見えないようにするためにカーテンは欠かせません\nよね。日本では古くから安く手軽に手に入れられる木や紙で作ったふすまや障子をカーテンのように用いてきました。カーテンが日本で広く使われるようになったのは、西洋的なライフスタイルが始まった昭和30年代以降です。時の日本は急激な経済成長に伴って、団地やアパートなどが次々と建てられるようになり、洋風にデザインされた住まいが一気に増えたからです。それ以降、カーテンは私たちの生活に浸透しました。カーテンのメーカーの人は何について話していますか。1.カーテンの素材の発展2.日本らしいカーテンのデザイン3.カーテンの値段の変化4.日本におけるカーテンの普及"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/15ZpgVjoce3221FMfe5PzPR6l18QSRO7W/preview",
+        "audio_drive_id": "15ZpgVjoce3221FMfe5PzPR6l18QSRO7W"
+      }
+    },
+    {
+      "id": "n1_202407_p4_q15",
+      "level": "N1",
+      "exam_id": "202407",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで作家が話しています。女:私にとって桜町は第二の故郷です。私の小説の舞台としてこの町の商店街やお寺、坂道をしばしば登場させていますが、実は私がここで過ごしたのは学生時代の4年にすぎません。親元を離れて暮らした4年間は実に濃く、青春そのものでした。思い出深い場所が数えきれほどあり\nます。10代、20代を主人公に物語を書く時、その背景には自然とこの町が存在しているんです。作家は何について話していますか1.自分にとって特別な町2.学生時代の経験3.自分が生まれた故郷4.桜町の美しさ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/15ZpgVjoce3221FMfe5PzPR6l18QSRO7W/preview",
+        "audio_drive_id": "15ZpgVjoce3221FMfe5PzPR6l18QSRO7W"
+      }
+    },
+    {
+      "id": "n1_202407_p4_q16",
+      "level": "N1",
+      "exam_id": "202407",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 科学館で恐竜の研究者が話しています。女:10年前、みどり市で恐竜の化石が発見されましたが、「この恐竜が何を食べていたのか」ということはこれまでわかっていませんでした。仮に植物を食べる植物食だとして、どういう植物を食べていたのか、私たち研究グループはこの恐竜の歯の化石の表面の微(かす)かな凹凸を最新の技術で分析しました。そして、爬虫類の歯と比べたのです。例えば、爬虫類の動物に虫、植物などを食べさせた時、歯に付く細かい傷は食べたものによって異なります。その違いを分析し、この恐竜の歯の化石の表面に当てはめて考えることで、恐竜がどういったものを食べていたのかを具体的に推測できるようになったのです。研究者はこの恐竜の何について話していますか。1.食べ物の食べ方2.食事をしていた場所の特徴\n3.生きていた時代の環境4.食べていたものの調査方法"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/15ZpgVjoce3221FMfe5PzPR6l18QSRO7W/preview",
+        "audio_drive_id": "15ZpgVjoce3221FMfe5PzPR6l18QSRO7W"
+      }
+    },
+    {
+      "id": "n1_202412_p4_q12",
+      "level": "N1",
+      "exam_id": "202412",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 親子向けのクラシックコンサートの会場でオーケストラの指揮者が話しています。男:緑オーケストラの指揮者の山田です。オーケストラにはいろいろな楽器がありますが、指揮者は指揮棒1本だけです。リズムを取るぐらいで簡単そうに見えるかもしれませんが、そんなことはありません。というのは、曲に対して持つイメージって人によってバラバラなんですよね。同じ曲の楽譜を見ても山場がどこにあるかとか、この部分は何を表しているのかなどの解釈が違います。指揮者は自分なりの解釈をオーケストラの団員に伝えて、演奏をまとめあげるんです。それだけでなく、団員との信頼関係を築き、演奏者が持つ表現力を最大限に引き出すことも求められるんです。指揮者は何について話していますか。1.楽器による演奏法の違い2.演奏会の楽しみ方\n3.団員の能力を信じることの大切さ4.指揮者の役割"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1IDPAEUzQoYueUuxp2pp0XtF9Ot_PZnoi/preview",
+        "audio_drive_id": "1IDPAEUzQoYueUuxp2pp0XtF9Ot_PZnoi"
+      }
+    },
+    {
+      "id": "n1_202412_p4_q13",
+      "level": "N1",
+      "exam_id": "202412",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーの男の人が商店街の代表の人にインタビューをしています。男:地方の商店街が衰退していく傾向がある中でこの桜通り商店街はたくさんのお客様で賑わっていますね。女:ありがとうございます。一時はお客様が減って、商店街全体が寂しい時期もありました。それで3年ほど前から若い店主たちを中心にお客様に喜んでもらえるような商店街全体のイベントを企画しているんです。男:そうなんですか。どんなイベントをやっていらっしゃるんですか?女:例えば、学生デーを設けて、その日は全店舗で学生割引を行ったり、七夕など季節ごとにイベントを開催したりしています。男:そうですか。女:他にも飲食店で写真を撮りたくなるような盛り付けを工夫したメニューを開発し、それをインターネットで発信したりしています。おかげ様で近隣の方だけでなく、ネットの記事を見た遠方の方も来てくださっています。商店街の代表の人は何について話していますか。1.商店街の店の入れ替わり2.商店街の活性化の取り組み3.商店街で新たに取り組むべき課題4.商店街で1番人気があるイベント"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1IDPAEUzQoYueUuxp2pp0XtF9Ot_PZnoi/preview",
+        "audio_drive_id": "1IDPAEUzQoYueUuxp2pp0XtF9Ot_PZnoi"
+      }
+    },
+    {
+      "id": "n1_202412_p4_q14",
+      "level": "N1",
+      "exam_id": "202412",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビの動物番組で専門家がゴリラについて話しています。女:私はゴリラの生態を研究しています。私の研究はジャングルで野生のゴリラの群れを追いかけ、観察することから始まります。ただ、警戒しているゴリラに近づいて殴られたりすると危険ですから少しずつ距離を縮めるんです。ゴリラは他の動物を見ると相手を知ろうと近づきますが、相手が怖がって下を向いたり、目を反らしたりすると相手を敵だと認識して威嚇してきます。なので我々も怯まずに目を合わせます。そしてゴリラの行為を真似してゴロっと横になったり、食べたりしているうちにゴリラは我々には敵意がないと認識してくれ、近づくことを許すようになります。専門家は何について話していますか。1.ゴリラが敵を攻撃する方法2.ゴリラの記憶力の良さ3.ゴリラとの信頼関係を築く方法4.ゴリラの研究を始めた理由"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1IDPAEUzQoYueUuxp2pp0XtF9Ot_PZnoi/preview",
+        "audio_drive_id": "1IDPAEUzQoYueUuxp2pp0XtF9Ot_PZnoi"
+      }
+    },
+    {
+      "id": "n1_202412_p4_q15",
+      "level": "N1",
+      "exam_id": "202412",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオである島の医師が話しています。男:私は都会の大学病院で10年勤務し、3年前に小さな島の診療所に赴任しました。ここでは様々な病気や怪我に対応する必要があり、医師としての総合的な技量が高められると感じています。島は患者さんとの距離が近く、診療所以外でも患者さんによく会います。薬や治療の効果について直接聞けたり、患者さんと一緒に病気に向き合っているという実感があって手応えが感じられます。また、生活習慣について島の人たちに積極的にアドバイスするなど地域の予防医療に貢献できることにも魅力を感じています。この島の医師は何について話していますか。1.この島の医師になったきっかけ2.この島の医師としてのやり甲斐3.この島の医療の困難な点4.この島の生活習慣と病気の関係"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1IDPAEUzQoYueUuxp2pp0XtF9Ot_PZnoi/preview",
+        "audio_drive_id": "1IDPAEUzQoYueUuxp2pp0XtF9Ot_PZnoi"
+      }
+    },
+    {
+      "id": "n1_202412_p4_q16",
+      "level": "N1",
+      "exam_id": "202412",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 市民講座で発酵食品について講師が話しています。女:皆さん、ヨーグルトやチーズの発酵食品は好きですか?発酵食品はいろいろな実験を通して健康効\n果が実証されていますが、加熱すると有益な菌の働きが損なわれるので、できるだけそのまま食べることをお勧めします。毎日継続して摂取すると、より効果が期待できます。それから食べ物の組み合わせにも注意を払いたいですね。バナナやごぼうのように食物繊維が含まれているものと一緒に摂ると菌の活動が活発になるんです。講師は何について話していますか。1.発酵食品に含まれる成分2.発酵食品を使った料理3.発酵食品が好まれる理由4.発酵食品の効果的な食べ方"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1IDPAEUzQoYueUuxp2pp0XtF9Ot_PZnoi/preview",
+        "audio_drive_id": "1IDPAEUzQoYueUuxp2pp0XtF9Ot_PZnoi"
+      }
+    }
+  ]
+}

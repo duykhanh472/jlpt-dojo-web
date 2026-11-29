@@ -1,0 +1,4658 @@
+{
+  "level": "N2",
+  "mondai_info": {
+    "mondai_id": "listening_m3",
+    "section": "listening",
+    "section_name_vi": "Nghe hiểu (聴解)",
+    "mondai_num": 3,
+    "name_jp": "概要理解",
+    "name_vi": "Hiểu khái quát vấn đề",
+    "description": "Không có câu hỏi in sẵn, nghe toàn bộ bài nói/phỏng vấn và nắm bắt chủ đề chính.",
+    "target_per_exam": 5,
+    "relative_path": "listening/mondai_03_summary.json"
+  },
+  "total_questions": 119,
+  "questions": [
+    {
+      "id": "n2_201007_p4_q12",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の先生が授業で話しています。男: 先日、リンゴ農家の方に頼まれて、講演会で話してきました。 今、リンゴ農家では、鼠による被害が問題になっています。 鼠がリンゴの木をかじって、ひどいときには、木が死んでしまうこと もあるんですね。 いいリンゴを作るためには、鼠の行動を知らないと、対策が立てられません。そこで、鼠の研究をしている私が講演をしたというわけです。講演のテーマは何でしたか。\n1 鼠の行動について2鼠の種類について3 リンゴの被害について4 リンゴの育て方について"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11ImlnumMWTiwzngGLYhUkieKXRm20RkQ/preview",
+        "audio_drive_id": "11ImlnumMWTiwzngGLYhUkieKXRm20RkQ"
+      }
+    },
+    {
+      "id": "n2_201007_p4_q13",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 留守番電話のメッセージを聞いています。女:ヒガシ旅行の田中です。 あの、お問い合わせいただきました、 韓国行きの件でご連絡いたします。\nご希望の飛行機はあいにく席がいっぱいでして、 キャンセル待ちか次の便への変更が必要となり ます。次の便でも午後4時には到着しますので、セミナーには間に合うかと思います。 こちらは、 まだ空席がございます。 えー、 私は午後8時ごろまでは店におりますので、ご連絡いただけます でしょうか。 また、ホテルのご予約なども承っておりますので、よろしくお願いします。何についてのメッセージですか。1 飛行機の予約\n2 旅行会社の営業時間3セミナーの日程4 ホテルのキャンセル"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11ImlnumMWTiwzngGLYhUkieKXRm20RkQ/preview",
+        "audio_drive_id": "11ImlnumMWTiwzngGLYhUkieKXRm20RkQ"
+      }
+    },
+    {
+      "id": "n2_201007_p4_q14",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーが話しています。\n男:今日は山田美智子さんをゲストにお迎えいたしました。 山田さんは、お子さんが生まれたのをきっかけに、 専業主婦となられました。 そのため、 家庭の収入が減り、 自然と節約するようになっ たそうです。 いまでは、いろいろと工夫するのが楽しく、すっかり節約が趣味になっているとの ことです。 今日は、その中から毎日の生活の中で、すぐ実践できることを紹介していただきますので、どうぞ、 メモを用意してご覧ください。この番組のテーマは何ですか。1 仕事を続ける工夫2 収入を増やす工夫3 お金を節約する工夫4 家事の時間を節約する工夫"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11ImlnumMWTiwzngGLYhUkieKXRm20RkQ/preview",
+        "audio_drive_id": "11ImlnumMWTiwzngGLYhUkieKXRm20RkQ"
+      }
+    },
+    {
+      "id": "n2_201007_p4_q15",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学のサークルのリーダーが話しています。女: 土曜日は、小学生との交流会、お疲れ様でした。 子供たちはみんな、 とても楽しんでくれていましたよね。 先生方や保護者の方も、高く評価してくださったようで、 よかったです。 ただ、場所 に問題があったように思います。 最初は、広くて、動きやすくて、いいな、 とおもっていたんで すが、逆に広すぎて、 子供たちと距離がありました。 次回、 来月のクリスマスパーティでは、 内 容だけじゃなく、このような点についても、気をつけたいと思います。 えー、 みなさんは、何か気づいた点はありませんか?リーダーの話の主な内容は何ですか。1 小学生との交流会の内容2 小学生との交流会の反省点3クリスマスパーティの内容4 クリスマスパーティの反省点"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11ImlnumMWTiwzngGLYhUkieKXRm20RkQ/preview",
+        "audio_drive_id": "11ImlnumMWTiwzngGLYhUkieKXRm20RkQ"
+      }
+    },
+    {
+      "id": "n2_201007_p4_q16",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 男の人と女の人が話しています。男: 転職して、 一ヶ月たったんだよね。 どう? 新しい会社は?女: うん、 最近やっと慣れてきたかな。 覚えることがたくさんあって、 結構、 夜も遅いんだ。男: そうなんだ。女:うん。前の会社はあまりいそがしくなかったから、その点はよかったけど、単調だし、誰でもできる仕事だったからねえ。 今は責任ある仕事をさせてもらえるから、それが、一番の魅力かな。毎日大変だけど、 楽しいよ。女の人は、 新しい仕事について、 どうおもっていますか。1 簡単で、 楽しい2忙しいが、面白い3 単調で、 つまらない 4 仕事は多いが、 簡単だ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11ImlnumMWTiwzngGLYhUkieKXRm20RkQ/preview",
+        "audio_drive_id": "11ImlnumMWTiwzngGLYhUkieKXRm20RkQ"
+      }
+    },
+    {
+      "id": "n2_201012_p4_q12",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 俳優がインタビューに答えています。男:この映画では初めて登山家の役をしました。撮影の時、危険な場面は専門の人に頼むことが多いんですが、私は全部自分で演じました。私は登山はやったことがなかったんで、撮影に入る前から体力づくりに力を入れ、プロの登山家にもアドバイスを受けながら、実際に山で訓練を重ねました。せりふを覚えるよりも大変でした。俳優は何について話していますか。1 登山家になるために大切なこと2 毎日しているトレーニングの内容3 映画監督から受けたアドバイス4 映画の撮影で苦労したこと"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1f90Mrh9Igiy_ZaibIq_hFLmmanTqlel7/preview",
+        "audio_drive_id": "1f90Mrh9Igiy_ZaibIq_hFLmmanTqlel7"
+      }
+    },
+    {
+      "id": "n2_201012_p4_q13",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで女の人が話しています。女:今女性の間で紅茶がブームになっています。いろいろな産地や種類の紅茶を揃えた店もずいぶん増えました。お店で好きな紅茶を買ってきて、家でゆっくり味わう、というのもいいですよね。おいしい紅茶を家で楽しむには、いくつかポイントがあります。先ず、ポットやカップを先に暖めておいてください。そして、葉の量はせいかくに、また、必ず熱いお湯を使ってください。そうすればご自宅でも専門店で飲むようなおいしい紅茶を飲むことができるでしょう。女の人は何について話していますか。1紅茶の産地や種類2カップの選び方3紅茶の入れ方4紅茶の専門店"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1f90Mrh9Igiy_ZaibIq_hFLmmanTqlel7/preview",
+        "audio_drive_id": "1f90Mrh9Igiy_ZaibIq_hFLmmanTqlel7"
+      }
+    },
+    {
+      "id": "n2_201012_p4_q14",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: アナウンサーが男の人に子供の読む本についてインタビューをしています。\n女:今日はサッカーの山田先生に子供が読む本を大人が選ぶことについて伺います。この点について反対する人もいますが、先生はどう思われますか。男:そうですね。僕は子供のころ、親が買ってくれる本が面白くなくて、読書があんまり好きになれませんでした。だから、子供には自由に本を選ばせるべきだと考えていたんです。ただ、最近は本の種類が多すぎて、本を読みたいと思っていても、どの本を読んでいいか分からないという子供が多いと聞きます。ですから、子供のうちは大人が導く必要があると思います。男の人は大人が本を選ぶことについてどのように考えていますか。1以前も今も賛成だ2以前も今も反対だ3以前は賛成だったが、今は反対だ4以前は反対だったが、今は賛成だ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1f90Mrh9Igiy_ZaibIq_hFLmmanTqlel7/preview",
+        "audio_drive_id": "1f90Mrh9Igiy_ZaibIq_hFLmmanTqlel7"
+      }
+    },
+    {
+      "id": "n2_201012_p4_q15",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の先生が講義で話しています。男:先日東島という豊かな自然が残る小さい島に行ってきました。この島には多くの猿が住んでいます。猿は森で果実などを食べて生きていますが、最近観光客が持ち込んだものを食べて喉につまらせたり、病気になったりする猿が増えています。例えば、菓子袋やプラスチック容器、ニール袋などが原因として指摘されています。このような私たちのちょっとした行為が動をはじめとする自然に対して思わぬ結果を招くのです。今日はこのことについて考えてみましょう。今日の講義のテーマは何ですか。1島に住む猿の増加2猿が観光客に与える害\n3島の観光産業4人間が自然に与える影響"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1f90Mrh9Igiy_ZaibIq_hFLmmanTqlel7/preview",
+        "audio_drive_id": "1f90Mrh9Igiy_ZaibIq_hFLmmanTqlel7"
+      }
+    },
+    {
+      "id": "n2_201012_p4_q16",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーが調査の結果について話しています。女:現在多くの子供たちが小学校や中学校の授業が終わった後塾に通って勉強しています。これに関連して先月ある出版社が子供たちの生活についての調査を行ないました。これまでは塾から帰る時間が遅いので家族と過ごす時間がない、人気のテレビ番組が見られないなど塾のデメリットを指摘する意見が多くありました。ところが今回の調査では違う学校の友達ができる、\n楽しく勉強できる、自分の居場所があるなどの意見が多く、子供たちの意識に変化が見られました。調査の結果どのようなことが分かりましたか。1学校への否定的な意見が増えた2学校への肯定的な意見が増えた3塾への否定的な意見が増えた4塾への肯定的な意見が増えた"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1f90Mrh9Igiy_ZaibIq_hFLmmanTqlel7/preview",
+        "audio_drive_id": "1f90Mrh9Igiy_ZaibIq_hFLmmanTqlel7"
+      }
+    },
+    {
+      "id": "n2_201107_p4_q12",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の人と男の人が玄関で話しています。 女:はーい。 男:こんにちは。 女:あっ、どうもこんにちは。 男:あのう、みかんお好きですか。たくさんもらったんで、よろしければ。女:まあ、みかん。大好きだから、嬉しいわ、最近高いのよ男:よかった。ただ、ちょっとすっぱいんですけど。もしすっぱいのがお好きじゃなかったら、ジュースにでもしてください。 女:ジュース? 男:ええ、搾ったものに少し蜂蜜を加えるんで、ホットでもおいしいですよ。 女:へえー。おいしそうね。 男の人は何をしに来ましたか。1 みかんをあげるため2 みかんを売るため 3 みかんの感想を言うため4 ジュースの作り方を教えるため"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL/preview",
+        "audio_drive_id": "1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL"
+      }
+    },
+    {
+      "id": "n2_201107_p4_q13",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで医者がインタービューに答えています。 女:先生、最近目の不調を訴える人が増えているようですが。 男:ええ、そうですね。現代はテレビやパソコンゲームのように目を疲れさせるのがたくさんありますからね。 楽しいから、つい時間を忘れてしまうんですよね。でも、目の健康を考えれば、出来る限り目に負担のかからない生活をする必要があります。たとえば、パソコンを使う時間を決めるとか、暗いところで画面を見ないなど、普段から気をつけることが大切です。医者は何の話をしていますか。 1 子供の視力の低下2 目の治療にかかる時間 3 目の検査の必要性4 目を疲れさせない方法"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL/preview",
+        "audio_drive_id": "1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL"
+      }
+    },
+    {
+      "id": "n2_201107_p4_q14",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: レポーターが女の人に野菜について聞いています。 男:こんにちは。こちらの店でよく野菜を買われるんですから。 女:ええ、このお店の野菜は味が濃いんですよ。臭いもね、その野菜らしいしっかりとした匂いがするんの。このトマトの匂いを嗅ぐと、子供のころに畑で取ってその場で習ったその様子まで思い出すんです。 男:へえ、そうなんですか。 女:最近は野菜独特の匂いとか味が薄くなっていて、食べやすいと思う人もいるんでしょうけど。わたしにはちょっと物足りないんです。その点、このお店の野菜は昔ながらの方法で作られているそうで、味もいいし、安心だし。 男:でも、値段はちょっと高めのようですね。 女:ええ、でも、こういう野菜らしい野菜を孫にも食べさせたいと思って、つい来てしまうんです。 女の人は野菜について、どう思っていますか。 1 新鮮なものが一番いい2 値段が安いものが一番いい!! 3 匂いや味が濃いものがいい4 自分で作ったものがいい"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL/preview",
+        "audio_drive_id": "1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL"
+      }
+    },
+    {
+      "id": "n2_201107_p4_q15",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでサッカー選手が今シーズンを振り返って話しています。 男:シーズン前に怪我をして手術を受けたので、今シーズンはずっと回復に向けてトレーニングの毎日でした。テレビなどで仲間やライバルが活躍する姿を見ると、焦りと悔しい思いでいっぱいでした。でも、専門的な本を読んだりして、トレーニング方法を客観的に見直すこともできて、それなりに充実していました。それに、久しぶりに家族ともゆったりした時間を持つこともできましたね。 この選手は今シーズンはどうだったと言っていますか。 1 試合に出られなかったが、いいこともあった2 試合に出られず、いいことはなかった 3 試合に出たが、活躍できなかった4 試合に出て、充実した毎日だった"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL/preview",
+        "audio_drive_id": "1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL"
+      }
+    },
+    {
+      "id": "n2_201107_p4_q16",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の人と女の人が話しています。 男:山田さん、ちょっといいですか。 女:はい、部長。 男:この間話した新しい店のことなんだけど。実は君をそこの店長にという話が出ているんだ。女:えっ? 男:これまでの仕事が高く評価されててね。 女:ありがとうございます。 男: じゃあ、いいかな。転勤にはなるけどね。 女:あ、あのう、ぜひ行かせていただきたいんですが、ただ、転勤となりますと... 男:うん? 女:あのう、実は、最近母の体調はよくないので、あまり遠く離れるのはちょっと... 男:ああ、そう?でもせっかくのチャンスだよ。 女:はい。評価していただいたことはたいへんうれしいですし、もし店長になったら、やってみたいことはたくさんあるんですが。申し訳ありません。また、次の機会に声をかけていただけるよう頑張ります。 男:そうか。 女:分かった。 女の人は転勤についてどう思っていますか。 1 体調に自信がないので、転勤したくない。 2 お母さんのことが心配なので、転勤したくない。 3 転勤してもいいが、店長にはなりたくない 4 転勤して、店長として頑張りたい"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL/preview",
+        "audio_drive_id": "1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL"
+      }
+    },
+    {
+      "id": "n2_201112_p4_q12",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで男の人が話しています。 男:えー、始めて行く場所にうまくいけない、何度行っても道が覚えられない、などよく道に迷う人がいますね。そのような人でも頭の中に地図を描くことにより、大体の方向が分かるようになります。よく道に迷うという方は出かける前によく地図を眺めて、自分が通る道をイメージしてみてはどうでしょう。また、道の途中にある建物など、目印となる物に注意を払うこともいいと思います。最近では道案内の機能がついた携帯電話もあるようですから、それを利用するのもいいかもしれませんね。 男の人は何について話していますか。 1 道に迷う原因 2 地図の書き方 3 道に迷わない方法 4 道案内サービスの使い方"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0/preview",
+        "audio_drive_id": "11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0"
+      }
+    },
+    {
+      "id": "n2_201112_p4_q13",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで専門家が話しています。 男:わたしは20年ほど日本の家庭の食生活について調査を行ってきているんですが、調査を正確に行い、成功させるためには、次のポイントがあります。一つ目は協力者の方に必ず食事の写真を取ってもらうことです。アンケートやインタビューだけでは、実態が分からないことがあるので、目に目える形で記録をとってもらいます。二つ目は、買い物のレシートを提出してもらうことです。そのレシートを見て、自分で料理したのか、あるいはできたものを買ったのか確認します。試行錯誤の結果、このようになりました。 専門家は何について話していますか。 1 食費の記録方法2 食生活の変化 3 食生活の調査方法 4 食生活を調査する理由"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0/preview",
+        "audio_drive_id": "11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0"
+      }
+    },
+    {
+      "id": "n2_201112_p4_q14",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサと映画監督が話しています。 女:今日は映画監督の田中拓也さんにお話を伺います。 男:よろしくお願いします。 女:田中さんはお父さまも映画監督でいらっしゃいますが、やはり、その影響で映画監督を目指されたのでしょうか。 男:いや、父と映画の話はほとんどしたことありませんね。女:そうですか。男:ええ、子供のごろからテレビや映画に出演してきたんですが、なんというか、演じるほうよりむなにしろ作品を作るほうに興味が移ってきたんです。 女:そう何ですか。男:そんなときにたまたま俳優仲間と自分の高校の時の話をしていたら、それ面白いね、映画になるよって言われて、やってみようって思ったんです。女:そうですか。 二人は何について話していますか。 1 俳優の仕事の面白さ。2 監督になったきっかけ 3 父親が作った映画4 高校の時の思い出"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0/preview",
+        "audio_drive_id": "11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0"
+      }
+    },
+    {
+      "id": "n2_201112_p4_q15",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で先生が話しています。 男:一般的に人間は油とか脂肪の多い食べ物、たとえば、生クリームたっぷりのケーキや油で揚げた天ぷらをおいしいと感じます。油自体には味も匂いもありません。なのに、どうしてなんでしょう。実は油を多く含んだカロリーの高い食品は口の中を刺激します。その刺激が脳に伝わっておいしいと感じます。後で説明しますが、油は人間にとって重要な物質です。だから、油をおいしく感じ、多く取ろうとするのは人間本来の欲求なんです。 先生は何について話していますか。1 油をおいしく感じる理由2 油に味がついていない理由 3 油のカロリーが高い理由4 油が人間の体に必要な理由"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0/preview",
+        "audio_drive_id": "11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0"
+      }
+    },
+    {
+      "id": "n2_201112_p4_q16",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで女の人が話しています。 女:最近はインターネットで本が買えるので、この先本屋が要らなくなるんじゃないか、なんて言われてますよね。もちろん、はじめからほしい本が決まっていれば、インタネットで検索して買ったほうが早くて便利だと思います。でも、私は結構本屋に行くんです。本屋には特に目当ての本がなくても、表紙や題名なんかに魅力を感じて、その本を手にとって読んでみる、といったように、本との新しい出会いがあるんですよ。普段読まない作家の本なんかも、ふと目に触れたりして、そういう本を探すプロセスが好きなんです。 女の人は何について話していますか。1 インターネットで本を買った経験2 本を読むことの重要性3 書店での人との出会い4 書店を利用する理由"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0/preview",
+        "audio_drive_id": "11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0"
+      }
+    },
+    {
+      "id": "n2_201207_p4_q12",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 商店街のアナウンスを聞いています。 女:明日予定しておりました桜通りの夏祭りについてお知らせします。天気予報によりますと、現在大きな台風が近づいており、明日は朝から荒れた天気になることが予想されます。お店の飾りつけや屋台の設置、それにセールの準備も終わって、桜通りは明日を待つばかりですが、お客様の安全が第一ですので、たいへん残念ですが、来週末に延期することに決定いたしました。来週には皆さん、お揃いでおいでくださいますようお願いいたします。 何についてのアナウンスですか。 1 明日の天気 2夏祭りの準備 3 夏祭りの延期 4 セールのお知らせ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu/preview",
+        "audio_drive_id": "1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu"
+      }
+    },
+    {
+      "id": "n2_201207_p4_q13",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 男の人と女の人が携帯電話について話しています。 男:あっ、携帯、替えたの? 女:うん、そうなんだ。やっぱり携帯一つで何でもできるっていうほうが便利だなと思って。今までは最低限の機能だけでいいと思ってたんだけどね。これ、インターネットが使えたり、音楽が聞けたり、ほかにもいろいろなことができて便利よ。 男:ええ?でも機能が多すぎて、大変ってことはない? 女:わたしもそう思ってたけどね。操作が複雑だけど、結局限られた機能しか使わないでしょう。でも、その点、これは違うんだよね。 女の人はこの携帯電話をどう思っていますか1 機能が少なく、使いやすい2 機能が少ないが、使いにくい 3 機能が多いが、使いやすい4 機能が多く使いにくい"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu/preview",
+        "audio_drive_id": "1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu"
+      }
+    },
+    {
+      "id": "n2_201207_p4_q14",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 留守番電話のメッセージを開いています。 女:佐藤です。先日はコンサートにお誘いくださり、ありがとうございました。来週の土曜日は予定も入っていませんし、何しろクラシックのコンサートは久しぶりですから、できればご一緒させていただきたいのですが、ただ主人のほうはどうも気が進まないようで、クラシックよりは歌謡曲って感じですし。すみません、せっかくのお誘いなので、ご一緒したいんですが、私一人じゃちょっと。後でもう一度お電話します。留守番電話の内容はどのようなことですか。 1 コンサートに誘いたい2 誘われたコンサートに行ける3 誘われたコンサートに行けない 4 コンサートに行く予定を変更したい"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu/preview",
+        "audio_drive_id": "1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu"
+      }
+    },
+    {
+      "id": "n2_201207_p4_q15",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社の食堂で、女の人と男の人が話しています。 女:ねえ、昨日、うちの課で歓迎会あってね。 男:ああ、新しい課長の? 女:うん。で、私、この間課長のこと、無口でちょっと怖いって言ったでしょう。 男:うん、言ってたね。ちょっと暗いんでしょう。 女:そうだったんだけど、初めて仕事と関係ない話したら、びっくりしちゃって。 男:へえ、やっぱり仕事中とは違う? \n女:うん、話題も豊富だし、冗談言って笑わせるのもうまいし。 男:そうなんだ。今までは緊張してたってことかな。 女の人は課長についてどう思っていますか。 1 以前の印象と違って明るい人だ2 以前の印象と違って暗い人だ 3 印象通り明るい人だ4 印象通り暗い人だ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu/preview",
+        "audio_drive_id": "1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu"
+      }
+    },
+    {
+      "id": "n2_201207_p4_q16",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 電気屋の店員が新しい掃除機について説明しています。 女:え~、この掃除機は騒音が小さく、テレビを見ている部屋で使っても邪魔になりません。それに、とても軽く、段階でも楽に持ち運べます。\nさらに、この商品の一番すばらしい点はですね、部屋の空気を汚さないことです。汚れは掃除機の中で、このようにごみときれいな空気に分けられ、外にはきれいな空気しか出ていきません。う~ん、今までのものより価格は少し高めですが、赤ちゃんがいるご家庭にもぜひお薦めしたい商品です。電気屋の店員は主に何について話していましたか。1 掃除機の性能 2 掃除機の価格一 3 掃除機の使い方 4 掃除機を買う人"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu/preview",
+        "audio_drive_id": "1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu"
+      }
+    },
+    {
+      "id": "n2_201212_p4_q12",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 講演会で医者が話しています。 女:皆さん、毎日笑っていますか。医学の進歩により笑いのよさがだんだん証明されてきています。 笑うことでストレスが減少するということは皆さん聞いたことがあるかもしれません。また不思議なことに、楽しいことがなくてもにこにこしているだけで健康にいい効果があるということも 分かりました。忙しい毎日を送っている現代人に、面白いことなどない日もあるかもしれません が、運動のつもりで一日一回ぐらい大声で笑ってみることをお勧めします。私も普段から患者さんに笑ってもらえるよう努力しているんです。 医者は何について話していますか。 1 楽しい生活を送る方法2 人を笑わせる方法 3 ストレスが笑いに与える影響4 笑いが体に与える影響"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS/preview",
+        "audio_drive_id": "17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS"
+      }
+    },
+    {
+      "id": "n2_201212_p4_q13",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで女の人が話しています。 女:皆さんは出世魚という言葉を聞いたことがありますか、出生魚は出世する魚と書きます。出世するといっても、魚が社長になるわけではありません。成長に応じて名前が変化するためこのように言われています。出生魚にはいろいろ種類があり、代表的なブリという魚は小さい時はワカシと呼ばれ、成長するにつれて、イナダ、ワラサ、ブリと名前を変えます。昔、日本人は成長や出世に伴って名前を変える習慣がありました。魚の場合も同じようだということで、出生魚といわれるようになったのです。 \n女の人は主に出世魚の何について話していますか。 1 出世魚と呼ばれる理由2 出世魚の成長の仕方 3 出世魚の種類4 出世魚を食べる習慣"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS/preview",
+        "audio_drive_id": "17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS"
+      }
+    },
+    {
+      "id": "n2_201212_p4_q14",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の授業で先生が話しています。 男:ええ、ある考えが科学的と言えるかどうかを判断する際には慎重でなければなりません。例えば、偶然が重なることには何かの原因やつながりがあるのではないかと考える学者もいますが。え、これは今の科学では証明されていません。しかし、科学技術の進歩により証明される日が来ないとは言い切れません。その時代の科学で説明できないことはすべて非科学的だといって否定する人もいますが、それは科学的な態度とは呼べないと私は考えています。 先生は主に何について話していますか。 \n1 偶然が重ねる原因2 科学技術の進歩 3 科学的なものの考え方4 科学を否定する理由"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS/preview",
+        "audio_drive_id": "17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS"
+      }
+    },
+    {
+      "id": "n2_201212_p4_q15",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で、社長が社員に話しています。 男:今日は皆さんにお願いがあります。ここ一年ほど、わが社の製品の売り上げは伸びていません。\nライバルの会社は次々と新製品を売り出し、売り上げを伸ばしています。このような状況が続けば、会社の経営にも影響が出かねません。そこで、今回所属する課や仕事内容を問わず、社内全体から新製品の企画を募集することにしました。社員だけではなく、アルバイトの方にも応募してもらいたいと思います。\nこれまでにないものを期待していますので、ぜひ積極的に応募してください。 \n社長は何について話していますか。 1 会社の売り上げ目標\n2 新製品の特徴 3 新製品の企画の募集4 アルバイトの募集"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS/preview",
+        "audio_drive_id": "17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS"
+      }
+    },
+    {
+      "id": "n2_201307_p4_q11",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 11,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで女の人が話しています。今週末予定されているコンサートのお知らせです。昨年出した CD の売上げが100万枚を記録した小林信吾、コンサートの前売り券はすでに売り切れていますが、会場のステージプランの変更により、座席が増えることになり、新たにチケットが追加販売されました。このチケットを10名の方にプレゼントいたします。ご希望の方は今すぐお電話ください。 何についてのお知らせですか。 1 CD の予約方法2 コンサート会場の変更 3 チケットのプレゼント4 チケット購入の方法"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3/preview",
+        "audio_drive_id": "12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3"
+      }
+    },
+    {
+      "id": "n2_201307_p4_q12",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 12,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 電話で男の学生と女の学生が話しています。 男:あ、もしもし、田中だけど、今ちょっといい? 女:うん、なに? 男:今度のゼミ発表のことなんだけど、準備もう終わった? 女:だいたいね。どうしたの? 男:うーん。来週、僕発表なんだけど、その日に就職の面接が入っちゃって。 女:えー、大変だね。 男:それでね、悪いんだけど、できたら 、 女:いいよ、代わってあげるよ。どっちが先に発表してもいいんだし。 男:ほんと?よかった。ありがとう。 女:うん。じゃ、私たちテーマがちょっと似てるし、お互い発表の内容を確認しない?。男:いいよ、木曜の昼休みはどう?昼ごはんおごるよ。 男の学生は何のために電話しましたか。 1 就職の面接について相談するため 2 発表する日を代わってもらうため 3 発表の内容について相談するため4 女の学生を昼ごはんに誘うため"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3/preview",
+        "audio_drive_id": "12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3"
+      }
+    },
+    {
+      "id": "n2_201307_p4_q13",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 13,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 授業で先生が話しています。男:えー、最近ではインタネットが普及し、子どもからお年寄りまで広く利用されるようになっています。みなさんも勉強に関する調べ物や買い物などによく利用していると思います。多くの情報を短時間で得ることができるので、大変便利です。しかし、それらがすべて正しい情報というわけではありません。パソコンの操作や検索の仕方になれることも必要ですが、正しい情報を見分けること、つまり、選択することがもっとも重要なことです。この授業では、その具体的な方法について学んでいきましょう。 この授業で取り上げる内容はどのようなことですか。 1 インタネットで買い物する方法2 パソコンの操作方法 3 情報を検索する方法4 正しい情報を選ぶ方法"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3/preview",
+        "audio_drive_id": "12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3"
+      }
+    },
+    {
+      "id": "n2_201307_p4_q14",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 14,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでサッカーの選手がインタビューに答えています。\nアナウンサー:今日はサッカー選手の三浦真さんにお越しいただいています。三浦選手、もうすぐ新しいシーズンが始まりますが、いかがです三浦:え、今回、チームのキャプテンに選ばれたんですが、それは決してサッカーが一番うまいからではないと思っています。僕よりテクニックがあって、僕よりゲームを組み立てるのが、うまい選手はたくさんいますからね。ただ監督にいわれたのは、お前が徹底して戦う姿勢を示せということでした。たとえば、練習でも試合でも誰よりも、声を出して、誰よりも走る。すると、それを見ているチームのみんなはキャプテンが頑張っているんだから自分もって気持ちになりますよね。そうやって強いチームを作っていく。それこそが僕に課された使命だと思います。 男の人は何について話していますか。1 キャプテンとしての自分の役割2 チームでの監督と選手の関係3 サッカーのゲームの組み立て方 4 プロに求められるサッカーの技術"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3/preview",
+        "audio_drive_id": "12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3"
+      }
+    },
+    {
+      "id": "n2_201307_p4_q15",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 15,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: パン屋で男の店員が女の店員に注意しています。\n男:さっき電話があったんだけど。今日君が配達したお客さんからの苦情だったよ。3時に納品しますって言ってたのに、30分も遅れて持ってたんだって。 女:はい、すみません。焼けるのが予定よりちょっと遅くなっちゃって、 男:最初4時でいいって言われてたのに、3時に配達できるって言っちゃったんでしょ? 女:はい。 男:たとえ3時で大丈夫だと思っても、相手が特に急いでなかったら、少し余裕を持って、3時半に届けますって言っとくんだよ。女:はい。早く届けられたら、そのほうがいいと思ってしまって、つい。 男:逆に3時半って言っておいて、3時10分に納品しても早すぎるって苦情をいうお客さんはいないと思うよ。 女:そうですね。次からは気をつけます。 男の店員は何について注意していますか。 1 苦情への対応の仕方2 パンの焼き方 3 配達先への行き方4 納品時間の決め方"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3/preview",
+        "audio_drive_id": "12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q12",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 高校の入学式で校長が話しています。\n男:新入生の皆さん、ご家族の皆さん、入学おめでとうございます。入学式にあたり、私たちの学校について、基本的な考えをお話したいと思います。本校は、1960年に創立して以来、心の教育を重視してきました。学校は勉強して学力を上げるためだけの場所ではありません。\n社会生活の中で必要な礼儀作法を身につけることにより、家族や友人を大切にする心を育てていきたいと思っています。ご家族も、ぜひご協力よろしくお願いします。 校長は何について話していますか。 1 学力を上げる方法2 この学校の歴史の長さ 3 家庭での学習の大切さ4 この学校の教育方針"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1QBqlArQ6OL-s4fDNUJMYtV-IpBrSvhfJ/preview",
+        "audio_drive_id": "1QBqlArQ6OL-s4fDNUJMYtV-IpBrSvhfJ"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q13",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の人と男の人が話しています。女:新しい仕事、どう? 男:うん。だいぶ慣れたけど、けっこう忙しい。前の会社と違って、 会議とか出張も多いしね。女:へえ、じゃあ、疲れるでしょう。 男:うーん。不思議なんだけど、そうでもないんだよ。時間に追われて不規則な生活してるわりにね。やりたい仕事だからかな。 \n女:そうなんだ。前の会社にいた時は、ずいぶん悩んでたよね。やりたい仕事をするために、転職するかどうか。男:うん。悩んで決めた仕事だから、後悔しないように、精一杯やろうと思って...。 女:なんか前よりいきいきしてるね。 男:うん。やりがいがあるし、この仕事。男の人は新しい仕事について、どう思っていますか。 1 忙しいので、疲れる。2 忙しいが、充実している。 3 やりたい仕事ではないので、転職したい。4 やりたい仕事ではないが、頑張りたい。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1QBqlArQ6OL-s4fDNUJMYtV-IpBrSvhfJ/preview",
+        "audio_drive_id": "1QBqlArQ6OL-s4fDNUJMYtV-IpBrSvhfJ"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q14",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオでアナウンサーが話しています。\n女:宇宙という言葉を聞くだけで、ワクワクするという人も多いと思いますが、そのような方に、ぜひ足を運んでいただいきたいのが、北山大学宇宙物理学研究場です。ここでは、毎月一般の方を対象に、特別講義を行なっています。地球誕生の秘密から、宇宙人は本当にいるのといった話しまで、最新の研究成果を取り入れながら、分かりやすく説明しています。参加は無料ですが、予約制になっています。興味のある方は大学まで、お問い合わせください。アナウンサーは何について話していますか。 1 宇宙物理学の学び方2 最新の研究成果3 特別講義の案内4 社会人のための入学案内"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1QBqlArQ6OL-s4fDNUJMYtV-IpBrSvhfJ/preview",
+        "audio_drive_id": "1QBqlArQ6OL-s4fDNUJMYtV-IpBrSvhfJ"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q15",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでレポーターが山川町について話しています。女:今日は山川町をご紹介します。山川町には東西大学があり、昔から落ち着いた学生の町として有名でした。ところが今、住宅地として注目を浴びています。住みやすい町といえば、昔から交通の便利さ、安全、静かさが重視されますが、山川町にはそれに加えて、大学病院もあります。\n近年の急速な高齢化にともない、病院や公共施設の充実した町に移り住む人が増えているということです。レポーターは山川町の何について話しています。 1 住宅地として人気が出てきた理由2 学生の町として人気が出てきた理由 3 学生が増えている理由4 病院が増えている理由"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1QBqlArQ6OL-s4fDNUJMYtV-IpBrSvhfJ/preview",
+        "audio_drive_id": "1QBqlArQ6OL-s4fDNUJMYtV-IpBrSvhfJ"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q16",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで女の人が話しています。\n女:最近は野菜ジュースがよく売れています。忙しい現代人にとって、手軽に栄養が取れるということが魅力のようです。ただ、野菜ジュースに頼りすぎるのは好ましくありません。同じ量の野菜を生で食べるのと野菜ジュースにして取るのでは、ジュースのほうが栄養成分の種類も量も少ないため、ジュースのみでは栄養バランスが偏ってしまう恐れがあります。一日に必要な量の野菜を使っても、作る過程で絞ったり、加熱したりすることによって栄養成分は減ってしまいます。基本的にジュースは補助と考えることが大事でしょう。 女の人が伝えたいことは何ですか。 1 野菜ジュースの作り方2 現代人の栄養バランスの偏り3 一日に必要な野菜の量4 野菜ジュースを取る上での注意点"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1QBqlArQ6OL-s4fDNUJMYtV-IpBrSvhfJ/preview",
+        "audio_drive_id": "1QBqlArQ6OL-s4fDNUJMYtV-IpBrSvhfJ"
+      }
+    },
+    {
+      "id": "n2_201407_p4_q12",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 留守番電話のメッセージを聞いています。女:林さん、高橋です。来週の市民交流会、外国の料理を作るというイベントなんですが、講師をお願いしていた方が来られなくなってしまったんです。それで、代わりの方を探しているんですが、林さんにお願いできないかと思いまして。林さんが前のパーティーのときに作ってきてくださった料理が、レストランで出されるものみたいにおいしいと、皆さんの間で評判だったので。急なことで恐縮なんですが、お引き受けいただけないでしょうか。お返事、お待ちしております。 女の人が伝えたいことは何ですか。 1 交流会で料理の作り方を教えてほしい2 交流会に料理を持ってきてほしい 3 料理がおいしいレストランを教えてほしい4 料理を教えられる人を紹介してほしい"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N/preview",
+        "audio_drive_id": "1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N"
+      }
+    },
+    {
+      "id": "n2_201407_p4_q13",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ツアーガイドが城の前で話しています。女:こちらが山田正宗によって建てられた、山田城です。皆さま、馬の像がたくの置かれていることにお気付きでしょうか。このお城を 作った山田正宗は、馬が好きで、飼っていた馬を大変可愛がっていました。あるとき、その馬が正宗を敵から守ったことから、正宗は馬の像を作らせ、城のあちこちに置いたのです。特に、城の入り口にある像は、山田正宗が自ら作ったものと言われています。正宗は幼い頃から秀才として知られていましたので、この馬の頭を撫でると、賢くなると伝えられています。 ツアーガイドは主に何について話していますか。 \n1. 山田城の歴史 2. 山田城に馬の像がある理由 3. 山田正宗の一生4. 山田城で飼われている馬の特徴"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N/preview",
+        "audio_drive_id": "1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N"
+      }
+    },
+    {
+      "id": "n2_201407_p4_q14",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビのニュースで、アナウンサーが話しています。\n先日、大手不動産会社が住みやすい町の一位から十位を発表しました。調査は教育、医療、安全性などの満足度に関する住民アンケートと教育機関や医療機関の数、主要都市へのアクセスのしやすさどを評価することによって、行われました。その結果、一位は富士川市となりました。富士川市は新しいマンションの建設ラッシュで、人口も増加傾向にあります。富士川市に住む人は、自分が住む町が選ばれてとても嬉しいと話しています。 アナウンサーは何について話していますか。 1.住みやすい町に関する調査の結果 2.教育や医療の重要性 3. 富士川市が行ったアンケート 4.住みやすいマンションの特徴"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N/preview",
+        "audio_drive_id": "1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N"
+      }
+    },
+    {
+      "id": "n2_201407_p4_q15",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで女の人が話しています。\n皆さんは「目で料理を味わう」という言葉を聞いたことがありますか。本来、料理は舌で味わって食べるものですが、ほんとうに目で味わうことはできるのでしょうか。実は、見た目と味には関係があるということを証明した実験があります。まったく同じ味のコーヒーを、異なる色の容器に入れて飲んでもらったところ。多くの人が、味が異なると答えました。また、色が異なる同じ味のあめを食べてもらったところ、半数以上の人が、味が異なると答えたそうです。おもしろいと思いませんか。 女の人は主に何について話していますか。 1.目で料理を楽しむ方法 2.舌の感覚の鋭さ3.見た目と料理の味は関係がないこと4.見た目が味の感じ方に影響すること"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N/preview",
+        "audio_drive_id": "1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N"
+      }
+    },
+    {
+      "id": "n2_201407_p4_q16",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで女のアナウンサーが男の人にインタビューをしています。 今日はトマト栽培セットを新たに開発し、発売された中田さんにインタビューします。 女:中田さん、この商品は家庭で手軽にトマトが育てられるということですが、これまでにも、自宅で野菜が育てられるものはあったと思うんですけど。 男:はい、そうですね。ただ、それらはどんなに手軽と言っても、やっぱり外に出て土をいじったり栄養を与えたり、毎日のように水をやったりしなければならなかったんです。 女:確かに大変ですよね。男:そうなんです。しかしこれは種をまくところから収穫まで全て室内でできるんです。 女:えっ?全然外に出さなくてもいいんですか。 男:ええ。でも日当たりのいいところにおいてください。容器に工夫があって、水は一ヶ月に2、3回やるだけでいいので、とても簡単です。 女:野菜を育てるのには手間がかかるという常識を破った商品ですね。 男:はい、容器の中に土と植物が育つための必要な栄養分が入っていますから、手間いらずですよ。 女:そうですか。これで自宅でいつでも新鮮なトマトが食べられるようになりますね。 \n男の人は何について話していますか。 1 商品開発の苦労 2 新しい商品の特徴3 トマトの収穫の時期 4 野菜に必要な栄養分"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N/preview",
+        "audio_drive_id": "1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N"
+      }
+    },
+    {
+      "id": "n2_201412_p4_q12",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話しています女:斎藤君、今度の企画ぜひリーダーをやってもらいたいって思っているんだけど、どう、やってみない男:僕ですか?そんな僕なんかまだ入社してそんなに社ってないですし、他にもっと相いしい人がいるんじゃないでしょうか。\n女:でも、今度の企画はあなたの専門分野に関わることだから、斎藤君の知識がどうしても必要なの。男:確かに僕の専門なので知識はある程度はありますが、でも、いきなりリーダーっていうのは... 女:せっかくのチャンスじゃない。 男:僕、リーダーの仕事を助けたりした経験すらまだないんで、もちろん課長が期待してくださっているのは本当にありがたいと思っていますけど、せめて副リーダーのような立場から始めさせていただけないでしょうか。 男の人が伝えたいのはどのようなことですか。 1. 専門知識があるので、リーダーをやりたい2.経験があるのでリーダーをやりたい 3. 専門知識がないのでリーダーをやる自信がない4.経験がないのでリーダーをやる自信がない"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9/preview",
+        "audio_drive_id": "1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9"
+      }
+    },
+    {
+      "id": "n2_201412_p4_q13",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで男の人が話しています。男: 先日、プロのゴルフ選手から聞いたんですが、初心者の多くが失敗するとすぐに打ち直そうとしてしまい、その結果、また同じような失敗を繰り返してしまうそうです。仕事や日常生活でも同じことが言えるんではないでしょうか。少し気分転換をしてから次の行動に移ればこのようなことは避けることができるかもしれません。焦りや過度の緊張を持続しないことがポイントになるのでしょう。ぜひ参考にしたいですね。 男の人が伝えたいことはなんですか。 1 ゴルフの練習方法 2 気分転換をする方法3 同じミスを繰り返さないための方法4 緊張感を持続させる方法"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9/preview",
+        "audio_drive_id": "1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9"
+      }
+    },
+    {
+      "id": "n2_201412_p4_q14",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで女の人が話しています。女:最近、元気なお年寄りが増えています。例えば、みどり市ではお年寄りが道路や川を清掃するなど、地域活動を行なったり、小学校で演奏会を開くといった学校教育の支援に取り組んだことな手動も行なっていますのは社会貢献が今注目され、各地で始まっています。定年後に積極的に地域の活動に関わり、住民同士の交流を図ろうというこうした動きは、今後ますます増えていくでしょう。女の人はなにについて話していますか。 \n1 地域社会の高齢化の問題2 高齢者の再就職3 高齢者による社会貢献 4 高齢者に対する支援活動"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9/preview",
+        "audio_drive_id": "1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9"
+      }
+    },
+    {
+      "id": "n2_201412_p4_q15",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーが話しています。\n女:最近、自宅で峰を育てて、蜂蜜をとる人が増えています。蜂はめったに人を刺すことはなく、毎日餌をやる手間もないので、気軽に飼えるそうです。しかし、趣味で蜂を飼う人が増えて、近所の人とトラブルになったり、蜂蜜を販売する本業の人が育てているに病気を移したりといった問題も出てきています。飼っている人はもちろん、これから飼おうとしている人もこのようなことがないよう、気をつけることが大切です。また、このような問題に対処するため、これまでは趣味で蜂を飼う場合に届け出る必要はありませんでしたが、法律が改正され、今後は届け出ることが必要となります。 アナウンサーはなにについて話していますか。1 蜂蜜をとる方法2 蜂に刺された時の対処法 3 蜂蜜の販売に必要な届け 4 蜂を飼う際の注意"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9/preview",
+        "audio_drive_id": "1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9"
+      }
+    },
+    {
+      "id": "n2_201412_p4_q16",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで男の人が話しています。男:人間の生活には、労働、趣味、消費活動など様々な要素がありますが、労働はほかの要素と異なり、楽しいことばかりではありません。それでも人が働くのは単に消費活動や趣味、娯楽を楽しむためにお金が必要だからということだけではありません。人間は仕事上の目標が達成され、誰かに認められたとき、充実感を得ます。これは人間が生きる上で非常に大きな意味を持ちます。買い物などの消費活動では得難い感覚だからです。男の人が伝えたいことはなんですか。1 消費活動の役割2 働くことの意義3 娯楽の必要性4 目標設定の重要性"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9/preview",
+        "audio_drive_id": "1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9"
+      }
+    },
+    {
+      "id": "n2_201507_p4_q12",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで女の人が話しています。\n女:もうすっかり秋ですね。秋は特に果物がおいしい季節です。都会から少し離れて田舎へ行くと、葡萄や梨などを自分で収穫したりして、自然との触れ合いを楽しめる果物農園がたくさんあります。果物以外にも、きのこ探しや稲狩りといった収穫体験もあります。最近はにわとり小屋で、まだ温かいたまごを取ったり、海から川に戻ってきた鮭を捕まえるなど、生き物と接することができるツアーもあるんですよ。子供たちはきっと大喜びするんじゃないでしょうか。女の人は何について紹介していますか。1.秋にできる自然体験 2. 田舎暮らしの楽しみ方 3. 新鮮な食品の探し方 4. 子供に人気のある遊び"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1pAiwUtQcNVOIq6wkOa_rD5bRg53j58Dj/preview",
+        "audio_drive_id": "1pAiwUtQcNVOIq6wkOa_rD5bRg53j58Dj"
+      }
+    },
+    {
+      "id": "n2_201507_p4_q13",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで女の人が話しています。女:私、趣味でパンを作ってるんですが、この間、なんとなくいつも使っている小麦粉、行していたのメーカーのものに変えてみたんです。今までは、一番いいと思ってるメーカーのものがあって、ほかのを使おうなんて思ったこともなかったんですが。そうしたらこれが美味しくて、それで思ったんです。ちゃんとした理由や目的がなくても、とりあえず何か新しいことをやってみることで、世界は広がるんだなって。これが一番って、自分が確信していることがあっても、まあ、それはそれで大事だと思うんですが、それにとらわれすぎないようにしたいと思いました。女の人は何について話していますか。 1.料理に適した小麦粉の選び方2. 目的を持つことの必要性 3. いつもと違うことをしてみることの大切さ4. 自分で食べ物を作ることの楽しさ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1pAiwUtQcNVOIq6wkOa_rD5bRg53j58Dj/preview",
+        "audio_drive_id": "1pAiwUtQcNVOIq6wkOa_rD5bRg53j58Dj"
+      }
+    },
+    {
+      "id": "n2_201507_p4_q14",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 講演会で教育の評論家が話しています。男:近年、小学生が理科に興味を持たなくなる子供の理科離れが進んでいます。その対策として、理科の授業を増やしてはどうかという考えがありますが、果たして、それで問題が解決されるでしょうか。まずは、深い知識と豊かな経験を備えた現場の指導者を育てることに目を向けるべきだと思います。子供たちに理科を好きになってもらおうと、市や町が科学イベントを開催したり、学校で興味を引く実験を行ったりしても、その興味が持続するよう、導ける人がいなくては意味がないのです。評論家が言いたいことは何ですか? 1. 理科の授業数を増やすべきだ2. 教師の養成に力を入れるべきだ 3. 市や町が科学のイベントを開催すべきだ4. 授業で行う実験内容を見直すべきだ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1pAiwUtQcNVOIq6wkOa_rD5bRg53j58Dj/preview",
+        "audio_drive_id": "1pAiwUtQcNVOIq6wkOa_rD5bRg53j58Dj"
+      }
+    },
+    {
+      "id": "n2_201507_p4_q15",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで、男の人が話しています。\n男:私も65歳を過ぎて、定年を迎え、年金をいただく年になりました。妻はまだ働いてるんですけどね。昔は定年になったら、大好きな趣味、あ、釣りなんですが、釣りを思う存分楽しみたいと思ってたんです。ところが、ある日、仕事で忙しい妻のために、夕飯を作ったら、思った以上に喜んでもらえて、やりがいを感じて、いろいろ作るようになりました。自分なりにいろんな工夫ができますし、掃除や洗濯だったそうなんですよ。ちょっとした気づきや発見もあって、妻に代わって、張り切ってやってます。今では、釣りに出かけても、釣った魚を見て、今晩は何にしようかなと考えるようになりました。 男の人は主に何について話していますか。 1.年金だけで生活することの難しさ2. 働いている妻への感謝の気持ち 3. 思う存分趣味を楽しめる喜び4.家事をすることの面白さ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1pAiwUtQcNVOIq6wkOa_rD5bRg53j58Dj/preview",
+        "audio_drive_id": "1pAiwUtQcNVOIq6wkOa_rD5bRg53j58Dj"
+      }
+    },
+    {
+      "id": "n2_201507_p4_q16",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで、男の人が話しています。男新学期は電子辞書を買う人も多いと思います。最近はいろんな機種が店に並んでいますね。百科辞典や外国語辞書以外にもいろいろなものが入っていてソフトが充実しています。また、カラーで見られるもの、音声が出るものなど、機能も多様化していますから、\nどれを買っていいか分からないという人も多いんじゃないでしょうか。毎年、機能もソフトも新しくなるので、購入するタイミングも難しいんですが、まあ、自分に本当に必要なものは何かよく考えて欲張りすぎず、必要最小限のものに決めるのをお勧めします。男の人は主に電子辞書の何について話していますか? 1.最新機種の機能2.購入のタイミング 3. ソフトの種類の多さ 4. 機種の選び方"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1pAiwUtQcNVOIq6wkOa_rD5bRg53j58Dj/preview",
+        "audio_drive_id": "1pAiwUtQcNVOIq6wkOa_rD5bRg53j58Dj"
+      }
+    },
+    {
+      "id": "n2_201512_p4_q12",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで男の人が話しています。男:ええ、近代文学を代表する作家佐藤じゅんですが、実は彼は幼い頃から石の採集に夢中で、石先生と呼ばれるほどだったそうです。これ、ご存知ない方も多いんじゃないでしょうか。彼は大学で農業を専攻し、卒業後故郷に戻って高校の教師になってからも、石の研究は続けていた。 そうで、彼がふるさとの川で収集した石のコレクションは今でもふるさとの博物館にされています。彼の作品を読むと、石の名前なんかがよく登場するんですよ。 男の人は何について話していますか。\n1 ある作家のふるさとにある博物館2 ある作家の学生時代の研究内容3 ある作家の知られていない側面4 ある作家の書いた作品の概要"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1kHhWVw9jVsvkEd3KYC86vn6LzYhCMqt1/preview",
+        "audio_drive_id": "1kHhWVw9jVsvkEd3KYC86vn6LzYhCMqt1"
+      }
+    },
+    {
+      "id": "n2_201512_p4_q13",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の授業で先生が話しています。\n女:日本では主に夏と秋に全国で特色のある大小さまざまな祭りが行われていますが、祭りは単に地域の人々の娯楽というだけでなく、それに参加する人々のつながりも深めてくれます。規模の大きい祭りでは、観光客が多く訪れ、地域経済にも大きく貢献します。祭りが行われることによって、その地域の存在を広くアピールできるなど、さまざまな利点が考えられます。先生は何について話していますか。 1日本各地の祭りの特色2季節と祭りの関係 3 祭りをひろくアピールする方法 4祭りの開催で期待される効果"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1kHhWVw9jVsvkEd3KYC86vn6LzYhCMqt1/preview",
+        "audio_drive_id": "1kHhWVw9jVsvkEd3KYC86vn6LzYhCMqt1"
+      }
+    },
+    {
+      "id": "n2_201512_p4_q14",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 工場でテレビのレポーターが男の人にインタビューをしています。 女:今日はニッコリ食品ヨーグルト工場の田中さんにお話を伺います。こちらのニッコリヨーグルト、おいしいと人気ですが、最近蓋の裏にヨーグルトがつかないと評判になっているそうですね。 男:はい、お客様から蓋にヨーグルトがついてしまってもったいないといった声がありまして、それをきっかけに蓋を工夫しました。 女:どうしてつかないんでしょうか。 男:たとえば果物のももを思い出してください。ももの皮には毛がはいっていて水がつきにくいですよね。 女:はい。男:この仕組みと同じように、蓋の表面にたくさんの細かい突起を作ったというわけなんです。女:なるほど、工夫されてますね。 男の人は何について話していますか。 \n1ヨーグルトの味の評判2ヨーグルトの蓋の改良 3おいしいヨーグルトの作り方4ヨーグルトに入れる果物の研究"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1kHhWVw9jVsvkEd3KYC86vn6LzYhCMqt1/preview",
+        "audio_drive_id": "1kHhWVw9jVsvkEd3KYC86vn6LzYhCMqt1"
+      }
+    },
+    {
+      "id": "n2_201512_p4_q15",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで男の人が話しています。男:皆さんは大勢の前でスピーチしなければならないときなど、緊張で心臓がどきどきしてしまう、そんな経験があると思います。これは自律神経という体のある神経の働きによるものなんです。この神経は体のいろいろな機能を活発に働かせたり静めたりする。いわば車のアクセルとブレーキのような働きをしています。スピーチのときの緊張による心臓の変化はスピーチという恐ろしいものと戦おうとしてアクセルを踏んだ状態となり、心を活発に働かせることによって起こるものなのです。 男の人は何について話していますか。 1緊張せずにスピーチする方法2緊張で心臓がどきどきする理由3神経の働きの高め方4運転中に緊張した経験"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1kHhWVw9jVsvkEd3KYC86vn6LzYhCMqt1/preview",
+        "audio_drive_id": "1kHhWVw9jVsvkEd3KYC86vn6LzYhCMqt1"
+      }
+    },
+    {
+      "id": "n2_201512_p4_q16",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでりんご農家の人が話しています。男:うちは長年りんごを作っていますが、今年はいつもと比べて天候が悪く収穫がどなるかなかなか見通しが立たなくて。もちろん天候に左右されにくくするために、これまでさまざまな改良を重ねてきましたが、春先は雨がかなり降りましたからね。でもまあ、その後は天候もよく、何とか無事収穫できそうです。心配したわりには見事に実り、今年は去年を上回りそうです。もうまもなく収穫が始まります。心を込めて作ったりんごを多くの方に食べていただきたいと思っています。りんご農家の人はりんごの何について話していますか。 1改良の苦労2収穫を増やす方法3今年の収穫の見通し4収穫の仕方"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1kHhWVw9jVsvkEd3KYC86vn6LzYhCMqt1/preview",
+        "audio_drive_id": "1kHhWVw9jVsvkEd3KYC86vn6LzYhCMqt1"
+      }
+    },
+    {
+      "id": "n2_201607_p4_q12",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 講演会で男の人が話しています。男:皆さんは学校で、ある先生の授業になると決まって眠くなったという経験はありませんか。それはその先生が身振り手振りを効果的に使って話していなかったからかもしれません。結婚式でスピーチをする人が緊張のあまり、ただメモを読むように話すのを聞いていると、\n後になってどんな話だったか覚えていないというのもこれに似ています。ほかの人に何かを伝えたいと思ったら、常に聞き手の様子を窺いながら、体 を使って話すことが大切です。そうするだけで相手に聞こうと思わせることができるんですよ。 男の人は何について話していますか。\n1 授業を楽しくする方法2 人前で緊張せずに話す方法 3 聞き手が納得する話し方4 聞き手の興味を引く話し方"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1dvTKhBD2U849u7GB88aetMViMVwjh639/preview",
+        "audio_drive_id": "1dvTKhBD2U849u7GB88aetMViMVwjh639"
+      }
+    },
+    {
+      "id": "n2_201607_p4_q13",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーが話しています。\n山川町といえば、緑茶の生産地として有名ですが、この町では風邪やインフルエンザなどの予防のために、家庭でも学校でも水ではなく緑茶でうがいをしています。緑茶に含まれる成分がウイルスに効くため市場にでないお茶の葉を地域で有効に利用しているということです。どんな種類の緑茶でも効果があるそうですから、みなさんも試してみてはいかがでしょうか。私も最近始めたんですけど、一リットル程度作りおきし ておくといつでも使えて便利ですよ。 アナウンサーは主になにについて話していますか。 1 緑茶でのうがいによる健康法2 毎日うがいをすることの重要性 3 風邪の予防に効果がある緑茶の種類4 健康のために飲むとよい緑茶の量"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1dvTKhBD2U849u7GB88aetMViMVwjh639/preview",
+        "audio_drive_id": "1dvTKhBD2U849u7GB88aetMViMVwjh639"
+      }
+    },
+    {
+      "id": "n2_201607_p4_q14",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 講演会でカウンセラーが話しています。近年職場での人間関係や長時間労働によってストレスを抱える人が増えていますが、無理を続けたために、対処が遅れ、長期休養を取らざるをえなくなってしまうケースが多く見られます。\n最初の一歩が早ければ、状態が深刻化するのを防ぐことが出来るのですが、真面目な人ほど一人で悩みを抱えてしまい、カウンセラーのところにやってくる頃には症状が進んでいることも稀ではありません。カウンセラーの存在が広く知 られるようになった今日でも、相談に来るのに消極的な人が多いのは残念です。 \nカウンセラーは主に何について話していますか。 1 カウンセラーを育成する必要性2 早期にカウンセリングを受ける大切さ 3 現代人のストレスの原因4 ストレスを感じやすい人の特徴"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1dvTKhBD2U849u7GB88aetMViMVwjh639/preview",
+        "audio_drive_id": "1dvTKhBD2U849u7GB88aetMViMVwjh639"
+      }
+    },
+    {
+      "id": "n2_201607_p4_q15",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで評論家が話しています。先月政府が発表した調査結果から、一家族あたりの魚の消費量が肉の消費量に追い越されたことが分かりました。これは、ここ数年で肉の消費が伸び、それと同時に魚の消費が緩やかに減少したためです。肉の消費量については今後も同じ傾向が続くと思われます。一方魚ですが、これまで専門家の間では消費量は減少することはあっても、増加することはないと言われてきました。しかし、そうではないと私は見ています。 \n最近では和食の良さが改めて注目されるなど、食に対する意識が変わりつつあるからです。 女の人は今後魚と肉の消費量がどう変化すると考えていますか。 1 魚も肉も増える。2 魚も肉も減る。 3 魚は増え、肉は減る。4 魚は減り、肉は増える"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1dvTKhBD2U849u7GB88aetMViMVwjh639/preview",
+        "audio_drive_id": "1dvTKhBD2U849u7GB88aetMViMVwjh639"
+      }
+    },
+    {
+      "id": "n2_201607_p4_q16",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで専門家が話しています。皆さんは仕事でよい結果を残せるタイプですか、それともなかなかうまくいかないタイプですか。今日は鳥の目と虫の目の話をご紹介します。 鳥は高いところから対象を見渡すので近くでは分からない全体像を捉えることができます。一方、虫の目は近くで対象をじっくり見つめるため、対象物の微妙な動きや変化をしることができます。広い視野で物事を捉え考えることと、物事を細かく観察し分析すること。職場でもこの両方の目を常に意識していればより良い結果が得られるでしょう。専門家の話のテーマは何ですか。1 鳥の目と虫の目の共通点2 自然界の生物の行動パターン 3 仕事に役立つ物事の見方4 自分にあった仕事を見つける方法"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1dvTKhBD2U849u7GB88aetMViMVwjh639/preview",
+        "audio_drive_id": "1dvTKhBD2U849u7GB88aetMViMVwjh639"
+      }
+    },
+    {
+      "id": "n2_201712_p4_q12",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 地域の講演会で、女の人が話しています。\n日本では、ここ数十年の間に、レトルト食品など調理されている食品の普及が進みました。そのような食品の多くは、便利な一方、食べやす く調理されているため、しっかり噛まずに飲み込みがちですが、そのことが現代人の健康にとって、大きなマイナスとなっていると指摘する医 師も少なくありません。よく一口30回と言われますが、これを実践すると、心身を健康に保つ、様々な効果が得られることが明らかになって います。女の人は何について話していますか。\n1. よく噛んで食べることの大切さ2.足りない栄養を補うことの大切さ 3.レトルト食品を美味しく食べるための工夫 。 4. 料理を食べやすくするための工夫なのか"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1fZqS8sMkqi5J-HsIt6CsvZ9DS51lHNxB/preview",
+        "audio_drive_id": "1fZqS8sMkqi5J-HsIt6CsvZ9DS51lHNxB"
+      }
+    },
+    {
+      "id": "n2_201712_p4_q13",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで女の人が話しています。\n「最近の若者は」という言葉、みなさんも一度は耳にしたことがありませんか。現代だけでなく、きっといつの時代でも使われてきた言葉な んでしょうね。わたしが10代の頃も、「礼儀を知らない」、「根気がない」などと言われた記憶があります。ただ、その若者を教育してきた のは、親の世代だということを忘れてはいけません。若者がそのように言われるのは、本来手本となるべき大人にも、一因があると思うんです。 女の人が伝えたいことはなんですか。 1. 最近は礼儀を知らない若者が多い。\n2. 若者は親に反抗するものだ。\n3.若者が批判される原因は、親世代にもある。\n4. 若者は親を手本とすべきだ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1fZqS8sMkqi5J-HsIt6CsvZ9DS51lHNxB/preview",
+        "audio_drive_id": "1fZqS8sMkqi5J-HsIt6CsvZ9DS51lHNxB"
+      }
+    },
+    {
+      "id": "n2_201712_p4_q14",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 心理学の授業で先生が話しています。\nわたしは子供の時、ストレスに敏感で、不安を感じると、よくお腹が痛くなりました。ある時、母が腰痛が治るという粉薬を病院でもらって きてくれたんですが、それ以降、不安でお腹が痛くなったとき、その薬をジュースに入れて飲むと、腹痛がおさまったんです。ところが、中学 生になったある日、母が言ったんです。「あれはただの粉砂糖だった。まさかあんなに効くとはね」と。それ自体に力はなくても、飲むことで 生じる気持ちの変化が実際に体の反応を変え、よく効く薬となっていたんですね。今日の授業では、この点をテーマとし、より詳しく見ていきます。 今日の授業のテーマはなんですか。 1.ストレスの危険性\n2.子供が不安を感じる原因 3.緊張を解く新しい薬の開発\n4.信じ込むことが体に与える効果"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1fZqS8sMkqi5J-HsIt6CsvZ9DS51lHNxB/preview",
+        "audio_drive_id": "1fZqS8sMkqi5J-HsIt6CsvZ9DS51lHNxB"
+      }
+    },
+    {
+      "id": "n2_201712_p4_q15",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオでアナウンサーが家計調査の結果について話しています。\n先日、政府が家計の収入や支出などを調べた家計調査の結果が発表されました。支出のうち、娯楽の費用と食事の費用の項目を見てみると、 娯楽費は全項目のうち、増加が最も目立ちました。これは景気の回復が影響していると考えられます。また昨年度の調査以来、落ち込みを見せ ていた食費ですが、今回は外食の費用が大きな伸びを見せ、トータルでは、落ち込む以前の水準にまで戻っています。 今回の家計調査の結果、支出は前回の調査に比べてどうなりましたか。 1. 娯楽費も食費も増えた。\n2.楽費も食費も減った。 3. 楽費は増え、食費は減った。4. 楽費は減り、食費は増えた。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1fZqS8sMkqi5J-HsIt6CsvZ9DS51lHNxB/preview",
+        "audio_drive_id": "1fZqS8sMkqi5J-HsIt6CsvZ9DS51lHNxB"
+      }
+    },
+    {
+      "id": "n2_201712_p4_q16",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 市の集会で、市長が話しています。\nええ、ゴミ処理場建設の今後の方針をお話いたします。先月の選挙では、処理場建設に反対の立場であった前市長を破ることができ、処理場 建設に関して、市民の皆様のご支持をいただけたと思っております。ただ、建設をめぐっては、候補地が住宅地に近いことから、一部の住民の 方から、環境の悪化を心配し、強い反対の声が上がっており、候補地を見直す判断を致しました。これに伴い、工事日程に遅れが生じますが、 多額な建設費がかかる大事な事業ですので、慎重に進めたいと考えております。 市長はゴミ処理場の建設について、どう言っていますか。 \n1. これまでの計画通りに建設する2.計画の見直しが必要だが、建設する 3. 費用が多額になるため、建設しない4.住民が反対しているため、建設しない"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1fZqS8sMkqi5J-HsIt6CsvZ9DS51lHNxB/preview",
+        "audio_drive_id": "1fZqS8sMkqi5J-HsIt6CsvZ9DS51lHNxB"
+      }
+    },
+    {
+      "id": "n2_201812_p4_q11",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 11,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話しています。女: 最近パン作るのにこってるんだって?男:うん、パンを作る機械を買ったんだ。材料を入れて、スイッチを押して放っておけば簡単にパンができちゃうんだ。焼き上げたときの香りとか、出来たての味とかたまらないんだよ。女:へえ、お父さんがパンを作ってくれてお子さんも喜んでるんじゃない?男:うん、お店のパンみたいなのがいいって言って、あまり食べてくれないんだよね。女:奥さんの反応はどう?男: 妻は毎日同じパンだから厭きるって。 女:そうなんだ。ごまとかフルーツとか、何かお子さんや奥さんの好きそうなものを入れてみたら食べてもらえるんじゃない?男:そうだね。男の人は機械で作ったパンについてどう言っていますか。 1.自分は気に入っているが、家族の評判は良くない。2.自分は気に入っていないが、家族の評判はいい。3.自分も家族も気に入っている。4.自分も家族も気に入っていない。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1vR2JRviD0JUXEPcw0nKAvnREWY1h9ZiH/preview",
+        "audio_drive_id": "1vR2JRviD0JUXEPcw0nKAvnREWY1h9ZiH"
+      }
+    },
+    {
+      "id": "n2_201812_p4_q12",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 12,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の就職説明会で卒業生が話しています。皆さん、どんな分野の企業で働きたいと思っていますか。私は現在保険会社で働いていますが、実は就職活動を始めたときは、自動車メーカーを志望していました。誰よりも早く情報を集め、頑張りました。でも受けた会社は全て不採用でした。それで、それまでまったく考えていなかった会社にも応募してみたら、三社から採用通知をもらえたんです。今の仕事は学ぶことも多く、やりがいもあります。あのとき、自動車メーカー以外の会社に目を向けてみてよかったと思っています。皆さんも就職活動では範囲を広げたほうが最終的に自分にあった会社が見つかるんじゃないかと思います。卒業生は就職活動についてどんなアドバイスをしていますか。1.特定の分野だけにこだわらないほうがいい2.早めに会社の情報を集めるべきだ3.入りたい会社は何度でも受けるべきだ4.興味のある仕事を選んだほうがいい"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1vR2JRviD0JUXEPcw0nKAvnREWY1h9ZiH/preview",
+        "audio_drive_id": "1vR2JRviD0JUXEPcw0nKAvnREWY1h9ZiH"
+      }
+    },
+    {
+      "id": "n2_201812_p4_q13",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 13,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーが話しています。 最近、スーパーの新しい形として小型スーパーが都心に次々と開店しています。この種のスーパーは都心を中心に出店されて| いるもので売り場面積がこれまでの平均的なスーパーの五分の一程度となっています。売り場では肉や野菜が少量ずつに分けて販売されています。都心部には高齢者や一人暮らしの人が増加しており、自宅にちかく、少量ずつ商品が買えることから、こうしたスーパーが人気を集めているようです。アナウンサーは何をリポートしていますか。 1.小型スーパーの問題点2.平均的なスーパーの売り場面積3.新しいタイプのスーパーの特徴4.高齢者への多様なサービス"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1vR2JRviD0JUXEPcw0nKAvnREWY1h9ZiH/preview",
+        "audio_drive_id": "1vR2JRviD0JUXEPcw0nKAvnREWY1h9ZiH"
+      }
+    },
+    {
+      "id": "n2_201812_p4_q14",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 14,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでレポーターが話しています。 ここ村上町には以前は雑草が伸び放題の空き地がたくさんありました。そのような土地は手入れをしないと大量の虫が発生しますし、見通しが悪くなって防犯上も良くないといった声もあり、町では数年前から対策が取られてきました。去年までは農薬を使って手入れをしていたそうですが、薬の害を心配する町の人も多いことから、今年はヤギの力を借りることにしたそうです。空き地に二三頭を放すと、雑草をきれいに食べてくれ、人体や環境への心配もないと喜ばれていて、今後も継続されるようです。レポーターは何について話していますか。1.ヤギのえさとなる草の育て方2.空き地の有効な利用の仕方3.環境に害のない農薬の使用法4.ヤギを使った空き地の雑草の処理方法"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1vR2JRviD0JUXEPcw0nKAvnREWY1h9ZiH/preview",
+        "audio_drive_id": "1vR2JRviD0JUXEPcw0nKAvnREWY1h9ZiH"
+      }
+    },
+    {
+      "id": "n2_201812_p4_q15",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 15,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで男の人が話しています。 男:えー、日本では生活の西洋化が進んで椅子に座ることが増えてあまり正座をしなくなりました。ただ、これがいま見直さ、れつつあるんです。正座はとても健康的な座り方で、姿勢が悪くなりがちな現代人の悩みを解消してくれます。ううん、例えば、| 体操のような効果があり、くびや肩、腰の痛みが良くなるんですよ。また、胃が正常な位置に固定されるため、食べ過ぎることがなく、胃や肌の調子も改善されます。こうした体の不調に悩み薬を飲んでいた方が、すっかり痛みから解放されたという声も聞かれます。男の人が伝えたいことはなんですか。1.日本人の生活の変化2.正座の効果3.姿勢を良くする体操4.痛みによく効く薬"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1vR2JRviD0JUXEPcw0nKAvnREWY1h9ZiH/preview",
+        "audio_drive_id": "1vR2JRviD0JUXEPcw0nKAvnREWY1h9ZiH"
+      }
+    },
+    {
+      "id": "n2_201907_p4_q11",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 11,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 就職セミナーで、ある航空会社の社員が話しています。 女:私は飛行機の乗務員をしています。機内でお客様が快適で安全に過ごせるように様々な仕事をします。この仕事は飛行機でいろいろな場所に行けて、魅力的だと思われているようで、就職を希望する学生さんが多いのも事実です。ただ、いい面ばかりではありません。お客様の荷物の上げ下ろしのお手伝いや飲み物、食事のサービスなど休む間もないほどです。また、何かトラブルが起これば、お客様への対応が求められます。外からはそういったことはなかなか見えにくいと思いますが。 社員は何について話していますか。 1.この仕事の魅力 2.この仕事の大変さ 3.この仕事についた理由 4.この仕事に必要な体力"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1all99ztZ7XVgO2A9B4VAd2jMBmdtXYsy/preview",
+        "audio_drive_id": "1all99ztZ7XVgO2A9B4VAd2jMBmdtXYsy"
+      }
+    },
+    {
+      "id": "n2_201907_p4_q12",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 12,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の人と男の人が男の人が買った車について話しています。 女: 最近、新しい車を買ったんだってね? 男: うん、ずっと憧れてた車なんだ。有名なデザイナーがデザインした車で、外見も中も洗練されてて、僕にとっては一流ホテ トールにいるのと同じような感じなんだ。 女:ヘー。 男: ただ、買うかどうか最後まで悩む値段だったんだけどね。買ってから驚いたんだけど、乗ってて疲れにくいんだ。視界のよさとか、操作のしやすさとか、運転手の負担を最小限に抑える工夫が効いてて、安全運転にもつながるしね。その意味では安い買い物だったと思うよ。 男の人は買った車についてどう言っていますか。 1.値段も安かったし、いい車で満足だ。 2.値段は高かったが、いい車で満足だ。 3.安い車なので、性能に不満がある。 4.高級な車だが、性能に不満がある。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1all99ztZ7XVgO2A9B4VAd2jMBmdtXYsy/preview",
+        "audio_drive_id": "1all99ztZ7XVgO2A9B4VAd2jMBmdtXYsy"
+      }
+    },
+    {
+      "id": "n2_201907_p4_q13",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 13,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 料理研究家は何について話していますか。女: 料理を作ったら、食べた人に美味しいと言ってほしいとみんな思いますよね。ところが、好みは人それぞれ、その好みを形成するものの一つは子供の頃から毎日食べていた家庭料理の味です。家庭だけでなく、学生時代によく通っていた食堂などの慣れ親しんだ味を美味しいと感じることが多いと言われています。ほかにも暑い地域では、汗をかいて体温を下げる効果のある辛い料理が好まれるといった気候によるものなどもあります。料理研究家は何について話していますか。 1.おいしい料理を作る工夫 2.子供時代の食事の思い出 3.家庭料理の味の特徴 4.味の好みを決める要素"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1all99ztZ7XVgO2A9B4VAd2jMBmdtXYsy/preview",
+        "audio_drive_id": "1all99ztZ7XVgO2A9B4VAd2jMBmdtXYsy"
+      }
+    },
+    {
+      "id": "n2_201907_p4_q14",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 14,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで、アナウンサーが作家にインタビューをしています。 女: 今日は今話題の作家山田はじめさんにお話を伺います。どうぞ、よろしくお願いいたします。山田さん、最近若い人の読書離れが進んでいると言われていますが。 男: 読書っていうのは人生を豊かにしてくれるので、若い人には本を読んでもらいたいですね。ただ個人的には一年に何冊本を読んだとか、そういうことはそれほど大切ではないと思います。 女: と言いますと。 男:わはしは若い頃、好きな本をよく汚れてぼろぼろになるまで読んでましたが、同じ本でも読むたびに違うことを感じで、考えが深まっていたのを覚えています。最近は仕事や人間関係に役立つからといって、実用的な本ばかり宣伝される傾向がありますが、そいう本は何回も読んだりしないですからね。 女:ええ。 男:若い人にも自分が出会った一冊とじっくり向き合ってほしいですね。 作家が言いたいことは何ですか。 1.すきな本を繰り返し読んでほしい。 2.なるべく多くの本を読んでほしい。 3.すぐに役に立つ本を読んでほしい。 4.宣伝を参考にして本を選んでほしい。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1all99ztZ7XVgO2A9B4VAd2jMBmdtXYsy/preview",
+        "audio_drive_id": "1all99ztZ7XVgO2A9B4VAd2jMBmdtXYsy"
+      }
+    },
+    {
+      "id": "n2_201907_p4_q15",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 15,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 学校で校長先生が話しています。 男: 受験勉強やスポーツの練習など大きな目標に向かっているとき、目標しか見えなくなっていることがあります。そこに向かう道はつらくても仕方がないといやいや取り組んでいたりしませんか。目標を持つことはもちろん大事ですが、ちょっと視点を変えてみましょう。学ぶこと運動すること自体にも喜びがあり、自分の成長につながるはずです。最終的なゴールは同じでも、そこにたどり着くまでにどう取り組むかによって、得られるものも変わってくるかもしれません。 校長先生が伝えたいことはどのようなことですか。 1.目標は自分に合ったものがよい。 2.目標を持ち続けることが必要だ。 3.目標に向かうプロセスにも意味がある。4.時々目標を見直すことが大事だ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1all99ztZ7XVgO2A9B4VAd2jMBmdtXYsy/preview",
+        "audio_drive_id": "1all99ztZ7XVgO2A9B4VAd2jMBmdtXYsy"
+      }
+    },
+    {
+      "id": "n2_201912_p4_q11",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 11,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでレポーターが男の人にインタビューをしています。\n女:私は今アニメのイベント会場に来ています。こちらのイベントを毎年開催している山本さんにお話を伺います。男: このイベントでは新作アニメの紹介やアニメグッズの販売、ゲーム、コンサートなどを行っています。年に一度のこの機会にぜひ、新たなお気に入りのアニメを見つけたり、ファン同士の交流を深めたりして、皆さんに楽しんでもらいたいと思います。日本のアニメは海外でも人気で、アニメファンはもちろんですが、友達にこのイベントに連れて来られて興味を持つようになったという外国の方も多いんです。女:そうですか。男: アニメを通して、日本のことをもっと知って、好きになってもらいたいので、このイベントがそういうきっかけになるようにと思ってます。男の人は何について話していますか。\n1.このイベントを開催する目的\n2.このイベントで一番人気のコーナー\n3.このイベントを外国で行う計画\n4.このイベントを始めたきっかけ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1fEQe8XwoSf-dcpUST-V0dZ4UdA3UBs3H/preview",
+        "audio_drive_id": "1fEQe8XwoSf-dcpUST-V0dZ4UdA3UBs3H"
+      }
+    },
+    {
+      "id": "n2_201912_p4_q12",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 12,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで女の人が話しています。\nある高齢者介護施設では、わざと施設内に階段や段差を設置しているそうです。えっと思われるかもしれませんが、あえて不便にすることで、体力や体の機能の低下を防ごうとするものなんです。パソコンの普及で漢字が書けなくなったなんてよく聞きますが、昔は何でも手書きで手間はかかるけど、おかげで漢字を忘れずに済んだわけですよね。そういえば、先日うちの掃除機が壊れて、家中箒で掃いたんですけど、日ごろの運動不足が解消された気が......これも同じことかなあ。\n女の人が言いたいことは何ですか。\n1.介護には苦労が多い\n2.不便さにも利点がある\n3.生活はもっと便利になる\n4.お年寄りの知恵は素晴らしい"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1fEQe8XwoSf-dcpUST-V0dZ4UdA3UBs3H/preview",
+        "audio_drive_id": "1fEQe8XwoSf-dcpUST-V0dZ4UdA3UBs3H"
+      }
+    },
+    {
+      "id": "n2_201912_p4_q13",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 13,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで動物園の職員が話しています。\n動物園というと、一般的には、遠足やデートなどで訪れるレクリエーションの場というイメージをお持ちかもしれませんが。動物の生態や自然環境について学ぶ機会を提供する場でもあるんです。また、近年、自然環境の悪化などにより、野生動物の生活範囲が狭くなってきていて、住む場所を失ったり、数が著しく減少してしまったりしている動物たちがいます。動物園には、そうした動物を保護し、守るという一面もあるんです。職員は何について話しています。\n1.動物園の抱える問題点\n2.動物園の設備の改善\n3.動物園が減っている現状\n4.動物園が果たす役割"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1fEQe8XwoSf-dcpUST-V0dZ4UdA3UBs3H/preview",
+        "audio_drive_id": "1fEQe8XwoSf-dcpUST-V0dZ4UdA3UBs3H"
+      }
+    },
+    {
+      "id": "n2_201912_p4_q14",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 14,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で上司と女の人が残業時間を制限することについて話しています。\n男:中野さん、今社内で残業を週10時間以内に制限するっていう話が出てるんだけど、中野さんはチームリーダとしてどう思う?女:そうですね。確かに会社全体で無駄な残業をなくすのは必要なことですが、なんでも時間で区切ってしまうというのは。うちは商品開発部という性質上、アイディアを膨らませたり、企画を練ったり退社時間を気にせず、集中したいっていう時がありますから。男: 現場としては、そうなんだね。女の人が言いたいことは何ですか。\n1.会社が残業時間に制限をかけるべきだ\n2.残業が多いのは能率が悪いからだ\n3.残業しても結局疲れて集中できない\n4.仕事内容によっては残業が必要とされる"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1fEQe8XwoSf-dcpUST-V0dZ4UdA3UBs3H/preview",
+        "audio_drive_id": "1fEQe8XwoSf-dcpUST-V0dZ4UdA3UBs3H"
+      }
+    },
+    {
+      "id": "n2_201912_p4_q15",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 15,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: セミナーで林業の専門家が話しています。\n日本は昔から、木の文化と言われていますが、近年では、木造住宅の建築に、外国の木材が多く使われています。価格が安く、種類も豊富な輸入木材に、国産が押されているわけです。しかし、雨が多い日本で育った木は、梅雨の時期や高温で湿度の高い夏でも腐らず、冬の乾燥でも変形しないなど、日本の気候に非常によく合っていて、長く使うことができるんです。百年前の木造の家だって、手入れすればまだ住めるほどです。もう一度、見直してもらいたいですね。\n専門家は何について話していますか。\n1.日本人が木を好む理由\n2.木造の家の現象\n3.国産の木材の強み\n4.日本の森林の変化"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1fEQe8XwoSf-dcpUST-V0dZ4UdA3UBs3H/preview",
+        "audio_drive_id": "1fEQe8XwoSf-dcpUST-V0dZ4UdA3UBs3H"
+      }
+    },
+    {
+      "id": "n2_202012_p4_q12",
+      "level": "N2",
+      "exam_id": "202012",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーが話しています。男: 北村市では来月「みかんの会」というグループが活動を始めます。この会は、市民同士がつながり、交流を深めることを目的に市民が主体的に活動するもので、一人暮らしのお年寄りを訪問するようなボランティア活動をしたり、バザーなどのイベントを企画したりするそうです。名前からは「みかんを栽培する会」かなと想像するかもしれませんが、みかんの木はほかの果物に比べて育てやすく、半年あれば収穫できることから、みかんが実るように成果を出したい、という意味をこめて名付けたそうです。親しみのもてる名前で、今後の活動も楽しみですね。アナウンサーは何について話していますか。1. 新しい市民グループができること。2. 来月、北村市でイベントが開催されること。3. 北村市がみかんの栽培を始めたこと。4. みかんの名前を募集すること。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bpPUlg0_xqnLbTzXsF40QuoS_C20yb8N/preview",
+        "audio_drive_id": "1bpPUlg0_xqnLbTzXsF40QuoS_C20yb8N"
+      }
+    },
+    {
+      "id": "n2_202012_p4_q13",
+      "level": "N2",
+      "exam_id": "202012",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 講演会で女の人が話しています。女: 私は今、山に登って写真を撮る仕事をしているんですが、もともとは花屋で働いていました。ある日、通勤の途中、駅に貼られた大きなポスターを見たんですが、それが見たこともない美しい花の写真だったんです。調べたら、外国の山に咲いている珍しい花で、山専門の写真家が撮影したものでした。花屋の私が知らない花がこの世界にはたくさんある。その事実に気づいた時、雷にうたれたようでした。それで、すぐにその写真家に連絡して、弟子にしてくださいっとお願いしたんです。どんな苦労が待っているかも知らずに、どうしてもあの花を自分の目で見たいと思った、あの時の気持ちは、今もよく覚えています。女の人は何について話していますか。1. 山に登ることの魅力2. 転職を成功させる方法3. 写真家になったきっかけ4. 珍しい花の写真を撮る苦労"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bpPUlg0_xqnLbTzXsF40QuoS_C20yb8N/preview",
+        "audio_drive_id": "1bpPUlg0_xqnLbTzXsF40QuoS_C20yb8N"
+      }
+    },
+    {
+      "id": "n2_202012_p4_q14",
+      "level": "N2",
+      "exam_id": "202012",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで男の人が話しています。 男: えー、『虹色の僕ら」というアニメ、皆さんはテレビでご覧になったことがあるでしょうか。このアニメは独特な世界観と予想を裏切るストーリー展開で、多くのファンに支持されていますが、海外でも多くの人の心をつかみ、評判が高まっているんだそうです。現在、海外の25カ国で放送されていて、原作のマンガも五か国語の言語に翻訳されています。昨年、長編アニメとして映画化されましたが、そのDVDの海外での売上も好調だそうです。日本にとどまらず、世界中でファンを獲得しているようです。 男の人は何について話していますか。1. 海外で人気のあるアニメの共通点。 2. アニメの翻訳の質の向上。 3. 映画化されるマンガの増加。 4. あるアニメの世界的な人気の高まり。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bpPUlg0_xqnLbTzXsF40QuoS_C20yb8N/preview",
+        "audio_drive_id": "1bpPUlg0_xqnLbTzXsF40QuoS_C20yb8N"
+      }
+    },
+    {
+      "id": "n2_202012_p4_q15",
+      "level": "N2",
+      "exam_id": "202012",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社の食堂で男の人と女の人が話しています。 \n男:  あれ、木村さん、今日はさかな定食にしたの。いつも うどんなのに、\n珍しいね。女:  うん、定食だとサラダがついてるから、先週の健康診断の時パンフレットをもらったんだけど、必要な栄養を取るには野菜を一日に350g食べなきゃいけないんだって。 \n男:  えー、そんなに。 女:  わたし、全然足りてないなと思って、朝はパンとコーヒーだけだったし、お昼は会社でうどんばっかりだったから、 食生活に問題あるなって。男:  うーん、たしかにそれだと健康的とは言えないね。夜はもともと家でちゃんとご飯を作るようにしてたけど、それだけじゃなかなか350gも取れないし。僕も似たようなもんかもしれないな。野菜はもともとそんなに好きじゃないし。\n女:  あと、朝野菜ジュースを作って飲むことにしたの、野菜だけだと飲みにくいけど、りんごとか果物も入れるとおいしいんだ。 男:  へえ、それはいいね。 女の人は何について話していますか。1. 理想的な栄養バランスの料理。2. 野菜が健康にいい理由。3. 食事の内容を改善したこと。 4. 野菜の美味しさに気づいたこと。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bpPUlg0_xqnLbTzXsF40QuoS_C20yb8N/preview",
+        "audio_drive_id": "1bpPUlg0_xqnLbTzXsF40QuoS_C20yb8N"
+      }
+    },
+    {
+      "id": "n2_202012_p4_q16",
+      "level": "N2",
+      "exam_id": "202012",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビの天気予報のコーナーでアナウンサーが話しています。\n女:  子供の頃、雲ってどこからくるのかなって思っていませんでしたか。\n雲はあたたかい海水が水蒸気になり、それが冷やされてできたり、\n森林から発生した水蒸気が空で冷やされてできたりします。自動車や工場から出る煙と水蒸気が雲になる場合もあります。また、温かい空気と冷たい空気がぶつかった境目にもできます。雲が絨毯のように広がる美しい景色で有名な観光地がありますが、そのような景色もいくつかの条件のもと、空気が冷やされることで見られるんです。アナウンサーは何について話していますか。 \n1. いろいろな雲の種類。 2. 空気の汚れと雲の関係。 \n3. 雲の発生のしかた。 4. 雲で有名な観光地。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bpPUlg0_xqnLbTzXsF40QuoS_C20yb8N/preview",
+        "audio_drive_id": "1bpPUlg0_xqnLbTzXsF40QuoS_C20yb8N"
+      }
+    },
+    {
+      "id": "n2_202107_p4_q12",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビ番組で歌を聞いた後、司会の女の人が男の人に感想を聞いています。女:ありがとうございました。田中先生、感想をお願いします。男:はい。歌うことには慣れているみたいだね。なんて言うか、学校の発表会で歌の上手な子が歌ってるって感じ。でも、それ以上じゃないんだよね。心に残る人の歌っていうのは、やっぱりこう、印象に残る何か強いものを感じるんだよねぇ。うまい人はいくらでもいるんだから、うまいっていうだけじゃあ。男の人はどのように思っていますか。1歌が上手で、印象に残る2歌は上手だが、印象が薄い3 歌はまぁまぁだが、印象が強くていい4 歌が下手で、印象が薄い"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ftPjbGrlTS4fg198RreeVSuYzhyoEOP_/preview",
+        "audio_drive_id": "1ftPjbGrlTS4fg198RreeVSuYzhyoEOP_"
+      }
+    },
+    {
+      "id": "n2_202107_p4_q13",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで男の人が話しています。男:私も65歳を過ぎて、定年を迎え、年金をいただく歳になりました。妻はまだ働いてるんですけどね。昔は定年になったら大好きな趣味、あ、釣りなんですが、釣りを思う存分楽し みたいと思ってたんです。ところが、ある日、仕事で忙しい妻のために夕飯を作ったら思った以上に喜んでもらえて。やりがいを感じて色々作るようになりました。自分なりに色んな工夫ができますし、掃除や洗濯だってそうなんですよ。ちょっとした気付きや発見もあって、妻に代わって張り切ってやってます。今では釣りに出かけても、釣った魚を見て、今晩は何にしようかなと考えるようになりました。男の人は主に何について話していますか。1 年金だけで生活することの難しさ2 働いている妻への感謝の気持ち3 思う存分趣味を楽しめる喜び4 家事をすることの面白さ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ftPjbGrlTS4fg198RreeVSuYzhyoEOP_/preview",
+        "audio_drive_id": "1ftPjbGrlTS4fg198RreeVSuYzhyoEOP_"
+      }
+    },
+    {
+      "id": "n2_202107_p4_q14",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで女の人が話しています。女:以前は代表的なペットといえば、犬でしたが、最近発表されたペットに関する調査によると犬を飼う人が減ってきているそうです。これには家庭環境の変化や経済事情が関わっているみたいです。共働きの家庭が増えて、散歩に連れて行く時間が取りにくいとか、医療費などお金が掛かるといったことから、飼いたくても飼えないという人が増えているんだそうです。私自身も可愛い小型の犬を飼いたいと思うこともありますが、一人暮らしで出張が多いことを考えると、なかなか決心がつきません。女の人は何について話していますか。1 人気があるペットに種類2 ペットの健康の維持3 犬を飼う人が減っている理由4 一人暮らしの人が飼いやすい犬"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ftPjbGrlTS4fg198RreeVSuYzhyoEOP_/preview",
+        "audio_drive_id": "1ftPjbGrlTS4fg198RreeVSuYzhyoEOP_"
+      }
+    },
+    {
+      "id": "n2_202107_p4_q15",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビの子供向けの番組でアナウンサーが話していますアナウンサー:春に野原や公園で咲く、タンポポの花、可愛いですよね。咲き終わると真っ白な綿毛になって、種をつけてふわふわ飛んでいきます。軽いので、風に乗って遠くまで運ばれます。植物は動物のように歩けないので、いろいろな方法で仲間を増やすんです。他にも種に甘い塊がついていて、つられてやってきた蟻に運んでもらう植物。あるいは身に棘があり、動物の体にくっ付きやすくなっていて、種の移動を助けてもらうものなどもあります。この話のテーマは何ですか。1 植物の種の運ばれ方2 植物の種に含まれる成分3 タンポポの種の飛び方4 蟻が植物の種を運ぶ理由"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ftPjbGrlTS4fg198RreeVSuYzhyoEOP_/preview",
+        "audio_drive_id": "1ftPjbGrlTS4fg198RreeVSuYzhyoEOP_"
+      }
+    },
+    {
+      "id": "n2_202107_p4_q16",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ある市の議会で議員が話しています。議員:えぇ、5年後にこの山川市で陸上競技の全国大会を開催することが決まっていますが、そのために新しい競技場や選手の宿泊施設を作ろうという意見が出ています。そういった声 も理解できますが、市内には古くなってきた道路や橋があり、以前から危険が指摘されています。歩行者や車がスムーズに通れず事故を招く恐れがあり、早期の整備が必要です。競技場は予定されている施設で対応できるはずですし、宿泊施設は足りなければ、周辺の自治体に協力を依頼するなど、他の手段があります。歩行者や車両の安全の確保を急ぐべきだと考えます。議員が言いたいことは何ですか。1 競技場を建て替えるべきだ2 選手の宿泊施設を作るべきだ3 古い道路や橋を整備すべきだ4 別の自治体で大会を行うべきだ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ftPjbGrlTS4fg198RreeVSuYzhyoEOP_/preview",
+        "audio_drive_id": "1ftPjbGrlTS4fg198RreeVSuYzhyoEOP_"
+      }
+    },
+    {
+      "id": "n2_202112_p4_q12",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 学校の事務室で事務の人と学生が話しています。男:あの、ジョンです。事務に来るようにという掲示を見てきました。女:あ、はい、ジョンさんですね。男あのう、なんでしょうか?授業料は先日支払いましたけど。それとも奨学金のことですか?女:奨学金はまだなんですけど。男:あ、はい。女:あの、ジョンさん、金曜日の佐藤先生の授業を取っていますよね。男:はい。女:その、先生が明後日の金曜日、急にご都合が悪くなり、日程を変更したいというご連絡があったんですが。男:あ、はい女:あの来週の金曜日に三時間続けて授業をなさりたいそうなんですが、大丈夫ですか?男:あ、はい、金曜日は、先生の授業だけですから。女:そうですか、他の学生も問題ないそうですから、じゃあそういうことでお願いします。男:はい。事務の人の話の内容は何でしたか?1担当教師の変更について2奨学金の結果について3授業料の支払いについて4授業の日程の変更について"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bYRbcaFdxTFtNl3ZuwA-T4XG7Yq7yoKX/preview",
+        "audio_drive_id": "1bYRbcaFdxTFtNl3ZuwA-T4XG7Yq7yoKX"
+      }
+    },
+    {
+      "id": "n2_202112_p4_q13",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の人と男の人が、映画を見た後で感想を話しています。女:いい映画だったね。男:うん、そうね。女:よくなかったの?男:いや、そういうわけじゃないんだけど。男:なんかいい映画見ると気持ちが暗くなることってない?女:えー、そんなことないよ!\n男:あ、そう?僕は自分の人生ってなんなんだろうとか考えちゃうんだよね。で、こう気分がね。女:うーん。そうなんだ。じゃあ良くない映画だったらどう?男:それは、無駄な時間使ったなって、暗くなっちゃうよ。女:なんだ。じゃあ、よくも悪くもない映画見るしかないね。男:いや、それはやっぱりいい映画見たいよ。男の人はこの映画を見て、どう感じましたか。1映画が良かったので、気分が沈んだ。2映画は良くなかったけれど、楽しかった。3映画が良くなかったので、暗い気持ちになった。4映画が良くも悪くもなかったので楽しくない。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bYRbcaFdxTFtNl3ZuwA-T4XG7Yq7yoKX/preview",
+        "audio_drive_id": "1bYRbcaFdxTFtNl3ZuwA-T4XG7Yq7yoKX"
+      }
+    },
+    {
+      "id": "n2_202112_p4_q14",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビ番組でスポーツジムの指導員が話しています。女:スポーツジムなどで体を鍛えて筋肉をつけようという方から、トレーニングをしても思うように筋肉がつかないという声を聞くことがあります。おそらくやり方が適切でないのでしょう。運動量が多ければいいというものではありません。どのトレーニングも基本的なやり方としては、一セット十回間に二分程度の休憩を挟みつつ、二三セットやるのが効果的です。やり過ぎは体に疲労が\n蓄積され逆効果です。また一度トレーニングをしたら四十八時間ほど時間を置いて筋肉を休ませることも大切です。スポーツジムの指導員は何について話していますか。1トレーニングを続けることのメリット2トレーニングの効果的な方法3一日のうちでトレーニングに適した時間4トレーニングを行う重要性"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bYRbcaFdxTFtNl3ZuwA-T4XG7Yq7yoKX/preview",
+        "audio_drive_id": "1bYRbcaFdxTFtNl3ZuwA-T4XG7Yq7yoKX"
+      }
+    },
+    {
+      "id": "n2_202112_p4_q15",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオでアナウンサーが作文コンクールについて話しています。\n桜新聞が毎年行っている小学生作文コンクールが今年も行われました。 今年のテーマは家族です。多数の応募があり、その中から大好きなおじいさんとの交流を書いた小学五年生の小林健太さんの作文が最優秀賞に輝きました。おじいさんと交わした会話や、一緒に遊んだ時の様子が、目に浮かぶように鮮やかに描かれ、おじいさんがどんな人なのかがよくわかると評価されました。作品は桜新聞のホームページに掲載されていますので、是非ご覧ください。アナウンサーはこの作文コンクールの何について話していますか?1 開催している目的2 受賞者のコメント3 最優秀賞に選ばれた作品4 次回の応募方法"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bYRbcaFdxTFtNl3ZuwA-T4XG7Yq7yoKX/preview",
+        "audio_drive_id": "1bYRbcaFdxTFtNl3ZuwA-T4XG7Yq7yoKX"
+      }
+    },
+    {
+      "id": "n2_202112_p4_q16",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで、女のアナウンサーと動物学者がある鳥について話しています。女:本日は、鳥の研究がご専門の伊藤先生にお越しいただきました。男:よろしくお願いします。女:先生、ペットとして飼われている鳥の中には「こんにちは」と言うと、「こんにちは」と返してくるような鳥がいますよね。男:ええ。それは話しているように聞こえるんですが、話しているわけではないんですよ。女:そうなんですが。男:それらの鳥のメスは、自分と似た声のオスとカップルになろうとするため、オスはメスの声を真似して相手にアピールするんです。女:ああ。男:そしてカップルになった後もオスは関係を深めるために、さらに似た声で鳴くようになります。ペットの鳥の行動についても、これと同じように考えられます。飼い主に愛情を示しているのだと思います。動物学者はこの鳥の何について話していますか?1人の言葉を、理解する能力2記憶力の良さ3飼い主との共通点4人の言葉を真似する理由"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bYRbcaFdxTFtNl3ZuwA-T4XG7Yq7yoKX/preview",
+        "audio_drive_id": "1bYRbcaFdxTFtNl3ZuwA-T4XG7Yq7yoKX"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q12",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の人と男の人が子供向けの絵本について話し合います。女:子供の絵本も電子書籍にたくさん出てるけど、うちはあまり使ってないんだよね。目には悪いかなって思って。吉田さんのうちはどう?男:うちは子供のお気に入りの本は紙や電子書籍を両方買ってるよ。料理やレストランで待ってる時間とか、長い移動の時は、電子書籍が必需品だなあ。何冊も持っていけるし、紙の本など重だから。でも、家は紙の本、だから全体的に見たら、紙の本を見て時間のほうがかかるんじゃないなあ。女:うん、そんなんだ。男の人は何について話していますか?1.電子書籍が目に与える影響2.電子書籍より紙の本のほうがいい理由3.子供が好きな電子書籍の特徴4.電子書籍と紙の本を使い分け"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1CcfV5U9Zh-AE6RnhelM4-JeauOSR7xam/preview",
+        "audio_drive_id": "1CcfV5U9Zh-AE6RnhelM4-JeauOSR7xam"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q13",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 市民講座でボランティア団体の男の人が話しています。私はここ、故郷の南島で十年前から海岸の清掃ボランティアを行っています。海岸にはいろんなゴミが落ちています。ペットボトルやビニール袋などです。私は、こういうゴミは島の外から流れてきて、ここに打ち上げられているとずっと思っていたんですが、実は島の川から海に流れてきたものがほとんどです。道端に捨てられたものとか風で飛んでしまったものが川に落ちて、そして海に。多くは地元からっていうのはショックでしたし、皆さんに知ってもらいたいと思います。海岸のゴミについて男の人は伝いたいことは何ですか?1.地元から流れてきたゴミが多いこと2.量は年々増えていること3.ボランティアが掃除していること4.種類ごとに分ける作業が大変であること"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1CcfV5U9Zh-AE6RnhelM4-JeauOSR7xam/preview",
+        "audio_drive_id": "1CcfV5U9Zh-AE6RnhelM4-JeauOSR7xam"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q14",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: シンポジウムで専門家が話しています。すっかり子供の生活の一部に定着したコンピュータゲームですが、暴力的な内容のものとある親としては心配になりますよね。確かにそういったゲームへの批判は新聞やテレビなどメディアでも取り上げられますし、対策を取ろうという声もありますが、暴力的なシーンと子供の攻撃性については、必ずしも関連性かあるとは限らないという研究結果も見られます。長時間一人でゲームばかりしているのは問題だと思いますが、ゲームには友達と情報交換をしたり、遊びだという教えたけど、人間関係やコミュニケーション能力を育てる面もあると考えられています。専門家が伝えたいことは何ですか?1.暴力的なゲームを減らすための取り組み2.ゲームにはよい側面があること3.ゲームをする子どもが抱える問題点4.子供のゲームに夢中になる理由"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1CcfV5U9Zh-AE6RnhelM4-JeauOSR7xam/preview",
+        "audio_drive_id": "1CcfV5U9Zh-AE6RnhelM4-JeauOSR7xam"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q15",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオでコックは話しています。私はレストランで働きながら、出張料理サービスにも登録して働いています。個人のお客様から指名を受けて、お客様の家のキッチンでご希望に合わせた料理を作ります。店よりお客様との距離が近く、常にお客様から見られていて緊張もしますが、刺激的で楽しいです。お客様の反応が直にわかるので、レストランだけで働いていた頃よりやりがいがあります。これからも指名をいただける料理人を目指したいです。コックは何について話していますか?1.出張サービスに登録したきっかけ2.出張サービスの料理の店の料理との違い3.出張サービスで指名を受ける方法4.出張サービスで働く魅力"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1CcfV5U9Zh-AE6RnhelM4-JeauOSR7xam/preview",
+        "audio_drive_id": "1CcfV5U9Zh-AE6RnhelM4-JeauOSR7xam"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q16",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 講演会でアナウンサーの男の人と専門家が話しています。男:人工知能がどんどん発達し、社会に大きく影響すると思われますが、先生はどのようにお考えですか?女:お店のレジ、ホテルの受付やスポーツの審判などはすでに人工知能を活用した機会が増えるものもありますね。今後、一人代わって人工知能が行う仕事はさらに増えていくでしょう。一方で、人間の仕事を奪うとか人間の能力が下がるといった不安の声を聞かれますが、私が否定的に考えずに別の側面を期待しています。男:とおっしゃいますと。女:例えば将棋のプロの中には人工知能を利用したコンピューターとの対決を通し、腕を鍛え、活躍が著しい人もいます。将棋だけではなく、外国語の能力を向上させるプログラムなども今後どんどん開発されるでしょう。能力の向上を目指す人はこれらを使わないてはないと思います。専門家は人工知能についてどう考えていますか?1.利点を積極的に活用すべきだ2.人間の仕事を奪う恐れがある3.使いすぎると人の能力が低下する4.開発のスピードをもっと速めるべきだ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1CcfV5U9Zh-AE6RnhelM4-JeauOSR7xam/preview",
+        "audio_drive_id": "1CcfV5U9Zh-AE6RnhelM4-JeauOSR7xam"
+      }
+    },
+    {
+      "id": "n2_202212_p4_q12",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで、レポーターが、ある宿泊施設について話しています。男:こちら、宿泊施設たり宿屋は宿泊者数が十名の小さく宿屋です。旅行好きなご夫婦が開いた宿屋なんですから、なんと、三か月先まで予約で埋まっています。利用者の大半は単身で、長期で滞在する方も少なくないそうです。\nここでは、宿泊者がみんな、オーナーの家族と一緒に食事の準備、食事を共にするため、宿泊者同士すぐに仲良くなります。みんなでバーベキューや花見をすることもあるそうです。常連のお客様はもちろんのこと、評判を聞いて訪れる新規の方も多いとのことです。レポーターは、このやどの何について話していますか?1. 人気がある、食事のメニュー\n2. オーナーの若い頃の経験3. 宿泊客に人気がある理由\n4. これから始めるイベント"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Or1cq9sSTN0aId14qE7SvFeghPbv-e-Z/preview",
+        "audio_drive_id": "1Or1cq9sSTN0aId14qE7SvFeghPbv-e-Z"
+      }
+    },
+    {
+      "id": "n2_202212_p4_q13",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオでアナウンサーが話しています。女:みなさんは普段の生活の中で、かおりを意識していますか?実は、かおりが脳に与える働きというのは、科学的に明らかにされてきています。いま、こうしたかおりの持つ働きを利用して、オフィスや病院、カフェなどに対し、かおりの空間を提供する企業や店が増えてきています。例えば、病院には、ストレスを減らすかおりを、オフィスには集中力を高めるかおりを、といったように香りを活用した市場は、今や三千億円を超える規模となっており、今後も期待されます。アナウンサーが何について話していますか?1. 今年新しく開発された香り2. 様々な香りを楽しむ方法3. 香りを利用したサービスの広がり4. ある香りが持つイメージ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Or1cq9sSTN0aId14qE7SvFeghPbv-e-Z/preview",
+        "audio_drive_id": "1Or1cq9sSTN0aId14qE7SvFeghPbv-e-Z"
+      }
+    },
+    {
+      "id": "n2_202212_p4_q14",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでレポーターが話しています。男:車に商品を積み込んで、地域を回る移動スーパー、ここ、北村屋の移動スーパーは自治体の補助金を得て、週に二回、食用品や日用品などを、高齢者の自宅を一軒一軒回って、販売しています。そして、お客様の表情や話し方から、高齢者の体調に変化がないか、確認しているんだそうです。様子がおかしいなど、気になることがあるときは、自治体に連絡することになっています。これにより、自治体が高齢者一人一人の状況を知り、健康を守ることができるそうです。レポーターは、北村屋の移動スーパーの何について話していますか?1. 高齢者をサポートする役割2. 取り扱っている商品の豊富さ3. 高齢者をお送り迎えするサービス4. 利用者からの意見"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Or1cq9sSTN0aId14qE7SvFeghPbv-e-Z/preview",
+        "audio_drive_id": "1Or1cq9sSTN0aId14qE7SvFeghPbv-e-Z"
+      }
+    },
+    {
+      "id": "n2_202212_p4_q15",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで、料理研究家が話しています。男:この番組をご覧の皆さんの中には、小学生のお子さんをお持ちの方もいらっしゃると思いますが、お子さんは料理ができますか?私は、子供が料理をした方がいいと思っています。料理することを通して、子供が順を追って、物事を進めることを覚えるでしょう。まだ、足りない材料を違うもので代用するなどして、工夫する力を身につけていくことができます。さらに、親子で料理をすれば、コミュニケーションも深まりますよね。これらの経験は将来きっとお子さんの財産になるはずですよ。料理研究家は何について話していますか?1. 子供に家庭の味わいを伝えることの大切さ2. 子どものコミュニケーション能力を高める方法3. 子どもと楽しく料理をするための工夫4. 子どもに料理をさせることのメリット"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Or1cq9sSTN0aId14qE7SvFeghPbv-e-Z/preview",
+        "audio_drive_id": "1Or1cq9sSTN0aId14qE7SvFeghPbv-e-Z"
+      }
+    },
+    {
+      "id": "n2_202212_p4_q16",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 地域のテレビ番組で、小川市の市長が話しています。女:地方都市である小川市は、長年、医師不足の解消が課題となりました。私立病院が医師の募集を出しでも、設備や環境が整った都会の病院での勤務を選ぶ医師が多いため、応募者がなかなか集まらず、まだ、都会の病院ヘ転職する医師も多いためです。そこで、市では、インターを終えた後に、私立病院に勤務できるという医学部生を対象に、奨学金を支給することにしました。まだ、市内の病院に勤務している医師に対しては、研究費の一部を補助する支援を充実させていきたいと考えています。他にも、今後、いろいろと手を打っていきたいと思います。市長が何について話していますか?1. 医師不足による市民への影響2. 医師の数を確保するための対策3. 市内の病院が減った理由4. 市の奨学金の応募状況"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Or1cq9sSTN0aId14qE7SvFeghPbv-e-Z/preview",
+        "audio_drive_id": "1Or1cq9sSTN0aId14qE7SvFeghPbv-e-Z"
+      }
+    },
+    {
+      "id": "n2_202307_p4_q12",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で先生が授業の始まる前に学生に話しています。女:授業を始める前に聞いてもらいたいことがあります。えー、私は環境問題の解決に取り組んでいる団体のメンバーとして活動をしています。団体では月に1回程度、イベントを行なっているのですが、先週末に予定されていたイベントが天候の影響で来週の日曜日に延期になってしまいました。そのため、本来お手伝いいただこうと思っていたボランティアの方々の参加が難しくなりました。もしこの中に環境問題とイベント運営に興味のある人がいたら授業の後にでもぜひ私に声をかけてください。先生は何について話していますか。1.ボランティア参加の呼びかけ2.環境問題を解決する大切さ3.イベント運営の難しさ4.授業内容の変更"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1mytzcTg5HVozaRJHeElPOv3joO0ZQfoY/preview",
+        "audio_drive_id": "1mytzcTg5HVozaRJHeElPOv3joO0ZQfoY"
+      }
+    },
+    {
+      "id": "n2_202307_p4_q13",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで医者が話しています。女:夏になると体がだるい、食欲がないといった症状が出やすくなります。こういった症状は例えば、暑い屋外と冷えた室内を行き来することで体温調節がうまくできなくなったり、また、汗をかくことで体の水分が不足気味になったりすることで起こると考えられています。また、寝苦しさによる睡眠不足でもそうした症状が出やすくなります。医者は何について話していますか。1.夏に行うと良い運動2.夏の体調不良とその原因3.夏の睡眠不足を解消する方法4.夏を健康に過ごすための食事"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1mytzcTg5HVozaRJHeElPOv3joO0ZQfoY/preview",
+        "audio_drive_id": "1mytzcTg5HVozaRJHeElPOv3joO0ZQfoY"
+      }
+    },
+    {
+      "id": "n2_202307_p4_q14",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで小学生の女の子と今、宇宙にいる宇宙飛行士が話しています。女:こんにちは。今井はな、5年生です。男:こんにちは。宇宙飛行士の本田です。女:えっと、質問があります。宇宙は重力がないと聞いたことがありますが、どんな感じですか?男:はい、宇宙には重力がありません。ですから私は今、無重力の中にいます。体が床から浮きます。背骨の骨と骨がつながっているところが少し伸びて、1cmくらい背が伸びるんですよ。女:わー。私も宇宙飛行士になって、そういう体験してみたいです。男:ええ、ぜひなってください。それから、顔が丸くなるんですよ。地球では重力で下に引っ張られて下半身に行っていた血液などが上半身に行きやすくなるので。他には足の裏の皮が柔らかくなります。これは地面に足をつけて歩かないからですね。女:へぇ、そうなんですね。宇宙飛行士は、何について話していますか。1.無重力の仕組み2.宇宙で行う実験3.宇宙飛行士の生活4.宇宙での体の変化"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1mytzcTg5HVozaRJHeElPOv3joO0ZQfoY/preview",
+        "audio_drive_id": "1mytzcTg5HVozaRJHeElPOv3joO0ZQfoY"
+      }
+    },
+    {
+      "id": "n2_202307_p4_q15",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 高校の卒業生が集まる会で校長が話しています。男:本学園は再来年、創立 100 周年を迎えるにあたり、社会の変化に対応した教育が行える新\n校舎の建設を予定しております。代々の卒業生の皆様には日頃からご支援いただいておりますが、学園の未来に対し、改めてご寄付という形でご協力いただければ幸いです。ご協力いただけた方には新しい校舎1階の壁にお名前を入れさせていただきます。ぜひ完成を皆様とお祝いできればと思います。校長の言いたいことは何ですか。1.社会と教育の変化2.新しい校舎のイメージ3.卒業生の活躍4.新校舎のための寄付の依頼"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1mytzcTg5HVozaRJHeElPOv3joO0ZQfoY/preview",
+        "audio_drive_id": "1mytzcTg5HVozaRJHeElPOv3joO0ZQfoY"
+      }
+    },
+    {
+      "id": "n2_202307_p4_q16",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 市民向けのセミナーで鳥の専門家が話しています。男:私たちに身近な鳥、カラスですが、ゴミを荒らしたり、鳴き声がうるさいなど迷惑な存在で生き物としてはあまり関心を持てないかもしれませんね。そのカラスですが、カラスの仲間は世界に約40種類、そのうち主に2種が年間を通して日本各地で見られます。カラスの鳴き声を観察したところ、十数種類の鳴き方があり、鳴き合うことで同じ群れの仲間か確かめたり、相手との距離や飛んでいる方向を確認したりしてコミュニケーションを取っていることがわかりました。また、連続して鳴く場合は食料の場所を仲間に知らせていることが明らかになりました。鳴き声を上手に使っているんですね。鳥の専門家はカラスの何について話していますか。1.種類によって鳴き方が違うこと2.鳴き声による被害と対策3.鳴き声を出す仕組み4.鳴き声に意味があること"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1mytzcTg5HVozaRJHeElPOv3joO0ZQfoY/preview",
+        "audio_drive_id": "1mytzcTg5HVozaRJHeElPOv3joO0ZQfoY"
+      }
+    },
+    {
+      "id": "n2_202312_p4_q12",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで動物病院の先生が話しています。いつも時代も、犬はペットとして大変人気がありますよね。市販されている犬用のご飯は栄養のバランスを考慮して改良され、動物医療も進歩し、犬の寿命は延びています。と同時に、生活習慣病にかかる犬も増えています。犬が元気に暮らすためには年齢に合った運動や食事をさせることが大切です。そうしていても、病気に\nなることはありますから、定期的に健康診断を受けることを強くお勧めします。 動物病院の先生は何について話していますか。\n1.犬の健康に必要なこと。2.犬が人に与える影響。3.犬が最も多くかかる病気。4.犬専用の病院を新しく作ること。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1v_auT77TQ1vFQOtCaeZoiAzDIXxbccGr/preview",
+        "audio_drive_id": "1v_auT77TQ1vFQOtCaeZoiAzDIXxbccGr"
+      }
+    },
+    {
+      "id": "n2_202312_p4_q13",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでレポーターの女の人と村の職員が話しています。女:今日は南村に来ています。大変自然が豊かですね。こちら南村は移住を希望する人の受け入れに力をいれているそうですね。男:はい、若い人が都会に出て、人口が減ってしまったので、その解決策として始めました。移住希望者のために、求人や空き家の紹介もしています。女:それはいいですね。男:それから、移住にかかる費用を一部補助しているんです。例えば、空き家をリフォームする費用や車を購入する際の費用です。お子さんがいる若い世代の方なら、他にも補助が受けられます。\n女:それは助かりますね。男:村での生活を体験できる施設もあるので、ぜひご利用ください。村の職員は南村の何について話していますか。1.移住希望者の世代の変化。2.移住を希望している人への支援。3.移住についての注意点。4.移住の費用を申請する方法。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1v_auT77TQ1vFQOtCaeZoiAzDIXxbccGr/preview",
+        "audio_drive_id": "1v_auT77TQ1vFQOtCaeZoiAzDIXxbccGr"
+      }
+    },
+    {
+      "id": "n2_202312_p4_q14",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: リンゴ農園で農園の人が見学に来た人に話しています。ご覧いただいているリンゴの木、今収穫の時期を迎えています。木に備え付けてあるのは鳥の巣箱でフクロウが住んでいます。昔はフクロウは木に空いた穴に巣をつくって住み、リンゴの木を齧る鼠を退治してくれてました。でも、農作業の負担を軽くするために、リンゴの木が低く、細く改良されたことでフクロウが巣を作れなくなり、鼠による被害が増えてしまったんです。そこで、地元の農家と大学の農学部が共同で巣箱を設置したところ、フクロウが戻り、鼠の数を減らすことに成功しました。農園の人は何について話していますか。1.リンゴが収穫できる時期の変化。2.美味しいリンゴを作るための木の改良。3.リンゴを鳥から守る方法。4.鼠の被害を減らすための工夫。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1v_auT77TQ1vFQOtCaeZoiAzDIXxbccGr/preview",
+        "audio_drive_id": "1v_auT77TQ1vFQOtCaeZoiAzDIXxbccGr"
+      }
+    },
+    {
+      "id": "n2_202312_p4_q15",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 医療器具の説明会で医療器具メーカーの人が話しています。\n日本では高齢化社会が進み、介護を受ける人が増えています。それに伴い、介護する人の負担が増えています。そこで、開発したのはこの車いすです。押す人の負担が減るよう、自動補助システム機能をつけました。また、こちらのロボットスーツは介護する人の動きを電動でサポートする機能がついています。これにより介護する人の腰や膝にかかる力を減らします。私達はこのような商品の開発に取り組んでいます。医療器具メーカーの人は何について話していますか。1.介護用ロボットの開発における苦労。2.介護用品の価格の上昇。3.介護する人の負担を減らす技術。4.車いすの使用で起きやすい事故。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1v_auT77TQ1vFQOtCaeZoiAzDIXxbccGr/preview",
+        "audio_drive_id": "1v_auT77TQ1vFQOtCaeZoiAzDIXxbccGr"
+      }
+    },
+    {
+      "id": "n2_202312_p4_q16",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで和紙を作る職人が話しています。私は和紙、伝統的な日本の紙を作っています。和紙を作る職人になって10年になりますが、職人になる前は和紙について、特に興味はありませんでした。それが偶々見に行った明かりの展覧会で電球の周りを和紙で囲んだ明かりを見たんです。その時、和紙を通してみる光の柔らかさ、美しさに感動しました。和紙の持つ奥深さや可能性を感じました。それで、和紙作りの技術を一から学びたいと思いたくて和紙の職人を探し、地元にただ1人いた職人の方に弟子にしてもらったんです。職人は何について話していますか。1.和紙を作る職人を目指したきっかけ。2.和紙のいろいろな活用法。3.和紙を作る職人が減っている理由。4.和紙を作る技術を守ることの大切さ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1v_auT77TQ1vFQOtCaeZoiAzDIXxbccGr/preview",
+        "audio_drive_id": "1v_auT77TQ1vFQOtCaeZoiAzDIXxbccGr"
+      }
+    }
+  ]
+}

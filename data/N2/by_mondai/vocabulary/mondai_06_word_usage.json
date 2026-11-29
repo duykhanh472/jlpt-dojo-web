@@ -1,0 +1,4267 @@
+{
+  "level": "N2",
+  "mondai_info": {
+    "mondai_id": "vocab_m6",
+    "section": "vocabulary",
+    "section_name_vi": "Từ vựng (文字・語彙)",
+    "mondai_num": 6,
+    "name_jp": "用法",
+    "name_vi": "Cách dùng từ",
+    "description": "Chọn câu văn sử dụng từ cho trước một cách tự nhiên và chính xác nhất.",
+    "target_per_exam": 5,
+    "relative_path": "vocabulary/mondai_06_word_usage.json"
+  },
+  "total_questions": 125,
+  "questions": [
+    {
+      "id": "n2_201007_p1_q28",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 取材",
+      "prompt_html": "28. <u>取材</u>",
+      "target_word": "取材",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "学期末試験の範囲を友達に取材しました。"
+        },
+        {
+          "id": 2,
+          "text": "デパートに買い物に行く前に、営業時間を取材しておこう。"
+        },
+        {
+          "id": 3,
+          "text": "インターネットは、簡単に地図を取材できるので便利です。"
+        },
+        {
+          "id": 4,
+          "text": "あの選手の練習の様子を取材したときは、とても緊張しました。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201007_p1_q29",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. きっかけ",
+      "prompt_html": "29. <u>きっかけ</u>",
+      "target_word": "きっかけ",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "季節のきっかけは風邪をひきやすい。"
+        },
+        {
+          "id": 2,
+          "text": "友人に写真をほめられたのがきっかけで、本格的に勉強を始めた。"
+        },
+        {
+          "id": 3,
+          "text": "その意見に反対するきっかけは、主観的すぎるからだ。"
+        },
+        {
+          "id": 4,
+          "text": "今回は時間がないので、次のきっかけに訪れようと思う。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201007_p1_q30",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 深刻",
+      "prompt_html": "30. <u>深刻</u>",
+      "target_word": "深刻",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "彼は動物に対して深刻な愛情を持っている。"
+        },
+        {
+          "id": 2,
+          "text": "家族との時間を深刻に過ごしている。"
+        },
+        {
+          "id": 3,
+          "text": "彼は深刻な悩みをかかえているようだ。"
+        },
+        {
+          "id": 4,
+          "text": "テストが近いので、深刻に勉強した。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201007_p1_q31",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 31,
+      "source_num": 31,
+      "prompt_text": "31. 続出",
+      "prompt_html": "31. <u>続出</u>",
+      "target_word": "続出",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "満員電車から乗客が続出してきた。"
+        },
+        {
+          "id": 2,
+          "text": "暑さのせいで気分が悪くなる人が続出した。"
+        },
+        {
+          "id": 3,
+          "text": "最近は、天気の悪い日が続出している。"
+        },
+        {
+          "id": 4,
+          "text": "薬で治ったと思っていた風邪が続出した。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201007_p1_q32",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 32,
+      "source_num": 32,
+      "prompt_text": "32. 外見",
+      "prompt_html": "32. <u>外見</u>",
+      "target_word": "外見",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "人を外見で判断するのはよくないことだ。"
+        },
+        {
+          "id": 2,
+          "text": "窓の外見をペンキで白く塗った。"
+        },
+        {
+          "id": 3,
+          "text": "月の外見はでこぼこしている。"
+        },
+        {
+          "id": 4,
+          "text": "母は怒っている外見だった。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201012_p1_q28",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. はずす",
+      "prompt_html": "28. <u>はずす</u>",
+      "target_word": "はずす",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "歯医者で虫歯をはずしてもらった。"
+        },
+        {
+          "id": 2,
+          "text": "腕時計をはずして、 机の上に置いた。"
+        },
+        {
+          "id": 3,
+          "text": "家に入る前に、 靴の汚れをはずした。"
+        },
+        {
+          "id": 4,
+          "text": "食事の後、テーブルから皿をはずした。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201012_p1_q29",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 普及",
+      "prompt_html": "29. <u>普及</u>",
+      "target_word": "普及",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "携帯電話は急速に普及してきている"
+        },
+        {
+          "id": 2,
+          "text": "今、若者の間ではこんなうわさが普及している。"
+        },
+        {
+          "id": 3,
+          "text": "この病気は人から人へ普及する可能性がある。"
+        },
+        {
+          "id": 4,
+          "text": "あの大臣の発言は国際問題にまで普及した。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201012_p1_q30",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 注目",
+      "prompt_html": "30. <u>注目</u>",
+      "target_word": "注目",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "きれいな眺めに注目して、時間がたつのを忘れた。"
+        },
+        {
+          "id": 2,
+          "text": "寝不足で注目が足りないと、 仕事でミスが多くなる。"
+        },
+        {
+          "id": 3,
+          "text": "来月の選挙の結果が注目されている"
+        },
+        {
+          "id": 4,
+          "text": "この問題を別の注目から見てみよう。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201012_p1_q31",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 31,
+      "source_num": 31,
+      "prompt_text": "31. ふさわしい",
+      "prompt_html": "31. <u>ふさわしい</u>",
+      "target_word": "ふさわしい",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "中川さんの指摘は、いつもふさわしいです。"
+        },
+        {
+          "id": 2,
+          "text": "彼は責任感が強く、この仕事のリーダーにふさわしい。"
+        },
+        {
+          "id": 3,
+          "text": "私にふさわしいサイズの帽子がやっと見つかった。"
+        },
+        {
+          "id": 4,
+          "text": "私、 あの人とは性格がふさわしいんです。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201012_p1_q32",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 32,
+      "source_num": 32,
+      "prompt_text": "32. 保つ",
+      "prompt_html": "32. <u>保つ</u>",
+      "target_word": "保つ",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "山田さんは、いつも約束の時間を保つ人です。"
+        },
+        {
+          "id": 2,
+          "text": "一人で全部食べないで、私の分も保っておいてください。"
+        },
+        {
+          "id": 3,
+          "text": "あとで捨てるので、ごみはそのまま保っておいていいですよ。"
+        },
+        {
+          "id": 4,
+          "text": "健康を保つためには、バランスのいい食事と運動が大切だ。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201107_p1_q28",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28 方針",
+      "prompt_html": "28 方針",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "台風の方針がそれたので、特に被害は出なかった。"
+        },
+        {
+          "id": 2,
+          "text": "私の今年の方針は漢字を600字覚えることだ。"
+        },
+        {
+          "id": 3,
+          "text": "この料理を作る方針を教えてください。"
+        },
+        {
+          "id": 4,
+          "text": "教育に関する政府の方針が大きく変わった。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201107_p1_q29",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29 範囲",
+      "prompt_html": "29 範囲",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "この町は川によって二つの範囲に分かれている。"
+        },
+        {
+          "id": 2,
+          "text": "この会社は新しい範囲に進出した。"
+        },
+        {
+          "id": 3,
+          "text": "明日は広い範囲で強い雨が降るでしょう。"
+        },
+        {
+          "id": 4,
+          "text": "家から駅までの範囲は2キロぐらいだ。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201107_p1_q30",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30 せめて",
+      "prompt_html": "30 せめて",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "その店のセーターはせめて1万円はするだろう。"
+        },
+        {
+          "id": 2,
+          "text": "今からタクシーに乗っても、せめて10時には着けない。"
+        },
+        {
+          "id": 3,
+          "text": "京都に行くなら、せめて1泊はしたい。"
+        },
+        {
+          "id": 4,
+          "text": "先週のテストは自信がなかったが、せめて50点は取れた。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201107_p1_q31",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 31,
+      "source_num": 31,
+      "prompt_text": "31 利益",
+      "prompt_html": "31 利益",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ジョギングは健康の利益になる。"
+        },
+        {
+          "id": 2,
+          "text": "この値段で売ったら、店の利益はほとんどない。"
+        },
+        {
+          "id": 3,
+          "text": "かぜ薬を飲んだが、利益が感じられない。"
+        },
+        {
+          "id": 4,
+          "text": "バスの利益は、新幹線よりも料金が安いことだ。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201107_p1_q32",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 32,
+      "source_num": 32,
+      "prompt_text": "32 かなう",
+      "prompt_html": "32 かなう",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "苦労がかない、彼は俳優として成功をおさめた。"
+        },
+        {
+          "id": 2,
+          "text": "天気予報がかない、今日は一日中快晴だった。"
+        },
+        {
+          "id": 3,
+          "text": "準備を重ねてきたイベントが無事かなった。"
+        },
+        {
+          "id": 4,
+          "text": "自分の店を持つという夢が、とうとうかなった。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201112_p1_q28",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 世間",
+      "prompt_html": "28. 世間",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "この映画は動物の世間を描いた作品だ"
+        },
+        {
+          "id": 2,
+          "text": "あの政党は、よりよい世間の実現を目指している"
+        },
+        {
+          "id": 3,
+          "text": "田中さんは数学の世間では有名だ"
+        },
+        {
+          "id": 4,
+          "text": "その事件は世間の注目を集めた"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201112_p1_q29",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 違反",
+      "prompt_html": "29. 違反",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ルールに違反して退場になった選手が3人もいる"
+        },
+        {
+          "id": 2,
+          "text": "子供のころは皆、親に違反する時期があるものだ"
+        },
+        {
+          "id": 3,
+          "text": "彼の意見に違反する人はあまりいなかった"
+        },
+        {
+          "id": 4,
+          "text": "見た目がよくないが、予想に違反しておいしかった"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201112_p1_q30",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 質素",
+      "prompt_html": "30. 質素",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "この文章は質素で、とてもわかりやすい"
+        },
+        {
+          "id": 2,
+          "text": "もう少し値段の質素なツアーはありませんか"
+        },
+        {
+          "id": 3,
+          "text": "経験は質素でも、やる気がある人を採用したい"
+        },
+        {
+          "id": 4,
+          "text": "無駄なものを買わずに、質素な生活を送っている"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201112_p1_q31",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 31,
+      "source_num": 31,
+      "prompt_text": "31. とっくに",
+      "prompt_html": "31. とっくに",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "この辺には、とっくに大きいお寺があった"
+        },
+        {
+          "id": 2,
+          "text": "山田さんならとっくに帰りましたよ"
+        },
+        {
+          "id": 3,
+          "text": "あの時のことを今ごろ謝ってもとっくに遅いよ"
+        },
+        {
+          "id": 4,
+          "text": "さっきから電話がとっくに鳴りっぱなしだ"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201112_p1_q32",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 32,
+      "source_num": 32,
+      "prompt_text": "32. 受け入れる",
+      "prompt_html": "32. 受け入れる",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "チケットのお申し込みは電話で受け入れています"
+        },
+        {
+          "id": 2,
+          "text": "入口でパンフレットを受け入れてから席にお座りください"
+        },
+        {
+          "id": 3,
+          "text": "私の大学では、毎年大勢の留学生を受け入れています"
+        },
+        {
+          "id": 4,
+          "text": "最新の技術を受け入れた製品について説明してもらいました"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201207_p1_q28",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. とぼしい",
+      "prompt_html": "28. とぼしい",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "このスープは塩味がとぼしい。"
+        },
+        {
+          "id": 2,
+          "text": "この国は天然資源にとぼしい。"
+        },
+        {
+          "id": 3,
+          "text": "音量がとぼしくて聞こえにくい。"
+        },
+        {
+          "id": 4,
+          "text": "この商品にはとぼしい需要しかない。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201207_p1_q29",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 矛盾",
+      "prompt_html": "29. 矛盾",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "山田さんはみんなで決めたことに矛盾している。"
+        },
+        {
+          "id": 2,
+          "text": "北半球と商半球では夏と冬が矛活している。"
+        },
+        {
+          "id": 3,
+          "text": "あの人の言ったことは、この前の話と矛盾している。"
+        },
+        {
+          "id": 4,
+          "text": "穏やかな彼女がロックを聞くなんて、矛盾している。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201207_p1_q30",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 問い合わせる",
+      "prompt_html": "30. 問い合わせる",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ご質問はこの電話番号にお問い合わせください。"
+        },
+        {
+          "id": 2,
+          "text": "街で知らない人に道を問い合わせられた"
+        },
+        {
+          "id": 3,
+          "text": "週末は映画を見に行かないかと、妹に問い合わせた。"
+        },
+        {
+          "id": 4,
+          "text": "言葉の正確な意味は辞書に間い合わせよう。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201207_p1_q31",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 31,
+      "source_num": 31,
+      "prompt_text": "31. 交代",
+      "prompt_html": "31. 交代",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "時計の電池が切れてしまったので、新しいのに交代した。"
+        },
+        {
+          "id": 2,
+          "text": "少し疲れたので、友達に運転を交代してもらった。"
+        },
+        {
+          "id": 3,
+          "text": "用事ができて、待ち合わせの時間を1時から3時に交代してもらった。"
+        },
+        {
+          "id": 4,
+          "text": "今年の4月に前の会社をやめて、今の会社に交代した"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201207_p1_q32",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 32,
+      "source_num": 32,
+      "prompt_text": "32. 合同",
+      "prompt_html": "32. 合同",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "複数の大学が合同でスポーツ大会を行った。"
+        },
+        {
+          "id": 2,
+          "text": "みんなの合同で、イベントの準備は着々と進んでいる。"
+        },
+        {
+          "id": 3,
+          "text": "三つの市の合同で、県で一番大きな市が誕生した。"
+        },
+        {
+          "id": 4,
+          "text": "寮ではみんなが合同でシャワールームを使っている。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201212_p1_q28",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28.  廃止",
+      "prompt_html": "28.  <u>廃止</u>",
+      "target_word": "廃止",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "両国が互いに主張を譲らず、会議は予定より早く廃止された。"
+        },
+        {
+          "id": 2,
+          "text": "時間も遅くなったので、区切りのいいところで作業を廃止した。"
+        },
+        {
+          "id": 3,
+          "text": "その制度は現状に合わなくなったので、先月で廃止された"
+        },
+        {
+          "id": 4,
+          "text": "健康のために、たばこを廃止するよう家族に言われた。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201212_p1_q29",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29.  心強い",
+      "prompt_html": "29.  <u>心強い </u>",
+      "target_word": "心強い",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "姉は心強くて、どんなにつらいことがあっても涙を見せない。"
+        },
+        {
+          "id": 2,
+          "text": "初めてのプレゼンで不安だったが、先輩が一緒だったので心強かった。"
+        },
+        {
+          "id": 3,
+          "text": "アメリカに10年住んでいたので、英語はわりと心強いです。"
+        },
+        {
+          "id": 4,
+          "text": "やると決めたことは最後まであきらめずにやる心強い人間になりたい。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201212_p1_q30",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30.    さっさと",
+      "prompt_html": "30.    <u>さっさと</u>",
+      "target_word": "さっさと",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "いつまでもテレビを見てないで、さっさと宿題をしなさい。"
+        },
+        {
+          "id": 2,
+          "text": "雷が鳴り出したと思ったら、さっさと雨が降り出した。"
+        },
+        {
+          "id": 3,
+          "text": "さっさと着くので、もう少しそこで待っていてください。"
+        },
+        {
+          "id": 4,
+          "text": "買ってまだ一週間なのに、さっさと壊れた。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201212_p1_q31",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 31,
+      "source_num": 31,
+      "prompt_text": "31.    ふさぐ",
+      "prompt_html": "31.    <u>ふさぐ</u>",
+      "target_word": "ふさぐ",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "種をまいたら、土でふさいで水をやってください。"
+        },
+        {
+          "id": 2,
+          "text": "鍋をふたでふさぐと、中の肉に熱が通りやすくなります。"
+        },
+        {
+          "id": 3,
+          "text": "紙袋に穴があいていたので、セロテープでふさいだ。"
+        },
+        {
+          "id": 4,
+          "text": "電子レンジで温めるときは、皿をラップでふさいでください。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201212_p1_q32",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 32,
+      "source_num": 32,
+      "prompt_text": "32.    冷静",
+      "prompt_html": "32.    <u>冷静</u>",
+      "target_word": "冷静",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "不安定だったわが国の経済状態が、ようやく冷静になってきた。"
+        },
+        {
+          "id": 2,
+          "text": "トラブルが発生したときでも、森さんは慌てずに冷静に対応していた。"
+        },
+        {
+          "id": 3,
+          "text": "熱が下がるまで、冷静にしていたほうがいい。"
+        },
+        {
+          "id": 4,
+          "text": "台風で波が高かった海も、今日はすっかり冷静になった。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201307_p1_q28",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 掲示",
+      "prompt_html": "28. 掲示",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "山田氏は有名な科学者で、いくつもの本に研究論文を掲示している。"
+        },
+        {
+          "id": 2,
+          "text": "テレビでよく掲示されている洗剤が安くなっていたので、試しに買ってみた。"
+        },
+        {
+          "id": 3,
+          "text": "最近は名刺に自分の写真を掲示しているビジネスマンも多い。"
+        },
+        {
+          "id": 4,
+          "text": "マンションの入り口に、水道工事のお知らせが掲示されていた。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201307_p1_q29",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 快い",
+      "prompt_html": "29. 快い",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "要らないパソコンでしたら、快くもらっていきます。"
+        },
+        {
+          "id": 2,
+          "text": "遠慮しないでいつでも快く遊びに来てください。"
+        },
+        {
+          "id": 3,
+          "text": "急な仕事だったが、彼が快く引き受けてくれて助かった。"
+        },
+        {
+          "id": 4,
+          "text": "親友の森さんには、どんな悩みも快く打ち明けられる。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201307_p1_q30",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 分野",
+      "prompt_html": "30. 分野",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "保証の分野を超えた修理に関しては、費用がかかります。"
+        },
+        {
+          "id": 2,
+          "text": "明日は朝から冷え込んで、山に近い分野では雪になるそうだ。"
+        },
+        {
+          "id": 3,
+          "text": "セミナーには心理学や言語学の分野から多数の専門家が参加した。"
+        },
+        {
+          "id": 4,
+          "text": "小説のこの分野には筆者の実際の体験が書かれている。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201307_p1_q31",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 31,
+      "source_num": 31,
+      "prompt_text": "31. 生き生き",
+      "prompt_html": "31. 生き生き",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "私は体が生き生きしているうちに、あちこち旅行をしたいと思う。"
+        },
+        {
+          "id": 2,
+          "text": "子供が熱を出したが、薬を飲ませたらだんだん生き生きしてきた。"
+        },
+        {
+          "id": 3,
+          "text": "彼は、好きなサッカーをしているときが一番生き生きしている。"
+        },
+        {
+          "id": 4,
+          "text": "記憶が生き生きしているので、今なら間違えずに答えることができる。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201307_p1_q32",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 32,
+      "source_num": 32,
+      "prompt_text": "32. 隔てる",
+      "prompt_html": "32. 隔てる",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "この二つの問題は隔てて考えるべきだ。"
+        },
+        {
+          "id": 2,
+          "text": "大きな川が二つの市を隔てている。"
+        },
+        {
+          "id": 3,
+          "text": "5分ほど休憩を隔てて、11時から再開します。"
+        },
+        {
+          "id": 4,
+          "text": "試験のときは、隣の人と隔てて座ってください。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q28",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 補足",
+      "prompt_html": "28. 補足",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "スープの味が薄かったので、塩を補足しました。"
+        },
+        {
+          "id": 2,
+          "text": "資料には概要しか書かれていないので、少し説明を補足します。"
+        },
+        {
+          "id": 3,
+          "text": "新入社員の仕事を補足するのが私の役割です。"
+        },
+        {
+          "id": 4,
+          "text": "暗い部屋だったので、明るい色の家具を補足しました。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q29",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. あわただしい",
+      "prompt_html": "29. あわただしい",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "最近、寒かったり暑かったり気温の変化があわただしいので、風がひく人が多い"
+        },
+        {
+          "id": 2,
+          "text": "森さんはあわただしい人で、よく忘れ物したり、乗る電車を間違えたりする。"
+        },
+        {
+          "id": 3,
+          "text": "この町の発展はあわただしく、数年前とは様子がずいぶん変わりました。"
+        },
+        {
+          "id": 4,
+          "text": "山下さんは午前の会議が終わると、昼ご飯も食べずにあわただしく出かけていった"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q30",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. かすか",
+      "prompt_html": "30. かすか",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "財布の中にかすかなお金があったので、バスで帰った。"
+        },
+        {
+          "id": 2,
+          "text": "船に乗って1時間たつと、遠くに島がかすかに見えてきた。"
+        },
+        {
+          "id": 3,
+          "text": "今日は天気がいいので、かすかな時間で洗濯物が乾きそうだ。"
+        },
+        {
+          "id": 4,
+          "text": "私と田中さんは同じ年で、私のほうが誕生日がかすかに早い。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q31",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 31,
+      "source_num": 31,
+      "prompt_text": "31. 催促",
+      "prompt_html": "31. 催促",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "30度を超える暑い日には、水分を十分とるように学校でも注意を催促している。"
+        },
+        {
+          "id": 2,
+          "text": "異文化交流の催促のために、ボランティア団体が毎月イベントを聞いている。"
+        },
+        {
+          "id": 3,
+          "text": "家賃を払うのをすっかり忘れていたら、催促の電話がかかってきた。"
+        },
+        {
+          "id": 4,
+          "text": "どこからか、おいしそうなにおいがしてきて、食欲が催促された。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q32",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 32,
+      "source_num": 32,
+      "prompt_text": "32. ものたりない",
+      "prompt_html": "32. ものたりない",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "少しうまくなってきたので、初心者向けのクラスだとものたりなくなってきた。"
+        },
+        {
+          "id": 2,
+          "text": "クラスメートが転校することになり、みんなものたりなく思っています。"
+        },
+        {
+          "id": 3,
+          "text": "日本に来てばかりで、いろいろものたりないでしょうが、すぐに慣れますよ。"
+        },
+        {
+          "id": 4,
+          "text": "楽しみにしていたパーティーなのに、中止なんて本当にものたりない。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201407_p1_q28",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 頑丈",
+      "prompt_html": "28. 頑丈",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "石川さんは頑丈で、なかなか意見を変えない。"
+        },
+        {
+          "id": 2,
+          "text": "重要な書類は必ず金庫に入れて、頑丈に管理してください。"
+        },
+        {
+          "id": 3,
+          "text": "このいすはとても頑丈で、少しくらい乱暴に扱っても壊れません。"
+        },
+        {
+          "id": 4,
+          "text": "A社との間には頑丈な信頼関係があるので安心です。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201407_p1_q29",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29.畳む",
+      "prompt_html": "29.畳む",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "青木さんは、小さな紙を器用に畳んで鶴を作った。"
+        },
+        {
+          "id": 2,
+          "text": "この上着は小さく畳むことができるので、旅行に持っていくのに便利だ。"
+        },
+        {
+          "id": 3,
+          "text": "髪が長いと首の辺りが暑いので、夏はいつも髪を畳んでいます。"
+        },
+        {
+          "id": 4,
+          "text": "中川さんは腕を畳んで、何か考えているようだった。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201407_p1_q30",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30.合図",
+      "prompt_html": "30.合図",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "スタートの合図で、選手たちは一斉に走り出した。"
+        },
+        {
+          "id": 2,
+          "text": "ガス会社から、器具の点検を来月行うという合図があった。"
+        },
+        {
+          "id": 3,
+          "text": "山道に何か小さな動物が歩いたような合図があった。"
+        },
+        {
+          "id": 4,
+          "text": "種をまいたところを忘れないように、合図をつけておいた。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201407_p1_q31",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 31,
+      "source_num": 31,
+      "prompt_text": "31.こつこつ",
+      "prompt_html": "31.こつこつ",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "何度も説明を聞いていたら、こつこつとわかってきた。"
+        },
+        {
+          "id": 2,
+          "text": "料理が熱くて、舌をやけどしそうなので、こつこつと食べた。"
+        },
+        {
+          "id": 3,
+          "text": "朝は涼しかったが、昼になってこつこつと気温が上がり始めた。"
+        },
+        {
+          "id": 4,
+          "text": "資格をとるために、この一年間、毎日こつこつと勉強をしてきた。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201407_p1_q32",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 32,
+      "source_num": 32,
+      "prompt_text": "32 縮む",
+      "prompt_html": "32 縮む",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "箱を積み重ねておいたら、重さで一番下の箱が縮んでいた。"
+        },
+        {
+          "id": 2,
+          "text": "この鉛筆はもう縮んでいて、ちょっと書きづらい。"
+        },
+        {
+          "id": 3,
+          "text": "洗濯物でセーターを洗ったら、縮んで着られなくなった。"
+        },
+        {
+          "id": 4,
+          "text": "建て替えて、家は広くなったが、庭が縮んでしまった。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201412_p1_q28",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 会見",
+      "prompt_html": "28. 会見",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "来週、アルバイトの会見があるので、持っていく履歴書を用意した。"
+        },
+        {
+          "id": 2,
+          "text": "社長は会見を開き、記者からの質問に一つ一つ丁寧に答えた。"
+        },
+        {
+          "id": 3,
+          "text": "昨夜、高校の同級生の集まりがあり、10年振りに会見を楽しんだ。"
+        },
+        {
+          "id": 4,
+          "text": "駅の近くを歩いていたら声をかけられて、テレビ番組の会見を受けた。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201412_p1_q29",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 支持",
+      "prompt_html": "29. 支持",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "私は、息子がサッカーの試合に出るときは必ず会場へ支持しに行く。"
+        },
+        {
+          "id": 2,
+          "text": "建物内部の撮影は禁止されているが、今回は特別に支持を得ることができた。"
+        },
+        {
+          "id": 3,
+          "text": "田中市長は市民の安全を一番に考えるので、多くの支持を集めている。"
+        },
+        {
+          "id": 4,
+          "text": "久しぶりに中学校を訪ねたら、先生方から温かく支持されてうれしかった。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201412_p1_q30",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 妥当",
+      "prompt_html": "30. 妥当",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "品質に比べて値段が高いと言う人もいるが、私は妥当な金額だと思う。"
+        },
+        {
+          "id": 2,
+          "text": "風邪気味だったので、今日の会議が中止になったのは、私には妥当だった。"
+        },
+        {
+          "id": 3,
+          "text": "旅行の日は雤の予報だったが、きれいに晴れて、妥当な天気になった。"
+        },
+        {
+          "id": 4,
+          "text": "この曲は、歌詞が今の私の気持ちに妥当なので、最近よく聞いている。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201412_p1_q31",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 31,
+      "source_num": 31,
+      "prompt_text": "31)言い訳",
+      "prompt_html": "31)言い訳",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "重要な提案なので会議できちんと言い訳をしたが、結局、賛成を得られなかった。"
+        },
+        {
+          "id": 2,
+          "text": "学生が質問すると、中村先生はいつも熱心に言い訳をしてくれる。"
+        },
+        {
+          "id": 3,
+          "text": "西さんは仕事で失敗すると必ず言い訳をするので、上司からよく思われていない。"
+        },
+        {
+          "id": 4,
+          "text": "診察室で医者からあしたの検査内容について言い訳をしてもらった。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201412_p1_q32",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 32,
+      "source_num": 32,
+      "prompt_text": "32) 手軽",
+      "prompt_html": "32) 手軽",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "この運動は、道具もいらず自宅で手軽にできるので、人気がある。"
+        },
+        {
+          "id": 2,
+          "text": "参加者全員がお互いを知るために、一分ずつ手軽な自己紹介を行った。"
+        },
+        {
+          "id": 3,
+          "text": "結婚式の後のパーティーには手軽な服装で来てください。"
+        },
+        {
+          "id": 4,
+          "text": "昨日の試合は、手軽に勝てると思ったのに、意外に苦戦した。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201507_p1_q28",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 温暖",
+      "prompt_html": "28. <u>温暖</u>",
+      "target_word": "温暖",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "佐藤さんはいつも厳しいが、本当はとても温暖な性格の人だ。"
+        },
+        {
+          "id": 2,
+          "text": "冷めるとおいしくないので、なるべく温暖なうちに召し上がってください。"
+        },
+        {
+          "id": 3,
+          "text": "この地方は温暖で暮らしやすく、野菜や果物などの農産物も豊富だ。"
+        },
+        {
+          "id": 4,
+          "text": "エアコンをつけたら、部屋の中が温暖になって眠くなってきた。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201507_p1_q29",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 振り向く",
+      "prompt_html": "29. <u>振り向く</u>",
+      "target_word": "振り向く",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "だれかに後ろから呼ばれたので振り向いたら、課長だった。"
+        },
+        {
+          "id": 2,
+          "text": "道を渡るときは、左右を振り向いて車が来ないことを確認しよう。"
+        },
+        {
+          "id": 3,
+          "text": "だれかが空を指さしたので、近くにいた人たちが一斉に上を振り向いた。"
+        },
+        {
+          "id": 4,
+          "text": "森さんは私を見ると、恥ずかしそうに下を振り向いたまま顔を上げなかった。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201507_p1_q30",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 用途",
+      "prompt_html": "30. <u>用途</u>",
+      "target_word": "用途",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "新しい趣味を始めるため、時間の用途を工夫することにした。"
+        },
+        {
+          "id": 2,
+          "text": "会社での私の用途は、新入社員の指導をすることだ。"
+        },
+        {
+          "id": 3,
+          "text": "鈴木さんの才能は、多くの用途に生かされるだろう。"
+        },
+        {
+          "id": 4,
+          "text": "本来の用途ではないが、この容器は花瓶にしてもいいと思う。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201507_p1_q31",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 31,
+      "source_num": 31,
+      "prompt_text": "31. 甘やかす",
+      "prompt_html": "31. <u>甘やかす</u>",
+      "target_word": "甘やかす",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "今年のA社の就職試験は、昨年より内容が甘やかされている。"
+        },
+        {
+          "id": 2,
+          "text": "林さんは、ずっと親に甘やかされて育ったせいか、わがままで困る。"
+        },
+        {
+          "id": 3,
+          "text": "ひどくなったら大変だから、風邪を甘やかされないほうがいいですよ。"
+        },
+        {
+          "id": 4,
+          "text": "今日は、いつもより多めに砂糖を入れて、コーヒーを甘やかした。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201507_p1_q32",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 32,
+      "source_num": 32,
+      "prompt_text": "32. 行方",
+      "prompt_html": "32. <u>行方</u>",
+      "target_word": "行方",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "この写真の二人は事件に関係があるらしいが、まだ行方が分からない。"
+        },
+        {
+          "id": 2,
+          "text": "慌てていたので、行方を確かめずにパスに乗ってしまった。"
+        },
+        {
+          "id": 3,
+          "text": "交差点を右に曲がると、行方に黒い高層ビルが見えた。"
+        },
+        {
+          "id": 4,
+          "text": "日曜日の私の行方はいつも決まっていて、近くの喫茶店か図書館だ。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201512_p1_q28",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 作成",
+      "prompt_html": "28. 作成",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "外国語の練習のために、話す機会を多く作成している。"
+        },
+        {
+          "id": 2,
+          "text": "今週中に会議の資料を作成しておいてください。"
+        },
+        {
+          "id": 3,
+          "text": "この地域で作成された果物はとてもおいしい。"
+        },
+        {
+          "id": 4,
+          "text": "友人と共同で新しい会社を作成することにした。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201512_p1_q29",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. いったん",
+      "prompt_html": "29. いったん",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "私はまだ海外にいったんも行ったことがないので、いつか行きたいと思っている。"
+        },
+        {
+          "id": 2,
+          "text": "彼とはずいぶん前にいったんしか会っていないが、顔も名前もよく覚えている。"
+        },
+        {
+          "id": 3,
+          "text": "部長は外出先から会社にいったん戻ったが、すぐにまた出かけた。"
+        },
+        {
+          "id": 4,
+          "text": "学生のころは、友人と1週間にいったん映画を見に行った。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201512_p1_q30",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 思いつく",
+      "prompt_html": "30. 思いつく",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "今は大変だが、将来成功している自分の姿を思いつくと、頑張ろうと思える。"
+        },
+        {
+          "id": 2,
+          "text": "このアイディアは仕事中ではなく、散歩しているときに思いついた。"
+        },
+        {
+          "id": 3,
+          "text": "佐藤さんに初めて会ったとき、この人とは親友になれそうだと思いついた"
+        },
+        {
+          "id": 4,
+          "text": "この写真を見ると、いつも学生時代のことを思いついて、同級生に会いたくなる。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201512_p1_q31",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 31,
+      "source_num": 31,
+      "prompt_text": "31. 中断",
+      "prompt_html": "31. 中断",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "参加の希望者が集まらないので、来週のイベントは中断されることになった。"
+        },
+        {
+          "id": 2,
+          "text": "この山には、曲がって枯れた木や中断した本がたくさんある。"
+        },
+        {
+          "id": 3,
+          "text": "林さんは今勤めている会社を中断して、別の会社に転職するらしい。"
+        },
+        {
+          "id": 4,
+          "text": "庫が強くなって試合が中断されているが、恐らく再開は難しいだろう。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201512_p1_q32",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 32,
+      "source_num": 32,
+      "prompt_text": "32. たくましい",
+      "prompt_html": "32. たくましい",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "両親は今までどんな苦労にも負けずに、たくましく生きてきた。"
+        },
+        {
+          "id": 2,
+          "text": "このひもは細くてすぐ切れそうなので、もっとたくましいのが欲しい。"
+        },
+        {
+          "id": 3,
+          "text": "森さんは仕事の経験がたくましいので、上司から信頼されている。"
+        },
+        {
+          "id": 4,
+          "text": "昼になって急に目ざしがたくましくなったので、帽子をかぶった。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201607_p1_q28",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 発達",
+      "prompt_html": "28. 発達",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "息子は中学生になって急に身長が発達し、すぐに私を追い越した。"
+        },
+        {
+          "id": 2,
+          "text": "交通が発達したことにより、人々の生活が便利になった。"
+        },
+        {
+          "id": 3,
+          "text": "この店は昨年度からサービスの発達に努め、客数を増やした。"
+        },
+        {
+          "id": 4,
+          "text": "庭に植えたトマトの発達がよく、おいしそうな赤い実がたくさんとれた。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201607_p1_q29",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. きっかけ",
+      "prompt_html": "29. きっかけ",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "今回は都合が悪いのですが、次のきっかけにはぜひ出席したいと思います。"
+        },
+        {
+          "id": 2,
+          "text": "大学では言語学を専攻し、漢字のきっかけについて研究している。"
+        },
+        {
+          "id": 3,
+          "text": "今回の事件をきっかけに、市民の防犯に対する意識が高まった。"
+        },
+        {
+          "id": 4,
+          "text": "この事業に反対するきっかけは、環境への悪影響が予想されるからだ。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201607_p1_q30",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 引退",
+      "prompt_html": "30. 引退",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ひどい風邪を引いてしまい、明日のスピーチ大会は引退するしかない。"
+        },
+        {
+          "id": 2,
+          "text": "試験が近いのでアルバイトを引退し、勉強に専念することにした。"
+        },
+        {
+          "id": 3,
+          "text": "鈴木選手は去年引退し、家族で海外に移住したそうだ。"
+        },
+        {
+          "id": 4,
+          "text": "A社の面接に合格したが、引退して別の会社に入社した。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201607_p1_q31",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 31,
+      "source_num": 31,
+      "prompt_text": "31. 順調",
+      "prompt_html": "31. 順調",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "佐藤先生はどんな質問に対しても順調に答えてくれる。"
+        },
+        {
+          "id": 2,
+          "text": "今日は朝からのどが痛くて、食べ物を順調に飲み込めない。"
+        },
+        {
+          "id": 3,
+          "text": "雨で道路が滑りやすくなっていたので、順調に転んでしまった。"
+        },
+        {
+          "id": 4,
+          "text": "このパソコンは発売以来、順調に売り上げを伸ばし、人気商品になった。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201607_p1_q32",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 32,
+      "source_num": 32,
+      "prompt_text": "32. 生じる",
+      "prompt_html": "32. 生じる",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "海外の生活では、習慣の違いから誤解が生じることがある。"
+        },
+        {
+          "id": 2,
+          "text": "この果物は温暖な気候の地域を中心に生じている。"
+        },
+        {
+          "id": 3,
+          "text": "新しい技術が生じたおかげで、生産量が大幅に増加した。"
+        },
+        {
+          "id": 4,
+          "text": "この大学からは有名な研究者が多く生じている。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201712_p1_q28",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 破れる",
+      "prompt_html": "28. 破れる",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "強い風が吹いたせいで、庭の木の枝が何本も破れてしまった。"
+        },
+        {
+          "id": 2,
+          "text": "大きな箱を無理に紙袋に入れたら、袋の端が破れてしまった。"
+        },
+        {
+          "id": 3,
+          "text": "落としても破れないように、プラスチックのコップを買った。"
+        },
+        {
+          "id": 4,
+          "text": "生ものは破れないように冷蔵庫に入れて保存してください。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201712_p1_q29",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 限定",
+      "prompt_html": "29. 限定",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "乗車したら、切符にある座席番号を確認して、限定された席に座ってください。"
+        },
+        {
+          "id": 2,
+          "text": "今日は少し寒くなったので、エアコンの温度を高めに限定した。"
+        },
+        {
+          "id": 3,
+          "text": "まだ計画が不十分なのに、実行できると限定するのは早すぎると思う。"
+        },
+        {
+          "id": 4,
+          "text": "このパンは販売数を2〇個に限定しているので、すぐに売り切れてしまう。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201712_p1_q30",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. いっせいに",
+      "prompt_html": "30. いっせいに",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "卒業の日に撮った記念写真には、同じクラスの生徒がいっせいに写っている。"
+        },
+        {
+          "id": 2,
+          "text": "公園で小さな子どもたちがいっせいに遊んでいる様子は、とてもかわいらしい。"
+        },
+        {
+          "id": 3,
+          "text": "明日は家族でいっせいにめいの結婚式に招待されているので、とても楽しみだ。"
+        },
+        {
+          "id": 4,
+          "text": "演奏が終わると、観客は舞台に向かっていっせいに大きな拍手を送った。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201712_p1_q31",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 31,
+      "source_num": 31,
+      "prompt_text": "31. 散らかす",
+      "prompt_html": "31. 散らかす",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "部屋を掃除しても、子どもがすぐに本やおもちゃを散らかしてしまう。"
+        },
+        {
+          "id": 2,
+          "text": "このビデオは長いので、一度に見ないで何回かに散らかして見よう。"
+        },
+        {
+          "id": 3,
+          "text": "山下さんはいつも、香水のにおいを散らかしながら歩いている。"
+        },
+        {
+          "id": 4,
+          "text": "講演が始まる前に、来場者一人一人に資料を散らかしてください。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201712_p1_q32",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 32,
+      "source_num": 32,
+      "prompt_text": "32. 論争",
+      "prompt_html": "32. 論争",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "全員の面接が終わったので、試験官は論争のため別室に移った。"
+        },
+        {
+          "id": 2,
+          "text": "前田さんは私が言うことにいちいち論争するので、やりにくくて困る。"
+        },
+        {
+          "id": 3,
+          "text": "二人はその問題について論争を繰返しているが、いまだに決着がつかない。"
+        },
+        {
+          "id": 4,
+          "text": "私が両親に論争すると、二人は静かに聞き、的確にアドバイスしてくれた。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201807_p1_q28",
+      "level": "N2",
+      "exam_id": "201807",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 役目",
+      "prompt_html": "28. <u>役目</u>",
+      "target_word": "役目",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "次の公演で、私は医者の役目を演じる。"
+        },
+        {
+          "id": 2,
+          "text": "健康のために、毎朝散歩することが役目になっている。"
+        },
+        {
+          "id": 3,
+          "text": "池田さんが今日の掃除の役目だ。"
+        },
+        {
+          "id": 4,
+          "text": "部下に仕事を教えるのは、課長の役目の一つだ。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201807_p1_q29",
+      "level": "N2",
+      "exam_id": "201807",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 最寄り",
+      "prompt_html": "29. <u>最寄り</u>",
+      "target_word": "最寄り",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "最寄りの店までは、歩いて30分だ。"
+        },
+        {
+          "id": 2,
+          "text": "彼女は私の最寄りの友達だ。"
+        },
+        {
+          "id": 3,
+          "text": "最寄りの試験は来月にある。"
+        },
+        {
+          "id": 4,
+          "text": "電車の中で最寄りの人に足を踏まれた。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201807_p1_q30",
+      "level": "N2",
+      "exam_id": "201807",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 解約",
+      "prompt_html": "30. <u>解約</u>",
+      "target_word": "解約",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "大臣は、内容に誤りがあったと述べ、昨日の発言を解約した。"
+        },
+        {
+          "id": 2,
+          "text": "1) 年の留学を終えて国へ帰るので、銀行の口座を解約した。"
+        },
+        {
+          "id": 3,
+          "text": "やむをえない理由により、A社との面会を解約した。"
+        },
+        {
+          "id": 4,
+          "text": "あの会社は今年は赤字を解約することができた。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201807_p1_q31",
+      "level": "N2",
+      "exam_id": "201807",
+      "order": 31,
+      "source_num": 31,
+      "prompt_text": "31. 演説",
+      "prompt_html": "31. <u>演説</u>",
+      "target_word": "演説",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "卒業生代表の森さんは卒業式での演説で、先生方への感謝の気持ちを述べた。"
+        },
+        {
+          "id": 2,
+          "text": "首相は昨日の国会での演説で、経済対策を最優先するとの決意を述べた。"
+        },
+        {
+          "id": 3,
+          "text": "決勝進出が決まった中島選手は試合後の演説で、必ず優勝すると述べた。"
+        },
+        {
+          "id": 4,
+          "text": "A社の社長は記者会見の演説で、今後の事業方針について述べた。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201807_p1_q32",
+      "level": "N2",
+      "exam_id": "201807",
+      "order": 32,
+      "source_num": 32,
+      "prompt_text": "32. きっぱり",
+      "prompt_html": "32. <u>きっぱり</u>",
+      "target_word": "きっぱり",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "めがねをかけると、遠くの物もきっぱり見えるようになる。"
+        },
+        {
+          "id": 2,
+          "text": "このラーメンはもう何度も食べたので、きっぱり飽きてしまった。"
+        },
+        {
+          "id": 3,
+          "text": "鈴木さんは石川さんからのデートの誘いをきっぱり断った。"
+        },
+        {
+          "id": 4,
+          "text": "むかしのことはなかなかきっぱり思い出せない。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201812_p1_q26",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 保存",
+      "prompt_html": "26. 保存",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "将来のためにお金は保存したほうがいいですよ。"
+        },
+        {
+          "id": 2,
+          "text": "食堂に早く着いたので、後から来る友達の席を保存しておいた。"
+        },
+        {
+          "id": 3,
+          "text": "この食品は必ず冷蔵庫で保存してください。"
+        },
+        {
+          "id": 4,
+          "text": "山登りは長時間の運動なので、体力を保存しないと後半が大変だ。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201812_p1_q27",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. 鈍い",
+      "prompt_html": "27. 鈍い",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "私は数学が苦手で、計算がとても鈍い。"
+        },
+        {
+          "id": 2,
+          "text": "今日は仕事が暇で、時間がたつのが鈍く感じられた。"
+        },
+        {
+          "id": 3,
+          "text": "彼は仕事が鈍いが、その分丁寧だ。"
+        },
+        {
+          "id": 4,
+          "text": "疲れているのか、彼はいつもより動きが鈍い。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201812_p1_q28",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 日課",
+      "prompt_html": "28. 日課",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "停留所でバスの日課を見ると、次の発車時刻は20分後だった。"
+        },
+        {
+          "id": 2,
+          "text": "今日は売り上げが10万円以上あったので、日課が達成できた。"
+        },
+        {
+          "id": 3,
+          "text": "朝9時までに出社することが会社の日課で決まっている。"
+        },
+        {
+          "id": 4,
+          "text": "健康のため、毎朝30分体操することを日課にしている。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201812_p1_q29",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 多彩",
+      "prompt_html": "29. 多彩",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "高橋氏は、小説家や画家として多彩な活動を行っている。"
+        },
+        {
+          "id": 2,
+          "text": "今夜は空に星が多彩に輝いていて、とてもきれいです。"
+        },
+        {
+          "id": 3,
+          "text": "文章にあいまいな表現を使うと、読者が多彩な理解をするだろう。"
+        },
+        {
+          "id": 4,
+          "text": "木村さんには生活全般において多彩にお世話になりました"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201812_p1_q30",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 乘リ継ぐ",
+      "prompt_html": "30. 乘リ継ぐ",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "居眠りをして、降りるつもりだった駅を乗り継いでしまった。"
+        },
+        {
+          "id": 2,
+          "text": "疲れたので友達に運転を乗り継いでもらった。"
+        },
+        {
+          "id": 3,
+          "text": "バスと電車を乗り継いで、やっと目的地に着いた。"
+        },
+        {
+          "id": 4,
+          "text": "朝はたくさんの人が電車を乗り継ぐので、ドアの近くに立っていると大変だ。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201907_p1_q26",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26.廃止",
+      "prompt_html": "26．廃止",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "予想以上のコストがかかることがわかり、新製品の開発が廃止した。"
+        },
+        {
+          "id": 2,
+          "text": "石川さんは毎日ジョッギングすることを廃止したらしい。"
+        },
+        {
+          "id": 3,
+          "text": "ほかの人に話すことで、不安を廃止できることもある。"
+        },
+        {
+          "id": 4,
+          "text": "あの現行は ATM 手数無料のサービスを廃止するそうだ。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201907_p1_q27",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27.初歩",
+      "prompt_html": "27．初歩",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "三年前に英語を初歩から始め、今では自由に話せるようになった。"
+        },
+        {
+          "id": 2,
+          "text": "バスケットボールの試合で、初歩から大量の点を取られた。"
+        },
+        {
+          "id": 3,
+          "text": "今日は暑さはまだほんの初歩で、これからますます暑くなっていくだろう。"
+        },
+        {
+          "id": 4,
+          "text": "兄とけんかの初歩は、くだらないことだった。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201907_p1_q28",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28.だらしない",
+      "prompt_html": "28．だらしない",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "きのうから作ったスープは塩が足りなかったのか、とてもだらしない味だった。"
+        },
+        {
+          "id": 2,
+          "text": "この公園は管理する人がいないので、あちこち草がだらしなく生えている。"
+        },
+        {
+          "id": 3,
+          "text": "知識がだらしなかったせいで、間違ったこと人に教えてしまった。"
+        },
+        {
+          "id": 4,
+          "text": "先月までは、仕事もしないで遊んでばかりのだらしない生活をしていた。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201907_p1_q29",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29.即座に",
+      "prompt_html": "29．即座に",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "私が駅に着くと即座に友人たちも来た。"
+        },
+        {
+          "id": 2,
+          "text": "さっきまで晴れていたのに、即座に雲が出てきた。"
+        },
+        {
+          "id": 3,
+          "text": "先生は学生からの質問に即座に答えた。"
+        },
+        {
+          "id": 4,
+          "text": "1) 月になってから即座に仕事が忙しくなった。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201907_p1_q30",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30.尽きる",
+      "prompt_html": "30．尽きる",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "あしたで定期券の期限が尽きるので、新しいのを買いに行った。"
+        },
+        {
+          "id": 2,
+          "text": "森さんと会うのは久しぶりだったので、いくら話しても話が尽きなかった。"
+        },
+        {
+          "id": 3,
+          "text": "木村選手は、けがのせいで連続出場の記録が尽きてしまった。"
+        },
+        {
+          "id": 4,
+          "text": "この作家の絵は好きなので、展示会が尽きないうちにもう一度見に来たい。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201912_p1_q26",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 特殊",
+      "prompt_html": "26. 特殊",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "その日は夏なのに特殊な寒さだった。"
+        },
+        {
+          "id": 2,
+          "text": "自分で育てた野菜を食べるのは特殊な喜びがある。"
+        },
+        {
+          "id": 3,
+          "text": "母は誕生日など、特殊な日にはとても豪華な料理を作ってくれる。"
+        },
+        {
+          "id": 4,
+          "text": "バスを運転するためには特殊な免許が必要だ。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201912_p1_q27",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. 素材",
+      "prompt_html": "27. 素材",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "プラスチックは石油を素材に作られている。"
+        },
+        {
+          "id": 2,
+          "text": "このお店は素材の味を生かした料理で有名です。"
+        },
+        {
+          "id": 3,
+          "text": "いろいろな情報を集めて、判断の素材にする。"
+        },
+        {
+          "id": 4,
+          "text": "故障の素材になったものを探さなくてはいけない。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201912_p1_q28",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. しみる",
+      "prompt_html": "28. しみる",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "飛んできたボールが頭にしみて、けがをした。"
+        },
+        {
+          "id": 2,
+          "text": "煙が目にしみて、涙が止まらなくなった。"
+        },
+        {
+          "id": 3,
+          "text": "食べすぎで、ベルトがおなかにしみて苦しい。"
+        },
+        {
+          "id": 4,
+          "text": "料理をしているときに包丁の先が指にしみて、少し血が出た。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201912_p1_q29",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 充満",
+      "prompt_html": "29. 充満",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "この図書館は、あらゆる分野の本が充満していて、とても便利だ。"
+        },
+        {
+          "id": 2,
+          "text": "このコンサートは人気があって、常に観客が充満している。"
+        },
+        {
+          "id": 3,
+          "text": "部屋に食べ物の強いにおいが充満していたので、窓を開けた。"
+        },
+        {
+          "id": 4,
+          "text": "夢が充満している子どもたちが大好きで、小学校の教師になった。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201912_p1_q30",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. めくる",
+      "prompt_html": "30. めくる",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "この小説は面白くて、次のページをめくるのが楽しみだった。"
+        },
+        {
+          "id": 2,
+          "text": "汗をかいたので、タオルを水でぬらし、きつくめくって体をふいた。"
+        },
+        {
+          "id": 3,
+          "text": "封筒に書類を入れ、開かないように丁寧にのりでめくっておいた。"
+        },
+        {
+          "id": 4,
+          "text": "そのドアは押すのではなくて手前にめくらないと開きませんよ。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202107_p1_q26",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 引用",
+      "prompt_html": "26. <u>引用</u>",
+      "target_word": "引用",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "プレゼンがうまい先律のやり方を引用する。"
+        },
+        {
+          "id": 2,
+          "text": "大きな川から水を引用する。"
+        },
+        {
+          "id": 3,
+          "text": "レポートで、新聞記事を引用する。"
+        },
+        {
+          "id": 4,
+          "text": "ほかの人のお金を引用してはいけない。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202107_p1_q27",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. ほっと",
+      "prompt_html": "27. <u>ほっと</u>",
+      "target_word": "ほっと",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ほっと気づいたら、ポケットの中のかぎがなかった。"
+        },
+        {
+          "id": 2,
+          "text": "会議中に、ほっとしていたら、上司に注意された。"
+        },
+        {
+          "id": 3,
+          "text": "好きな人に話しかけられて、ほっと顔が赤くなった。"
+        },
+        {
+          "id": 4,
+          "text": "なくしたと思った大事な本か見つかって、ほっとした。\nたかはし"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202107_p1_q28",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 展開",
+      "prompt_html": "28. <u>展開</u>",
+      "target_word": "展開",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "高橋教授は、この島で生物の展開の歴史を調べている。"
+        },
+        {
+          "id": 2,
+          "text": "この漫画は、ストーリーの展開が面白い。"
+        },
+        {
+          "id": 3,
+          "text": "好きなことをしているときは、時間の展開が早い。"
+        },
+        {
+          "id": 4,
+          "text": "池田選手はとても強く、5年連続で決勝戦の展開を決めている。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202107_p1_q29",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 妥当",
+      "prompt_html": "29. <u>妥当</u>",
+      "target_word": "妥当",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "品質に比べて値段が高いと言う人もいるが、私は妥当な金額だと思う。"
+        },
+        {
+          "id": 2,
+          "text": "風邪気味だったので、今日の会議が中止になったのは、私には妥当だった。"
+        },
+        {
+          "id": 3,
+          "text": "旅行の日は雨の予報だったが、きれいに晴れて、妥当な天気になった。"
+        },
+        {
+          "id": 4,
+          "text": "この曲は、歌詞が今の私の気持ちに妥当なので、最近よく聞いている。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202107_p1_q30",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. かばう",
+      "prompt_html": "30. <u>かばう</u>",
+      "target_word": "かばう",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "この団体は、海岸の清掃など、環境をかばう活動をしている。"
+        },
+        {
+          "id": 2,
+          "text": "この鳥は法律でかばわれていて、捕まえたり飼ったりすることは禁止されている。"
+        },
+        {
+          "id": 3,
+          "text": "弟が両親にしかられていたので、「すごく反省してたよ」と言って、弟をかばった。"
+        },
+        {
+          "id": 4,
+          "text": "開発した新技術をかばうため、関連する情報を厳重に管理している。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202112_p1_q26",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26) 栽培",
+      "prompt_html": "26) <u>栽培</u>",
+      "target_word": "栽培",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "両親は牧場で牛を栽培して、チーズを作っています"
+        },
+        {
+          "id": 2,
+          "text": "私は今、生まれて半年の赤ちやんを栽培しています"
+        },
+        {
+          "id": 3,
+          "text": "庭で見つけた虫の卵を栽培して、観察日記を書いた。"
+        },
+        {
+          "id": 4,
+          "text": "この畑では、農薬を使わずに野菜を栽培しています。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202112_p1_q27",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27) 急激",
+      "prompt_html": "27) <u>急激</u>",
+      "target_word": "急激",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "イベントの開催日が近くなり、準備が急激に進められている。"
+        },
+        {
+          "id": 2,
+          "text": "新しい駅ができて、市の人口が急激に増加している。"
+        },
+        {
+          "id": 3,
+          "text": "このパンは非常に人気があり、朝 8 時に開店すると急激に売れていく"
+        },
+        {
+          "id": 4,
+          "text": "松田選手が現れると、フアンの人たちが急激に取り囲んだ。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202112_p1_q28",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28) 漏れる",
+      "prompt_html": "28) <u>漏れる</u>",
+      "target_word": "漏れる",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ジュースを注ぎすぎて、コップから漏れてしまった。"
+        },
+        {
+          "id": 2,
+          "text": "転んでしまって、ひざから血が漏れてきた。"
+        },
+        {
+          "id": 3,
+          "text": "水道管に穴があいているのか、水が漏れてきている。"
+        },
+        {
+          "id": 4,
+          "text": "悲しい映面を見たせいで、涙が漏れてきた。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202112_p1_q29",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29) 傾向",
+      "prompt_html": "29) <u>傾向</u>",
+      "target_word": "傾向",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ファッション誌によると、今年は⻩色が傾向するそうだ。"
+        },
+        {
+          "id": 2,
+          "text": "最近では、家族がばらばらに食事をする傾向がある。"
+        },
+        {
+          "id": 3,
+          "text": "姉は日本文学の研究に傾向している。"
+        },
+        {
+          "id": 4,
+          "text": "この坂は傾向がきつくて、自転車だとつらい。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202112_p1_q30",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30) さっさと",
+      "prompt_html": "30) <u>さっさと</u>",
+      "target_word": "さっさと",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "いつまでもテレビを見てないで、さっさと宿題をしなさい。"
+        },
+        {
+          "id": 2,
+          "text": "雷が鳴り出したと思ったら、さっさと雨が降り出した。"
+        },
+        {
+          "id": 3,
+          "text": "さっさと着くので、もう少しそこで待っていてください"
+        },
+        {
+          "id": 4,
+          "text": "買ってまだ一週間なのに、さっさと壊れた。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q26",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 温厚",
+      "prompt_html": "26. <u>温厚</u>",
+      "target_word": "温厚",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "温厚な伯父は、みんなから愛されている。"
+        },
+        {
+          "id": 2,
+          "text": "彼の温厚なファンたちは、大金をかけて追っかけをするものもたくさんいる"
+        },
+        {
+          "id": 3,
+          "text": "寒くなってきたので、温厚なコートを買った。"
+        },
+        {
+          "id": 4,
+          "text": "浴衣は、うるさいどころか、かえって適度な重みと温厚をもたらしてくれる。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q27",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. 濁る",
+      "prompt_html": "27. <u>濁る</u>",
+      "target_word": "濁る",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "朝は濁っていたんだけど、気付いたら雪が降り出した。"
+        },
+        {
+          "id": 2,
+          "text": "私の姿を見つけた瞬間に表情が濁った。"
+        },
+        {
+          "id": 3,
+          "text": "自分の部屋が濁ったら掃除をする。"
+        },
+        {
+          "id": 4,
+          "text": "大雨で川の水が茶色く濁っている。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q28",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 世代",
+      "prompt_html": "28. <u>世代</u>",
+      "target_word": "世代",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "父は世代 より若く見える。"
+        },
+        {
+          "id": 2,
+          "text": "先日のパーティーでは私と同じ世代 の人がたくさんいて、話が盛り 上がった。"
+        },
+        {
+          "id": 3,
+          "text": "それを判断するには世代 が欠けていた。"
+        },
+        {
+          "id": 4,
+          "text": "このまま日常世代 を送っていても大丈夫でしょうか。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q29",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 普及",
+      "prompt_html": "29. <u>普及</u>",
+      "target_word": "普及",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "そのうわさは1日で会社中に普及した。"
+        },
+        {
+          "id": 2,
+          "text": "北は雪が降るし、南は台風が普及する。"
+        },
+        {
+          "id": 3,
+          "text": "最近は携帯電話が普及しているので家に電話を置かない家庭もある。"
+        },
+        {
+          "id": 4,
+          "text": "今回は、厳しい寒さに加えて風邪の普及があった。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q30",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 生じる",
+      "prompt_html": "30. <u>生じる</u>",
+      "target_word": "生じる",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "メールシステムに問題が生じて、メールが送れなくなった。"
+        },
+        {
+          "id": 2,
+          "text": "病後ですが一年間楽しい興味の生活が生じた。"
+        },
+        {
+          "id": 3,
+          "text": "結婚から二年目に男の子が生じた。"
+        },
+        {
+          "id": 4,
+          "text": "自信を憐れむ心から何にもいい結果は生じない。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202212_p1_q26",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26) 頑固",
+      "prompt_html": "26) <u>頑固</u>",
+      "target_word": "頑固",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "木村さんはとても頑固で、自分の考えを変えない。"
+        },
+        {
+          "id": 2,
+          "text": "瓶のふたが頑固で、いくら力を入れても開かない。"
+        },
+        {
+          "id": 3,
+          "text": "兄は体が頑固なので、風邪をほとんどひかない。"
+        },
+        {
+          "id": 4,
+          "text": "相手チームの守りがとても頑固で、点が取れない。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202212_p1_q27",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27) 打ち合わせ",
+      "prompt_html": "27) <u>打ち合わせ</u>",
+      "target_word": "打ち合わせ",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "本日11時から、 来月の講演会の打ち合わせを行います。"
+        },
+        {
+          "id": 2,
+          "text": "高校生のころはよく、 親友と互いの悩みの打ち合わせをしました。"
+        },
+        {
+          "id": 3,
+          "text": "ホテルに電話をして、眼鏡の忘れ物がないか打ち合わせをしました。"
+        },
+        {
+          "id": 4,
+          "text": "実験の後、失敗の原因について打ち合わせを行いました。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202212_p1_q28",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28) 中断",
+      "prompt_html": "28) <u>中断</u>",
+      "target_word": "中断",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "急に仕事が入ってしまい、レストランの予約を中断した。"
+        },
+        {
+          "id": 2,
+          "text": "部屋のカーテンを閉めて、太陽の光を中断した。"
+        },
+        {
+          "id": 3,
+          "text": "雨が強くなってきたので、やむまで試合を中断した。"
+        },
+        {
+          "id": 4,
+          "text": "今日は用事があるため、友人からの誘いを中断した。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202212_p1_q29",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29) ベテラン",
+      "prompt_html": "29) <u>ベテラン</u>",
+      "target_word": "ベテラン",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "あのベテランの電車は、今まで多くのお客さんを乗せてきた。"
+        },
+        {
+          "id": 2,
+          "text": "大野先生は、この学校で昔から教えているベテランの先生だ。"
+        },
+        {
+          "id": 3,
+          "text": "このベテランの時計は、もう生産していないので貴重だ。"
+        },
+        {
+          "id": 4,
+          "text": "ここは、私が生まれる前からあるベテランのレストランだ。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202212_p1_q30",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30) 荒れる",
+      "prompt_html": "30) <u>荒れる</u>",
+      "target_word": "荒れる",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "この靴は10年履き続けているから、かなり荒れている。"
+        },
+        {
+          "id": 2,
+          "text": "入院で仕事を休んでいたので、営業成績は荒れてしまった。"
+        },
+        {
+          "id": 3,
+          "text": "冷蔵庫に入れておいたのに、りんごが荒れてしまった。"
+        },
+        {
+          "id": 4,
+          "text": "今日は海が荒れていて、船で釣りに行くことはできない。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202307_p1_q26",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26) 早期",
+      "prompt_html": "26) <u>早期</u>",
+      "target_word": "早期",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "夏休みの早期は旅行をして、その後は試験勉強をする予定だ。"
+        },
+        {
+          "id": 2,
+          "text": "明日の飛行機は早期の便だから、 朝 5 時に家を出なければならない。"
+        },
+        {
+          "id": 3,
+          "text": "一人暮らしの早期は、料理などの失敗も多くて苦労した。"
+        },
+        {
+          "id": 4,
+          "text": "医学の進歩によって、 病気を早期の段階で見つけられるようになった。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202307_p1_q27",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27) 偉大",
+      "prompt_html": "27) <u>偉大</u>",
+      "target_word": "偉大",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "山川さんのフランス語のスピーチはとても偉大だった。"
+        },
+        {
+          "id": 2,
+          "text": "この国には偉大な画家がたくさんいる。"
+        },
+        {
+          "id": 3,
+          "text": "あの家は、この辺りでいちばん偉大な家です。"
+        },
+        {
+          "id": 4,
+          "text": "あの人は偉大な馬を何頭も飼っている。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202307_p1_q28",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28) 印",
+      "prompt_html": "28) <u>印</u>",
+      "target_word": "印",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "復習するときのために、大切な単語に赤のペンで印をつけた。"
+        },
+        {
+          "id": 2,
+          "text": "係員が旗を上げたのを印に、選手たちは一斉に走りだした。"
+        },
+        {
+          "id": 3,
+          "text": "角に病院がありますから、それを印に私の家まで来てください。"
+        },
+        {
+          "id": 4,
+          "text": "運転する人は、交通の印の意味を全部知っていなければならない。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202307_p1_q29",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29) 続出",
+      "prompt_html": "29) <u>続出</u>",
+      "target_word": "続出",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "昨日からの雪で、転んでけがをする人が続出している。"
+        },
+        {
+          "id": 2,
+          "text": "ゆうべはせきが続出して、あまりよく眠れなかった。"
+        },
+        {
+          "id": 3,
+          "text": "鈴木アナウンサーは、このテレビ番組に5年間続出している。"
+        },
+        {
+          "id": 4,
+          "text": "この映画に関係する本や商品が、来週から続出するらしい。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202307_p1_q30",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30) さまたげる",
+      "prompt_html": "30) <u>さまたげる</u>",
+      "target_word": "さまたげる",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "掲示板のポスターが取れそうになっていたので、テープでさまたげた。"
+        },
+        {
+          "id": 2,
+          "text": "原材料が高くなったが、製造方法を変えて、製品の値上げをさまたげた。"
+        },
+        {
+          "id": 3,
+          "text": "関係のない発言で、会議の進行をさまたげないでください。"
+        },
+        {
+          "id": 4,
+          "text": "工場内の事故をさまたげるために、作業の前に安全確認を行う。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202312_p1_q26",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26) 廃止",
+      "prompt_html": "26) <u>廃止</u>",
+      "target_word": "廃止",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "両親は 20年以上続けてきた店を廃止することにした。"
+        },
+        {
+          "id": 2,
+          "text": "点検のため、午前中はエレベーターの使用を廃止します。"
+        },
+        {
+          "id": 3,
+          "text": "雨が降ってきたので、今日のイベントは廃止します。"
+        },
+        {
+          "id": 4,
+          "text": "時代に合わない古い制度は廃止したほうがいい。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202312_p1_q27",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27) 腫れる",
+      "prompt_html": "27) <u>腫れる</u>",
+      "target_word": "腫れる",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "森さんのポケットは、物が多くて腫れている。"
+        },
+        {
+          "id": 2,
+          "text": "今日はたくさん食べたので、おなかが腫れている。"
+        },
+        {
+          "id": 3,
+          "text": "サッカーの試合でけがをして、足が腫れてしまった。"
+        },
+        {
+          "id": 4,
+          "text": "オーブンでクッキを焼いたら、だんだん腫れてきた。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202312_p1_q28",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28) 上達",
+      "prompt_html": "28) <u>上達</u>",
+      "target_word": "上達",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "毎日練習しているので、ピアノがかなり上達した。"
+        },
+        {
+          "id": 2,
+          "text": "いい病院で治療してもらえたようで、祖父の体調は上達した。"
+        },
+        {
+          "id": 3,
+          "text": "同じ作家が好きなことが分かって、大野さんとの仲が上達した。"
+        },
+        {
+          "id": 4,
+          "text": "小川さんが詳しく説明してくれたので、理解が上達した。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202312_p1_q29",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29) 暮れ",
+      "prompt_html": "29) <u>暮れ</u>",
+      "target_word": "暮れ",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "この物語の暮れは、意外な内容だった。"
+        },
+        {
+          "id": 2,
+          "text": "旅行の暮れに、みんなで記念に写真を撮った。"
+        },
+        {
+          "id": 3,
+          "text": "授業の暮れに、先生が今日の宿題を出した。"
+        },
+        {
+          "id": 4,
+          "text": "今年の暮れは、実家で両親と過ごしたい。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202312_p1_q30",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30) 残高",
+      "prompt_html": "30) <u>残高</u>",
+      "target_word": "残高",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "私たちが会議室を利用できる残高は、あと10分です。"
+        },
+        {
+          "id": 2,
+          "text": "私の銀行口座の残高は1000円しかありません。"
+        },
+        {
+          "id": 3,
+          "text": "この町の残高は、ついに1万人を下回りました。"
+        },
+        {
+          "id": 4,
+          "text": "山の頂上までの残高は、100メートルくらいです。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q26",
+      "level": "N2",
+      "exam_id": "202407",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 共有",
+      "prompt_html": "26. <u>共有</u>",
+      "target_word": "共有",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "市民ボランティアの共有で、 留学生のスピーチコンテストが行われた。"
+        },
+        {
+          "id": 2,
+          "text": "大学と企業が共有で新しい技術の研究を行っている。"
+        },
+        {
+          "id": 3,
+          "text": "これらの事件には、 発生場所に共有の特徴があることが分かった。"
+        },
+        {
+          "id": 4,
+          "text": "結婚してから購入した物は、 夫婦の共有の財産になる。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q27",
+      "level": "N2",
+      "exam_id": "202407",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. 鋭い",
+      "prompt_html": "27. <u>鋭い</u>",
+      "target_word": "鋭い",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "動物たちが自然界で生きていくためには、鋭い感覚が必要だ。"
+        },
+        {
+          "id": 2,
+          "text": "弟は記憶が鋭くて、 本に載っているたくさんの国名や国旗をすぐに覚えた。"
+        },
+        {
+          "id": 3,
+          "text": "赤ちゃんの肌は鋭いから、少しの刺激で赤くなってしまう。"
+        },
+        {
+          "id": 4,
+          "text": "運動の能力が鋭い人は、どんなスポーツでもすぐに上達する。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q28",
+      "level": "N2",
+      "exam_id": "202407",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. はきはき",
+      "prompt_html": "28. <u>はきはき</u>",
+      "target_word": "はきはき",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "よく眠ったので、今日は頭がはきはきとしている。"
+        },
+        {
+          "id": 2,
+          "text": "ビルの屋上から、遠くの山がはきはきと見える。"
+        },
+        {
+          "id": 3,
+          "text": "その学生は、聞かれたことにはきはきと答えた。"
+        },
+        {
+          "id": 4,
+          "text": "ミスの原因をはきはきとさせるために、 調査が行われた。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q29",
+      "level": "N2",
+      "exam_id": "202407",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 鑑賞",
+      "prompt_html": "29. <u>鑑賞</u>",
+      "target_word": "鑑賞",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "学校の授業で、工場へ行って自動車を組み立てる様子を鑑賞した。"
+        },
+        {
+          "id": 2,
+          "text": "中学生のとき、市のコンサートホールでクラシック音楽を鑑賞した。"
+        },
+        {
+          "id": 3,
+          "text": "資料を読んで、自然を守るための国の活動について鑑賞した。"
+        },
+        {
+          "id": 4,
+          "text": "レストランで、素材の良さを生かした料理を舌でじっくり鑑賞した。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q30",
+      "level": "N2",
+      "exam_id": "202407",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30.  着々",
+      "prompt_html": "30.  <u>着々</u>",
+      "target_word": "着々",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ベランダが着々と古くなって危険なので、修理することにした。"
+        },
+        {
+          "id": 2,
+          "text": "ゲームに夢中になっていたら、 時間が着々とたっていた。"
+        },
+        {
+          "id": 3,
+          "text": "来週のパーティーの準備は着々と進んでいるようだ。"
+        },
+        {
+          "id": 4,
+          "text": "夕方になって、 外は着々と涼しくなって生きている。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    }
+  ]
+}

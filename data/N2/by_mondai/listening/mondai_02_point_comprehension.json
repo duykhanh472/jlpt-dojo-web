@@ -1,0 +1,5477 @@
+{
+  "level": "N2",
+  "mondai_info": {
+    "mondai_id": "listening_m2",
+    "section": "listening",
+    "section_name_vi": "Nghe hiểu (聴解)",
+    "mondai_num": 2,
+    "name_jp": "ポイント理解",
+    "name_vi": "Hiểu điểm mấu chốt",
+    "description": "Có thời gian đọc câu hỏi và lựa chọn trước khi nghe, nắm bắt lý do hoặc thông tin chi tiết.",
+    "target_per_exam": 6,
+    "relative_path": "listening/mondai_02_point_comprehension.json"
+  },
+  "total_questions": 140,
+  "questions": [
+    {
+      "id": "n2_201007_p4_q06",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "友達とつりに行く"
+        },
+        {
+          "id": 2,
+          "text": "病院に友達のおみまいに行く"
+        },
+        {
+          "id": 3,
+          "text": "友達のアパートに行く"
+        },
+        {
+          "id": 4,
+          "text": "店に自転車を取りに行く"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 家で息子と母親が話しています。 息子は明日、 どこに行くといっていますか。男: 明日、午前中から出かけるからね。女: ああ、友達と釣りに行くんだったよね。男: んん。 それが、 その友達が先週自転車で転んで、 足怪我しちゃってね。 今、 入院してるんだ。女じゃあ、お見舞いに行ってあげなくちゃ。男: ううん。 明日はね、あいつのアパートに行くんだ。女: えつ。男: そん時の自転車が、 修理に出してあってね。 直ったから、明日配達してもらうことになったんだ。女:そう。男: 店に取りに行ってもいいんだけど。 おれが乗って、また壊しちゃっても悪いし。女: それはそうね。男: あいつ一人暮らしだから、 代わりに俺が受け取るってわけ。女: そうなの。 それは御苦労さまね。息子は明日、 どこに行くといっていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1llCTUS8BU3pjabVVJ2enl-ypan01k4mw/preview",
+        "audio_drive_id": "1llCTUS8BU3pjabVVJ2enl-ypan01k4mw"
+      }
+    },
+    {
+      "id": "n2_201007_p4_q07",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "せんぱいにしょうかいしてもらったから"
+        },
+        {
+          "id": 2,
+          "text": "大学での専門が役に立ちそうだから"
+        },
+        {
+          "id": 3,
+          "text": "給料が高いから"
+        },
+        {
+          "id": 4,
+          "text": "今住んでいるところから通えるから"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の学生と男の学生が話しています。 男の学生が就職する会社を選んだ理由は何ですか。女:就職、 決まったんだって。 先輩に紹介してもらった、あの会社?男: うーん。 あそこも採用の連絡はもらったんだけど、 決めたのは先生に紹介してもらった会社。 そこだと、大学で勉強したことを活かせそうなんだ。女:そう、 それはよかったね。男: 仕事はハードだし、帰りも遅くなるらしいんだけどね。女: でも、 残業代つくんでしょ。男: まあ、一応ね。 それより、 会社が遠くて、 引っ越しもしなくちゃいけないんだ。 それがちょっとね。女: でも、 まあ、 決まってよかったじゃない。男:そうだね。 給料はそんなでもないけど、 頑張ってみるよ。男の学生が就職する会社を選んだ理由は何ですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1llCTUS8BU3pjabVVJ2enl-ypan01k4mw/preview",
+        "audio_drive_id": "1llCTUS8BU3pjabVVJ2enl-ypan01k4mw"
+      }
+    },
+    {
+      "id": "n2_201007_p4_q08",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "電車が事故で遅れたから"
+        },
+        {
+          "id": 2,
+          "text": "ドアの近くの人が動かなかったから"
+        },
+        {
+          "id": 3,
+          "text": "ドアが開かなかったから"
+        },
+        {
+          "id": 4,
+          "text": "電車が止まらなかったから"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で男の学生と女の学生が話しています。 男の学生はどうして怒っていますか。男: おはよう。女: おはよう。 あれっ、 今日授業、 2時間目からだっけ。男: ううん。 1時間目からだよ。 ねえ、聞いてよ。 今日学校に来るときの電車のことなんだけど。女: うん、どうしたの。男: 今朝、 事故があったみたいで。 いつもより電車が混んでてね。女:うん。男: それはしょうがないと思うんだけど、 電車を降りようとしても、ドアの近くにいる人が、なかなか動いてくれなくて。女:ええー。男 : それで、「すみません。 降ります。」って言ったんだけど、 結局降りられなくて。女: ええー。 大変だったね。男次の駅まで行っちゃったんだよ。女:そうなんだ。男の学生はどうして怒っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1llCTUS8BU3pjabVVJ2enl-ypan01k4mw/preview",
+        "audio_drive_id": "1llCTUS8BU3pjabVVJ2enl-ypan01k4mw"
+      }
+    },
+    {
+      "id": "n2_201007_p4_q09",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "医者に吸うなと言われたから"
+        },
+        {
+          "id": 2,
+          "text": "身近な人にめいわくがかかるから"
+        },
+        {
+          "id": 3,
+          "text": "吸えない場所が増えているから"
+        },
+        {
+          "id": 4,
+          "text": "たばこが値上がりしているから"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話しています。 男の人はどうして禁煙することにしたと言っていますか。女: あれっ。 たばこ、やめたの?男: うん。 禁煙したんだ。女:ええー。前は医者に吸うなって言われても、吸ってたのに男: うん。 実は、結婚してからね、 家族への影響も考えるようになってね女:そう。 確かに。 たばこは吸う人だけじゃなくて、周囲の人にも悪いって言われているよね。男: うん。 はじめは難しいかなって思ってたんだけど、駅とか、吸えない場所も増えてきてるし。 もう、結構続いてるんだ。女:そう。 最近、たばこも値上がりしてるし、ちょうどいい機会かもね。男の人はどうして禁煙することにしたと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1llCTUS8BU3pjabVVJ2enl-ypan01k4mw/preview",
+        "audio_drive_id": "1llCTUS8BU3pjabVVJ2enl-ypan01k4mw"
+      }
+    },
+    {
+      "id": "n2_201007_p4_q10",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "かぜをひいたから"
+        },
+        {
+          "id": 2,
+          "text": "バイトを交代するから"
+        },
+        {
+          "id": 3,
+          "text": "旅行に行くことになったから"
+        },
+        {
+          "id": 4,
+          "text": "本をまだ読んでいないから"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 留守番電話のメッセージを聞いています。 女の人はどうして勉強会に参加できませんか。 女: あっ。 木村です。 明日の勉強会のことなんだけど、悪いけど、 急に行けなくなっちゃったの。 風 邪をひいたから、バイトを代わってほしいって、 頼まれちゃって。 私も、この前旅行したとき代 わってもらったから、断りにくくて。 急でごめんね。 あと、 借りてた本返すの、 今度、 大学で会 ったときでいいかな。 また、 あとで電話するね。 じゃあ。女の人はどうして勉強会に参加できませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1llCTUS8BU3pjabVVJ2enl-ypan01k4mw/preview",
+        "audio_drive_id": "1llCTUS8BU3pjabVVJ2enl-ypan01k4mw"
+      }
+    },
+    {
+      "id": "n2_201007_p4_q11",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 11,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "流行りにのれたこと"
+        },
+        {
+          "id": 2,
+          "text": "体力がついたこと"
+        },
+        {
+          "id": 3,
+          "text": "よく眠れるようになったこと"
+        },
+        {
+          "id": 4,
+          "text": "精神的に強くなったこと"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の人と女の人が話しています。女の人は、ジョギングを始めて、一番良かったことは何だと言っていますか。男: そういえば、先輩ジョギング始めたそうですね。女: そうなの。 最近、 流行ってるらしいから。 流行りにのってるみたいで、 何だか恥ずかしいんだけどね。男: はは。 ジョギングすると、 体力ってつくもんなんですか。\n女: ううん。そうね。 前に比べたら、 疲れにくくなったかな。 それに、よく眠れるよ。男: そうですか。 いいですね。女:うん。 それにね。 実は何より、 気持ちの面でも、すごくいいんだ。 何ていうか、 例えば、 嫌なことがあっても落ち込みにくくなったり。男: へえ。\n女だからね。 どっちかって言うと、 心の健康のために、しばらく続けてみようと思ってるんだ。女の人は、ジョギングを始めて、 一番良かったことは何だと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1llCTUS8BU3pjabVVJ2enl-ypan01k4mw/preview",
+        "audio_drive_id": "1llCTUS8BU3pjabVVJ2enl-ypan01k4mw"
+      }
+    },
+    {
+      "id": "n2_201012_p4_q06",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "商品の値段を下げる"
+        },
+        {
+          "id": 2,
+          "text": "商品のデザインを変える"
+        },
+        {
+          "id": 3,
+          "text": "商品の味を調整する"
+        },
+        {
+          "id": 4,
+          "text": "商品の名前を変える"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会議で男の人が説明しています。男の人は新しい商品についてどうしたらいいと言っていますか。ええ、本日は新商品のチョコレートについて事前調査の結果が出ましたので、ご報告いたします。販売価格については適切であるという評価をいただきました。箱のデザインは他に似たものがなく個性があるということでしたが、味については少し甘すぎるという意見が多く、甘さを抑えるなどの対応が必要となります。商品名は評判がよく覚えやすいということでした。男の人は新しい商品についてどうしたらいいと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YtHYJ2gfj-uMa3H2mc8zMSPFemBqrxqj/preview",
+        "audio_drive_id": "1YtHYJ2gfj-uMa3H2mc8zMSPFemBqrxqj"
+      }
+    },
+    {
+      "id": "n2_201012_p4_q07",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "奥さんが好きなケーキを買っていく"
+        },
+        {
+          "id": 2,
+          "text": "子供が気に入りそうなものを買っていく"
+        },
+        {
+          "id": 3,
+          "text": "部長が喜びそうなものを買っていく"
+        },
+        {
+          "id": 4,
+          "text": "何も持っていかない"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の人と女の人が話しています。2人は部長の家に持って行く物をどうすることにしましたか。男: 今度の土曜日は部長の家でランチパーティーだね。 部長の奥さん料理上手らしいね。女:うん、楽しみだね。そうそう、一緒に何か持っていかない?男: ケーキか何か買って行こうか。女: いや、奥さん、お菓子作りもお上手だって聞いたよ。 お店のケーキを持って行くっていうのもちょっとね。娘さんが喜びそうなをプレゼントするっていうのはどう?男: それがいいね。 部長に聞いても何も持って来なくていいっていうからね。女: じゃ、 今日私が探して買っとくね。2人は部長の家に持って行く物をどうすることにしましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YtHYJ2gfj-uMa3H2mc8zMSPFemBqrxqj/preview",
+        "audio_drive_id": "1YtHYJ2gfj-uMa3H2mc8zMSPFemBqrxqj"
+      }
+    },
+    {
+      "id": "n2_201012_p4_q08",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "会議に遅刻したこと"
+        },
+        {
+          "id": 2,
+          "text": "お客様に連絡しなかったこと"
+        },
+        {
+          "id": 3,
+          "text": "会議の資料を作らなかったこと"
+        },
+        {
+          "id": 4,
+          "text": "メモを見逃したこと"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の人と女の人が話しています。男の人は何がよくなかったと言っていますか。男: ああ、部長に怒られちゃったよ。女: どうしたの? 会議に遅刻でもしたの?男: いや、 部長に頼まれてたお客様への連絡を忘れてたんだ。すぐに連絡すべきだったなあ~。女: そうだったんだ。 最近、 いろいろと責任の重い仕事が増えてきたから、気をつけなきゃね。 男: そうだね。 あ、 明日の会議の資料をすぐに作らなきゃ。 忘れないようにって、ちゃんとメモしたんだった。女 : メモするのって大事だよね。 でも、私、 メモが多すぎて、 よく見逃すんだ。 一つ一つチェックしないとね。男: うん、そうだね。男の人は何がよくなかったと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YtHYJ2gfj-uMa3H2mc8zMSPFemBqrxqj/preview",
+        "audio_drive_id": "1YtHYJ2gfj-uMa3H2mc8zMSPFemBqrxqj"
+      }
+    },
+    {
+      "id": "n2_201012_p4_q09",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "すぐに必要な本や食器など"
+        },
+        {
+          "id": 2,
+          "text": "すぐに必要な衣類など"
+        },
+        {
+          "id": 3,
+          "text": "しばらく必要のない本や食器など"
+        },
+        {
+          "id": 4,
+          "text": "しばらく必要のない衣類など"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 引越しの会社の人が女の人と話しています。小さい赤い箱にはどんな物を詰めたらいいですか。小さい赤い箱です。男:この度は、お引越しのご依頼、ありがとうございます。女:お世話になります。男:今日は引越し用の箱をお持ちしました。色は赤と青、2色あります。赤はすぐに使うもの。青はしばらく使わないものというように使い分けてください。女: はい。男: それから、サイズは大小ご用意しております。 本やお皿など、重い物は小さい箱に、衣類など軽い物は大きい箱にお詰めください。女: ああ、そうですか。 工夫してあるんですね。小さい赤い猫にはどんな物を詰めたらいいですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YtHYJ2gfj-uMa3H2mc8zMSPFemBqrxqj/preview",
+        "audio_drive_id": "1YtHYJ2gfj-uMa3H2mc8zMSPFemBqrxqj"
+      }
+    },
+    {
+      "id": "n2_201012_p4_q10",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "資料が全然できていないから"
+        },
+        {
+          "id": 2,
+          "text": "資料の締め切りが明日だから"
+        },
+        {
+          "id": 3,
+          "text": "残って資料を作るように言われたから"
+        },
+        {
+          "id": 4,
+          "text": "休みの前に資料を完成させたいから"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話しています。 男の人はどうして残業をしていると言っていますか。女:お疲れ様。 あれ? 今日残業? 頑張ってるね。男: うーん、会議の資料、後もう少しで完成するんだ。女: あっ、 昨日作ってた資料?男: うん、 来週休暇取ってるから、 今週中にやりたいんだよね。女: 今週中って、 あしたしかないじゃない?男: うん、 部長には休暇明けでもいいって言われたんだけど、でも、仕事のことが気になって、 せっかくの休みは楽しめないくらいなら、 今やっといたほうがいいかなって思って。女:まあ、 そりゃそうよね。男の人はどうして残業をしていると言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YtHYJ2gfj-uMa3H2mc8zMSPFemBqrxqj/preview",
+        "audio_drive_id": "1YtHYJ2gfj-uMa3H2mc8zMSPFemBqrxqj"
+      }
+    },
+    {
+      "id": "n2_201012_p4_q11",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 11,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "無料で修理してもらう"
+        },
+        {
+          "id": 2,
+          "text": "1万円で修理してもらう"
+        },
+        {
+          "id": 3,
+          "text": "3千円で調べてもらう"
+        },
+        {
+          "id": 4,
+          "text": "修理しないで送り返してもらう"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 電話で女の人と男の人がカメラの修理について話しています。 男の人はどうしますか。女:もしもし、こちらカメラ修理センターです。 山田さんのお宅でしょうか。男: はい。女:先日お預かりしたカメラですが。 調べましたら、 部品の一部が壊れていまして、 交換が必要だとわかりました。 部品の交換には一万円かかりますが、いかがいたしましょうか。男: えっ、 まだ買ったばかりだから。 保障期間中じゃないんですか。女: それが、 今回のケースは申し訳ございませんが、 保障の対象外となります。 修理が必要かどうかお調べした費用三千円につきましては、無料とさせていただきますが。男: そうですか。女: あのう、もしこのまま修理しないということでしたら、お預かりしたカメラをご自宅にお送りすることもできますが。男: あ、それはいいです。 気に入ってるし、 まだ使いたいから。じゃ、お願いします。男の人はどうしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YtHYJ2gfj-uMa3H2mc8zMSPFemBqrxqj/preview",
+        "audio_drive_id": "1YtHYJ2gfj-uMa3H2mc8zMSPFemBqrxqj"
+      }
+    },
+    {
+      "id": "n2_201107_p4_q06",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "音楽がうるさかったから"
+        },
+        {
+          "id": 2,
+          "text": "ドアの音が大きかったから"
+        },
+        {
+          "id": 3,
+          "text": "話し声がうるさかったから"
+        },
+        {
+          "id": 4,
+          "text": "テレビの音が大きかったから"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 男の学生と女の学生が話しています。 男の学生はどうしてきのう隣の部屋の人に怒られたと言っていますか。 男: きのう、アパートの隣の部屋の人に怒られちゃったんだよ。 女:えっ、どうして?大きな音で音楽でも聴いてたの? 男:いや、ドアの音だね。きのうは帰りは遅くなちゃったから、注意して閉めたつもりだったんだけ はど。隣、赤ちゃんがいるんだよね。 女:そうなんだ。 男:遅い時間には、特に気をつけているんだ。テレビの音だって小さめにするようにしているんだよね。友達が来た時なんかも話し声が大きくなりすぎないようにしているし。 女:そう。きのうはきっと何かタイミング悪かったんでしょうね。 男の学生はどうしてきのう隣の部屋の人に怒られたと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL/preview",
+        "audio_drive_id": "1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL"
+      }
+    },
+    {
+      "id": "n2_201107_p4_q07",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "店が便利な場所にあるから"
+        },
+        {
+          "id": 2,
+          "text": "店員が話し上手だから"
+        },
+        {
+          "id": 3,
+          "text": "店員がうるさく話しかけないから"
+        },
+        {
+          "id": 4,
+          "text": "店員がかみを切るのがうまいから"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の学生と男の学生が美容院について話しています。男の学生はどうしてこの美容院が気に入っていますか。 女:吉田君、駅前の美容院に行ってるって言ってたよね。 男:うん。女:私も行ってみようかなと思ってるんだけど。どう? 男: 俺は気に入ってるよ。でも、駅前にあるからか、いつも込んでで結構まつよ。あ、後なんか店員が無口で冷たい感じがするって嫌がる人もいるみたいだね。 女:そうなんだ。じゃ、吉田君はどうしてあの店がいいの? 男:うーん。美容院ってたいていどこでも髪切ってる間、お店の人がいろいろと話しかけてくるだろう?俺、あれ、苦手なんだよね。一人で本でも読んでるほうが気楽なんだ。話好きな店員がいるとこは、なんか疲れちゃうんだよ。 女:ふうーん。私もお店の人とのお喋り、好きだな。最近の流行の話も聞けるし。 男:そっか。じゃあ、ほかの店のほうがいいかもしれない。あそこ、特別うまいってわけでもないよ。 男の学生はどうしてこの美容院が気に入っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL/preview",
+        "audio_drive_id": "1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL"
+      }
+    },
+    {
+      "id": "n2_201107_p4_q08",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "料理の味がよくないから"
+        },
+        {
+          "id": 2,
+          "text": "ふんいきがよくないから"
+        },
+        {
+          "id": 3,
+          "text": "料金が高いから"
+        },
+        {
+          "id": 4,
+          "text": "会場がせまいから"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話しています。パーティーの会場が変更になった理由は何ですか。 女:田中の先生の出版記念パーティーの会場、レストランはやめて、ホテルに変更したんだって。。 \n男:そうなんだ。 女:あのレストラン、田中先生のお気に入りじゃなかった? 男:うん。味も雰囲気もいいしね。できれば、あの店にしたかったんだけど。 女:えっ、予算オーバーしちゃったの。 男:いや、お店の人がだいぶ値引してくれて、予算内になんとか収まったんだ。でも、結局参加者が増えて、百人超えちゃったんだ。 女:それじゃあ、あのレストランじゃ。 男:そうなんだよ。入れないことはないんだけど、ぎゅうぎゅうになっちゃうから。 女:まあ、せっかくのお祝いだから、大きいところで派手にやったほうがいいよね。それにあのホテル、料理もなかなか評判がいいしね。 \nパーティーの会場が変更になった理由は何ですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL/preview",
+        "audio_drive_id": "1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL"
+      }
+    },
+    {
+      "id": "n2_201107_p4_q09",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "熱が高い"
+        },
+        {
+          "id": 2,
+          "text": "せきが出る"
+        },
+        {
+          "id": 3,
+          "text": "頭が痛い"
+        },
+        {
+          "id": 4,
+          "text": "はきけがする"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 電話で女の学生と男の学生が話しています。男の学生の今日の体調はどうですか。 女:もしもし、池田君、おはよう。 男:おはよう。 女:風邪の具合はどう?きょうは、授業、出られそう?\n男:うん、きのうの夜にはもう熱が下がったんだけど。まだ二三日は人に移る可能性があるからってお医者さんに言われたんだ。 女:そう? 男:僕自身はもう元気だから、早く学校に行きたいんだけどね。\nまだ雪が残っているんだ。結構風邪はつらかったから。みんなに移したら悪いと思って。女:そうなんだ。男:うん。頭が痛いし、吐き気はするし。風邪の症状を一通り全部やったって感じだったよ。女:たいへんだったね。授業のノートは取っとくから、心配しなくてもいいよ。じゃ、お大事に。 男の学生の今日の体調はどうですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL/preview",
+        "audio_drive_id": "1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL"
+      }
+    },
+    {
+      "id": "n2_201107_p4_q10",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "一人でゆっくり食べられること"
+        },
+        {
+          "id": 2,
+          "text": "おいしい料理が食べられること"
+        },
+        {
+          "id": 3,
+          "text": "他の客と話しながら食べられること"
+        },
+        {
+          "id": 4,
+          "text": "仕事の情報が得られること"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 男の人と女の人がある店について話しています。 男の人がこの店の何かいいと言っていますか。 男:最近、面白い店見つけたんだ。駅の近くの食堂なんだけど。 女:どんな店? 男:夕飯とか一人で食べに入ることあるじゃない? 普通なら、空いてるテーブルに案内されて一人で食べるでしょう。でも、そこは仮に空いているテーブルがあっても、もう誰かいるところに案内されるんだ。 女:ええー、変わってるね。それって知らない人と向かい合って食べるってことでしょう。緊張しない? 男:僕も最初そう思ったけど。意外と楽しんだよね。初めての人でも結構しゃべれちゃうし。食べなながらだから、リラックスして話せるのかな。 女:へえー、で、何喋るの?会社話とか? 男:いや、料理の味はどうかとか。天気がどうとか。ちょっとした話なんだけどね。 女:そうなんだ。 男の人がこの店の何かいいと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL/preview",
+        "audio_drive_id": "1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL"
+      }
+    },
+    {
+      "id": "n2_201107_p4_q11",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 11,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "4時ごろ"
+        },
+        {
+          "id": 2,
+          "text": "5時ごろ"
+        },
+        {
+          "id": 3,
+          "text": "6時ごろ"
+        },
+        {
+          "id": 4,
+          "text": "明日の朝"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話しています。二人はこの仕事をいつ終わらせる予定ですか。 女:佐藤君、今朝お願いした入力の仕事、終わった? 男:あっ、課長、もう四時ですか。あのう、まだ。\n女:ああ、そう?男:あのう、この仕事、あしたの朝まで終わられればいいんですよね。女:うーん、ただこのデータ、ちょっと気になる点が出てきて、今日中に見ておきたいのよね。申し訳ないけど、なるべく早くしてもらえるかな。 男:そうなんですか。それでは、急いで仕上げます。 女:ありがとう。助かるわ。後どれぐらいかかりそう? 男:えっと、そうですね。後二時間ぐらいはかかりそうです。 女:二時間かな。私は半分手伝ったら、時間も半分ね。じゃあ、二人で頑張りましょか。 男:あっ、ありがとうございます。 \n二人はこの仕事をいつ終わらせる予定ですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL/preview",
+        "audio_drive_id": "1C1CRmCWYt9VisiKv-nkOg4tBGbxG61mL"
+      }
+    },
+    {
+      "id": "n2_201112_p4_q06",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "妻を病院に連れていくから"
+        },
+        {
+          "id": 2,
+          "text": "子供をほいくえんに迎えに行くから"
+        },
+        {
+          "id": 3,
+          "text": "他の打ち合わせの予定があるから"
+        },
+        {
+          "id": 4,
+          "text": "資料の用意をしていないから"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で、女の人と男の人が話しています。 男の人はどうして今日打ち合わせができないと言っていますか。 女:森田さん、悪いんだけど、今日、ちょっと残ってもらえる?来週のプレゼンの打ち合わせがしたいんだけど。 男:すみません、課長。実は昨日から、妻の具合が悪くて。。 女:あら、大丈夫? 男:ええ、今朝病院につれて行ったら、ただの風邪のようで。すぐによくなるとは思うんですが。 女:そう。 男:それで、今日は妻のかわりに子供を保育園に迎えに行かなければなりませんので。 女:そう。それは早く帰ってあげたほうがいいわね。 男:すみません。あの、明日の午前は他の打ち合わせが入っているんですが、午後でしたら大丈夫です。女:じゃあ、明日の二時にしましょう。それまでに、プレゼンで使う資料の準備、お願いね。 男の人はどうして今日打ち合わせができないと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0/preview",
+        "audio_drive_id": "11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0"
+      }
+    },
+    {
+      "id": "n2_201112_p4_q07",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "名物料理を作るのをやめたから"
+        },
+        {
+          "id": 2,
+          "text": "市場にいつも使う魚がなかったから"
+        },
+        {
+          "id": 3,
+          "text": "いつも使う魚が店に届いていないから"
+        },
+        {
+          "id": 4,
+          "text": "名物料理はもう売り切れたから"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 食堂で、店の人と女の人が話しています。 店の人はどうして今名物料理が出せないと言っていますか。 男:ご注文はお決まりですか。 女:今日は魚のハンバーグ、ありますか。 男:すみません。あいにくただいまお出しできないんですよ。本当に申し訳ありません。 女:ええ、どうして?先週もなかったんだけど、もう作るのやめちゃったんですか。ここの名物料理なのに。 男:いえ、材料の魚がこの頃市場に出てなかったんですけど、今日はいいのがありましてね、早速注 一文して、配達を頼んだのにまだ届かないんですよ。 女:そうなんですか。あれすぐに売り切れちゃうから、早く来たのに。\nまあ、しょうがないか。男:すみません。違う魚でもできるんですけど、それだといつもの味が出せないんで~ 店の人はどうして今名物料理が出せないと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0/preview",
+        "audio_drive_id": "11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0"
+      }
+    },
+    {
+      "id": "n2_201112_p4_q08",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "途中でも質問を受けること"
+        },
+        {
+          "id": 2,
+          "text": "説明の流れを変えないこと"
+        },
+        {
+          "id": 3,
+          "text": "図や写真を使用すること"
+        },
+        {
+          "id": 4,
+          "text": "印刷資料事前に配ること"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話しています。 男の人はプレゼンテーションをする時に何が一番大切だと言っていますか。 女:先輩、来週山田食品に新しい企画のプレゼンテーションに行くんですけど、どんなことに気をつけたらいいでしょうか。 男:そうだね。いろいろあると思うけど、やっぱり、説明の途中でも質問があったらしてもらって、その場で答えていくことがとにかく大切だね。女:えっ、そうすると、説明の流れが変わったりしませんか。。 男:いや、向こうに分かってもらうってことがポイントなんだから、相手に合わせるんだよ。 女:そうなんですか。 男:そう。それから、図や写真とかを使うのは悪くないんだけど、それだけに頼らないようにね。それと、印刷した資料はあとで配ったほうがいいと思うよ、先に配るとそればっかり見てる人もいるからね。 女:分かりました。ありがとうございます。 男の人はプレゼンテーションをする時に何が一番大切だと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0/preview",
+        "audio_drive_id": "11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0"
+      }
+    },
+    {
+      "id": "n2_201112_p4_q09",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "手をきちんとゆかにつけること"
+        },
+        {
+          "id": 2,
+          "text": "体操の間、呼吸を続けること"
+        },
+        {
+          "id": 3,
+          "text": "リズムにうまく合わせること"
+        },
+        {
+          "id": 4,
+          "text": "体操の途中で休まないこと"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 体操教室で先生が話しています。先生は何が一番大切だと言っていますか。 女:はい。では、柔軟体操を始めましょう。足を肩幅と同じぐらい開いて立って、そのまま体を前に倒して、リズムに合わせて、手を床につけましょう。一、二、三。つかない人は無理しないで。 あっ、武田さん、息を止めないでください。呼吸しながら体を動かすことがもっとも大切ですよ。辛い人は途中で休んでもかまいませんよ。自分のペースで続けましょう。 先生は何が一番大切だと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0/preview",
+        "audio_drive_id": "11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0"
+      }
+    },
+    {
+      "id": "n2_201112_p4_q10",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "幼稚園に通っていた時"
+        },
+        {
+          "id": 2,
+          "text": "高校に通っていた時"
+        },
+        {
+          "id": 3,
+          "text": "大学に通っていた時"
+        },
+        {
+          "id": 4,
+          "text": "会社の同僚になった時"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 男の人が友達の結婚式でスピーチをしています。結婚する2人はいつ知り合いましたか。 男: たかし君、良子さん、この度はご結婚おめでとうございます。お2人は職場の同僚として出会い、出身大学が同じということがきっかけで、話があって、急速に距離を縮められたそうです。これは出会ったあとで分かったことなんですが、時期は違うものの、同じ幼稚園に通われ、そして何と、高校も同じだったそうです。\n何かご縁のようなものを感じますね。本日は誠におめでとうございます。 結婚する2人はいつ知り合いましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0/preview",
+        "audio_drive_id": "11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0"
+      }
+    },
+    {
+      "id": "n2_201112_p4_q11",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 11,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "広告が間違っていたため"
+        },
+        {
+          "id": 2,
+          "text": "客が予想より多いため"
+        },
+        {
+          "id": 3,
+          "text": "商品を追加したため"
+        },
+        {
+          "id": 4,
+          "text": "レジが混雑していたため"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: スーパーでアナウンスを聞いています。どうしてセールの時間が延長されましたか。 女:本日はご来店ありがとうございます。お客様にご案内申し上げます。本日の割引セールは広告では午後四時までとなっておりましたが、予想を上回る数のお客様にお越しいただいたため、五時まで延長いたします。なお、商品が売切れ次第、セールは終了となりますので、ご了承をくださいませ。レジの混雑が予想されますが、\n列にお並びになってお待ちいただけますようお願いいたします。 どうしてセールの時間が延長されましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0/preview",
+        "audio_drive_id": "11vY9XeEd7xiL1gPAYPu1NE-QeKvVg0u0"
+      }
+    },
+    {
+      "id": "n2_201207_p4_q06",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "午後から雨が降りそうだから"
+        },
+        {
+          "id": 2,
+          "text": "もうやせる必要はないから"
+        },
+        {
+          "id": 3,
+          "text": "お酒をたくさん飲みたいから"
+        },
+        {
+          "id": 4,
+          "text": "タクシーで帰る予定だから"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話しています。男の人は今日どうして自転車で来なかったのですか。 女:あれ、今日は電車で来たの?痩せるために、自転車通勤始めたじゃなかったっけ? 男:もう3キロも痩せたから、いいんだよ。なんてね、うそうそ。 女:なんだ。あっ、そうか。今日は午後から雨みたいだから、それで?男:え、そうなの?知らなかったよ。それより、今日のパーティー、珍しい外国のお酒が出るらしいよ。 女:わかった。ふらふらになるまで飲もうってわけね。 男:正解。 女:じゃ、帰りはタクシー? 男: ううん、友達のうちに泊めてもらおうと思って。 男の人は今日どうして自転車で来なかったのですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu/preview",
+        "audio_drive_id": "1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu"
+      }
+    },
+    {
+      "id": "n2_201207_p4_q07",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "健康に良い材料を使ったところ"
+        },
+        {
+          "id": 2,
+          "text": "ターゲットを女性にしたところ"
+        },
+        {
+          "id": 3,
+          "text": "新しいかおりにしたところ"
+        },
+        {
+          "id": 4,
+          "text": "ボトルの形を変えたところ"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人が新商品について話しています。女の人は商品開発の一番のポイントは何だと言っていますか。  女:ええ、これまで、わが社のお茶は健康にいい、どんな料理にも合うという理由から、\n女性を中心に高く評価されてきましたが、今回は若い男性をターゲットに、新しくこちらフレッシ緑茶を開発しました。この商品、お茶にレモンの香りを加えることで、かつてないさわやかさを生み出した。もちろん、健康にもいいということに変わりはありません。また、ボトルは今までの持ちやすいデザインをそのまま採用しましたが、色を変えて変化を持たせるようにしました。 女の人は商品開発の一番のポイントは何だと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu/preview",
+        "audio_drive_id": "1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu"
+      }
+    },
+    {
+      "id": "n2_201207_p4_q08",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "人をまとめるのが好きだから"
+        },
+        {
+          "id": 2,
+          "text": "しゅうしょく活動に役に立つから"
+        },
+        {
+          "id": 3,
+          "text": "みんなにすいせんされたから"
+        },
+        {
+          "id": 4,
+          "text": "いい経験になるから"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で女の学生と男の学生が話しています。 男の学生はどうしてクラブの部長になることにしましたか。女:ねね、山田さん、聞いたよ。今度部長になるんだって。すごいね。 男:ふふん、引き受けることになっちゃって、部員も多いし、たくさんの人をまとめるリーダーなん して苦手なんだけどね。今、就職活動もあるし。 \n女:そんなことないよ。山田さんは部長に向いていると思うよ。 男:そうかな。みんなにぜひやってくれって言われて、それなら、やるしかないと思ったんだ。 女:そう、たいへんかもしれないけど、きっといい経験になるんじゃない?男:とにかく、やれるだけやってみるよ。 男の学生はどうしてクラブの部長になることにしましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu/preview",
+        "audio_drive_id": "1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu"
+      }
+    },
+    {
+      "id": "n2_201207_p4_q09",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "えいようをやりすぎたこと"
+        },
+        {
+          "id": 2,
+          "text": "のうやくを使わなかったこと"
+        },
+        {
+          "id": 3,
+          "text": "車を使って土がかたくなったこと。"
+        },
+        {
+          "id": 4,
+          "text": "歩いて草をつぶしたこと"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 農家の女の人が先輩の男の人に相談しています。りんごの木に悪い虫が増えた原因は何ですか。 女:こんなに虫が増えちゃったんです。元気もないし。 男:本当だね。栄養は足りてるのかな。 \n女:はい、それはもう、ちゃんと言われた通りの分量を 男:それやるの、自分の足で歩いて撒いた?車は使っていないだろうね女:はあ、はい。 男:うん、この車使ったね?見たらわかる。木の周りの土が固くなって、草がつぶれてる。これじゃ、だめだよ。土はやわらかくしとかないと。そうすれば、草が入っていい虫が増えて、りんごにくあっついた悪い虫を食べてくれるんだよ。 女:はい。 男:仕方ないね。今回は農薬使うしかない。農薬は本当は使わないほうがいいんだが。 りんごの木に悪い虫が増えた原因は何ですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu/preview",
+        "audio_drive_id": "1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu"
+      }
+    },
+    {
+      "id": "n2_201207_p4_q10",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "父が画家だったこと"
+        },
+        {
+          "id": 2,
+          "text": "旅先であるちょうこくを見たこと"
+        },
+        {
+          "id": 3,
+          "text": "作品を作るよろこびを知ったこと"
+        },
+        {
+          "id": 4,
+          "text": "母に強くすすめられたこと"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで男の人がインタビューを受けています。男の人が、彫刻を始めたきっかけは何ですか。 女:佐藤さんはどうして彫刻家になろうと思われたんですか。 男:そうですね。私は父が画家でしたが、小さい時は絵や彫刻に興味がなくて、あれはいつだったかなあ。初めて一人でヨーロッパを旅行した時、ある美術館で一つの彫刻を見て、その瞬間強く感動して。で、結局この道を選んでしまいました。は、母は私が彫刻家になることに賛成してませんでした。経済的にも決して楽な仕事とは言えませんから。ただ、自分の手で物を作り出す喜びは何者にも変えられませんね。10年前に大きいな賞をいただいたんですが、その時母もとても喜んでくれて、うれしかったですね。 男の人が彫刻を始めたきっかけは何ですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu/preview",
+        "audio_drive_id": "1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu"
+      }
+    },
+    {
+      "id": "n2_201207_p4_q11",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 11,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "林電気の社長に会いに行く"
+        },
+        {
+          "id": 2,
+          "text": "会議でプレゼンテーションをする"
+        },
+        {
+          "id": 3,
+          "text": "しりょうのじゅんびを手伝う"
+        },
+        {
+          "id": 4,
+          "text": "どうりょうと打ち合わせをする"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で、女の人が部長と話しています。女の人は明日の朝何をしますか。女:部長、今林電気の社長から電話がありました。何かちょっとトラブルがあったようで、明日の朝一番であちらの会社に来てほしいと。担当は私なので、行かせてください。男:え?でも、君は明日の会議で新企画についてプレゼンをする予定だよね。今になって、日程変更するのは無理だよ。 女:ええ、それで、プレゼンは山田さんにかわりにやってもらうかと思ってるんですが、よろしいでしょうか。プレゼンの資料ももうできていますし、ずっと手伝ってもらっていますから。 男:ん~、でも新人の山田さんにはまだちょっとなあ〜、彼女に行ってもらうわけにはいかないのかな。 女:ええ、でも、この件は私がずっと担当していますので、それこそ山田さんには対処しきれないかと思いまして。もちろん、プレゼンのほうも成功させたいので、山田さんとしっかり打ち合わせしておきます。 男:そうか。わかった。それじゃ、君に任せることにしよう。よろしく頼むよ。 女の人は明日の朝何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu/preview",
+        "audio_drive_id": "1C4O-d92mXRa8-Rk1XrGVWY4R-PsyMacu"
+      }
+    },
+    {
+      "id": "n2_201212_p4_q06",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "日当たりがいいこと"
+        },
+        {
+          "id": 2,
+          "text": "建物が新しいこと"
+        },
+        {
+          "id": 3,
+          "text": "駅から近いこと"
+        },
+        {
+          "id": 4,
+          "text": "部屋が広いこと"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 不動産屋で、男の人と女の店員が話しています。 男の人がアパートの部屋を探す時、一番重視ていることは何ですか。 男:あの、部屋を探しているんですけど、あ、単身者向けの...。 女:どのようなご条件でお探しですか。 男:そうですね。日当たりのいい角部屋で、あまり古くなくてそれに駅から近くて、といろいろあるんですけど。その中で譲れないのは駅からの距離ですね。 女:それならいい部屋がありますよ。こちらがその写真です。駅から10分ぐらいなんですが、去年新築したばかりのアパートでお勧めです。南向きで広いですし。 男:明るいし、広々としてていいなあ。これで歩いて2、3分なら文句なしなんだけどな。 女:はあ...。 男の人がアパートの部屋を探す時、一番重視していることは何ですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS/preview",
+        "audio_drive_id": "17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS"
+      }
+    },
+    {
+      "id": "n2_201212_p4_q07",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "今から会議のじゅんびをするから"
+        },
+        {
+          "id": 2,
+          "text": "これからすぐに会議が始まるから"
+        },
+        {
+          "id": 3,
+          "text": "きんちょうして食べる気がしないから"
+        },
+        {
+          "id": 4,
+          "text": "少し前に食べたばかりだから"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で、女の人と男の人が話しています。 男の人はどうして今昼ごはんを食べに行かないのですか。 女:今日は会議が1時からだから、早めに昼ごはんを済ませましょう。会社の近くで一緒にどう? 男:ああ、部長、どうぞいらっしゃってください。わたしはちょっと... 女:準備に何か問題でもあるの? 男: いいえ、それは大丈夫です。会場も資料も確認しました。 女:今、11時半だから、時間は十分よ。それとも緊張して食欲ないの? \n男:もちろん、重役の前でのプレゼンですから、緊張はしてますが、そういうわけでは。実はおなかがすいて我慢しきれなかったもんですから、さっき軽く。 女:え?じゃあ、もういいのね。 男:はい。 男の人はどうして今昼ごはんを食べに行かないのですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS/preview",
+        "audio_drive_id": "17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS"
+      }
+    },
+    {
+      "id": "n2_201212_p4_q08",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "家族にすすめられたから"
+        },
+        {
+          "id": 2,
+          "text": "運動不足だと感じたから"
+        },
+        {
+          "id": 3,
+          "text": "会社の人にさそわれたから"
+        },
+        {
+          "id": 4,
+          "text": "気分転換したかったから"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で、女の人と男の人が話しています。男の人が運動を始めた理由は何ですか。 女:課長、今日はもうお帰りですか。 男:ああ、今日はこれからスポーツジムに行くんだ。 女:いいですね。私なんかいつも運動不足だって家族に言われるんですよ。それは自分でも分かってながるんですけど。 男: 僕もそう実感することがあって、で、ついに思い立ったってわけ。 \n女:そうですか、私もジムに行こうかなあ。実は前から同僚に誘われてるんですよ。体を動かすとすっきりするでしょうね。男:うん、いいよ。運動をはじめてからストレスが減ってね、ほんといい気分転換になるよ。 男の人が運動を始めた理由は何ですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS/preview",
+        "audio_drive_id": "17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS"
+      }
+    },
+    {
+      "id": "n2_201212_p4_q09",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "客とのしんらい関係を大切にしてきたから"
+        },
+        {
+          "id": 2,
+          "text": "運よく時代の流れに乗れたから"
+        },
+        {
+          "id": 3,
+          "text": "事業のきぼを大きくしたから"
+        },
+        {
+          "id": 4,
+          "text": "経営のプロからアドバイスを受けたから"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで、社長が話しています。社長は会社の経営が順調な一番の理由は何だと言っていますか。 男:ええ、私どもの会社は規模が小さいながらも、今日まで好調な経営状態を維持しています。この厳しい時代に会社が生き残れているのはお客様との信頼関係を基本においてきたからです。経営が順調なのは運がよかっただけという人もいますし、事業の規模を拡大しないとだめだという経営のプロからのご意見もありましたが、うちは自分たちのこの基本的な考え方にもとづき、やってきましたし、それが今日の成功にもつながっていると思っています。社長は会社の経営が順調な一番の理由は何だと言っていますか。\n社長は会社の経営が順調な一番の理由は何だと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS/preview",
+        "audio_drive_id": "17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS"
+      }
+    },
+    {
+      "id": "n2_201212_p4_q10",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "うすい方の紙で150部いんさつする"
+        },
+        {
+          "id": 2,
+          "text": "うすい方の紙で200部いんさつする"
+        },
+        {
+          "id": 3,
+          "text": "厚い方の紙で150部いんさつする"
+        },
+        {
+          "id": 4,
+          "text": "厚い方の紙で200部いんさつする"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 印刷の店で男の人が店員と話しています。男の人はどのように注文しましたか。 男:あのう、パンフレットの印刷をカラーでお願りしたいんですけど。女:ありがとうございます。部数は何部になさいますか。\n男:そうですね。150部程度かな。あのう、部数が少なければその分安くなるんですか。 女:部数によりますね。150部と200部ではお値段はほとんど変わらないんですけど。 男:余裕を持って150部にしてるんで、部数はそれでいいです。それから、印刷の紙が2種類あるっさてことですけど、どこが違うんですか。 女:薄いのと厚いのがありまして。 男:はい。 \n女:薄いほうは一部につき50円高くなりますが、紙の質がよくて薄くても両面ともきれいに仕上がります。厚いほうは150部だとけっこうな重さになりますので、持ち運びは大変かもしれませんね。 男:うーん、今回は予算が限られているので、安いほうでお願いします。 男の人はどのように注文しましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS/preview",
+        "audio_drive_id": "17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS"
+      }
+    },
+    {
+      "id": "n2_201212_p4_q11",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 11,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "パソコンを国内で生産して海外で売ること"
+        },
+        {
+          "id": 2,
+          "text": "パソコンを海外で生産して国内で売ること"
+        },
+        {
+          "id": 3,
+          "text": "けいたい電話を国内で生産して海外で売ること"
+        },
+        {
+          "id": 4,
+          "text": "けいたい電話を海外で生産して国内で売ること"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで社長が自分の会社について話しています。 社長は何を新しく計画していると言っていますか。 男:ええ、我が社は国内では50年以上前から、電気製品のメーカーとして知られておりますが、最近は海外でもパソコンメーカーとして名前が知られるようになってきました。来年度の新たな計画 としましては、携帯電話の製造に向けて国内に5か所工場を新設し、海外での販売を展開していく予定です。来年度は我が社にとって成長の一年となりそうです。 社長は何を新しく計画していると言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS/preview",
+        "audio_drive_id": "17s1G2lDYcvU-DG-X-LpzkRm-FbanrVNS"
+      }
+    },
+    {
+      "id": "n2_201307_p4_q06",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "仲間とサッカーをする"
+        },
+        {
+          "id": 2,
+          "text": "ランニングをして汗を流す。"
+        },
+        {
+          "id": 3,
+          "text": "妻とウォーキングをする"
+        },
+        {
+          "id": 4,
+          "text": "家族と旅行に行く"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで女のアナウンサーと社長が話しています。社長は今、どうやってストレスを解消していますか。 女:田中社長、経営者という立場はストレスが多いとうかがいますが、どうやってストレスを解消していらっしゃるんですか。 男:そうですね。若いころは仲間と一緒にサッカーをして、いっぱいやって、翌朝にはすっきりストレス解消していました。 女:ああ、サッカーですか。 男:最近は友人がランニングを始めて、体にもいいし、汗を流して、ストレス解消にもなるからって勧められたんですけど、なかなか...。で、毎日1時間ほど歩くことにしてみたんです。 女:そうですか。 男:家内も一緒に始めたんですよ。体を動かしながら、いろいろ話をするようになって、それが結構楽しくてね。大抵の嫌なことは忘れられるんです。\n今では家族と旅行に行ったときも、旅行先で楽しんでいます。社長は今、どうやってストレス解消をしていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3/preview",
+        "audio_drive_id": "12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3"
+      }
+    },
+    {
+      "id": "n2_201307_p4_q07",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "やりたいことを分かりやすく書くといい"
+        },
+        {
+          "id": 2,
+          "text": "ていねいに自己分析をするといい"
+        },
+        {
+          "id": 3,
+          "text": "ちゅうしょうてきな表現を使ってまとめるといい"
+        },
+        {
+          "id": 4,
+          "text": "具体的に経験をのべるといい"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で、男の学生と先生が話しています。先生は、履歴書の志望動機についてどのようなアドバイスをしましたか。 男: 先生、就職活動のための履歴書を書いてみましたが、志望動機の欄を見ていただきたいんですが、今お時間ありますか。 女:ええ、大丈夫ですよ。ここですね。 えー。やりたいことが最初に書かれていて、わかりやすいですね。 男:はい、自分の性格を時間をかけて丁寧に分析し、何度も書き直してみました。 女:よく自己分析できていると思いますよ。ただ、ちょっと抽象的です。 男:大勢の人に理解してもらうためには、なるべく抽象的な表現をつかってまとめたほうがいいと思ったんですが。 女:うん、これまでの経験を入れ込んだりして、具体的にしたほうが説得力がありますよ。 男:はい、そうしてみます。ありがとうございました。 先生は、履歴書の志望動機についてどのようなアドバイスをしましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3/preview",
+        "audio_drive_id": "12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3"
+      }
+    },
+    {
+      "id": "n2_201307_p4_q08",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "父が有名なはいゆうだったから"
+        },
+        {
+          "id": 2,
+          "text": "学生のころから映画が好きだったから"
+        },
+        {
+          "id": 3,
+          "text": "ある映画で見たはいゆうにあこがれたから"
+        },
+        {
+          "id": 4,
+          "text": "町でぐうぜん声をかけられたから"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで、女の人が男の人にインタビューをしています。男の人はどうして俳優になりましたか。 女:本日のゲストは俳優の山田ひろしさんです。さっそくですが、山田さん、お父様も有名な俳優でいらっしゃいますが、俳優になったのは、やはりお父様の影響ですか? 男:うーん、そうですね。父は忙しくてあまり家にいなかったので、僕にはなんか遠い存在で。もっとも父は、僕が父に流れてこの世界に入ったと思ってるようです。 女:そうですか。 男:学生のころ、映画が好きな友人がいて、よく連れて行かれたんですよ。一週間に2、3本ぐらい見ていました。そのころ見た映画の一つに存在感がある俳優が出ていて、ああ、ぼくもこんなふうになりたいって思ったんです。 女:そうなんですか、ちなみにその俳優さんというのは? 男:鈴木五郎さんです。 女:ああ、鈴木さんは町でたまたま芸能事務所の人に声をかけられて、この世界に入ったそうですね。 男:ええ、そうです。あの方は町を歩いていても、背も高いし、目立ちますからね。男の人はどうして俳優になりましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3/preview",
+        "audio_drive_id": "12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3"
+      }
+    },
+    {
+      "id": "n2_201307_p4_q09",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "事故のしょりが終わらないから"
+        },
+        {
+          "id": 2,
+          "text": "強風が予想されるから"
+        },
+        {
+          "id": 3,
+          "text": "れんきゅうが始まるから"
+        },
+        {
+          "id": 4,
+          "text": "どうろ工事が行われるから"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで、女の人が交通情報を伝えています。どうして明日の高速道路は混雑するといっていますか。明日です。女:7月3日、連休最終日の日曜日、午後七時の高速道路の交通情報をお伝えします。午後五時に発生した事故の処理はさきほど終了しております。強風の影響により、一部で渋滞が発生しておりますが、今夜中には解消されるでしょう。明日は、連休で中断されていました道路工事の再開による混雑が予想されますので、運転にはご注意いください。どうして明日の高速道は混雑するといっていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3/preview",
+        "audio_drive_id": "12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3"
+      }
+    },
+    {
+      "id": "n2_201307_p4_q10",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ぎじゅつてきにすぐれた選手が多かったから"
+        },
+        {
+          "id": 2,
+          "text": "選手の体力が上回っていたから"
+        },
+        {
+          "id": 3,
+          "text": "選手がかんとくの指示をよく聞いたから"
+        },
+        {
+          "id": 4,
+          "text": "かんとくのはんだんが適切だったから"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーと男の人がサッカーの試合について話しています。男の人は、チームグリーンが勝った理由は何だといっていますか。 女:解説の山田さん、今日の試合、ごらんになって、どんな感想をお持ちですか。 男:そうですね、試合前はチームブルーに技術的にすぐれた選手が多くて、楽な試合だろうと思われてたのですが、意外でした。選手一人一人の体力の差が出ましたね。 女:そうですか。チームグリーンは、監督が盛んにベンチから指示を出してましたが、それはいかがでしょうか。 男:試合が始まったら、選手自身の判断が大事なんです。監督の声はほとんど聞こえないんですよ。女:そうですか。 男:これはどのチームでも言えることです。今日は蒸し暑くて、チームブルーは途中から足が止まってしまいましたが、チームグリーンは最後まで運動量が落ちませんでした \n女:なるほど、それが勝敗を分けたんですね 男:ええ、そういうわけです。 男の人は、チームグリーンが勝った理由は何だといっていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3/preview",
+        "audio_drive_id": "12K8m6UUUeSimZ_hxBl4UujPQ8rhbv8F3"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q06",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "田中君が差し入れにお菓子を持ってきたこと"
+        },
+        {
+          "id": 2,
+          "text": "田中君がくれたのが有名なお菓子だったこと"
+        },
+        {
+          "id": 3,
+          "text": "田中君が上手にお菓子を作ること"
+        },
+        {
+          "id": 4,
+          "text": "田中君が会社をやめてお菓子の店を始めること"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の社員と課長が話しています。課長は何に驚いていますか。 女:課長、今営業部の田中君から差し入れのおかしをいただきました。 男:おっ、いいね。ちょうど一段落したところだから、ちょっと休憩しようか。 女:はい。 男:田中君この前は、あの人気の行列のできる店のおかしを買ってきてくれたよなあ。これもどうかの有名な店のおかし? 女:田中君の手作りだそうですよ。 \n男:ええ、これはうまい。見た目も味もとても素人が作ったと思えないよ。田中君やるもんだな。そのうち、おかしの店を始めるので、会社をやめますなんて言い出したりするんじゃないか。 \n課長は何に驚いていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5/preview",
+        "audio_drive_id": "1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q07",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "専門に関係があることをしたいから"
+        },
+        {
+          "id": 2,
+          "text": "持っていた資格を生かしたいから"
+        },
+        {
+          "id": 3,
+          "text": "人の役に立ちたいから"
+        },
+        {
+          "id": 4,
+          "text": "需要が高い仕事だから"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の就職セミナで男の人が話しています。男の人はどうして今の仕事を選んだと言っていますか。男: 私はこの大学の卒業生で、社会人二年目です。ええ、実は私の大学時代の専門はコンピュータでした。ですから、今福祉の仕事をしているというと、当時の友人はみな驚きます。確かに、専門と直接関係があるわけじゃないし、新たに学んで資格をとらなくてはなりませんでしたからね。でも、子供のときから、人のためになる仕事がしたいという思いがあったんです。幸いこの仕事は需要が高く、未経験の私でもすぐに 仕事に就くことができました。 男の人はどうして今の仕事を選んだと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5/preview",
+        "audio_drive_id": "1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q08",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "オイルを交換してもらう"
+        },
+        {
+          "id": 2,
+          "text": "タイヤを交換してもらう"
+        },
+        {
+          "id": 3,
+          "text": "ワイパーを交換してもらう"
+        },
+        {
+          "id": 4,
+          "text": "ライトを交換してもらう"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 電話で車の修理工場の男の人と客が話しています。客はどうすることにしましたか。男:あっ、もしもし、南自動車工場の中村と申します。伊藤さんのお宅でしょうか。 女:はい。 男:あのう、お預かりしている車の点検が今終わりまして、交換が必要なものがございますので、ご連絡いたしました。 女:あのう、交換って何のですか。オイル交換とか? 男:いいえ、オイルはきれいで問題なかったんですが、タイヤとワイパーがだいぶ消耗して傷んでおりまして、交換したほうがいいかと思うんですが。 女: ワイパーは自分で交換できるので、そのままでいいです。えーと、タイヤって結構高いですよね。 男:そうですね。種類にもよりますけど。 女:困ったなあ。この間ライトが使えなくなって交換したばかりだっていうのに。でもそのままにしおくと危ないし。わかりました。じゃ、お願いします。客はどうすることにしましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5/preview",
+        "audio_drive_id": "1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q09",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "今週の土日に出勤すること"
+        },
+        {
+          "id": 2,
+          "text": "バレーボール大会に参加すること"
+        },
+        {
+          "id": 3,
+          "text": "青山君の代わりに営業に行くこと"
+        },
+        {
+          "id": 4,
+          "text": "一緒にお見舞いに行くこと"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話しています。女の人は男の人に何を頼みましたか。 女:来週の展覧会の準備どう?忙しくて、今週は土日も出勤しなきゃならないかもって言ってたけど。 男:何とか休日出動は避けられそうだよ。すこし余裕出てきた。 女:本当?じゃ、今度の土曜日パレーボール大会があるんだけど、出てよ。メンバーの青山君が足骨折しちゃって、今入院中なんだ。 男: 青山君って。営業の?うわー、僕は青山君にはいつもお世話になってるんだよ。すぐにでもお見舞い行きたいけど、今日は無理だな。 女:あっ、私今日お見舞い行くから。心配してたって伝えとくよ、で土曜日どう?男:うん、分かったよ。僕じゃ役に立たないかもしれないけどね。 \n女の人はちの人に何をみましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5/preview",
+        "audio_drive_id": "1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q10",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "客との交流を深めること"
+        },
+        {
+          "id": 2,
+          "text": "調理の技術を上げること"
+        },
+        {
+          "id": 3,
+          "text": "料理の発想力を高めること"
+        },
+        {
+          "id": 4,
+          "text": "新しい料理長を決めること"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでレポーターが料理のコンクールについて話しています。このコンクールの目的は何だと言っていますか。テレビのレポーター: 今こちらのレストランでは店の料理人たちによる料理中コンクールが開かれています。優勝作品を選ぶのは常連のお客様たちです。料理人は普段からお客様が喜ぶ料理をと、日々調理の技術を磨いていますが、同じメニューではお客様に飽きられる。そうならないように新しい発想で料理を創作していくことが大事だ。ということで、料理長が開催をきめたしたそうです。優勝した料理は来月から新メニューとしてお店に登場します。このコンクールの目的は何だと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5/preview",
+        "audio_drive_id": "1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q11",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 11,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "妻と猫と静かな生活を送りたい"
+        },
+        {
+          "id": 2,
+          "text": "猫のように自由に暮らしたい"
+        },
+        {
+          "id": 3,
+          "text": "家で自分の存在が小さい"
+        },
+        {
+          "id": 4,
+          "text": "妻がいるから安心できる"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオでアナウンサーが話しています。アナウンサーは画家がこの絵でどんなことを表現していると言っていますか。\nアナウンサー:先週、松田次郎氏のねこというタイトルの絵がお見に行ってきました。椅子に腰かけた女性の足元にねこが座っている絵で、これまでのダイナミックな作品とは違い、静かな生活の一瞬を切り取ったようです。絵の中の女性は奥様、ねこはご自身なのだという松田さんのお話を伺い、つい松田さんはうちの中では小さくなっているのかと思ってしまったのですが、実際は「いつもあなたがそばにいてくれて安心です」というメッセージが込められているのだそうです。アナウンサーは画家がこの絵でどんなことを表現していると言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5/preview",
+        "audio_drive_id": "1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5"
+      }
+    },
+    {
+      "id": "n2_201407_p4_q06",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "仕事内容に不満があるから"
+        },
+        {
+          "id": 2,
+          "text": "勉強の時間を増やしたいから"
+        },
+        {
+          "id": 3,
+          "text": "通訳のアルバイトをすることになったから"
+        },
+        {
+          "id": 4,
+          "text": "しょうがくきんをもらえることになったから"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: アルバイト先で女の学生と男の学生が話しています。女の学生はどうしてアルバイトを辞めますか。 女:実は私、今月でここのバイト辞めるつもりなんだ。 男:え?突然どうしたの? 女:いや、自分では前から考えてたんだ。仕事の内容に不満があるわけじゃないんだけど、まずは学業優先かなと思って... 男:あ、そっか。通訳を目指してるって言ってたしね。 女:うん。 男:でも、バイト代が入らなくなっちゃうよ。 女:うん...通訳のバイトも考えたんだけど、今の私の実力じゃ...とりあえず、バイトしなくても今もらっている奨学金でなんとかなりそうだし。 男:そう、頑張ってね。 女の学生はどうしてアルバイトをやめますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N/preview",
+        "audio_drive_id": "1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N"
+      }
+    },
+    {
+      "id": "n2_201407_p4_q07",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "やる気がないところ"
+        },
+        {
+          "id": 2,
+          "text": "営業経験がほうふなところ"
+        },
+        {
+          "id": 3,
+          "text": "すぐに成果を出しているところ"
+        },
+        {
+          "id": 4,
+          "text": "熱心に勉強するところ"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で、男の人と女の人が新入社員について話しています。男の人は新入社員のどんなところに驚いたと言っていますか。 男:いや、新入社員の田中さんには驚かされちゃうよ。 女:え?どんな人なの?部長から指導を任せるって言われて、ずいぶんやる気になってたじゃない。 男:うん、先月転職してきたばかりで、営業経験が豊富ってわけじゃないのにね。うちの営業のことを簡単に説明しただけで、どんどん注文を取ってくるんだよ。 br/>女:へえーすごいね。 男:そうなんだよ。営業成績も先輩の僕よりいいんだから、教えられることが多くて、本当勉強になってるよ。\n男の人は新入社員のどんなところに驚いたと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N/preview",
+        "audio_drive_id": "1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N"
+      }
+    },
+    {
+      "id": "n2_201407_p4_q08",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "手ごろな値段のパソコン"
+        },
+        {
+          "id": 2,
+          "text": "持ち運びしやすパソコン"
+        },
+        {
+          "id": 3,
+          "text": "性能がよいパソコン"
+        },
+        {
+          "id": 4,
+          "text": "デザインがよいパソコン"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の学生が男の学生が話しています。女の学生はどんなパソコンを買いたいと言っていますか。 女:ねえ、山田君、新しいノートパソコン買ったんだよね。私もそろそろ買い替えようと思うんだけど。何かおすすめある? 男: 僕は、スターのを買ったよ。テレビのコマーシャルで見たことない?値段も安くていいよ。 女:うん、スターか。値段が手ごろなのは魅力的だけど、あれって黒しかないんでしょ。 男:うん、色はね。でも、軽くて持ち運びも楽だし。性能もいいし。おすすめだよ。 女:でも、私は自宅でしか使わないから、性能ももちろんいいほうがいいけど、まあ、基本的なことができればね。 男:そっか、あ、それならダイヤのほうがいいんじゃない女:そうなの?どんなの?男:カラフルで、丸みもあって、見た目を重視したパソコンらしいよ。 女:うん~よさそう!それにしようかな。女の学生はどんなパソコンを買いたいと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N/preview",
+        "audio_drive_id": "1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N"
+      }
+    },
+    {
+      "id": "n2_201407_p4_q09",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "人のためになっていると感じられるところ"
+        },
+        {
+          "id": 2,
+          "text": "会社のきぼが大きくて安定しているところ"
+        },
+        {
+          "id": 3,
+          "text": "自分のちしきや経験を生かせるところ"
+        },
+        {
+          "id": 4,
+          "text": "きょうみがあった分野にかかわれるところ"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の人と男の人が話しています。男の人は新しい仕事のどんなところがいいと言っていますか。\n女: 転職したんだって?新しい仕事はどう? 男:うん、だいぶ慣れてきたよ。おじが経営している医療関連の道具を扱う会社なんだけど、人の役に立ってるって実感が持てて、やりがいを感じてるよ。 \n女:へえ、よかったね。 男:まあ、規模はそれほどでもないんだけどね、でも、この分野の知識や経験が不足してるから、毎日が勉強の連続で、いずれは関連する資格も取得したいと思ってるんだ。 \n女:すごいね。でも、どうして医療の仕事?前とは分野がぜんぜん違うよね。 男:前の仕事が嫌いだったっていうわけじゃないし、この分野の仕事にかかわるなんて考えてもいなかったんだけど、おじに自分の会社を手伝ってほしいって頼まれて、ずいぶん悩んだ末にね。 \n女:そうなんだ。いい転職ができて、よかったね。 男の人は新しい仕事の、どんなところがいいと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N/preview",
+        "audio_drive_id": "1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N"
+      }
+    },
+    {
+      "id": "n2_201407_p4_q10",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "外国人の料理人をやとったから"
+        },
+        {
+          "id": 2,
+          "text": "グルメ雑誌に広告を出したから"
+        },
+        {
+          "id": 3,
+          "text": "客へのていねいな対応に力を入れたから"
+        },
+        {
+          "id": 4,
+          "text": "ランチライムも営業を始めたから"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーがあるレストランについて話しています。このレストランの人気が出たのは、どうしてですか。女:今、人気のレストラン「クラシック」。その人気の秘密はどこにあるのでしょうか。実は、開店当時は、売り上げが伸びず、外国から料理人を雇ったり、グルメ雑誌に広告を出したり、さまざまな工夫をしました。が、それでも成果が上がらなかったため、方針を大きく転換し、お客様に対する細やかな対応を徹底することに。すると、状況が一転し、来店者が急増したのです。近々、ランチライムの営業も始めるとの事。 こちらも人気を呼びそうです。 このレストランの人気が出たのは、どうしてですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N/preview",
+        "audio_drive_id": "1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N"
+      }
+    },
+    {
+      "id": "n2_201407_p4_q11",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 11,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "入力するデータの量が予定より増えたから"
+        },
+        {
+          "id": 2,
+          "text": "早くぶんせきを始めたいから"
+        },
+        {
+          "id": 3,
+          "text": "アルバイトの人に、ぶんせきもたのみたいから"
+        },
+        {
+          "id": 4,
+          "text": "アルバイトのための予算が増えたから"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で、女の人と課長が話しています。女の人は、どうして、アルバイトの人数を増やしたいと言っていますか。 女:課長、来週データ入力をしてもらうアルバイトのことで、ご相談があるんですが。 男:ああ、三人に頼むことにしてるって聞きましたけど。何か問題がありますか。 女:はい、あのう、できれば、あと二人増やしていただけませんか。 男:そんなに大変なんですか。確かに、今回は、データの量がかなり多いですが。 女:人が足りないわけではないんです。ただ、人数を増やせば、一日の作業量が増え、結果として、早く入力を済ますことができます。データの入力を終わらせて、こちらで早急に分析に取り掛かりたいんです。 男:うん、でも、予算に余裕があるかな。今から、予算を増やすと。 女:あのう、今は三人で五日という予定なんですが、五人に増やせれば、何とか三日で終わる計算になります。予算をオーバーする心配はないだろうと思うんですが。 \n男:そうですか。わかりました。 女の人はどうして、アルバイトの人数を増やしたいと言ってますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N/preview",
+        "audio_drive_id": "1wft2Ap9JaMAlaWzOb2rzEPmwCiD54v2N"
+      }
+    },
+    {
+      "id": "n2_201412_p4_q06",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "おふろに入るときの手伝いが上手にできない。"
+        },
+        {
+          "id": 2,
+          "text": "おとしよりと何を話したらいいか分からない。"
+        },
+        {
+          "id": 3,
+          "text": "食事をするときの手伝いが上手にできない。"
+        },
+        {
+          "id": 4,
+          "text": "しょくいんとの人間関係がうまくいかない。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 介護施設で、職員の女の人と男の人が話しています。今、男の人が困っていることはどんなことですか。 \n女:中村さん、この仕事をはじめてそろそろ一ヶ月になるけど、もうなれた?困ってることない? 男:介護の仕事は始めてなので、お風呂に入るときのお手伝いとか、最初はうまくできなかったんですが、だいぶコツがつかめてきました。 女:そう。 男:あのう、ここでお世話している方々は祖父母の年齢に近い方が多いんですけど、僕、ずっと祖父母と離れて暮らしているので、どんな話をすれば楽しんでもらえるのかわからなくて。食事のお手伝いをしているときだと、食べ物の話なんかして、なんとか間が持つんですけど・・・ 女:まだ一ヶ月なんだから、焦らなくていいんじゃない?中村さん、職場のみんなとうまくやってるし、頑張ってると思うわよ。ここの職員、年上の人が多いから、気を使うでしょう。 男:いいえ、別に。前の職場もそうだったんで。 今、男の人が困っていることはどんなことですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9/preview",
+        "audio_drive_id": "1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9"
+      }
+    },
+    {
+      "id": "n2_201412_p4_q07",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "指定されたしりょうを使用していないから。"
+        },
+        {
+          "id": 2,
+          "text": "自分自身の考えをのべているから。"
+        },
+        {
+          "id": 3,
+          "text": "しりょうの内容を正しく理解していないから。"
+        },
+        {
+          "id": 4,
+          "text": "指示された文字数に足りていないから。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で、先生と学生が話しています。この学生のレポートの評価がよくなかったのはどうしてですか。 女:はい、どうぞ。 \n男:失礼します、先生、この間のレポートのことで伺いたいんですが。 女:はい。 \n男:自分では、かなり頑張ったつもりだったんですが、評価が低かったので、どこが問だったのか教えていただけないでしょうか。指定された資料を使って書きましたし、いつも授業のとき\n先生がおっしゃってるように、自分の考えもちゃんと述べてあると思うんですが。 \n女:今回は指定した資料の内容をまとめるのが目的なので、考察を加えないようにと指示しましたよね。 \n男:あー、僕、その指示に沿ってなかったんですね。自分としては内容も自信ありましたし、文字数もクリアしてますし、なんでだろうと思っにて、すみません。次からは気をつけます。 \nこの学生のレポートの評価がよくなかったのはどうしてですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9/preview",
+        "audio_drive_id": "1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9"
+      }
+    },
+    {
+      "id": "n2_201412_p4_q08",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "役のイメージに合っていて、えんぎも上手だ。"
+        },
+        {
+          "id": 2,
+          "text": "役のイメージに合っているが、えんぎが下手だ。"
+        },
+        {
+          "id": 3,
+          "text": "役のイメージに合っていないが、えんぎが上手だ。"
+        },
+        {
+          "id": 4,
+          "text": "役のイメージに合っていなくて、えんぎも下手だ。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビドラマを見ながら、男の人と女の人が話しています。女の人は主人公を演じている俳優について、なんと言っていますか。女の人です。\n男:このドラマって何年か前に出版された漫画が原作なんだってね。 女:うん。わたし、前に原作の漫画読んだよ。主人公を演じてる俳優、雰囲気がこのドラマの役にあってるって評判だけど。わたしは原作の主人公とイメージを重ねてみちゃうから、\nどうしても抵抗を感じるんだ。漫画のほうはなんっていうか、もっと退しい感じだから。 男: 僕は原作読んでないせいか、この俳優、主人公にぴったりだなって思うよ。\n見てると、彼の演技にどんどん引き込まれてく。 女:わたしだって、演技力に関しては、文句なく認めるけど、でも、そうか、原作知らないと役のイメージにあってるって思うんだね。\nまあ、いずれにしても、ドラマ自体はすごくおもしろいよね。 男:うん、もうすぐ最終回だなんて本当寂しいよな。 女の人は主人公を演じている俳優について、何と言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9/preview",
+        "audio_drive_id": "1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9"
+      }
+    },
+    {
+      "id": "n2_201412_p4_q09",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "自分の記録をこうしんするため"
+        },
+        {
+          "id": 2,
+          "text": "せいしん力をきたえるため"
+        },
+        {
+          "id": 3,
+          "text": "病気になりにくい体を作るため"
+        },
+        {
+          "id": 4,
+          "text": "仲間といっしょに走るため"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーが男の人にインタビューをしています。男の人がマラソンを続けてきた理由は何ですか。 \n女:本大会に77歳という最高齢で出場され、見事入賞を果たされました本田さんにインタビューします。今日はすばらしい記録を出されましたね。 \n男:ありがとうございます。自分のこれまでの記録が更新できて嬉しいです。 女:今年でマラソン歴50年ということですが、やめようと思われたことはないんです\n男:ええ、一度もないです。わたしは一つのことを継続することによって精神力が鍛えられるとただそう信じてこれまでやってきました。その結果、いい記録も出るようになりましたし、\nそれにこの年で病気一つしていないということは本当にありがたいことです。 女:なるほど。では、本田さん、これからも走りつづけますか。\n男: はい、これからもいろいろな大会に出て、多くの仲間たちと一緒に走れればいいなと思います。\n男の人がマラソンを続けてきた理由は何ですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9/preview",
+        "audio_drive_id": "1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9"
+      }
+    },
+    {
+      "id": "n2_201412_p4_q10",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "親の個性が反映されていて、いい。"
+        },
+        {
+          "id": 2,
+          "text": "漢字の読み方がむしされていて、よくない。"
+        },
+        {
+          "id": 3,
+          "text": "子どもがいやな思いをするから、よくない。"
+        },
+        {
+          "id": 4,
+          "text": "人に覚えてもらいやすいから、いい。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の人と男の人が子供の名前の付け方について話しています。男の人は漢字の読み方通りに読まない名前について何と言っていますか。 男の人です。 女:新聞で見たんだけど、最近の子供の名前って、本当に変わってるよね。 男:ああ、「海」っていう漢字を書いて「マリン」とか、「星」って書いて「キララ」って読ませるんだろう。\n僕らの年代にはそういう変わった名前はなかったなあ。今の時代はほかとは違う個性的な名前をつけてやりたいっていう親の気持ちが強いのかなあ。 女:それはわからなくはないけど、漢字本来の読み方を無視しているんじゃ誰もちゃんと読めるわけがないよね。自分の名前を間違って読まれたら、いやな気持ちになるんじゃない? \n男:そうかなあ。漢字をどう読んだらいいかわからない名前って必ず読み方聞かれるだろう。変わった名前だと人の記憶に残っていいじゃない?僕なんか、本当平凡な名前だから、それがいやでしかたなかったんだ。 女:へえ、そうなの。とにかく、漢字の読み方は守ったほうがいいと思うけど。男の人は漢字の読み方どおりに読まない名前について何と言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9/preview",
+        "audio_drive_id": "1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9"
+      }
+    },
+    {
+      "id": "n2_201412_p4_q11",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 11,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "若者に働く場所をていきょうするため"
+        },
+        {
+          "id": 2,
+          "text": "のうさくぶつの生産量を増やすため"
+        },
+        {
+          "id": 3,
+          "text": "村の人たちのしゅうにゅうを増やすため"
+        },
+        {
+          "id": 4,
+          "text": "新しいビジネスモデルを示すため"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーがある村の新しいビジネスについて話しています。このビジネスが始められた目的は何だと言っていますか。\n女:大谷村では若者が都市部に仕事を求めて村を離れ、高齢化も進み、村では以前のように農業だけで生計を立てることが困難になっていました。そこで、村の人々が新たな収入を得る方法を探っていたこの村は、3年前に新しいビジネスを立ち上げ、成功しました。観光客に民家に泊まって、農業を体験し、地元の料理を味わってもらうというものです。観光客の増加とともに、村の収入も増え、今では高齢化に悩むほかの自治体が自分たちのビジネスモデルにしようと続々と見学に訪れています。 このビジネスが始められた目的は何だと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9/preview",
+        "audio_drive_id": "1m4sJRy1LKnyixanEds0Hq13AtRLR-ko9"
+      }
+    },
+    {
+      "id": "n2_201507_p4_q06",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "時間にゆゆうができたから"
+        },
+        {
+          "id": 2,
+          "text": "友人におそわれたら"
+        },
+        {
+          "id": 3,
+          "text": "前からきょうみがあったから"
+        },
+        {
+          "id": 4,
+          "text": "運動不足が解できるから。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社の食堂で女の人と男の人が話しています。男の人はどうしてゴルフをはじめましたか。 女:最近、ゴルフはじめたそうですね。忙しいって話でしたけど、すこし時間に余裕ができたんですか。 男:いや。大学時代の友達に一緒にやらないかって言われてね。前はそんなに興味なかったんだけど、はじめてみたら、練習すればするほど上に達して楽しいんだよ。 女:そうなんですか。 男:月に三回くらいはやってるかな。 女:運動不足の解消にもなって、よさそうですね。 男: ああ、確かにそういう理由でゴルフはじめる人も多いらしいね。 女:私もはじめてみようかな。 男の人はどうしてゴルフをはじめましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1jJSBBVo0g3Zqb-sinNzW9iI6OtN7FSvv/preview",
+        "audio_drive_id": "1jJSBBVo0g3Zqb-sinNzW9iI6OtN7FSvv"
+      }
+    },
+    {
+      "id": "n2_201507_p4_q07",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ほかのぼうしより暖かいから"
+        },
+        {
+          "id": 2,
+          "text": "色がきれいだから"
+        },
+        {
+          "id": 3,
+          "text": "まごからのプレゼントだから"
+        },
+        {
+          "id": 4,
+          "text": "自分で作った物だから"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の人と男の人が話しています。男の人はどうしてこの帽子が気に気に入っていると言っていますか。女:あ、佐藤さん、こんにちは。 男:こんにちは。 女:その毛糸の帽子、暖かそうですね。さてれいな色。 男:ありがとうございます。色はまあちょっと派手すぎるかなとも思うんですけどね。最近毎日こればかりで。 女:お似合いですよ。若々しくて。手作りみたいですけど、お孫さんかどなたかからの贈り物ですか。 男:あ、はずかしいんですが、これ、わたしのはじめての作品なんです。かなり苦戦しましたけど、それだけに愛着もわきましたね。暖かいかって聞かれると、まあそうでもないんですけどね。 女:うーん、器用ですね。 男:いいえ、そんなことないですよ。 男の人はどうしてこの帽子が気にいっていると言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1jJSBBVo0g3Zqb-sinNzW9iI6OtN7FSvv/preview",
+        "audio_drive_id": "1jJSBBVo0g3Zqb-sinNzW9iI6OtN7FSvv"
+      }
+    },
+    {
+      "id": "n2_201507_p4_q08",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "大学の食堂"
+        },
+        {
+          "id": 2,
+          "text": "大学の前のきっさてん"
+        },
+        {
+          "id": 3,
+          "text": "大学の教室"
+        },
+        {
+          "id": 4,
+          "text": "駅の近くの貸し会議室"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 男の学生と女の学生がサークルの打ち合わせについて話しています。来週の打ち合わせはどこでしますか。 男:ねえ、来週夏の合宿の打ち合わせ、あるよね。大学の食堂でするんだったよね。みんなで6人だっけ。 女:うん、そうだよ。 男:あそこ、うるさすぎない?大学の正門の前にある喫茶店に変えようよ。あっちのほうが静かでいいと思うなあ。 女:あそこは他にお客さんもいるし、長い時間は居づらいような気がするなあ。 男:そっか。じゃ、大学の教室は?今年から学生でも借りられるようになったんじゃなかった? 女:うん、でも教室を使うには二週間前までに大学に申請書ださなきゃいけないんだよ。 男:ああ、そうなんだ。あ、そういえば、駅の近くに貸し会議室っていうのがあって、学生でも使えるらしいよ。ただ有料だからなあ。 女:場所かえるとなると、みんなに連絡しなきゃいけなくなるし、多少ざわざわしてるのは我慢するしかないんじゃない? 男: うん、そうだね、わかった。 来週の打ち合わせはどこでしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1jJSBBVo0g3Zqb-sinNzW9iI6OtN7FSvv/preview",
+        "audio_drive_id": "1jJSBBVo0g3Zqb-sinNzW9iI6OtN7FSvv"
+      }
+    },
+    {
+      "id": "n2_201507_p4_q09",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "前の会社でかいごに関する仕事をしたこと"
+        },
+        {
+          "id": 2,
+          "text": "かいごに関するテレビドラマを見たこと"
+        },
+        {
+          "id": 3,
+          "text": "けがをした家族のかいごをしたこと"
+        },
+        {
+          "id": 4,
+          "text": "知り合いからかいごについて話を聞いたこと"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 介護施設で、女の職員と男の職員が話しています。男の職員が介護に関心を持ったきっかけは何ですか。 女:吉田さん、吉田さんって、前は IT 企業に勤めてたんでしょう。いまやってる介護の仕事には、以前から興味あったの? 男:あー、自分がこの仕事につくなんて、考えたこともなかったよ。まえの会社では介護に関連したシステム開発の仕事もあったけど、ぼくはべつの分野の担当だったし。女:うーん? 男:2年くらいまえ、うちでなんとなくテレビを見ていたら、たまたま怪我し を家族で世番するって話のドラマやってて。それ見なが なら自分の家族だったらとか、介護についていろいろりえちゃってね。 女:へえ? 男:うん。で、それ以来本とかもパラパラ読んだりして、そのうちに、とうとう転職まで考えるようになったってわけ。 女:そうだったんだ。 男:介護関連の仕事やってた元同僚とは転職後もよく会ってて、ふたりで深夜まで話しててもあきないぐらいだから。\nこの仕事、よっぽどあってるんだって思うなあ。 男の職員が介護に関心を持ったきっかけは何ですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1jJSBBVo0g3Zqb-sinNzW9iI6OtN7FSvv/preview",
+        "audio_drive_id": "1jJSBBVo0g3Zqb-sinNzW9iI6OtN7FSvv"
+      }
+    },
+    {
+      "id": "n2_201507_p4_q10",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "小さいころからきょうみを持つ本をあたえる。"
+        },
+        {
+          "id": 2,
+          "text": "小さいころから文字をしっかり教える。"
+        },
+        {
+          "id": 3,
+          "text": "小さいころから絵本を読んでやる。"
+        },
+        {
+          "id": 4,
+          "text": "小さいころから物語の感想を話させる。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで女のアナウンサーと大学の先生が話しています。先生はどうしたら子供が本を読むようになると言っていますか。 女:先生、子供が楽しんで本を読むようになるには、どんなことが必要でしょうか。例えば、小さい時からできることはなにかありますか。 男:そうですね。本に興味がないから本を読まないんだろうと思われがちですが、実は、本を読めない子供が最近増えているんです。 女:あのう、それは文字の習得の問題ですか。男:いいえ、単に文字が読めるか読めないかが問題ではなく、本を楽しむためには、本に出てくる言葉を頭のなかでイメージしていく技術が必要なんですよ。 女:えっと、それはつまり、場面を想像しながら説いということですか。 男:その通りです。で、その技術というのは文字を覚えるよりももっと前の、絵本を読んでもらっているころに身につくんですよ。 女:そうなんですか。 男:ええ、小さい子供に絵本を読んでやるでしょう。そのとき、子供の頭のなかでは、物語を聞きながら絵が動き出すんです。そうやって物語を理解し、楽しんでいる。それが本を読み、楽しむ力になっていくんです。女:そうですか。なるほど。 先生はどうしたら子供が本を読むようになると言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1jJSBBVo0g3Zqb-sinNzW9iI6OtN7FSvv/preview",
+        "audio_drive_id": "1jJSBBVo0g3Zqb-sinNzW9iI6OtN7FSvv"
+      }
+    },
+    {
+      "id": "n2_201507_p4_q11",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 11,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "広告のこうかが出ていないこと"
+        },
+        {
+          "id": 2,
+          "text": "生産が注文に追いついていないこと"
+        },
+        {
+          "id": 3,
+          "text": "原料の価格が高くなったこと"
+        },
+        {
+          "id": 4,
+          "text": "ほかの会社から同じような商品が出たこと"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 食品メーカーで女の社員と課長が話しています。課長は新商品について何が問題だと言っていますか。 女:課長、先月発売した新商品のチョコレート、売れ行きどうですか。 男:ああ、みんなにも報告しようと思っていたところなんだけど、ちょっと困ったことになってね。 女:えっ、どうしたんですか。 男:広告に力を入れたかいもあって、発売直後から売れゆきが好調でね。今の生産体制のままじゃ、対応し切れなくなってしまっているんだよ。 女:そうなんですか。 男:うん。開発の際にこだわった低価格でありながら、高級感のある味っていう点が、消費者に評価されたみたいなんだよ。質の高い原料を安はなく確保するのにはずいぶん苦労したからね。女:そうでしたね。男:ただ、もたもたしているうちに、他社から同じような商品が出されるっていう可能性もあるからね。早く対応を考えないと。女:そうですね。 課長は新商品について何が問題だと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1jJSBBVo0g3Zqb-sinNzW9iI6OtN7FSvv/preview",
+        "audio_drive_id": "1jJSBBVo0g3Zqb-sinNzW9iI6OtN7FSvv"
+      }
+    },
+    {
+      "id": "n2_201512_p4_q06",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ステージをセットする"
+        },
+        {
+          "id": 2,
+          "text": "客席のいすをきれいにする"
+        },
+        {
+          "id": 3,
+          "text": "ちらしを作り直す"
+        },
+        {
+          "id": 4,
+          "text": "部長に開場時間をかくにんする"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話しています。男の人はごのあと何をしますか。 女:イベントの準備どう?あと二日だけど。どこまで進んでる? おすすめします。 男:準備は順調です。見てください。当日町で配るちらしもばっちりです。会場のほうはステージのセットも完了していますし、客席のいすももう並べてたので、あとはそれを拭くだけです。 女:ほこりがすごかったでしょう。最近いす使ってなかったから。 男:はい。 女:あれ、このちらし、開場の時間間違ってた時のってるわ、10時半でじっく \n男:あの、先週部長から指示があって、1時に変更になったんですよ。びっくりした。作り直しかと思いましたよ。 女:ごめん、ごめん。わたし、昨日まで出張に行ってたから、知らなかった。じゃ、引き続き準備、よろしくね。男の人はこのあと何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1NVp1ePsSHLJdXOqSISvjEdON_hr7UIAV/preview",
+        "audio_drive_id": "1NVp1ePsSHLJdXOqSISvjEdON_hr7UIAV"
+      }
+    },
+    {
+      "id": "n2_201512_p4_q07",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "選手時代にしょぞくしていたから"
+        },
+        {
+          "id": 2,
+          "text": "若い選手でチームをこうせいできるから"
+        },
+        {
+          "id": 3,
+          "text": "ベテランの選手が集まっているから"
+        },
+        {
+          "id": 4,
+          "text": "常にゆうしょうをあらそう強いチームだから"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで、アナウンサーがサッカーの監督にインタビューをしています。監督は、どうして今のチームの監督を引き受けたと言っていますか。女:監督、このたび、山下サッカークラブの監督を引き受けられた理由を伺えますか。選手時代に所属していたチームからも誘いがあり、そちらを断って、ということですが。 男:まあ、監督をつとめるのに、慣れ親しんだチームがいいってことはないんでね。理由ですか。うん、監督というのは、若くて将来性のある選手を育てたいという人も多いんだけど、逆にベテラン選手の今ある力を最大限に発揮させて、チーム力アップをはかりたいっていうタイプもいて、\nわたしは後者のほうなんですよ。経験豊富な選手は若い選手を育てる役割も果たしてくれるしね。そういう選手がそろってますよ。このチームは。 女:山下サッカークラブは優勝回数も多い、名門クラブですね。 \n男:ここ数年は優勝争いに加わわっていないんで、今シーズンはチームで団結して優勝を目指します。監督は、どうして今のチームの監督を引き受けたと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1NVp1ePsSHLJdXOqSISvjEdON_hr7UIAV/preview",
+        "audio_drive_id": "1NVp1ePsSHLJdXOqSISvjEdON_hr7UIAV"
+      }
+    },
+    {
+      "id": "n2_201512_p4_q08",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "箱のデザインと飲む回数"
+        },
+        {
+          "id": 2,
+          "text": "箱のデザインと価格"
+        },
+        {
+          "id": 3,
+          "text": "じょうざいの大きさと飲む回数"
+        },
+        {
+          "id": 4,
+          "text": "じょうざいの大きさと価格"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 薬局で、客と店員が話しています。店員はこの薬は以前と比べて、何が変わったと言っていますか。 男:すみません、風邪薬がほしいんですけど、咳が止まらなくて。 女:では、こちらはいかがでしょうか。 \n男: あれ、これ、前に飲んでたのと同じだ。でも、名前はこれだったけど、箱のデザインがちょっと違ったような... 女:ああ、こちらの薬、デザインもそうなんですけど、以前お使いの時は、一日に3回飲まれていたと思いますが、2回でよくなったんです。じょうざいの大きさは変わらず、効き目の持続時間が長くなりまして...男:そうですか。 女:価格のほうは以前のままですね。 男:そうですか。じゃあ、これ、いただきます。 店員はこの薬は以前と比べて、何が変わったと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1NVp1ePsSHLJdXOqSISvjEdON_hr7UIAV/preview",
+        "audio_drive_id": "1NVp1ePsSHLJdXOqSISvjEdON_hr7UIAV"
+      }
+    },
+    {
+      "id": "n2_201512_p4_q09",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "予定していた期間がしゅうりょうしたから"
+        },
+        {
+          "id": 2,
+          "text": "ごみが減ってそうじの必要がなくなったから"
+        },
+        {
+          "id": 3,
+          "text": "ほかの町で活動することになったから"
+        },
+        {
+          "id": 4,
+          "text": "ボランティアが集まらなくなったから"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ある町の清掃活動で、市役所の人がボランティアに話しています。この町での清掃活動を終えるのはどうしてですか。男:皆さん、今日まで町のごみ拾いの清掃活動にご参加いただき、ありがとございました。この活動は当初の計画では、2年の予定でしたが、今回で終了することとなりました。と言いますのは、皆さんの姿を見て、地域の人々の意識も変わり、ごみの量が劇的に減少しまして、この町での役目は果たしたと考えています。いずれまた他の町で清掃活動が行われるということになりましたら、その際は、ボランティアの皆さんにまたぜひお集まりいただき、ご協力お願いしたいと思います。 この町での清掃活動を終えるのは、どうしてですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1NVp1ePsSHLJdXOqSISvjEdON_hr7UIAV/preview",
+        "audio_drive_id": "1NVp1ePsSHLJdXOqSISvjEdON_hr7UIAV"
+      }
+    },
+    {
+      "id": "n2_201512_p4_q10",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "めいぼの順番で組ませる"
+        },
+        {
+          "id": 2,
+          "text": "席が近い人どうしで組ませる"
+        },
+        {
+          "id": 3,
+          "text": "くじを引いて組ませる"
+        },
+        {
+          "id": 4,
+          "text": "仲がいい人どうしで組ませる"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 男の留学生と女の留学生がクラスのグループ分けについて話しています。二人はどうやってグループを作ることにしましたか。男:李さん、来週の日本人学生をクラスに招いての交流会のことだけど、グループに分かれてディスカッションするでしょう。実行委員のぼくと李さんでグループ分けしなくちゃね。 女:うん、クラスを四五人ずつのグループに分けて、各グループに一人日本人に入ってもらおうか。田桜はどうして公の手に人の出なたも回はもしていますよう男:うん、どうやってグループ分けする? 女:ふだんの授業の時は、クラス名薄の順番にそって区切るとか、席が近い人同士とかでグループ分けしてるよね。これまでやってないやり方だと、くじ引きとか、あっ、仲がいい人同士でもいいか。 男:仲がいい人同士でグループを作るより、日ごろあんまりしゃべらない人と組んだほうがおもしろいかもよ、今までと違う方法がいいかと思うんだけど、そうか、くじか。 女:やってみないと、どんなグループになるか分かんないけどね。 男:うん、結果として、仲がいい人同士のグループになるかもしれないけど、それでも名簿順とかより新鮮でいいよね。それでやってみるか。 女:うん。 なんか二人はどうやってグループを作ることにしましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1NVp1ePsSHLJdXOqSISvjEdON_hr7UIAV/preview",
+        "audio_drive_id": "1NVp1ePsSHLJdXOqSISvjEdON_hr7UIAV"
+      }
+    },
+    {
+      "id": "n2_201512_p4_q11",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 11,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "自分のレースがビデオでとられていなかったこと"
+        },
+        {
+          "id": 2,
+          "text": "自分のタイムが間違って記録されていたこと"
+        },
+        {
+          "id": 3,
+          "text": "自分の主張が受け入れられなかったこと"
+        },
+        {
+          "id": 4,
+          "text": "自分の順位が結果発表の後で変えられたこと"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の学生と男の学生が話しています。男の学生は何に対して腹が立ったと言っていますか。 女:昨日、陸上競技会に出て、400メートル走、準優勝だったんだって。すごいじゃない。 男:ああ、でも、ちょっと予選で腹が立つことがあってね。 \n女:どうしたの? 男:予選っていうのは、一度に6人ずつ10 組走って、あっ、つまり全部で 60 人の中からタイムのよかった上位6名が決勝に進めるんだけど。 女:うん。 \n男:ぼくは、予選で走った組の中で1位だったし、タイムもよかったから、決勝に進めるって思ってたんだけど、予選後の結果発表で、上位6 一人が読み上げられた時、ぼく呼ばれなかったんだ。それなのに、予選でぼくと同じ組で2位だった選手がその6名に入ってて。 女:えっ?それどういうこと? 男:おかしいだろう。だから、ビデオ持って、あっ、陸上部のマネージャーがレースを撮影してたからね。それ見せて主張したら、原因調べてくれたんだけど、計測されたタイムを係りの人が用紙に記入するとき、書き間違えたって。 女:へえー 男:こっちは大会のために頑張ってきたのに。ほんとう頭にくるよ。結局、ぼくは予選2位に繰り上げられたんだけどね。はじめに6位って発表された人を後になって予選落ちにはできないってことで、決勝は7人で走ったよ。 女:へえー、まあ、確かに一度発表された後に、あなたは決勝に出られませんっていうんじゃ、かわいそうだしね。\n男の学生は何に対して腹が立ったと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1NVp1ePsSHLJdXOqSISvjEdON_hr7UIAV/preview",
+        "audio_drive_id": "1NVp1ePsSHLJdXOqSISvjEdON_hr7UIAV"
+      }
+    },
+    {
+      "id": "n2_201607_p4_q06",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "気温が低すぎたから"
+        },
+        {
+          "id": 2,
+          "text": "水をやりすぎたから"
+        },
+        {
+          "id": 3,
+          "text": "日光を当てすぎたから"
+        },
+        {
+          "id": 4,
+          "text": "はちを大きいものに変えたから"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 花屋で女の人と店員が話しています。店員はどうして木の元気がなくなったと言っていますか。 女:すみません、あのう、この木と同じものを2か月前にここで買って育ててるんですけど。最近元気がなくて、比較的気温の変化に強くて、世話も簡単だって聞いてたんですが。 男:そうですか。ううん、どうしたんでしょうね。枯れる原因でまず考えられるのは、水のやりすぎによって、根が腐ってしまうことですけど。 女:はい。水はやり過ぎないように注意していましたし、日当たりのいいベランダに常に置くようにしていたんですけど。 男:ああ、おそらくそれですね。この木は暖かい場所を好むんですが、直接日光を長く浴びてしまうと、枯れてしまうこともあるんですよ。 女:ああ、そうなんですか。気をつけなきゃいけませんね。 男:あと、これからの時期、どんどん枝が伸びてくるので、そのときははちを大きいものに変えてください。女:あ、はい、わかりました。 店員はどうして木の元気かなくなったと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1rbJlDfx-qZxdKqFdnSyDspqHqRi_q6eI/preview",
+        "audio_drive_id": "1rbJlDfx-qZxdKqFdnSyDspqHqRi_q6eI"
+      }
+    },
+    {
+      "id": "n2_201607_p4_q07",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "味があっさりしすぎているところ"
+        },
+        {
+          "id": 2,
+          "text": "値段が高いところ」"
+        },
+        {
+          "id": 3,
+          "text": "インテリアがはでなところ"
+        },
+        {
+          "id": 4,
+          "text": "サービスが良くないところ"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の人と男の人が話しています。女の人はレストランのどんなところが気になったと言っていますか。 女:昨日、会社の前にできた新しいパスタの店に行ってきたよ。 男:ああ、そこ、僕は行きたいって思ってたんだ。どうだった。 女:うん、まあ、悪くはなかったけど。ちょっと気になったところもあってね。 男:えっ、一流のレストランで働いてた人がやってるって聞いたけど。 女:うん、あっさりした味付けで、素材の味を生かした上品な料理が多かったよ。決して安くはないけど、まあ、あの味なら、値段も妥当かな。 男:そうか。じゃ、インテリア?外から覗いただけだけど、色使いが独特だよね。 女:うん、雰囲気を出そうとしているのはわかるんだけど、実際中に入ってみると、ちょっと派手すぎて、落ち着かないんだ。店の人の気配りや対応なんかは、さすがだなと思ったけど。 \n女の人はレストランのどんなところが気になったと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1rbJlDfx-qZxdKqFdnSyDspqHqRi_q6eI/preview",
+        "audio_drive_id": "1rbJlDfx-qZxdKqFdnSyDspqHqRi_q6eI"
+      }
+    },
+    {
+      "id": "n2_201607_p4_q08",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "みんなをまとめていくのが苦手だから"
+        },
+        {
+          "id": 2,
+          "text": "しゅうしょくのためのじゅんびが大変だから"
+        },
+        {
+          "id": 3,
+          "text": "卒業前に留学したいから"
+        },
+        {
+          "id": 4,
+          "text": "クラブをやめようと思っているから"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で男の学生と女の学生が話しています。男の学生はどうしてクラブの部長になるのを断りたいと言っていますか。 男:あのう、先輩。先週先輩から、来年部長にならないかってお話いただきましたけど。あれ、やっぱりお断りしたいと思ってるんです。クラブのみんなをまとめていく役割には興味があるんですが。 女:そう。私がやめた後の部長は田中君にお願いしたいなって思ってたんだけど。やっぱり四年生になると、会社を訪問したり、面接を受けたなり、就職活動で大変だよね。男:いいえ、それはほかの四年生も同じだと思うんですけど、実は卒業前にやりたいことがあって。 女:あ、確か留学したいんだっけ。 男:はい、それさえなければ、引き受けたかったんですが。途中で部長をやめることになっても、申し訳ありませんし。すみません。 女:そう。残念だけど、仕方がないね。 男の学生はどうしてクラブの部長になるのを断りたいと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1rbJlDfx-qZxdKqFdnSyDspqHqRi_q6eI/preview",
+        "audio_drive_id": "1rbJlDfx-qZxdKqFdnSyDspqHqRi_q6eI"
+      }
+    },
+    {
+      "id": "n2_201607_p4_q09",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "全体の量は少ないが、野菜がたっぷりのべんとう"
+        },
+        {
+          "id": 2,
+          "text": "全体の量が少なく、見た目の良いべんとう"
+        },
+        {
+          "id": 3,
+          "text": "全体の量が多く、野菜もたぶりのべんとう"
+        },
+        {
+          "id": 4,
+          "text": "全体の量が多く、見た目の良いべんとう"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の人と女の人が話しています。女の人は今回どんな点を重視した弁当をつくろうと考えていますか。男:山本さん、今回のうちの課の新商品のお弁当の企画、山本さんが担当することになったんだって。 女:あ、はい。 男:どんなお弁当を考えてるの。確か前回、うちの課が企画したのはお年寄りをターゲットにした和風手当だったよね。 女:ええ、全体的に量は少なくても、野菜がきちんと取れるって評判ですよね。で、今回のタートを若い人に絞った和風弁当にしてみたいんです。男性にも女性にも喜ばれそうな。 男:いいんじゃない。最近は若い男性も栄養バランスを意識して、野菜がたっぷり入ったお弁当を好む人多いらしいし。 女:はい、でも今回私が考えてるのは、野菜よりむしろ、肉とか魚とかのタンパク質を多めにした、全体的にボリュウムたっぷりの和風弁当なんです。今は女性もバリバリ働いている時代ですから。男:ああ、そう。 女:はい。それに、和食は目で食べるって言うから、ぱっと見た感じも大事ですよね。今回は、この2点を重視したお弁当にしたいんです。 男:なるほどね。 女の人は今回どんな点を重視した弁当をつくろうと考えていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1rbJlDfx-qZxdKqFdnSyDspqHqRi_q6eI/preview",
+        "audio_drive_id": "1rbJlDfx-qZxdKqFdnSyDspqHqRi_q6eI"
+      }
+    },
+    {
+      "id": "n2_201607_p4_q10",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "かんばんや地図が外国語で書かれていないこと"
+        },
+        {
+          "id": 2,
+          "text": "インターネットに接続できる場所が少ないこと"
+        },
+        {
+          "id": 3,
+          "text": "交通機関のシステムが複雑で分かりにくいこと"
+        },
+        {
+          "id": 4,
+          "text": "祭りの回数が少なく、見る機会が少ないこと"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビのニュースでアナウンサーが話しています。緑町を訪れる外国人が満足していないことはなんだと言っていますか。満足していないことです。歴史的な建築物と祭りで有名な緑町が、外国人観光客を対象とした満足度調査の結果を発表しました。看板や地図が外国語で書かれている。 \n無線でインターネットに接続できる場所がある、などの点では、評価を得た一方、電車の乗り換えが複雑であるなど、交通機関のシステムがわかりにくいという否定的な声も聞かれました。来年は五年に一度の祭りが開催されるのです。\n見る機会の少ないこの祭りを目当てに外国人観光客も大勢訪れる見通しで、早急な対応が期待されます。 緑町を訪れる外国人が満足していないことはなんだと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1rbJlDfx-qZxdKqFdnSyDspqHqRi_q6eI/preview",
+        "audio_drive_id": "1rbJlDfx-qZxdKqFdnSyDspqHqRi_q6eI"
+      }
+    },
+    {
+      "id": "n2_201607_p4_q11",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 11,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "全国の大型スーパーではんばいを始めた"
+        },
+        {
+          "id": 2,
+          "text": "特定のちいきで、商品を売る店を増やした"
+        },
+        {
+          "id": 3,
+          "text": "特定のちいき向けに新商品を開発した"
+        },
+        {
+          "id": 4,
+          "text": "特定の期間、商品の値段を下げた"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で先生がある食品会社について話しています。この会社の野菜ジュースの売り上げが伸びた理由はなんですか。この食品メーカーは、数年前まで、野菜ジュースを大型スーパーなどを中心に、全国的に販売していたんですが、売り上げがなかなか伸びなかったんです。そこで、売り上げが好調な地域にターゲットを絞り、商品を販売する店の数を増やしたところ、売り上げが倍近く増加したそうです。これは新商品を開発したり、商品の価格を下げたりするのではなく、売上に関するデータを生かした戦略の一つと言えます。 この会社の野菜ジュースの売り上げが伸びた理由はなんですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1rbJlDfx-qZxdKqFdnSyDspqHqRi_q6eI/preview",
+        "audio_drive_id": "1rbJlDfx-qZxdKqFdnSyDspqHqRi_q6eI"
+      }
+    },
+    {
+      "id": "n2_201712_p4_q06",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ひろった人(ひと)がデパートにとどけてくれた"
+        },
+        {
+          "id": 2,
+          "text": "ひろった人(ひと)が学校(がっこう)に送(おく)ってくれた"
+        },
+        {
+          "id": 3,
+          "text": "ひろった人(ひと)が家(いえ)に送(おく)ってくれた"
+        },
+        {
+          "id": 4,
+          "text": "ひろった人(ひと)が交番(こうばん)にとどけてくれた"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 家で妻と夫が話しています。息子の隆君の帽子は、どのようにして戻ってきましたか。 女:この間産がデパートに行ったとき、小学校の制服の帽子無くしたって言ったでしょう。 男:うん、デパートのサービスカウンターに聞いたけど、見つからなかったんだよね。 \n女:もう諦めてたんだけど、世の中親切な人がいて。ほら、帽子の裏に学校名と名前が書いてあるでしょう。 男:えっ?拾った人がわざわざ学校に持ってきてくれたの? 女:ううん、郵送してくれたんだって。 男:へえ。僕も落し物拾って交番に届けたことはあるけど、そこまでしてくれるなんて。何かお礼しなきゃね。 \n女:それが差出人が書いてないの。「デパートの近くで拾いました。」っていうメモが入ってただけで。 男:そうか。お礼に気を遣わないようにって考えてくれたのかもしれないね。 息子の隆君の帽子は、どのようにして戻ってきましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1txvjqgAaYHJANTp3eYKEn1KTLwqLrKL4/preview",
+        "audio_drive_id": "1txvjqgAaYHJANTp3eYKEn1KTLwqLrKL4"
+      }
+    },
+    {
+      "id": "n2_201712_p4_q07",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "へんきゃく期日(きじつ)がすでに過(す)ぎているから"
+        },
+        {
+          "id": 2,
+          "text": "貸出(かしだし)期間(きかん)内(ない)でのえんちょうが2回目(かいめ)だから"
+        },
+        {
+          "id": 3,
+          "text": "ほかの利用者(りようしゃ)から予約(よやく)が入(はい)っているから"
+        },
+        {
+          "id": 4,
+          "text": "ほかの図書館(としょかん)から取(と)りよせた本(ほん)だから"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 電話で図書館の人と男の人が話しています。男の人はどうして貸出期間の延長ができませんか。 女:はい、北山図書館です。 男:もしもし、あのう、今借りてる本の返却期限の延長ってできますか。 女:はい。返却日を過ぎていなければ、貸出期間中に一度だけ、図書館のカウンターかインタネット上で延長可能です。ただ、ほかの方から予約が入っている本や、ほかの図書館から取り寄せた本は、延長はできませんが。\n男:そうですか。 女:今お手元に図書館のカードをお持ちですか。右上のバーコードの下にあるご利用者番号がお分かりでしたら、延長できるかお調べしますが。 男;あ、お願いします。番号は 255127 です。本のタイトルは「相撲の歴史」です。\n女:あ、今のところ、予約は入っていないんですが、貸出期間が昨日まででした。一度返していただく必要が・・・ 男:え?すみません。うっかりしてて、今日中に返します。 男の人はどうして貸出期間の延長ができませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1txvjqgAaYHJANTp3eYKEn1KTLwqLrKL4/preview",
+        "audio_drive_id": "1txvjqgAaYHJANTp3eYKEn1KTLwqLrKL4"
+      }
+    },
+    {
+      "id": "n2_201712_p4_q08",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ぎじゅつを向上(こうじょう)させるため"
+        },
+        {
+          "id": 2,
+          "text": "気分きぶん)転換(てんかん)をするため"
+        },
+        {
+          "id": 3,
+          "text": "新(あたら)しいことにチャレンジするため"
+        },
+        {
+          "id": 4,
+          "text": "知合(しりあ)いを増(ふ)やすため"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオでアナウンサーが大人の習い事について話しています。調査によると、何のために習い事をしているという答 えが最も多かったですか。\n男:今、大人をターゲットにした習い事が人気で、外国語を始め、楽器、ダンスなど、様々なスクールに通う大人が増えています。今朝の新聞に、「習い事の目的は何か」という調査結果が出ていました。自分の経験から一番多いのは技術の習得だと思ったのですが、「気分転換のた め」が「技術」を上回り、トップでした。この二つに次いで多かったのは、「新しいことへのチャレンジ」という答えで、「知り合いを増やすため」というのも多く、自分の世界を広げたいという気持ちが伺えます。 調査によると、何のために習い事をしているという答えが最も多かったですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1txvjqgAaYHJANTp3eYKEn1KTLwqLrKL4/preview",
+        "audio_drive_id": "1txvjqgAaYHJANTp3eYKEn1KTLwqLrKL4"
+      }
+    },
+    {
+      "id": "n2_201712_p4_q09",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "今流行(いまりゅうこう)している物(もの)がないから"
+        },
+        {
+          "id": 2,
+          "text": "商品(しょうひん)の質(しつ)があまりよくないから"
+        },
+        {
+          "id": 3,
+          "text": "他人(たにん)の着(き)た物(もの)を着(き)たくないから"
+        },
+        {
+          "id": 4,
+          "text": "なくてもいい物(もの)も買(か)ってしまうから"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の学生と男の学生が話しています。女の学生はどうしてリサイクルショップで買い物をしないと言っていますか。 女:おはよう。あ、そのジャケットいいね。 男:加藤さん、おはよう。 これ、リサイクルショップで見つけてれ。千円だよ。安いでしょう。 女:へえ、今の流行とは違うけど、個性的でいいね。\n 男:うん、これ見つけたときは、やったって思ったよ。加藤さんも、古着とか好きそうだよね。その店いいものが揃ってるし、リサイクルとは は思えない品質だから、今度行ってみたら? 女:うん、私、リサイクルショップは行かないんだ。 男:あ、やっぱり、知らない人が着てたもの着るの、抵抗ある? \n女:それはないけど。行くとやすいからって余計なものまで買って後悔するから。以前そういうことが何度もあって、リサイクルショップって、今の流行じゃないけど、今着てもおしゃれなの、いろいろあるでしょう。そういうのを見ると、買わずにはいられなくて。 男:わかる気がする。 女の学生はどうしてリサイクルショップで買い物をしないと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1txvjqgAaYHJANTp3eYKEn1KTLwqLrKL4/preview",
+        "audio_drive_id": "1txvjqgAaYHJANTp3eYKEn1KTLwqLrKL4"
+      }
+    },
+    {
+      "id": "n2_201712_p4_q10",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "仕事(しごと)に集中(しゅうちゅう)できるから、さんせいだ"
+        },
+        {
+          "id": 2,
+          "text": "仕事(しごと)に集中(しゅうちゅう)できないから、反対(はんたい)だ"
+        },
+        {
+          "id": 3,
+          "text": "リラックスこうかが期待(きたい)できるから、さんせいだ"
+        },
+        {
+          "id": 4,
+          "text": "曲(きょく)によってはリラックスできないから、反対(はんたい)だ"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話しています。職場に音楽を流すことについて、男の人はどんな意見を持っていますか。男 の人です。 \n女:ねえ、木村くん、部長に聞いたんだけど、今ね、職場環境の改善策の一つとして、勤務時間中に、オフィスに音楽を流すことが検討されて なるんだって。 男:ああ、職場に音楽を流すと、集中力が上がったり、リラックスできたりして、仕事の能率も上がるって、最近注目されてるよね。 \n女:私は何か考えてる時に、音楽が流れてると集中できないタイプだから、職場でっていうのはどうかと思うけど。それに、曲によっては、むしろリラックスできないものだってあるだろうし。 男:どういう曲かけるんだろうね、リラックス効果があるかは、僕はわかんないけど、とにかくしんとしてると、かえって気が散る方だから、集中できて個人的には大歓迎だなあ。 \n女:そう。じゃ、木村君の仕事の能率もぐんと上がって。 男: ちょっと。そんな期待しないでよ。 職場に音楽を流すことについて、男の人はどんな意見を持っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1txvjqgAaYHJANTp3eYKEn1KTLwqLrKL4/preview",
+        "audio_drive_id": "1txvjqgAaYHJANTp3eYKEn1KTLwqLrKL4"
+      }
+    },
+    {
+      "id": "n2_201712_p4_q11",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 11,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "物事(ものごと)にじゅうなんに対応したいおう)できないところ"
+        },
+        {
+          "id": 2,
+          "text": "自(みずか)ら進(すす)んで動(うご)くことができないところ"
+        },
+        {
+          "id": 3,
+          "text": "自分(じぶん)の意見(いけん)を主張(しゅちょう)しすぎるところ"
+        },
+        {
+          "id": 4,
+          "text": "物事(ものごと)に根気(こんき)強(つよ)く取組(とりく)めないところ"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 就職のための面接で、男の学生が話しています。男の学生はどんなところが自分の短所だと言っていますか。短所です。\n男は:わたしは子供の頃から、クラスやクラブでは、リーダーを支えるような役割を果たしてきました。周囲の声に耳を傾け、物事に柔軟に対応することには自信があります。反面、つい受身になり、主体的に行動したり意見を述べたりということがあまり得意ではないので、その点に気を付け、仕事ではどんなことにも柔軟性を持ちつつ、根気強く取り組んでいきたいと思います。 男の学生はどんなところが自分の短所だと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1txvjqgAaYHJANTp3eYKEn1KTLwqLrKL4/preview",
+        "audio_drive_id": "1txvjqgAaYHJANTp3eYKEn1KTLwqLrKL4"
+      }
+    },
+    {
+      "id": "n2_201812_p4_q06",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "いつもどおり仕事をする"
+        },
+        {
+          "id": 2,
+          "text": "一人でのんびり過ごす"
+        },
+        {
+          "id": 3,
+          "text": "仲間と地球をすくう"
+        },
+        {
+          "id": 4,
+          "text": "大切な人に会いに行く"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 映画を見た後で、女の人と男の人が話しています。男の人は今日が地球最後の日だと言われたら、どうすると言っていますか。男の人です。女:ああ、久しぶりに映画見て面白かった~朝目が覚めて突然今日が地球最後の日だって言われるなんて、主人公は最後まで自分のお店でいつもと変わらずラーメン作り続けたけど...ねえ、高橋君もそういうタイプなんじゃない。職人で、プロ意識高いから、男:いや、そうなったら、もううちで一人のんびりと好きな音楽聞いたり、DVD見たりして、いつもの休日と同じようにしてるよ、仲間と地球をすくうために立ち上がったらかっこいいけど...現実はそうはいかないからね。女:まあ、そうだね。わたしだったら、家族とか友達とか自分の大切な人たちに会いに行って、感謝の気持ちを伝えたいなあ。男:なるほどね。女:ああ、おなかすいたね。なんか食べ行こう。男の人は今日が地球最後の日だと言われたら、どうすると言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1DErKyI0L49gU5nEmwYn9MRbIater1InK/preview",
+        "audio_drive_id": "1DErKyI0L49gU5nEmwYn9MRbIater1InK"
+      }
+    },
+    {
+      "id": "n2_201812_p4_q07",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "仕事にやりがいを感じなかったから"
+        },
+        {
+          "id": 2,
+          "text": "しゅうにゅうに満足できなかったから"
+        },
+        {
+          "id": 3,
+          "text": "体力が続かなかったから。"
+        },
+        {
+          "id": 4,
+          "text": "夜勤をしたくなかったから"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオでアナウンサーが高齢者の介護施設で働く女の人にインタビューをしています。女の人が以前仕事をやめたいと思ったのはどうしてで すか。 アナウンサー: 介護の仕事というと、体力的にも精神的にもハードというイメージがありますが、実際はいかがですか。 女:そうですね。ベッドから体を抱えて車いすに乗せたり、いろいろと大変な仕事なんですが、人のお役に立ててると思うと、やりがいを感じます。 アナウンサー:そうですか。 女:それでも、働き始めたころ、一度だけやめたいと思ったことがあります。やりがいは感じるし、それに生活のためにはしゅうにゅうが必要だっ て頑張ってはきたものの、そのときはもう体力の限界で、 アナウンサー: 介護の仕事は夜勤もありますしね。 女:私は当時夜勤はしてなかったんですけど、それでも...でも、今は経験やスキルによって無駄な動きがなくなったせいか、ずいぶん楽になりまし た。頑張って続けてきて本当によかったと思っています。 女の人が以前仕事をやめたいと思ったのはどうしてですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1DErKyI0L49gU5nEmwYn9MRbIater1InK/preview",
+        "audio_drive_id": "1DErKyI0L49gU5nEmwYn9MRbIater1InK"
+      }
+    },
+    {
+      "id": "n2_201812_p4_q08",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ほかのクラスと教室を変換するから"
+        },
+        {
+          "id": 2,
+          "text": "じゅこうする学生の数が増えたから日。"
+        },
+        {
+          "id": 3,
+          "text": "どうろに面していてうるさいから"
+        },
+        {
+          "id": 4,
+          "text": "教室のせつびに問題があったから"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 授業で先生と学生が話しています。どうして来週から授業が行われる教室が変わりますか。 先生:ええ、この現代文学の授業は今日が初回ですが、二回目の来週の授業から、一階のこの教室ではなく、三階の302の教室で授業を行います。 学生:先生、教室が変更になるんですか。 先生:はい。302で授業をされている先生が足を骨折されたとかで、ほら、この校舎エレベーターがないから階段上るの大変でしょう。この時間一階の教室は全部埋まってて、このクラスと入れ替わることになりました。受講生の数がだいたい同じなのでね。あのう、この教室と同じで302もどうろに面してないので、静かで環境は悪くないですよ。えっと、ただ受講科目の登録変更が来週まで可能なので、この後受講生の数が大幅に増えたり、教室の設備で困ることがあったりしたら、また別の教室に変更するかもしれません。とにかく来週、教室を間違いないように。 どうして来週から授業が行われる教室が変わりますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1DErKyI0L49gU5nEmwYn9MRbIater1InK/preview",
+        "audio_drive_id": "1DErKyI0L49gU5nEmwYn9MRbIater1InK"
+      }
+    },
+    {
+      "id": "n2_201812_p4_q09",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "共通の話題を見付ける"
+        },
+        {
+          "id": 2,
+          "text": "せっきょく的に話しかける"
+        },
+        {
+          "id": 3,
+          "text": "相手の様子をよく観察する"
+        },
+        {
+          "id": 4,
+          "text": "自分をよく見せようとしない"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: コミュニケーションのセミナーで先生が話しています。先生はどのようにしたら、初めて会う人とうまく話せるようにな ったと言っていますか。 私は以前初対面の人と会話をするのが苦手でした。共通の話題を見付ようと、つい余計なことまで聞いてしまったり、せっき、 よく的にと思い、一方的にしゃべりすぎて、後で落ち込んだり、あるとき人に言われたんです。自分のことをどう思われるか意 識しすぎてるから、緊張してあせるんじゃないかって、そのとおりでした。相手によく見られたいという考えを捨てたら、自然 にリラックスして、うまく話せないという悩みから解放されたんです。先生はどのようにしたら、初めて会う人とうまく話せるようになったと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1DErKyI0L49gU5nEmwYn9MRbIater1InK/preview",
+        "audio_drive_id": "1DErKyI0L49gU5nEmwYn9MRbIater1InK"
+      }
+    },
+    {
+      "id": "n2_201812_p4_q10",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "金曜日の 5000円のツアー"
+        },
+        {
+          "id": 2,
+          "text": "金曜日の8000円のツアー"
+        },
+        {
+          "id": 3,
+          "text": "土曜日の 5000円のツアー"
+        },
+        {
+          "id": 4,
+          "text": "土曜日の8000円のツアー"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 男の人と女の人がバスツアーについて話しています。二人はどのツアーに申し込むことにしましたか。男: 金曜日の日帰りバスツアーのことなんだけど、さっき旅行会社に8000円のツアーが空いてるかどうか確認してみたよ。女:ありがとう。どうだった?男:キャンセル待ちだって、5000円のもあってね。それならとれるんだけど。女: 5000円のツアーって、どうなの?男:8000円のツアーとだいたい同じなんだけど、近代美術館の見学がついてないみたい。女:えっ、それが楽しみなのに...それだったら、やっぱりキャンセル待ちでいいから、申し込もう。男:うーん、あのさ、金曜日じゃないと無理かな。土曜日ならまだ空席があるらしいんだけど。女:土曜日か? 友達と約束してるんだよね。日にち変えてほしいって、言いづらいなあ。男: そっか、じゃあ、しかたがないね。君の都合に合わせるよ。女:うん、ありがとう、次はそっちの都合を優先させるから、二人はどのツアーに申し込むことにしましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1DErKyI0L49gU5nEmwYn9MRbIater1InK/preview",
+        "audio_drive_id": "1DErKyI0L49gU5nEmwYn9MRbIater1InK"
+      }
+    },
+    {
+      "id": "n2_201907_p4_q06",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "写真がきれいにいんさつできるから"
+        },
+        {
+          "id": 2,
+          "text": "インクの容量が大きいから"
+        },
+        {
+          "id": 3,
+          "text": "いんさつのスピードが速いから"
+        },
+        {
+          "id": 4,
+          "text": "紙の書籍を電子データにできるから"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 男の人と女の人がプリンターについて話しています。女の人は今使っているプリンターを選んだ理由は何だと言っていますか。 男:中山さん、この間プリンター買ったって言ってたよね、うちのプリンター、急に壊れちゃって、新しいの買わないといけないんだけど、参考までにどうやって決めたのか教えてもらえない?  女:そうだね。最近のプリンターは写真をすごくきれいに印刷できるし、インクの容量も大きいし、すごいなって思った。コピーやファックスの - 機能も付いてたりして、便利になってるし。  男:うん。 女:私が買ったのは印刷スピードが速いっていうのが一番の特徴だったんだけど。私は文字を取り込む機能があるのがいいなあって思ったんだ。 男: 文字を取り込む? 女:うん。紙の書類を電子ファイルとして、パソコンに保存したい時ってあるでしょう。そんな時に便利なんだ。いちいち手で打ち直さなくていいし。 男:えっ、そうなの。すごいね。女の人は今使っているプリンターを選んだ理由は何だと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Tsc7bKBfP37NYXqJ8g33e5coa7jo6Ils/preview",
+        "audio_drive_id": "1Tsc7bKBfP37NYXqJ8g33e5coa7jo6Ils"
+      }
+    },
+    {
+      "id": "n2_201907_p4_q07",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "きかくした商品の売り上げが1位になったこと"
+        },
+        {
+          "id": 2,
+          "text": "じょうしが自由に仕事をさせてくれたこと"
+        },
+        {
+          "id": 3,
+          "text": "きかくした商品を知人がほめてくれたこと"
+        },
+        {
+          "id": 4,
+          "text": "次のきかくへの期待が高いこと"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で、女の人と男の人が話しています。男の人は何が一番うれしいと言っていますか。 女:田中さん、田中さんの企画した新商品、先月の売り上げ1位でしたね。おめでとうございます。 男: たまたまだよ。 女:部長も喜んでらっしゃいましたよ。 男:そう、企画の時から、自由にやらせてもらったからね。実は、この間、大学時代の友人と話してたら、この商品のことをすごくいいねって言ってくれたんだよ。作ってる側からすると、知ってる人からこう言ってもらえるのはどんな言葉よりうれしいよね。これからも頑張らなきゃって 思うよ。  女:よかったですね。次の企画も私たちみんな、期待しています。 男:わー、プレッシャー大きいなあ。男の人は何が一番うれしいと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Tsc7bKBfP37NYXqJ8g33e5coa7jo6Ils/preview",
+        "audio_drive_id": "1Tsc7bKBfP37NYXqJ8g33e5coa7jo6Ils"
+      }
+    },
+    {
+      "id": "n2_201907_p4_q08",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "この教室でボランティアをしたことがある人"
+        },
+        {
+          "id": 2,
+          "text": "遊びを教えるのが上手な人"
+        },
+        {
+          "id": 3,
+          "text": "子どもの話を聞いてあげられる人"
+        },
+        {
+          "id": 4,
+          "text": "勉強を教えるのが上手な人"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 放課後の子どものための教室で、男の学生と係りの人が話しています。係りの人はどんな人にボランティアに来てほしいと言っていますか。 男:すみません、こちらの教室で夏休みの間のボランティアスタッフを募集しているって聞いたんですが、この教室って、どんなことするんですか。 係りの人:ああ、小学生の子どもたちが放課後、一緒に遊んだり、宿題をしたりするんです。夏休みは、普段より子どもが増えるので、募集してるんですが。ボランティアご希望ですか。 男:興味あるんですが、こういうボランティアやったことないんです。大丈夫でしょうか。 係りの人:経験はないよりあったほうがいいですけど、まあ、子どもって、放っておいても、自分で遊ぶものですからね。遊びを教えたりする必要もないですし、 男:そうですか。 係りの人:それより、子どもの話に耳を傾けてくれる人がいいんです。子どもって自分の話を聞いてもらえたら、それだけでうれしいんですよ。 男:へえ。 係りの人:算数とか国語とか、勉強を教えられる人はほかにもスタッフいますから、よかったら、一度ぜひ教室に来てみてください。  男:はい。ありがとうございます。係りの人はどんな人にボランティアに来てほしいと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Tsc7bKBfP37NYXqJ8g33e5coa7jo6Ils/preview",
+        "audio_drive_id": "1Tsc7bKBfP37NYXqJ8g33e5coa7jo6Ils"
+      }
+    },
+    {
+      "id": "n2_201907_p4_q09",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "店に入るとすぐ話しかけてきたこと"
+        },
+        {
+          "id": 2,
+          "text": "買い物の間ずっとそばにいたこと"
+        },
+        {
+          "id": 3,
+          "text": "言葉遣いが難しかったこと"
+        },
+        {
+          "id": 4,
+          "text": "高い商品をすすめてきたこと"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 日本語のクラスで、留学生が日本での体験についてスピーチをしています。留学生はある店で買い物をしたとき、店員のどんな対応がいやだったと言っていますか。 女: 先日、スニーカーを買いに行きました。店に入るとすぐ、店員さんが声をかけてくれました。それはうれしかったんですが、その後ずっと離れないんです。商品を見ようとするたび、丁寧な言葉で説明してくれましたが、近くにいられると気になって、ゆっくり見られませんでした。私の国では、店員は挨拶はしますが、客が質問した時しか近くには来ないんです。ただ、私の国の場合、高い商品をすすめられることが多いんですが、この店では、そんなことはありませんでした。 留学生はある店で買い物をしたとき、店員のどんな対応がいやだったと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Tsc7bKBfP37NYXqJ8g33e5coa7jo6Ils/preview",
+        "audio_drive_id": "1Tsc7bKBfP37NYXqJ8g33e5coa7jo6Ils"
+      }
+    },
+    {
+      "id": "n2_201907_p4_q10",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "こどものためのきかくを増やす"
+        },
+        {
+          "id": 2,
+          "text": "大人向けのイベントを夜も行う"
+        },
+        {
+          "id": 3,
+          "text": "学習スペースのせつびをよくする"
+        },
+        {
+          "id": 4,
+          "text": "図書館のせんでんのしかたを工夫する"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 図書館で、女の人と男の人が話しています。男の人は図書館へ来る人を増やすために、まずどんなことをしたらいいと言っていますか。 女:ここ数年、うちの図書館を利用する人が減ってきてるんですが、  男:そうだねー。少し前に、子供向けに絵本の読み聞かせの会とか図書館ツアーとかやってみたら、効果があったよね。これから対象を子供以外にも広げていたらどうかな。  女: 大人向けのイベントなら、今までもやってましたよね。  男:うん。ただ、これまでは昼間しかやってなかったでしょう。今度は夜の時間にもやってみるとかこれなら、すぐにできるし、 女:そうですね。 男:うん。とにかくやってみよう。後、将来的には、学習スペースの設備を充実させたり、 女:設備? 男:うん、机や椅子をいいものに変えて、快適にしたり、パソコンを使う人も多くなってるから、コンセントを増やしたり。 女:なるほど。もしそうなったら、積極的に宣伝したいですね。 男: そうだね。 男の人は図書館へ来る人を増やすために、まずどんなことをしたらいいと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1Tsc7bKBfP37NYXqJ8g33e5coa7jo6Ils/preview",
+        "audio_drive_id": "1Tsc7bKBfP37NYXqJ8g33e5coa7jo6Ils"
+      }
+    },
+    {
+      "id": "n2_201912_p4_q06",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "簡単な作業から始める"
+        },
+        {
+          "id": 2,
+          "text": "長期的な計画を立てる"
+        },
+        {
+          "id": 3,
+          "text": "せいこうをイメージする"
+        },
+        {
+          "id": 4,
+          "text": "進み具合を友人と報告し合う"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で、女の学生と男の学生が卒業論文について話しています。男の学生は女の学生にどんな方法を勧めましたか。女:卒業論文もう始めなきゃ間に合わないのに、なかなか取り掛かる気になれなくて、 男: 僕は先月から始めたけど、やっぱり始めるまでに時間かかったよ。とりあえず資料を集めるとか、簡単なことからやってみれば? そうするうちに、だんだん集中してくと思うよ。女:そっか。まずはやるべきことがイメージできるよう、長期的な計画を立ててみようかなと思ってたけど、私の場合、それで満足して終わっちゃいそうだから、そのほうがいいかも。男:去年卒業した先輩からは、いい論文が書けたっていう成功をイメージするといいよってアドバイスを受けたけど、完成まであまりに遠いから、イメージしづらくてね。女:確かにね。なんか相談したらやる気出てきた。少し進んだら報告するから。また相談に乗ってね。男の学生は女の学生にどんな方法を勧めましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1pwbrx6rVH_Ak_cK7D3IKDwmm2jahhDSo/preview",
+        "audio_drive_id": "1pwbrx6rVH_Ak_cK7D3IKDwmm2jahhDSo"
+      }
+    },
+    {
+      "id": "n2_201912_p4_q07",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "専門を生かした仕事ができないから"
+        },
+        {
+          "id": 2,
+          "text": "地方に勤める可能性があるから"
+        },
+        {
+          "id": 3,
+          "text": "会社のふんいきが合わなそうだから"
+        },
+        {
+          "id": 4,
+          "text": "給料が自分の予想より低かったから"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の人と男の人が就職試験の結果について話しています。男の人はどうして合格した会社に入らないと言っていますか。女:先週、就職試験の最終面接だったでしょう。結果、どうだった?男:採用通知もらったよ。でも、辞退することにしたんだ。 女:せっかく合格したのに? 男:うん、自分の専門が生かせそうな会社だったんだけど、入社後三年以内に少なくとも五年は東京じゃなくて、地方の支店に転勤してもらうことになるだろうって、面接で言われて、家庭の事情もあって、東京勤務以外は考えられないんだ。 女:そっか。 男: オフィスを見学したとき、活気があって、雰囲気も自分に合いそうだったから、すごく悩んだんだけど、提示された給料も自分の予想を超えてたしね。結局悩んだ末、辞退することにしたんだ。専門が生かせる仕事はほかにもあると思うから、頑張って探してみるよ。男の人はどうして合格した会社に入らないと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1pwbrx6rVH_Ak_cK7D3IKDwmm2jahhDSo/preview",
+        "audio_drive_id": "1pwbrx6rVH_Ak_cK7D3IKDwmm2jahhDSo"
+      }
+    },
+    {
+      "id": "n2_201912_p4_q08",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "家具がたおれないように固定する"
+        },
+        {
+          "id": 2,
+          "text": "ひなん所までの行き方をかくにんする"
+        },
+        {
+          "id": 3,
+          "text": "非常時のれんらく方法を決める"
+        },
+        {
+          "id": 4,
+          "text": "食べ物と飲み物を十分にたくわえる"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の人と女の人が防災について話しています。女の人は自分のうちでは今後何をする必要があると言っていますか。男: この間、家族で防災センターに見学に行ったんですけど、もしもの時、うちは何も準備ができてないなって思って、災害への備え、何かしてますか。女:うちは本棚とか、冷蔵庫とか家具が倒れないように固定したり、それから、家族で近くの避難所まで安全な行き方を確認しながら行ってみたり、男:防災意識高いですね。女:まあ、そうですね。非常時にどうやって連絡取り合うかも家族で話して決めてありますし、携帯電話がつながりにくくなることがあるって聞いて、男:うちなんて、食料と飲料を常備してるぐらいですよ。女:それも大事ですよ。うちもやってはいるですけど、家族で三日分ぐらいしかなくて、一週間分は置いとかなきゃって思ってるとこです。男:そうですか。うちももう少し家族で意識高めないとなあ。女の人は自分のうちでは今後何をする必要があると言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1pwbrx6rVH_Ak_cK7D3IKDwmm2jahhDSo/preview",
+        "audio_drive_id": "1pwbrx6rVH_Ak_cK7D3IKDwmm2jahhDSo"
+      }
+    },
+    {
+      "id": "n2_201912_p4_q09",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "どう、こうしょうすれば、物が安く買えるか"
+        },
+        {
+          "id": 2,
+          "text": "こうしょうを通して、何が学べるか"
+        },
+        {
+          "id": 3,
+          "text": "理想的なこうしょうとは、どういうものか"
+        },
+        {
+          "id": 4,
+          "text": "どうやって、相手にこうしょうをもとめるか"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の学生と男の学生が話しています。女の学生は交渉について、授業でどんなことを習ったと言っていますか。女:今日、経済学の授業で、交渉について習ったんだ。男:交渉って、自分の希望通りにいくように、相手と話をするあの交渉?買い物で値引きしてもらう時なんかの?女:そう。特に値引き交渉なんかはどうやったらこっちの思い通りになるかって、相手を負かそうとするでしょう。でもね、ちゃんとお互いの利益になるよう歩み寄って、交渉を通して、より高い価値を生み出すっていうが賢い交渉なんだって。男:へえ。女:お互いが得をするようなやり方が望ましいってこと。もちろん互いに譲れない交渉となると、厳しいやり取りが求められると思うけどね。女の学生は交渉について、授業でどんなことを習ったと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1pwbrx6rVH_Ak_cK7D3IKDwmm2jahhDSo/preview",
+        "audio_drive_id": "1pwbrx6rVH_Ak_cK7D3IKDwmm2jahhDSo"
+      }
+    },
+    {
+      "id": "n2_201912_p4_q10",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "より経験をじゅうしする"
+        },
+        {
+          "id": 2,
+          "text": "科学的に研究する。"
+        },
+        {
+          "id": 3,
+          "text": "りえきを追いもとめる"
+        },
+        {
+          "id": 4,
+          "text": "国内の主要産業にする"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: セミナーで専門家が話しています。専門家はサービスについて、どのようにしていく必要があると言っていますか。女:これまで製造業においては、物を作り出す技術、あるいは生産性を高めるための様々な研究が進められてきました。一方、サービスについてはどうでしょう。今だ経験や勘に頼るところが大きく、例えば、サービスの質と価格の関係をデータから分析したり、効果を測定し評価するなど、科学的なアプローチによる研究が十分に行われてきたとは言えません。サービス業は国内で労働者の6割が従事し、大きな利益を生んでいる重要な産業なのですから、その必要性を強く感じるわけです。専門家はサービスについて、どのようにしていく必要があると言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1pwbrx6rVH_Ak_cK7D3IKDwmm2jahhDSo/preview",
+        "audio_drive_id": "1pwbrx6rVH_Ak_cK7D3IKDwmm2jahhDSo"
+      }
+    },
+    {
+      "id": "n2_202012_p4_q06",
+      "level": "N2",
+      "exam_id": "202012",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "来客が増えたから"
+        },
+        {
+          "id": 2,
+          "text": "運動が足りないから"
+        },
+        {
+          "id": 3,
+          "text": "えさが足りないから"
+        },
+        {
+          "id": 4,
+          "text": "生活かんきょうが変わったから"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 動物病院で女の人と医者が話しています。\n医者は女の人の犬が最近よく吠える理由は何だと言っていますか。女: 先生、最近うちの犬がよく吠えて困るんです。知らない人がうちに来たときに吠えるのはわかるんですが、そうじゃなくても、何かよく吠えていて......男: ああ、それは、犬の無駄吠えと呼ばれるものです。ただ、犬は決して無駄に吠えているわけじゃないので、何か原因があると思います。何かありませんか。女: そうですね......\n男: 例えば、運動が足りないので散歩に行きたいとか、餌が足りない\nとか......女: うーん、毎日散歩していますし、餌も充分にやってます、最近引っ越したんですが、引っ越す前は、こんなことなかったんです。男: ああ、そうですか。では、しばらく様子を見てあげてください、新しいところに慣れれば、自然と吠えなくなると思いますよ。医者は女の人の犬が最近よく吠える理由は何だと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1gpyk4NNn666ZZHB8iyxNdD7VKXsbp5Of/preview",
+        "audio_drive_id": "1gpyk4NNn666ZZHB8iyxNdD7VKXsbp5Of"
+      }
+    },
+    {
+      "id": "n2_202012_p4_q07",
+      "level": "N2",
+      "exam_id": "202012",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "おいしいおかしが食べられるから"
+        },
+        {
+          "id": 2,
+          "text": "さまざまな世代の人と知り合えるから"
+        },
+        {
+          "id": 3,
+          "text": "れいぎが学べるから"
+        },
+        {
+          "id": 4,
+          "text": "着物を着ることができるから"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で、女の学生と男の学生が話しています。女の学生はどうして茶道クラブに入ると言っていますか。 女: 私ね、大学の茶道クラブに入ることにしたんだ。 男: お目当てはお茶を飲みながら食べるおいしいお菓子? 女: 違う違う。茶道クラブにはね、大学生だけじゃなくて、子供から大人まで習いに来てるみたいで...... 男: へえ...... 女: いろいろな年代の人と交流できるのが魅力なんだ。 男: そういう機会はめったにないよね。それに、茶道なら礼儀も学べるし、おもしろそうだね。 女: じゃ、来週行くから、一緒に行ってみる? 着物を着てくる人もいるみたいだけと、普段着でいいんだって。 男: じゃ、行ってみようかな。 女の学生はどうして茶道クラブに入ると言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1gpyk4NNn666ZZHB8iyxNdD7VKXsbp5Of/preview",
+        "audio_drive_id": "1gpyk4NNn666ZZHB8iyxNdD7VKXsbp5Of"
+      }
+    },
+    {
+      "id": "n2_202012_p4_q08",
+      "level": "N2",
+      "exam_id": "202012",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "野菜の種類を変えたほうがいい"
+        },
+        {
+          "id": 2,
+          "text": "ドレッシングの味を変えたほうがいい"
+        },
+        {
+          "id": 3,
+          "text": "入れる肉の量を増やしたほうがいい。"
+        },
+        {
+          "id": 4,
+          "text": "値段を少し安くしたほうがいい"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: レストランで、女の人と店長が話しています。\n店長はサラダについて、どんなアドバイスをしていますか。\n 女: 店長、この前話してた新しいランチメニューのサラダを作ってみたんですが、どうでしょうか。 男: ああ、サラダだけで満足できるっていう、あれね。珍しい野菜が入って。色もきれいで夏らしいね。 女: ドレッシングの味も夏向きのさっぱりとしたものにしてみたんですが、ちょっと召し上がてみてください。 男: うん。いいんじゃない。ただ、この一皿だけではちょっ と量が少なくないかなぁ。サラダに入ってる肉の量を増やし て食べ応えがあるようにしたら。女: でもそうすると、値段をもう少し上げないと.... 男: うーん、そうだね。でも、ボリュームがあっておいしけ れば、少しくらい高くても大丈夫だと思う。 女: 分かりました。 店長はサラダについて、どんなアドバイスをしていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1gpyk4NNn666ZZHB8iyxNdD7VKXsbp5Of/preview",
+        "audio_drive_id": "1gpyk4NNn666ZZHB8iyxNdD7VKXsbp5Of"
+      }
+    },
+    {
+      "id": "n2_202012_p4_q09",
+      "level": "N2",
+      "exam_id": "202012",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "歩いて行く。"
+        },
+        {
+          "id": 2,
+          "text": "バスに乗って行く"
+        },
+        {
+          "id": 3,
+          "text": "地下鉄で南駅へ行き、そこから歩く"
+        },
+        {
+          "id": 4,
+          "text": "地下鉄で南駅へ行き、そこからバスに乗る"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 電話で、男の人と女の人が話しています。\n女の人は山田駅から学校までどうやって行けばいいと言っていますか。 男: はい、川の専門学校です。 女: すみません、今日そちらの学校の写真展に伺いたいんですが、行き方がよく分からなくて、教えていただけますか。 今地下鉄の山田駅にいます。 \n男: あ、山田駅は第一キャンパスの最寄り駅なんです。写真展は第二\nキャンパスの方です。 女: えっ、そうなんですか? \n男: 案内が分かりにくくて申し訳ありません。山田駅からですと、かなり\n歩くことになりますので、隣の南駅からバスでお越しいただくのが\n便利です。南駅からスポーツセンター行きというバスが出ております\nので、そちらのバスに乗って、 川の専門学校前で降りると目の前です。 女: スポーツセンター行きですね。 男: はい、南駅から10分ほどでつきます。山田駅からはバ スが出ていませんので..... 女: 分かりました。 男の人は山田駅から学校までどうやって行けばいいと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1gpyk4NNn666ZZHB8iyxNdD7VKXsbp5Of/preview",
+        "audio_drive_id": "1gpyk4NNn666ZZHB8iyxNdD7VKXsbp5Of"
+      }
+    },
+    {
+      "id": "n2_202012_p4_q10",
+      "level": "N2",
+      "exam_id": "202012",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "せんしんてきなゆたかさを味わえるから"
+        },
+        {
+          "id": 2,
+          "text": "のうぎょうの経験がなくても始められるから"
+        },
+        {
+          "id": 3,
+          "text": "じちたいのしえん制度があるから"
+        },
+        {
+          "id": 4,
+          "text": "のうぎょうしどうが受けられるから"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で、先生が話しています。\n先生は農業を行う若者が増えた理由は何だと言っていますか。 \n女: 農業といえば、以前は辛い仕事と思われ、働き手が減っていました。ところが、最近は農業に就く若者が増えています。これは土に触れ、自分の作ったものを食べる生活に都会では味わえない、精神的豊\nかさがあるからです。このような若者の中には、農業の経験がない人も見られ、各自治体は彼らを支援する制度や農業指導体制を検討し始めています。 先生は農業を行う若者が増えた理由は何だと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1gpyk4NNn666ZZHB8iyxNdD7VKXsbp5Of/preview",
+        "audio_drive_id": "1gpyk4NNn666ZZHB8iyxNdD7VKXsbp5Of"
+      }
+    },
+    {
+      "id": "n2_202012_p4_q11",
+      "level": "N2",
+      "exam_id": "202012",
+      "order": 11,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "作家に面白いアイディアをていあんすること"
+        },
+        {
+          "id": 2,
+          "text": "作家に読者の立場からの意見を伝えること"
+        },
+        {
+          "id": 3,
+          "text": "さまざまな分野の人と付き合うこと"
+        },
+        {
+          "id": 4,
+          "text": "さまざまな情報を集めること"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の学生と男の人が話しています。\n男の人は本の編集者として重要なことは何だと言っていますか。 女: 先輩、出版社で編集のお仕事されているんですよね。 男: うん、本の編集をしているんだけど。担当してる作家に原稿を\n依頼したり、作品の参考になりそうな情報を集めて提供しているんだ。 女: 作家の方とやり取りするんですね。私も、実は、興味があるんですけど、編集者としてどんなことが大切ですか。 男: うん、作家に作品についての意見を伝えたりすることかな...女:  アイディアを提案したりするんですか。 男:  いや、そういうんじゃなくて。作品をよくするためには、読者としての視点も必要だから、原稿を読むたびに、それを伝えるっていうことなんだ。 女: それには、いろんな知識や経験も必要ですよね。 男: まあ、僕も一応さまざまな分野の人と付き合ったり、雑誌や本で情報収集したりはしてるけど...でも、一般の読者 はそんなに知識や経験の豊富な人ばかりじゃないからね。そこはそんなに気にしなくてもいいかな。 女: そうですか...男の人は本の編集者として重要なことは何だと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1gpyk4NNn666ZZHB8iyxNdD7VKXsbp5Of/preview",
+        "audio_drive_id": "1gpyk4NNn666ZZHB8iyxNdD7VKXsbp5Of"
+      }
+    },
+    {
+      "id": "n2_202107_p4_q06",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "あしたの午前中"
+        },
+        {
+          "id": 2,
+          "text": "あしたの夜"
+        },
+        {
+          "id": 3,
+          "text": "あさっての午前中"
+        },
+        {
+          "id": 4,
+          "text": "あさっての夜"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 郵便局で女の人が荷物を送ろうとしています。荷物はいつ届く予定ですか。女:これ明日までに届きますか。男:ちょっとお待ちください。あぁ、明日は無理ですね。女:じゃあ、あさってになるの。食べ物なんですけど、困ったなぁ。仕方がないわね。男:すみません。あの、時間の指定はどうされますか。一番早いのは午前中ですけど。女:じゃあ、早いほうがいいんで、それでお願いします。男:はい。午前中ですね。女: あ、待って。留守にしているかもしれないし、やっぱり夜八時以降で。男:はい。荷物はいつ届く予定ですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/13eM04FnJBVzsGJt_Td3G5GI2It2v8O-3/preview",
+        "audio_drive_id": "13eM04FnJBVzsGJt_Td3G5GI2It2v8O-3"
+      }
+    },
+    {
+      "id": "n2_202107_p4_q07",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ぎじゅつてきにすぐれた選手が多かったから"
+        },
+        {
+          "id": 2,
+          "text": "選手の体力が上回っていたから"
+        },
+        {
+          "id": 3,
+          "text": "選手がかんとくの指示をよく聞いたから"
+        },
+        {
+          "id": 4,
+          "text": "かんとくのはんだんが適切だったから"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーと男の人がサッカーの試合にいついて話しています。男の人はチームグリーンが勝った理由は何だと言っていますか。アナウンサー:解説の山田さん、今日の試合ご覧になってどんな感想をお持ちですか。男:そうですね、試合前はチームブルーに技術的に優れた選手が多くて楽な試合だろうと思われてたのですが、意外でした。選手一人ひとりの体力の差が出ましたね。アナウンサー:そうですか。チームグリーンは監督が盛んにベンチから指示を出してましたが、それはいかがでしょうか。男:試合が始まったら選手自身の判断が大事なんです。監督の声はほとんど聞こえないんですよ。アナウンサー:そうですか。男:これはどのチームでも言えることです。今日は蒸し暑くてチームブルーは途中から足が止まってしまいましたが、チームグリーンは最後まで運動量が落ちませんでした。アナウンサー:なるほど。それが勝敗を分けたんですね。男:えぇ、そういうわけです。男の人はチームグリーンが勝った理由は何だと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/13eM04FnJBVzsGJt_Td3G5GI2It2v8O-3/preview",
+        "audio_drive_id": "13eM04FnJBVzsGJt_Td3G5GI2It2v8O-3"
+      }
+    },
+    {
+      "id": "n2_202107_p4_q08",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "好きな曜日に自由に参加できるところ"
+        },
+        {
+          "id": 2,
+          "text": "文法の説明が上手な先生がいるところ"
+        },
+        {
+          "id": 3,
+          "text": "実用的な日本語が学べるところ"
+        },
+        {
+          "id": 4,
+          "text": "参加者が全員仲がいいところ"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の人と男の人が地域の日本語教室について話しています。男の人はこの教室のどんなところがいいと言っていますか。女:リーさん、日本語、前よりスラスラ話せるようになったね。男:ありがとう。最近週に一回仕事が終わってから日本語教室に通ってるんだ。女:そうなんだ。男:仕事が忙しい時もあるから都合のいい日が選べたらいいんだけど、曜日が決まってて。その点はちょっとね。でもいい教室だよ。女:へぇ。先生、教え方うまいの。男:あ、教室って言っても先生に日本語の文法とか言葉とかを習うんじゃないんだ。女:え、どういうこと男:んー、イベントの計画や準備を通して日本語を使ってみるっていう教室なんだ。例えば来月はみんなでバーベキューに行くんだけど、どこに行くか相談したり予約したり、そういうのを自分たちでやるんだよ。だから、実際に使う表現が覚えられるんだ。女:へえ、面白そう。男:他の参加者の言い方を聞いて学ぶことも多いよ。参加者には色んな人がいるから、中にはあまり気が合わない人もいるんだけどね。女:そうなんだ。男の人はこの教室のどんなところがいいと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/13eM04FnJBVzsGJt_Td3G5GI2It2v8O-3/preview",
+        "audio_drive_id": "13eM04FnJBVzsGJt_Td3G5GI2It2v8O-3"
+      }
+    },
+    {
+      "id": "n2_202107_p4_q09",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "きんむちが自宅から遠いから"
+        },
+        {
+          "id": 2,
+          "text": "仕事の内容がきぼうと違ったから"
+        },
+        {
+          "id": 3,
+          "text": "車の運転めんきょを持っていないから"
+        },
+        {
+          "id": 4,
+          "text": "きんむびがきぼうと合わないから"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の人がスーパーの求人のチラシを見て、電話しています。女の人はどうして応募しないことにしましたか。男:はい、スーパー山田、求人受付です。女:求人のチラシを見てお電話したんですが、桜店のレジのアルバイトはまだ募集していますか。男:えーと、実は桜店はすでに採用が決まりまして、募集を終了いたしました。同じ市内の南店でも募集していますが、そちらはいかがでしょうか。仕事はレジの他に車での配達もお願いすることになんですが。女:そうですか。桜店はうちから近いのでお電話したんですが、南店だとちょっと遠いけど、何とかなるかなぁ。仕事はレジでも配達でもいいんですが。男:自動車の免許は持ってますか。女:トラックとかではなく普通乗用車の免許ですが。男:それで大丈夫です。それと南店は主に週末勤務となりますが。女:勤務日はその方がありがたいですが。んー、ただやっぱりもともと通いやすい場所で探していたので。すみません、今回はやめておきます。男:そうですか。またご縁があれば、よろしくお願いします。女の人はどうして応募しないことにしましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/13eM04FnJBVzsGJt_Td3G5GI2It2v8O-3/preview",
+        "audio_drive_id": "13eM04FnJBVzsGJt_Td3G5GI2It2v8O-3"
+      }
+    },
+    {
+      "id": "n2_202107_p4_q10",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "午前中は晴れるが、 午後から曇る"
+        },
+        {
+          "id": 2,
+          "text": "午前中は晴れるが、 午後から雨が降る"
+        },
+        {
+          "id": 3,
+          "text": "午前中は曇りで、午後から雨が降る"
+        },
+        {
+          "id": 4,
+          "text": "朝から雨が降り、 夕方から大雨になる"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでアナウンサーが話しています。明日の東京の天気はどうなると言っていますか。明日です。アナウンサー:今日、木曜日の東京は雲一つない爽やかなお天気となっていますが、明日の 午前中までとなりそうです。現在、南の海上に熱帯低気圧が発生しています。この影響で週 末は荒れた天気となるでしょう。東京は明日の午後から曇りとなり、明後日は朝から雨が降ったり止んだりの天気となる見込みで、夕方には大雨に変わるでしょう。明日の東京の天気はどうなるといっていますか"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/13eM04FnJBVzsGJt_Td3G5GI2It2v8O-3/preview",
+        "audio_drive_id": "13eM04FnJBVzsGJt_Td3G5GI2It2v8O-3"
+      }
+    },
+    {
+      "id": "n2_202107_p4_q11",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 11,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "2階でストーブの火が燃え出したこと"
+        },
+        {
+          "id": 2,
+          "text": "台所でストーブの火が燃え出したこと"
+        },
+        {
+          "id": 3,
+          "text": "台所のカーテンにストーブの火が燃え移ったこと"
+        },
+        {
+          "id": 4,
+          "text": "居間のカーテンにストーブの火が燃え移ったこと。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 火事の現場でアナウンサーが話しています。火事の原因は何ですか。アナウンサー:こちら、昨夜火事がありました現場です。台所の窓が黒く焦げて、2階の部屋のガラスも割れています。この家には子供二人と両親の、四人が住んでいました。逃げる時に母親が軽い火傷を負い、近くの病院で手当てを受けています。現在火事の原因を調査中ですが、1階の居間と台所が一番ひどく燃えています。居間に置いてあったストーブにカーテンが触れ、火がつき、燃えたものと思われます。火事の原因は何ですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/13eM04FnJBVzsGJt_Td3G5GI2It2v8O-3/preview",
+        "audio_drive_id": "13eM04FnJBVzsGJt_Td3G5GI2It2v8O-3"
+      }
+    },
+    {
+      "id": "n2_202112_p4_q06",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "おいしい野菜を食べたいから"
+        },
+        {
+          "id": 2,
+          "text": "家で作る方が安心だから"
+        },
+        {
+          "id": 3,
+          "text": "せつやくしたいから"
+        },
+        {
+          "id": 4,
+          "text": "こどもが育てたいと言ったから"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の人と男の人が話しています。男の人がうちでトマトを育てているのはどうしてですか。女:これ、な~に?男:トマトだよ。最近作り始めたんだ。女:ええ~、おいしそうねえ。でも、どうして?農薬とか心配だから?男:そうだね。外で買う野菜はたくさん農薬がかかってるから、うちで作ったほうが安心だって言う人も多いよね。でも、まあ、ぼくはあまり気にしてないんだけど。女:へえ~、じゃあ、家計の節約?男:はははは、これぐらいじゃ、節約にならないよ。これは、息子がなにか野菜を作りたいって言って、やってるんだ。女:へえ~、たしか小学生だよね。すごいね。男の人がうちでトマトを育てているのはどうしてですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ufv-LJHWn-0f_add8Ba3JkMMybW9amc8/preview",
+        "audio_drive_id": "1ufv-LJHWn-0f_add8Ba3JkMMybW9amc8"
+      }
+    },
+    {
+      "id": "n2_202112_p4_q07",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "夜間の時給が高いから"
+        },
+        {
+          "id": 2,
+          "text": "友人といっしょに働けて楽しいから"
+        },
+        {
+          "id": 3,
+          "text": "自分の都合に合わせて働きやすいから"
+        },
+        {
+          "id": 4,
+          "text": "経験があってなれている仕事だから"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で、女の学生と男の学生が話しています。男の学生はどうしてアルバイト先をレストランに換えたと言っていますか。女:高橋くん、今晩一緒にご飯食べに行かない。男:悪い。夜はレストランでウェイターのバイトなんだ。女:あれ?高橋くん、塾の講師やってるって言ってなかった?男:うん、これから就職の準備で忙しくなるから、今月からバイト換えたんだ。塾は時給もいいし、楽しかったんだけどね。女:塾のシフト、減らしてもらえばよかったんじゃない?男:塾で一緒に働いていた友達にもそう言われたんだけど、塾って、決まった曜日と時間、あけておかなきゃいけないでしょ。面接が入ったり、先輩と会ったりするから、スケジュールが流動的ででも、対応できる方がいいと思って、今のバイト先は、一週間ごとに予定を提出すればいいんだ。女:そっか。新しい仕事だと、覚えることも多くて大変そうだね。男:まあ、これもいい経験だよ。男の学生はどうしてアルバイト先をレストランに換えたと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ufv-LJHWn-0f_add8Ba3JkMMybW9amc8/preview",
+        "audio_drive_id": "1ufv-LJHWn-0f_add8Ba3JkMMybW9amc8"
+      }
+    },
+    {
+      "id": "n2_202112_p4_q08",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "しんらいできるデータを使って書くこと"
+        },
+        {
+          "id": 2,
+          "text": "引用と自分の考えを区別して書くこと"
+        },
+        {
+          "id": 3,
+          "text": "文体をとういつして書くこと"
+        },
+        {
+          "id": 4,
+          "text": "決められた文字数で書くこと"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の日本語のクラスで先生が留学生に話しています。先生はレポートで何ができていない人が多かったと言っていますかこの間書いてもらったレポートを返します。環境問題について自分の考察を書きましたね。引用した資料は、みなさん信頼できるものを使って書けていました。ただ、考察が自分の考えなのか、資料にある文を引用したのかが、曖昧なレポートが多く見られたので、次からはこの点に気をつけましょう。授業で注意した文体の統一については、話し言葉がまざることはなく、書けていました。前回は決められた文字数を超える人がいましたが、今回はみなさん決められた文字数の中でうまくまとめられていました。先生はレポートで何ができていない人が多かったと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ufv-LJHWn-0f_add8Ba3JkMMybW9amc8/preview",
+        "audio_drive_id": "1ufv-LJHWn-0f_add8Ba3JkMMybW9amc8"
+      }
+    },
+    {
+      "id": "n2_202112_p4_q09",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "商品をサイズ別にならべる"
+        },
+        {
+          "id": 2,
+          "text": "商品を色別にならべる"
+        },
+        {
+          "id": 3,
+          "text": "値札のきんがくを高く書き変える"
+        },
+        {
+          "id": 4,
+          "text": "商品を値段の順にならべる"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: フリーマーケットの会場で、女の学生と男の学生が話しています。二人はあした新たに何をすることにしましたか。女:フリーマーケット一日目、お疲れ様。服予想以上に売れたね。男:うん。シャツとかズボンとか、服の種類サイズ別に分けて見やすく並べたのが、よかったんじゃない。女:そうだね。あしたはどうしようか。今日、隣の店が色ごとに分けてたのを見て、見た目きれいだから、あんな並べ方するのもいいかなって思ったんだ。男:うーん、色の種類がそんなにあるわけじゃないし、そこまでしなくていいよ。それより、値段もうすこし高い設定でもよかったかも。女:でも、お客さん喜んでくれてたよ。値札は変えなくていいんじゃない。男:じゃあ、そのままでいいか。そういえば、値段が高いのから安いのまでごちゃごちゃにおいてたのはよくなかったかもしれないね。女:そうだね。サイズ別に分けて、それをさらに値段の順番で並べてみる?お客さんにしたら、そのほうがいいかな。男:じゃ、明日の朝、早めに来て取り掛かろう。二人はあした新たに何をすることにしましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ufv-LJHWn-0f_add8Ba3JkMMybW9amc8/preview",
+        "audio_drive_id": "1ufv-LJHWn-0f_add8Ba3JkMMybW9amc8"
+      }
+    },
+    {
+      "id": "n2_202112_p4_q10",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "コーヒー"
+        },
+        {
+          "id": 2,
+          "text": "花"
+        },
+        {
+          "id": 3,
+          "text": "おかし"
+        },
+        {
+          "id": 4,
+          "text": "ほうせき"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオでアナウンサーが店の紹介をしています。この店で売っている箱には何が入っていますか。ええ、今朝は最近話題になっているお店に来ています。お店に入りますと、まるでカフェのような落ち着いた雰囲気です。店内には、プレゼント用の箱が並んでいます。お菓子が入っていそうな箱や、宝石箱のようなものもあります。私もまさかこの箱に花が入っているとは思いませんでした。カフェのような店ですし、箱にはコーヒーが入っていると思われる方も多いそうです。この店で売っている箱には何が入っていますか"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ufv-LJHWn-0f_add8Ba3JkMMybW9amc8/preview",
+        "audio_drive_id": "1ufv-LJHWn-0f_add8Ba3JkMMybW9amc8"
+      }
+    },
+    {
+      "id": "n2_202112_p4_q11",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 11,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "仲間とサッカーをする"
+        },
+        {
+          "id": 2,
+          "text": "ランニングをして汗を流す"
+        },
+        {
+          "id": 3,
+          "text": "妻とウォーキングをする"
+        },
+        {
+          "id": 4,
+          "text": "家族と旅行に行く"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオで女のアナウンサーと社長が話しています。社長は今どうやってストレスを解消していますか。女:田中社長、経営者という立場は、ストレスが多いと伺いますが、どうやってストレスを解消していらっしゃるんですか。男:そうですね。若い頃は、仲間と一緒にサッカーをして一杯やって、翌朝にはスッキリストレス解消していましたが。女:ああ、サッカーですか。男:最近は、友人がランニングを始めて、体にもいいし、汗も流して、ストレス解消にもなるからって、勧められたんですけど、なかなか...で、毎日一時間ほど歩くことにしてみたんです。女:そうですか。男:家内も一緒に始めたんですよ。体を動かしながら、いろいろ話をするようになって、それがけっこう楽しくてね。たいていの嫌なことは忘れられるんです。今では家族と旅行に行ったときも、旅行先で楽しんでいます。社長は今どうやってストレスを解消していますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ufv-LJHWn-0f_add8Ba3JkMMybW9amc8/preview",
+        "audio_drive_id": "1ufv-LJHWn-0f_add8Ba3JkMMybW9amc8"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q06",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "面接中は明るい顔をするようにする"
+        },
+        {
+          "id": 2,
+          "text": "面接の前にメモを作る"
+        },
+        {
+          "id": 3,
+          "text": "面接の最初にあいさつする"
+        },
+        {
+          "id": 4,
+          "text": "日本人の友達と練習をする"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で、男の留学生と女の留学生が話しています。女の留学生は男の留学生に新しくどんなアドバイスをしましたか。男:ジョーナさんさん、この間、就職の面接試験に相談乗ってくれたんじゃない、なのに面接うまくいかなかったな。女:え、どうしたの男:最初はよかったんだけど、途中面接官の表情が気になり出したら、緊張して口が動かなくなっちゃって、何か他に対策をもらったら、教えてほしいんだけど、ジョーナさん、もう就職試験にいくつ受かっといたな。女:心理学の本で読んだんだけど、表情を意識的に変えると、それに合わせて気分が変えるんだって。だから、無理してでも笑顔で話してみたらどうかな。男:そうなんだ女:表情につられて、気持ちが明るくなって、緊張が解けるかもよ。面接官も笑顔の学生に、怖い顔はできないだろうし。あ、話したいことのメモは作ってから面接に行った?男:うん、メモを作るっていうアドバイス、役に立ったよ。それと、初めにきちんと挨拶するっていうのはちゃんとできたんだけど。女:そう!あ、事前に日本人の友たちとの練習はこれまで通りやってね、そのうえでってことだよ。男:うん、それはわかってる、ありがとう。女の留学生は男の留学生に新しくどんなアドバイスをしましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF/preview",
+        "audio_drive_id": "1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q07",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "音楽の専門学校の先生にすいせんされた"
+        },
+        {
+          "id": 2,
+          "text": "駅前で音楽関係の人に声をかけられた"
+        },
+        {
+          "id": 3,
+          "text": "音楽のじむしょに歌の録音を送った"
+        },
+        {
+          "id": 4,
+          "text": "音楽のコンテストでゆうしょうした"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオでアナウンサーが歌手の人にインタビューしています。女の人はどのようにしてプロの歌手になったと言っていますか?男:優花さんは小さい頃からプロの歌手になりたかったんですか?女:はい、小さい頃から歌手になったのが夢でした。それで、まずは有名な先生がいらっし\nゃる音楽の専門学校に入って、それからプロを目指そうと考えていました。でも泳ぎ、大学あげたほうがいいと言われて、それで大学に通いながら駅前でやっていました。音楽関係の人に声をかけられないかなど期待して、いろいろな音楽事務所に自分の歌を録音したものを起こったりもしていたんです。その頃出た音楽のコンテストに優勝したことから、今の事務所に所属して歌を仕事にすることができました。女の人はどのようにしてプロの歌手になったと言っていますか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF/preview",
+        "audio_drive_id": "1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q08",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "注文が遅れたこと"
+        },
+        {
+          "id": 2,
+          "text": "数を間違って工場にいらいしたこと"
+        },
+        {
+          "id": 3,
+          "text": "問題が起こったときに課長に報告しなかったこと"
+        },
+        {
+          "id": 4,
+          "text": "京都支店の小林部長に相談したこと"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で課長と男の人が話しています、課長は男の人の何が良くなかったと言っていますか?女:木下さんオフィスブレインの土方様から電話があったんだけど、椅子の納品、時間ぎりぎりだったんだって?男:あ、課長すみません、私が数を間違って工場に依頼してしまいました。それで同じ商品を扱っている京都支店に連絡して、なんとか間に合わせました。女:そうだったの、まぁ、ミスは誰でもあるけど、私は聞いてなかったから土方様と話が合わなくて、上司に一言も報告はなかったのはどうかな。男:本当にすみません。なんとかしなくちゃって焦ってしまって。女:そう。京都支店の小林部長には話通ってるの。男:はい、ご相談しました。ご連絡もしました。京都支店から借りていたものは、来週...ので工場から送ってもらうようにしています。女:そう、じゃあ大丈夫そうね。次から気をつけてね男:はい、すみませんでした。課長が男の人の何かよくないと言っていますか"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF/preview",
+        "audio_drive_id": "1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q09",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "おなかがすいたときに食べる"
+        },
+        {
+          "id": 2,
+          "text": "決まった時間に 3 回食べる"
+        },
+        {
+          "id": 3,
+          "text": "手軽で冷たい物を食べる"
+        },
+        {
+          "id": 4,
+          "text": "のどの通りがよい物を食べる"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで医者が話しています。夏の熱い時の食事で大切なことは何だと言っていますか?毎日こう暑い日が続くと、食欲もへたれてしまいますね。お腹がすいたら、食べ物は体が食事を受け付けるリズムが使わないよね。決まった時間に朝昼晩、毎日食べると。私はこのことから熱い夏を健康に過ごすために大切なことだといます。暑いときは手軽で冷たいものや、喉をとときが良いものを好んで食べましですが、そのようなものばかり食べていると、胃腸の働きが弱まってしまいますよ。夏の暑い時の食事で大切なことは何と言っていますか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF/preview",
+        "audio_drive_id": "1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q10",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "さくら駅に取りに行く"
+        },
+        {
+          "id": 2,
+          "text": "森川駅に電話をかける"
+        },
+        {
+          "id": 3,
+          "text": "けいさつしょに問い合わせる"
+        },
+        {
+          "id": 4,
+          "text": "西山駅で宅配便の手続きをする"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 電話で、駅の係りの人と女の人が話しています。女の人は落し物を受け取るまでに、どうしますか?男:はい、さくら駅、落し物センターです。女:すいません、昨日大学から帰る時に、定期券を森川駅で落としてしまったみたいなんですけど、落し物センターのあるそちらが桜駅に連絡してほしいって言われまして、取り合わせ番号は 1904 です。男:わかりました。昨日、17日の金曜日ですね、お調べしますので、少々お待ちください。はい、確かに、こちらに届いております。定期券は貴重品ですので、こちらでは一時的にお預かりするだけで、明日には警察署に落とし物として届けることになってるんですが、本日お越しになれますか?女:え?今日はちょっと。うちから遠いですよね。あの、因みに宅配便で送ってもらうことが可能だと伺ってるんですが。最寄り駅は西山駅ですが、宅配便の手続きできますか?男:はい、可能です。料金は千円程度、お日にちは二日ほどかかりますが、女:そうですが、二日のことにはなんとね。何とか今日中にそちらに伺います。男:承知いたしました。女の人は落し物を受け取るためにどうしますか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF/preview",
+        "audio_drive_id": "1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q11",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 11,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ぼうさいグッズに関心を持つこと"
+        },
+        {
+          "id": 2,
+          "text": "ぼうさいグッズを買いそろえること"
+        },
+        {
+          "id": 3,
+          "text": "ぼうさいグッズを使ってみること"
+        },
+        {
+          "id": 4,
+          "text": "ぼうさいグッズを定期的に見直すこと"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 防災教室で講師が話しています。講師は防災グッズに対して一番大切なことは何だと言っていますか?年々、人々の防災意識は高まっていると思います。非常職や簡易トイレなど、防災グッズにも関心を持つ方が増えているようです。それはとてもいいことですが、防災グッズを買い揃えることが防災だと考える人が多く、普段の暮らしの中で実際に防災グッズを使ってみようと考える人は意外に少ないですね。でも、防災で一番大切なことは、実はこれで、防災グッズを定期的に見直すことは皆さん頭にあるんですが、幸いの際にちゃんと使うことができて、初めて意味があることを忘れずに言ってもらいたいです。講師は防災グッズに関して一番大切なものは何だと言っていますか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF/preview",
+        "audio_drive_id": "1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF"
+      }
+    },
+    {
+      "id": "n2_202212_p4_q06",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "印象的な音楽"
+        },
+        {
+          "id": 2,
+          "text": "美しい海の映像"
+        },
+        {
+          "id": 3,
+          "text": "きぼうが持てるラストシーン"
+        },
+        {
+          "id": 4,
+          "text": "主役の男の子のえんき力"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 男の人と女の人が今見た映画について話しています。女の人はこの映画の何が一番良かったと言っていますか?女の人です。男:ああ、いい映画だったね。女:うん、音楽も映像も、評判通り印象的だった。男:本当、音楽が流れるタイミングもよくて、途中で何度も泣きそうになったよ。それに、夕日が沈む海の映像、綺麗だったなあ。女:うん、綺麗だったね。私、前に原作の小説を読んだけど、最後はあまり希望が持てない感じで終わるんだ。映画は主人公の明るい未来を予感させるような終わり方になっていて、そこが最高だったなあ。男:なるほどね。それに主役の男の子、とても新人とは思えない演技力だったよ。女:うん、彼は、これから人気が出るだろうね。女の人は、この映画の何が一番良かったと言っていますか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1LofLrIdr3Ju_St_g5usfGlHyX--DwFq5/preview",
+        "audio_drive_id": "1LofLrIdr3Ju_St_g5usfGlHyX--DwFq5"
+      }
+    },
+    {
+      "id": "n2_202212_p4_q07",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "毎日運動している人"
+        },
+        {
+          "id": 2,
+          "text": "一日に 6 時間以上寝ている人"
+        },
+        {
+          "id": 3,
+          "text": "毎日 30 分程度動画を見ている人"
+        },
+        {
+          "id": 4,
+          "text": "過去に実験に参加したことがある人"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の授業で、先生が学生に話しています。先生は実験に協力してくれる学生として、どんな人を募集していますか?私の研究室で、来月行う実験に協力してくれる学生を募集しています。今回は、人間の脳と運動機能の関係についての実験です。一日に、少なくとも六時間は睡眠を取っている人のみ参加できます。実験の内容は 30 分程度映像を見て、質問に答えるもので、実験中に走ってもらうようなことはありません。過去に、私の研究室の実験に参加したことがある人でも、参加できますので、是非、ご協力お願いします。先生は実験に協力してくれる学生として、どんな人を募集していますか?一日に、少なくとも六時間は睡眠を取っている人"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1LofLrIdr3Ju_St_g5usfGlHyX--DwFq5/preview",
+        "audio_drive_id": "1LofLrIdr3Ju_St_g5usfGlHyX--DwFq5"
+      }
+    },
+    {
+      "id": "n2_202212_p4_q08",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "会社から行きやすい場所にあるから"
+        },
+        {
+          "id": 2,
+          "text": "ひとクラスの人数が少ないから"
+        },
+        {
+          "id": 3,
+          "text": "じゅぎょう 料が安いから"
+        },
+        {
+          "id": 4,
+          "text": "しかく試験の合格りつが高いから"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で、女の人と男の人が話しています。男の人が、この専門学校を選んだ一番の理由は何ですか?女:佐藤さん、仕事の後、山川IT専門学校に通ってるんだって?男:うん、前から少し関心があったんだけど、Webデザインの知識や技術を身につけられたらいいなって思って。女:そう、私も興味あるんだけど、どうして山川IT専門学校にしたの?会社の帰りに行くにしては、時間がかかるでしょう?男:まあ、もっと通いやすいところとか、いくつか候補あったんだけどね。山川は少人数制のクラスだから、丁寧に指導してもらえると思って。授業料が安いとは言えないんだけど、行く価値はあると思ったんだ。女:へー、何かWeb関係の資格を取るつもり?男:うーん、今はそこまでは考えないけど、資格試験ためのコースもあって、結構合格率も高いみたい。女:そうなんだ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1LofLrIdr3Ju_St_g5usfGlHyX--DwFq5/preview",
+        "audio_drive_id": "1LofLrIdr3Ju_St_g5usfGlHyX--DwFq5"
+      }
+    },
+    {
+      "id": "n2_202212_p4_q09",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "高校でサッカーのコーチとして働く"
+        },
+        {
+          "id": 2,
+          "text": "プロのサッカー選手を目指す"
+        },
+        {
+          "id": 3,
+          "text": "大学でサッカーのしどう法を研究する"
+        },
+        {
+          "id": 4,
+          "text": "子ども向けのサッカー教室を開く"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社の送別会で、男の人が話しています。男の人は会社を辞めて、何をすると言っていますか?男:皆さん、長い間お世話になりました。この会社では、多くのやりがいのある仕事に関わらせていただきました。退職後は、自分が卒業した高校のサッカー部、まあ、何度も全国大会に出でいるような強いチームなんですが、そこで、コーチの仕事をする機会を得ました。ご存じの方もいると思いますが、私、大学までは、サッカーでプロを目指していました。就職してからも、指導者の資格を取ったり、週末にボランティアで地域の子供たちに教えたり、ずっとサッカーに関わってきました。やっぱり自分はサッカーが大好きなんだと思います。これからは、その道で頑張っていきたいと思います。今まで、どうもありがとうございました。男の人は、会社を辞めて何をすると言っていますか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1LofLrIdr3Ju_St_g5usfGlHyX--DwFq5/preview",
+        "audio_drive_id": "1LofLrIdr3Ju_St_g5usfGlHyX--DwFq5"
+      }
+    },
+    {
+      "id": "n2_202212_p4_q10",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "子どもの安全に注意すること"
+        },
+        {
+          "id": 2,
+          "text": "子どもに分かりやすく指示すること"
+        },
+        {
+          "id": 3,
+          "text": "子どもと目の高さを合わせて話すこと"
+        },
+        {
+          "id": 4,
+          "text": "明るく元気にあいさつすること"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 保育園で、保育園の先生と男の実習生が話しています。先生はこの実習生に対して、何に気を付けてほしいと言っていますか?先生:山下さん、今日もお疲れ様でした。二週間の実習も半分終わりましたが、どうですか?実習生:はい、最初の頃よりは、緊張しなくなったと思います。でも、子供が危ない目に会わないように、きちんと気を配れているか、不安です。先生:子供の安全は、一番大切なことですからね。散歩や外で遊ばせる時、山下さんが注意しているのは見ていてわかりますよ。実習生:ありがとうございます。先生:指示を出す時も、子供が理解しやすいように、言い方を考えて話していることがわかります。だからこそ、子供と接する時、もう少し低く屈んで話せたら、いいと思いました。実習生:はい。先生:子供が先生の顔を見上げなくてもいいようにしてみてくださいね。いつも子供や保護者の方に元気に挨拶をしたり、明るく声をかけている姿勢には感心していますよ。続けて頑張ってください。実習生:はい、ご指摘いただいた点に気を付けて頑張ります。先生はこの実習生に対して、何に気を付けてほしいと言っていますか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1LofLrIdr3Ju_St_g5usfGlHyX--DwFq5/preview",
+        "audio_drive_id": "1LofLrIdr3Ju_St_g5usfGlHyX--DwFq5"
+      }
+    },
+    {
+      "id": "n2_202212_p4_q11",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 11,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "販売価値を下げる"
+        },
+        {
+          "id": 2,
+          "text": "そうざいの種類を増やす"
+        },
+        {
+          "id": 3,
+          "text": "宅配サービスを行う"
+        },
+        {
+          "id": 4,
+          "text": "店に置く魚の種類を増やす"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 魚屋で、男の店長と女のアルバイトの人が話しています。お客さんを増やすために、新しく何をすることになりましたか?男:最近、お客さんが少なくなっていて、何とかしたいと思っているんだけど、何かいい案ないかな?女:そうですね。スーパーの方が安いですし、お客さんは向こうに流れちゃいますよね。価格が変えられな\nいとしても、何か考えましょう。男:今、店で魚のフライを惣菜として売ってるけど、焼き魚とか、もっと惣菜の種類を増やしてみようか。それで、いまやっている鮮魚の宅配に加えて、惣菜の宅配もやってみたら、需要あるかな?魚料理は手間がかかって、大変だと思っている若い人もいるだろうし。女:これ以上宅配が増えたら、対応できませんよ。お惣菜も、私一人じゃ、そんなに作れませんし。あの、最近は全国各地に旅行されて、地域のおいしい魚を食べたりしている人も多いので、たまにその魚が置いてないか、聞かれるんです。男:うちの店でまだ扱っていない魚、結構あるよね。今はいろいろな地域のものも、仕入れやすくなってきたから、うちもいろいろ置いてみようか。女:そうしましょう。喜ぶお客さん、多いですよ。お客さんを増やすために、新しく何をすることになりましたか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1LofLrIdr3Ju_St_g5usfGlHyX--DwFq5/preview",
+        "audio_drive_id": "1LofLrIdr3Ju_St_g5usfGlHyX--DwFq5"
+      }
+    },
+    {
+      "id": "n2_202307_p4_q06",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "地域の林業についての講義"
+        },
+        {
+          "id": 2,
+          "text": "山での基本作業の体験"
+        },
+        {
+          "id": 3,
+          "text": "人工呼吸の練習"
+        },
+        {
+          "id": 4,
+          "text": "木材を使った工作"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 男の学生と女の学生が話しています。女の学生が林業のイベントの中で1番興味があるのは何ですか。男:週末、予定ある?前、林業について興味あるって言ってたけど南町の林業センターで林業について学ぶっていうイベントを見つけたから一緒にどうかなと思って。女:うん、行ってみたい。男:これ、パンフレット。地域の林業についての講義とか実際に近くのところで木を切り倒したり、林業の基本作業も体験できるよ。女:実際に木を切ったりする作業ができるってこと?面白そう!あ、人工呼吸の練習もやるんだね。男:うん。林業は危険な作業があるし、安全について学ぶ時間もあるみたいだね。女:へぇ、もしもの時に役立つし、知ってて損はないよね。でも私はやっぱり作業が1番楽しみ。男:うん、僕はこの木材を使ってする工作、やってみたいなあ。女:吉田くん、物づくり好きだよね。女の学生林業のイベントの中で1番興味があるのは何ですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1rJPHPBBdg0XUCzwoKhk47ncOtYIdSTNS/preview",
+        "audio_drive_id": "1rJPHPBBdg0XUCzwoKhk47ncOtYIdSTNS"
+      }
+    },
+    {
+      "id": "n2_202307_p4_q07",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "パンの値段を下げる"
+        },
+        {
+          "id": 2,
+          "text": "閉店時間を早める"
+        },
+        {
+          "id": 3,
+          "text": "ホームページを作る"
+        },
+        {
+          "id": 4,
+          "text": "ちらしに割引券をつける"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: パン屋で店長と店員が話しています。この店では客を増やすためにどうすることにしましたか。男:最近、お客さんの数が減ってきたね。女:近くに新しい店ができたせいでしょうかね。パンも売れ残るようになりましたしね。男:どうにかしないとね。この辺は学生さんが多いからパンの値段を下げたいところだけど、原材料の価格が上がってて厳しいんだよね。女:そうですか。うーん、開店時間を早めて通勤通学の時間に店を開けるようにするとかは?男:そうだね。朝早いとアルバイトを見つけるのが難しいんだよね。女:そういえば、このお店ってホームページありませんよね。もっと宣伝に力を入れたらどうですか?男:うん、その方がいいのかな?前に近所の家にチラシを配った時は割引券を付けたけど、売り上げが伸びなかったんだけど。\n女:あー、まァ、今はおいしいって聞けば、遠くでもお店の情報を検索して買いに行く人多いですし、早速やってみましょうよ。男:そうだね、やってみよう。この店では客を増やすためにどうすることにしましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1rJPHPBBdg0XUCzwoKhk47ncOtYIdSTNS/preview",
+        "audio_drive_id": "1rJPHPBBdg0XUCzwoKhk47ncOtYIdSTNS"
+      }
+    },
+    {
+      "id": "n2_202307_p4_q08",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ほかの保護者と知り合うことができる"
+        },
+        {
+          "id": 2,
+          "text": "ちいきの役に立つことができる"
+        },
+        {
+          "id": 3,
+          "text": "先生たちのことを知ることができる"
+        },
+        {
+          "id": 4,
+          "text": "学校での子供の様子を見ることができる"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 小学生の子供がいる女の人と男の人が話しています。男の人が学校の手伝いを始めた理由は何ですか。女:あ、山本さん。あの、ちょっと伺いたいんですけど保護者として小学校のお手伝いの活動に参加されてますよね。男:ええ。息子が入学した頃、ちょうど仕事以外でも人間関係を広げたいと思っていたから他の保護者の皆さんと知り合えないかと思ってね。女:そうなんですね。先週、桜町のお祭りに行ったんですが、お祭りも小学校の保護者が手伝ったりしているんですね。男:ええ。地域の行事に小学校の保護者も協力するんですよ。地域に関われるのが1番の魅力だとおっしゃる方もいらっしゃいます。あと、学校の先生方のことをよく知ることができていいという方も多いですよ。どうですか?加藤さんも。女:ちょっと興味あるんですけど仕事も忙しいし...。男:短い時間でできる活動もありますよ。前に、学校での子供の様子をもっと知りたいっておっしゃってましたよね。活動に参加するとそういったこともわかりますよ。女:はい、学校での様子は親として1番気になることだし、考えてみようかな。男の人が学校の手伝いを始めた理由は何ですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1rJPHPBBdg0XUCzwoKhk47ncOtYIdSTNS/preview",
+        "audio_drive_id": "1rJPHPBBdg0XUCzwoKhk47ncOtYIdSTNS"
+      }
+    },
+    {
+      "id": "n2_202307_p4_q09",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "様々な値段から選ぶから"
+        },
+        {
+          "id": 2,
+          "text": "古い物でも古さを感じさせないから"
+        },
+        {
+          "id": 3,
+          "text": "帯や小物との組み合わせが楽しめるから"
+        },
+        {
+          "id": 4,
+          "text": "注目を集めることができる"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 男の人と女の人が着物について話しています。女の人はどうして着物に夢中になったと言っていますか。男:着物、似合ってるね。よく着物着てるけど着物って高いんだよね?女:そんなことないよ。これ、全部で1万円ぐらい。今はフリーマーケットとかで昔のものが安く買えるの。古い着物って今のと違って個性的な柄も多いし。男:へぇ。特に古い着物が好きなの?女:うーん、そういうわけじゃないんだけど、新しい着物は学生には高いからね。男:そう、僕も結構興味あるんだけど、ちょっと難しそうで。帯と着物の色の合わせ方とか小物との組み合わせも考えるんだよね?女:うん、最初に着物を買ったお店の人が教えてくれたんだけど、合わせるもので同じ着物とは思えないってくらい印象が変わるんだよ。私、そこから毎日着たいくらい大好きになっちゃった。男:そうなんだ。でも、着物ってやっぱり目立っちゃうよね。ジロジロ見られたりしない?女:それがうれしいって言ってる友達もいるけど私は他の人の目は気にならないんだ。女の人はどうして着物に夢中になったと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1rJPHPBBdg0XUCzwoKhk47ncOtYIdSTNS/preview",
+        "audio_drive_id": "1rJPHPBBdg0XUCzwoKhk47ncOtYIdSTNS"
+      }
+    },
+    {
+      "id": "n2_202307_p4_q10",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ウオーキングコンテストの実施"
+        },
+        {
+          "id": 2,
+          "text": "体操動画の公開"
+        },
+        {
+          "id": 3,
+          "text": "運動用品の支給"
+        },
+        {
+          "id": 4,
+          "text": "食事のアドバイス"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社の会議で課長が話しています。会社で今年度から始める健康のための取り組みは何ですか。今年度から始める取り組みです。\n男:我が社では三年前から社員の健康維持を目的とした取り組みを続けています。今月度は4つの取り組み。1ヶ月に歩いた距離の合計を競う、ウォーキングコンテストの実施、体操動画の公開、運動用品の支給、食事のアドバイスを行い、皆さんの健康を支えます。このうち、歩行距離を競うことは、昨年末の社員へのアンケート結果を受けて新たに採用になりました。食事に運動に、これからも健康第一で頑張りましょう。会社で今年度から始める健康のための取り組みは何ですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1rJPHPBBdg0XUCzwoKhk47ncOtYIdSTNS/preview",
+        "audio_drive_id": "1rJPHPBBdg0XUCzwoKhk47ncOtYIdSTNS"
+      }
+    },
+    {
+      "id": "n2_202307_p4_q11",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 11,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "海の深いところの温度を測ること"
+        },
+        {
+          "id": 2,
+          "text": "海の表面の温度を測る計測器を開発すること"
+        },
+        {
+          "id": 3,
+          "text": "世界各国の協力を得ること"
+        },
+        {
+          "id": 4,
+          "text": "非常に多くのデータを分析すること"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: シンポジウムで大学の先生が共同研究の話をしています。先生はこの研究の中で何が1番難しかったと言っていますか。女:気候の変化を正確に予測するためには海の温度を測ることが大切です。しかも多くの場所\nで海の表面だけでなく、深さ 1000 メートルとか 2000 メートルのところの温度を測る必要があるのです。そのための計測器の開発が非常に難しかったんです。そして、さらに困難だったのはいくつもの国から協力してもらうこと。それが実現して、ようやく世界中のデータを研究のために使えるようになりました。データは膨大な量となり、分析には時間もかかりますが、かなり正確な予測が行われるようになりました。先生はこの研究の中で何が1番難しかったと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1rJPHPBBdg0XUCzwoKhk47ncOtYIdSTNS/preview",
+        "audio_drive_id": "1rJPHPBBdg0XUCzwoKhk47ncOtYIdSTNS"
+      }
+    },
+    {
+      "id": "n2_202312_p4_q06",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "親しみやすい印象をあたえる点"
+        },
+        {
+          "id": 2,
+          "text": "聞き取りやすい声をしている点"
+        },
+        {
+          "id": 3,
+          "text": "しかい箸として番組を進めるのが上手な点"
+        },
+        {
+          "id": 4,
+          "text": "インタビューで相手の話をうまく聞き出す点"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社の昼休みに男の人と女の人があるアナウンサーについて話しています。男の人はこのアナウンサーのどんな点が最もいいと言っていますか。男の人です。男:ねえ、今テレビに映ってるアナウンサー、人気があるよね。女:うん、いつも柔らかい表情で親しみやすい雰囲気を出してるよね。男:うん、それに、声も落ち着いていて、聞き取りやすいって言われてるみたいだね。僕は声や雰囲気って言うよりは討論番組で司会している時の進行の仕方に感心させられるよ。女:そう。この間スポーツ選手にインタビューしてたのを見たけど、その時は選手が答えにくそうで、質問の仕方がどうなのかなぁって思ったんだよね。男:得意不得意があるのかなぁ。僕がよく見る番組ではゲストが言いたい放題言っても、うまい具合に対応してるんだよね。自分が会議なんかで司会するときの参考にしたいと思うことが多いんだ。女:へえ、そうなんだね。男の人はこのアナウンサーのどんな点が最もいいと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/19ZEe1WHtzu9I-Yek6Z3-qyXyDvFGV6B8/preview",
+        "audio_drive_id": "19ZEe1WHtzu9I-Yek6Z3-qyXyDvFGV6B8"
+      }
+    },
+    {
+      "id": "n2_202312_p4_q07",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "会場に駐車場がない点"
+        },
+        {
+          "id": 2,
+          "text": "費用が予算をこえている点"
+        },
+        {
+          "id": 3,
+          "text": "対象者がしぼれていない点"
+        },
+        {
+          "id": 4,
+          "text": "安全面へのたいさくが不十分な点"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: おもちゃの会社で課長と女の人が話しています。女の人の企画は何が問題ですか。課長:森田さん、森田さんが立てた幼児向けの夏休み親子体験のイベントの企画見ました。企画書では会場は駅から近い所にしたんですね。女:はい、駅に近いほうが来やすいと思いまして。\n課長:それはいいんですが、駐車場が・・・、子供連れだと、車で来ようとする人も少なくないと思いますよ。会場周辺に有料駐車場がありますが、駐車場がある施設のほうが参加者の数が増えると思うんです。女:わかりました。あのう、見積もりが少し予算を超えてしまっているのは大丈夫でしょうか。課長:当日に雇うスタッフにかかる費用が高くなっている点ですね。幼児を対象とした企画ですから、安全に実施するために、多少のオーバーは仕方ないと思いますよ。企画の内容自体はいいと思うので、今指摘した点をもう一度検討してください。女:はい、わかりました。女の人の企画は何が問題ですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/19ZEe1WHtzu9I-Yek6Z3-qyXyDvFGV6B8/preview",
+        "audio_drive_id": "19ZEe1WHtzu9I-Yek6Z3-qyXyDvFGV6B8"
+      }
+    },
+    {
+      "id": "n2_202312_p4_q08",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "知り合いの人にゆずる"
+        },
+        {
+          "id": 2,
+          "text": "手を加えて、違う服にする"
+        },
+        {
+          "id": 3,
+          "text": "あみものの材料として使う"
+        },
+        {
+          "id": 4,
+          "text": "リサイクルショップに売る"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで女の人が服のリサイクルについて話しています。女の人は着なくなったシャツをどうしていると言っていますか。皆さんは着なくなったシャツなどをどうしていますか。捨ててしまうのはもったいないですよね。あまり着ていないシャツなどは知り合いに譲れればいいんですけど、サイズや好みが合うとは限りませんよね。子供やペットの服に作り替える方もいると思います。私は紐状に細く切って、クッションのカバーや花瓶の下に敷くものを編むのに使っています。着なくなったシャツをリサイクルショップに持ち込む方もいますが、形を換えて、手元に残しておくのも悪くないですよ。女の人は着なくなったシャツをどうしていると言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/19ZEe1WHtzu9I-Yek6Z3-qyXyDvFGV6B8/preview",
+        "audio_drive_id": "19ZEe1WHtzu9I-Yek6Z3-qyXyDvFGV6B8"
+      }
+    },
+    {
+      "id": "n2_202312_p4_q09",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "写真のような絵が書けること"
+        },
+        {
+          "id": 2,
+          "text": "初心者でも早く上手になること"
+        },
+        {
+          "id": 3,
+          "text": "費用がかからないこと"
+        },
+        {
+          "id": 4,
+          "text": "消しゴムで消して書き直せること"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社の昼休みに男の人と女の人が話しています。男の人は黒い鉛筆だけで絵を描くことのどんな点が一番気に入っていると言っていますか。\n男:最近、鉛筆で絵を描く絵画教室に通い始めたんだあ。黒い鉛筆だけで描くんだよ。女:あ、ポロの人が鉛筆だけで書いた風景の絵見たことある。白黒の写真かと思ったよ。男:まあ、僕みたいな初心者はそうはうまく描けないけどね。道具は鉛筆と消しゴムだけで、費用がかからないから、気軽に始められるって友達に勧められたんだ。女:へえ。でも、黒い鉛筆だけで表現するのって、難しくない?男:うん、確かにね!でも、鉛筆なら繰り返し、書いたり消したりできるでしょう。女:あ、消しゴムで消せるからね。男:それで、他の道具を使って描く絵じゃできないことだよ。自分が納得いくまで何度でも消してやり直せるっていうところが特にいいと思ってるんだ。女:そうなんだ。男の人は黒い鉛筆だけで絵を描くことのどんな点が一番気に入っていると言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/19ZEe1WHtzu9I-Yek6Z3-qyXyDvFGV6B8/preview",
+        "audio_drive_id": "19ZEe1WHtzu9I-Yek6Z3-qyXyDvFGV6B8"
+      }
+    },
+    {
+      "id": "n2_202312_p4_q10",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "アクセサリーを作るため"
+        },
+        {
+          "id": 2,
+          "text": "家具を作るため"
+        },
+        {
+          "id": 3,
+          "text": "貝の研究をするため"
+        },
+        {
+          "id": 4,
+          "text": "かいがんのごみの問題を知らせるため"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオでアナウンサーと男の人が話しています。男の人が海岸に流れて来たものを集めているのはどうしてですか。アナウンサー:今日は最近話題のビーチコーミングの話を伺いに桜海岸に来ています。ビーチコーミングをして10年という中山さんご説明いただけますか。男の人:はい。聞きなれない言葉かもしれませんが、ビーチコーミングとは海岸に流れ着いたものを探して、観察したり、収集したりすることを言います\nアナウンサー:海岸には色々な物を流れてきますよね男の人:そうですね。集めた貝とか、ガラスの破片とかを使って、ペンダントやピアスなんかのアクセサリーを作る人が多いんですよ。私自身は流れてきた木の枝を拾って、テーブルや椅子なんかを作っています。様々な形の物を組み合わせると面白い物ができるんですよ。アナウンサー:そうなんですか。男の人:私の友人は貝の研究者なんですが、研究のためにビーチコーミングで貝を集めています。アナウンサー:研究の対象にもなるんですね。男の人:ええ。また、ペットボトルやプラスチックごみも流れてくるので、海の悲しい現実を実感することもありますね。男の人が海岸に流れて来たものを集めているのはどうしてですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/19ZEe1WHtzu9I-Yek6Z3-qyXyDvFGV6B8/preview",
+        "audio_drive_id": "19ZEe1WHtzu9I-Yek6Z3-qyXyDvFGV6B8"
+      }
+    },
+    {
+      "id": "n2_202312_p4_q11",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 11,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "音がうるさい"
+        },
+        {
+          "id": 2,
+          "text": "じゅうでんに時間がかかる"
+        },
+        {
+          "id": 3,
+          "text": "吸い込むパワーが弱い"
+        },
+        {
+          "id": 4,
+          "text": "対応できる段差が低い"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社の商品開発室でリーダーが掃除機について話しています。この掃除機は他社の製品と比べて、どんな点が問題ですか。昨年発売したロボット掃除機グリンですが、残念ながら売れ行きが今一つです。購入したお客様からは同程度の価格の他社製品と比べて、音が静かで、充電の時間が短く、吸い込むパワーも強いという評価を受けています。しかし、その一方で、他社製品は2センチ以上の段差があっても自動で乗り越えることができるものが多い中、グリンは1センチ以上に対応できず、これが原因で売れ行きが伸び悩んでいると考えられます。その点についてお客様からも不便だとの意見が多く寄せられています。この掃除機は他社の製品と比べて、どんな点が問題ですか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/19ZEe1WHtzu9I-Yek6Z3-qyXyDvFGV6B8/preview",
+        "audio_drive_id": "19ZEe1WHtzu9I-Yek6Z3-qyXyDvFGV6B8"
+      }
+    }
+  ]
+}

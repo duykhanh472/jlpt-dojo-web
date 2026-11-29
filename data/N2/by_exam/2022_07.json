@@ -1,0 +1,3755 @@
+{
+  "level": "N2",
+  "exam_id": "202207",
+  "year": 2022,
+  "month": 7,
+  "title": "Đề thi JLPT N2 07/2022",
+  "total_questions": 101,
+  "questions": [
+    {
+      "id": "n2_202207_p1_q01",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m1",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1. その当時の記憶あんまりない。",
+      "prompt_html": "1. その当時の<u>記憶</u>あんまりない。",
+      "target_word": "記憶",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "きりょく"
+        },
+        {
+          "id": 2,
+          "text": "きよく"
+        },
+        {
+          "id": 3,
+          "text": "きろく"
+        },
+        {
+          "id": 4,
+          "text": "きおく"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q02",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m1",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2. 前田さんがそんなに偉い人だとは知りませんでした。",
+      "prompt_html": "2. 前田さんがそんなに<u>偉い</u>人だとは知りませんでした。",
+      "target_word": "偉い",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "かしこい"
+        },
+        {
+          "id": 2,
+          "text": "えらい"
+        },
+        {
+          "id": 3,
+          "text": "すごい"
+        },
+        {
+          "id": 4,
+          "text": "するどい"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q03",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m1",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3. 私が仕事の話を始めたら、途端に西田さんの機嫌が悪くなった。",
+      "prompt_html": "3. 私が仕事の話を始めたら、<u>途端に</u>西田さんの機嫌が悪くなった。",
+      "target_word": "途端に",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "とたんに"
+        },
+        {
+          "id": 2,
+          "text": "とうたんに"
+        },
+        {
+          "id": 3,
+          "text": "たんとに"
+        },
+        {
+          "id": 4,
+          "text": "たんとうに"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q04",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m1",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4. スピーチ大会の司会を務める。",
+      "prompt_html": "4. スピーチ大会の司会を<u>務める</u>。",
+      "target_word": "務める",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "まとめる"
+        },
+        {
+          "id": 2,
+          "text": "やめる"
+        },
+        {
+          "id": 3,
+          "text": "さだめる"
+        },
+        {
+          "id": 4,
+          "text": "つとめる"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q05",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m1",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5. これは特別な素材で作られているそうだ。",
+      "prompt_html": "5. これは特別な<u>素材</u>で作られているそうだ。",
+      "target_word": "素材",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "そうざい"
+        },
+        {
+          "id": 2,
+          "text": "しょうざい"
+        },
+        {
+          "id": 3,
+          "text": "そざい"
+        },
+        {
+          "id": 4,
+          "text": "しょざい"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q06",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m2",
+      "order": 6,
+      "source_num": 6,
+      "prompt_text": "6. いつのまにか太陽がのぼっていた。",
+      "prompt_html": "6. いつのまにか太陽が<u>のぼって</u>いた。",
+      "target_word": "のぼって",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "去って"
+        },
+        {
+          "id": 2,
+          "text": "至って"
+        },
+        {
+          "id": 3,
+          "text": "昇って"
+        },
+        {
+          "id": 4,
+          "text": "照って"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q07",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m2",
+      "order": 7,
+      "source_num": 7,
+      "prompt_text": "7. すいちょくに栓を引く。",
+      "prompt_html": "7. <u>すいちょく</u>に栓を引く。",
+      "target_word": "すいちょく",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "睡直"
+        },
+        {
+          "id": 2,
+          "text": "直睡"
+        },
+        {
+          "id": 3,
+          "text": "直垂"
+        },
+        {
+          "id": 4,
+          "text": "垂直"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q08",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m2",
+      "order": 8,
+      "source_num": 8,
+      "prompt_text": "8. 研修生を受け入れるためにじゅうきょを確保する必要がある。",
+      "prompt_html": "8. 研修生を受け入れるために<u>じゅうきょ</u>を確保する必要がある。",
+      "target_word": "じゅうきょ",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "住宅"
+        },
+        {
+          "id": 2,
+          "text": "住居"
+        },
+        {
+          "id": 3,
+          "text": "宅住"
+        },
+        {
+          "id": 4,
+          "text": "居住"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q09",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m2",
+      "order": 9,
+      "source_num": 9,
+      "prompt_text": "9. 災害にそなえることはとても大切だ。",
+      "prompt_html": "9. 災害に<u>そなえる</u>ことはとても大切だ。",
+      "target_word": "そなえる",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "備える"
+        },
+        {
+          "id": 2,
+          "text": "準える"
+        },
+        {
+          "id": 3,
+          "text": "整える"
+        },
+        {
+          "id": 4,
+          "text": "控える"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q10",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m2",
+      "order": 10,
+      "source_num": 10,
+      "prompt_text": "10. てんけいてきな例を挙げて説明した。",
+      "prompt_html": "10. <u>てんけいてき</u>な例を挙げて説明した。",
+      "target_word": "てんけいてき",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "点型的"
+        },
+        {
+          "id": 2,
+          "text": "典形的"
+        },
+        {
+          "id": 3,
+          "text": "点形的"
+        },
+        {
+          "id": 4,
+          "text": "典型的"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q11",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m3",
+      "order": 11,
+      "source_num": 11,
+      "prompt_text": "11. ( )分野の人と話すのはいい刺激になる。",
+      "prompt_html": "11. ( )分野の人と話すのはいい刺激になる。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "逆"
+        },
+        {
+          "id": 2,
+          "text": "異"
+        },
+        {
+          "id": 3,
+          "text": "副"
+        },
+        {
+          "id": 4,
+          "text": "裏"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q12",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m3",
+      "order": 12,
+      "source_num": 12,
+      "prompt_text": "12. その店は、よい品物を( ) 価格で売っている。",
+      "prompt_html": "12. その店は、よい品物を( ) 価格で売っている。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "半"
+        },
+        {
+          "id": 2,
+          "text": "安"
+        },
+        {
+          "id": 3,
+          "text": "小"
+        },
+        {
+          "id": 4,
+          "text": "低"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q13",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m3",
+      "order": 13,
+      "source_num": 13,
+      "prompt_text": "13. 運転免許など、顔写真 ( )の身分証明書を見せてください。",
+      "prompt_html": "13. 運転免許など、顔写真 ( )の身分証明書を見せてください。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "足し"
+        },
+        {
+          "id": 2,
+          "text": "載せ"
+        },
+        {
+          "id": 3,
+          "text": "付き"
+        },
+        {
+          "id": 4,
+          "text": "含み"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q14",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m4",
+      "order": 14,
+      "source_num": 14,
+      "prompt_text": "14. 職場環境の問題については、会社と( )の結果、改善してもらえることになった。",
+      "prompt_html": "14. 職場環境の問題については、会社と( )の結果、改善してもらえることになった。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "交渉"
+        },
+        {
+          "id": 2,
+          "text": "授受"
+        },
+        {
+          "id": 3,
+          "text": "通話"
+        },
+        {
+          "id": 4,
+          "text": "出願"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q15",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m4",
+      "order": 15,
+      "source_num": 15,
+      "prompt_text": "15. この企画を成功させるには、いくつもの課題を( ) しなければならない。",
+      "prompt_html": "15. この企画を成功させるには、いくつもの課題を( ) しなければならない。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": "クリア"
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q16",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m4",
+      "order": 16,
+      "source_num": 16,
+      "prompt_text": "16. このカメラは小型だが、通常のモデルに比べて性能が( ) いるわけではない。",
+      "prompt_html": "16. このカメラは小型だが、通常のモデルに比べて性能が( ) いるわけではない。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "縮んで"
+        },
+        {
+          "id": 2,
+          "text": "荒れて"
+        },
+        {
+          "id": 3,
+          "text": "沈んで"
+        },
+        {
+          "id": 4,
+          "text": "劣って"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q17",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m4",
+      "order": 17,
+      "source_num": 17,
+      "prompt_text": "17. 父は手術後、医者も驚くほど ( ) 回復した。",
+      "prompt_html": "17. 父は手術後、医者も驚くほど ( ) 回復した。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "劇的に"
+        },
+        {
+          "id": 2,
+          "text": "格別に"
+        },
+        {
+          "id": 3,
+          "text": "真剣に"
+        },
+        {
+          "id": 4,
+          "text": "強大に"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q18",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m4",
+      "order": 18,
+      "source_num": 18,
+      "prompt_text": "18. このシステムを利用するには、インターネットに( ) しているパソコンが必要です。",
+      "prompt_html": "18. このシステムを利用するには、インターネットに( ) しているパソコンが必要です。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "到達"
+        },
+        {
+          "id": 2,
+          "text": "付属"
+        },
+        {
+          "id": 3,
+          "text": "接続"
+        },
+        {
+          "id": 4,
+          "text": "密着"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q19",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m4",
+      "order": 19,
+      "source_num": 19,
+      "prompt_text": "19. アルバイトの募集は3月末で ( )ので、もう応募はできません。",
+      "prompt_html": "19. アルバイトの募集は3月末で ( )ので、もう応募はできません。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "取り払った"
+        },
+        {
+          "id": 2,
+          "text": "打ち消した"
+        },
+        {
+          "id": 3,
+          "text": "締め切った"
+        },
+        {
+          "id": 4,
+          "text": "引き離した"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q20",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m4",
+      "order": 20,
+      "source_num": 20,
+      "prompt_text": "20. ガイドの後ろをツアー客たちが、( ) ついて歩いている。",
+      "prompt_html": "20. ガイドの後ろをツアー客たちが、( ) ついて歩いている。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ごくごく"
+        },
+        {
+          "id": 2,
+          "text": "ぞろぞろ"
+        },
+        {
+          "id": 3,
+          "text": "ぎしぎし"
+        },
+        {
+          "id": 4,
+          "text": "じめじめ"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q21",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m5",
+      "order": 21,
+      "source_num": 21,
+      "prompt_text": "21. 衝突しそうになってしまった。",
+      "prompt_html": "21. <u>衝突しそう</u>になってしまった。",
+      "target_word": "衝突しそう",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ぶつかりそう"
+        },
+        {
+          "id": 2,
+          "text": "落ちそう"
+        },
+        {
+          "id": 3,
+          "text": "壊しそう"
+        },
+        {
+          "id": 4,
+          "text": "破りそう"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q22",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m5",
+      "order": 22,
+      "source_num": 22,
+      "prompt_text": "22. 彼には再三お願いしているです。",
+      "prompt_html": "22. 彼には<u>再三</u>お願いしているです。",
+      "target_word": "再三",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "たまに"
+        },
+        {
+          "id": 2,
+          "text": "何度か"
+        },
+        {
+          "id": 3,
+          "text": "何度も"
+        },
+        {
+          "id": 4,
+          "text": "いつも"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q23",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m5",
+      "order": 23,
+      "source_num": 23,
+      "prompt_text": "23. 彼が言っていることはでたらめだ。",
+      "prompt_html": "23. 彼が言っていることは<u>でたらめ</u>だ。",
+      "target_word": "でたらめ",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "無理"
+        },
+        {
+          "id": 2,
+          "text": "わがまま"
+        },
+        {
+          "id": 3,
+          "text": "うそ"
+        },
+        {
+          "id": 4,
+          "text": "自慢"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q24",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m5",
+      "order": 24,
+      "source_num": 24,
+      "prompt_text": "24. すみません、お勘定をお願いします。",
+      "prompt_html": "24. すみません、お<u>勘定</u>をお願いします。",
+      "target_word": "勘定",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "注文"
+        },
+        {
+          "id": 2,
+          "text": "会計"
+        },
+        {
+          "id": 3,
+          "text": "予約"
+        },
+        {
+          "id": 4,
+          "text": "配送"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q25",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m5",
+      "order": 25,
+      "source_num": 25,
+      "prompt_text": "25. 今日は、犬がいつもより騒がしい。",
+      "prompt_html": "25. 今日は、犬がいつもより<u>騒がしい</u>。",
+      "target_word": "騒がしい",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "悲しい"
+        },
+        {
+          "id": 2,
+          "text": "静かに"
+        },
+        {
+          "id": 3,
+          "text": "楽しい"
+        },
+        {
+          "id": 4,
+          "text": "うるさい"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q26",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m6",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 温厚",
+      "prompt_html": "26. <u>温厚</u>",
+      "target_word": "温厚",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "温厚な伯父は、みんなから愛されている。"
+        },
+        {
+          "id": 2,
+          "text": "彼の温厚なファンたちは、大金をかけて追っかけをするものもたくさんいる"
+        },
+        {
+          "id": 3,
+          "text": "寒くなってきたので、温厚なコートを買った。"
+        },
+        {
+          "id": 4,
+          "text": "浴衣は、うるさいどころか、かえって適度な重みと温厚をもたらしてくれる。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q27",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m6",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. 濁る",
+      "prompt_html": "27. <u>濁る</u>",
+      "target_word": "濁る",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "朝は濁っていたんだけど、気付いたら雪が降り出した。"
+        },
+        {
+          "id": 2,
+          "text": "私の姿を見つけた瞬間に表情が濁った。"
+        },
+        {
+          "id": 3,
+          "text": "自分の部屋が濁ったら掃除をする。"
+        },
+        {
+          "id": 4,
+          "text": "大雨で川の水が茶色く濁っている。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q28",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m6",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 世代",
+      "prompt_html": "28. <u>世代</u>",
+      "target_word": "世代",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "父は世代 より若く見える。"
+        },
+        {
+          "id": 2,
+          "text": "先日のパーティーでは私と同じ世代 の人がたくさんいて、話が盛り 上がった。"
+        },
+        {
+          "id": 3,
+          "text": "それを判断するには世代 が欠けていた。"
+        },
+        {
+          "id": 4,
+          "text": "このまま日常世代 を送っていても大丈夫でしょうか。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q29",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m6",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 普及",
+      "prompt_html": "29. <u>普及</u>",
+      "target_word": "普及",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "そのうわさは1日で会社中に普及した。"
+        },
+        {
+          "id": 2,
+          "text": "北は雪が降るし、南は台風が普及する。"
+        },
+        {
+          "id": 3,
+          "text": "最近は携帯電話が普及しているので家に電話を置かない家庭もある。"
+        },
+        {
+          "id": 4,
+          "text": "今回は、厳しい寒さに加えて風邪の普及があった。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q30",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "vocab_m6",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 生じる",
+      "prompt_html": "30. <u>生じる</u>",
+      "target_word": "生じる",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "メールシステムに問題が生じて、メールが送れなくなった。"
+        },
+        {
+          "id": 2,
+          "text": "病後ですが一年間楽しい興味の生活が生じた。"
+        },
+        {
+          "id": 3,
+          "text": "結婚から二年目に男の子が生じた。"
+        },
+        {
+          "id": 4,
+          "text": "自信を憐れむ心から何にもいい結果は生じない。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q31",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "grammar_m7",
+      "order": 31,
+      "source_num": 31,
+      "prompt_text": "31. このカレーは 15分( )あればできるので、よく作る。",
+      "prompt_html": "31. このカレーは 15分( )あればできるので、よく作る。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "を"
+        },
+        {
+          "id": 2,
+          "text": "も"
+        },
+        {
+          "id": 3,
+          "text": "に"
+        },
+        {
+          "id": 4,
+          "text": "が"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q32",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "grammar_m7",
+      "order": 32,
+      "source_num": 32,
+      "prompt_text": "32. A: 「新しい携帯電話、ちょっと使いづらいんだよね」B:「使っていれば ( )、慣れると」。",
+      "prompt_html": "32. A: 「新しい携帯電話、ちょっと使いづらいんだよね」<br/>B:「使っていれば ( )、慣れると」。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "いまにも"
+        },
+        {
+          "id": 2,
+          "text": "ようやく"
+        },
+        {
+          "id": 3,
+          "text": "そのうち"
+        },
+        {
+          "id": 4,
+          "text": "いつのまに"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q33",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "grammar_m7",
+      "order": 33,
+      "source_num": 33,
+      "prompt_text": "33. 今朝は寝坊してしまい、食事をする時間( )顔を洗う時間もなかった。",
+      "prompt_html": "33. 今朝は寝坊してしまい、食事をする時間( )顔を洗う時間もなかった。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "すら"
+        },
+        {
+          "id": 2,
+          "text": "しか"
+        },
+        {
+          "id": 3,
+          "text": "とはいえ"
+        },
+        {
+          "id": 4,
+          "text": "どころか"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q34",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "grammar_m7",
+      "order": 34,
+      "source_num": 34,
+      "prompt_text": "34. A: 「ねぇ、経済学のレポート書けた?」\nB:「うん、難しかったけど、( )書いたよ」。",
+      "prompt_html": "34. A: 「ねぇ、経済学のレポート書けた?」<br/>\nB:「うん、難しかったけど、( )書いたよ」。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "書けば"
+        },
+        {
+          "id": 2,
+          "text": "書いてでも"
+        },
+        {
+          "id": 3,
+          "text": "書くだけは"
+        },
+        {
+          "id": 4,
+          "text": "書いたわりに"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q35",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "grammar_m7",
+      "order": 35,
+      "source_num": 35,
+      "prompt_text": "35. 情報技術の発展( )、コミュニケーションの手段は多様化している。",
+      "prompt_html": "35. 情報技術の発展( )、コミュニケーションの手段は多様化している。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "において"
+        },
+        {
+          "id": 2,
+          "text": "にこたえて"
+        },
+        {
+          "id": 3,
+          "text": "にあたって"
+        },
+        {
+          "id": 4,
+          "text": "にともなって"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q36",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "grammar_m7",
+      "order": 36,
+      "source_num": 36,
+      "prompt_text": "36. 虫歯が小さい( )、簡単な治療で済みます。虫歯かもしれないと思ったら、早めに受診するようにしましょう。",
+      "prompt_html": "36. 虫歯が小さい( )、簡単な治療で済みます。虫歯かもしれないと思ったら、早めに受診するようにしましょう。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "うちなら"
+        },
+        {
+          "id": 2,
+          "text": "うちでも"
+        },
+        {
+          "id": 3,
+          "text": "だけなら"
+        },
+        {
+          "id": 4,
+          "text": "だけでも"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q37",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "grammar_m7",
+      "order": 37,
+      "source_num": 37,
+      "prompt_text": "37. A水族館では、二か月前にイルカの赤ちゃんが生まれてから来場者が増え、非常に混雑( )、開館時間を早めることを検討している。",
+      "prompt_html": "37. A水族館では、二か月前にイルカの赤ちゃんが生まれてから来場者が増え、非常に混雑( )、開館時間を早めることを検討している。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ようになる"
+        },
+        {
+          "id": 2,
+          "text": "ようにする"
+        },
+        {
+          "id": 3,
+          "text": "ようとしても"
+        },
+        {
+          "id": 4,
+          "text": "ようになったことから"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q38",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "grammar_m7",
+      "order": 38,
+      "source_num": 38,
+      "prompt_text": "38. 酒店で \n客:「これから西森町に行くんですが、どこかおいしい和食のお店はあり ませんか」 フロント:「西森町に(  )、「さくら」はいかがでしょうか。大変人気のあるお店です」",
+      "prompt_html": "38. 酒店で <br/>\n客:「これから西森町に行くんですが、どこかおいしい和食のお店はあり ませんか」 <br/>フロント:「西森町に(  )、「さくら」はいかがでしょうか。大変人気のあるお店です」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "伺うんでしたら"
+        },
+        {
+          "id": 2,
+          "text": "お参りしたら"
+        },
+        {
+          "id": 3,
+          "text": "いらっしゃるんでしたら"
+        },
+        {
+          "id": 4,
+          "text": "お目にかかったら"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q39",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "grammar_m7",
+      "order": 39,
+      "source_num": 39,
+      "prompt_text": "39. 田中さんは仕事が忙しいらしく、最近テニスクラブの練習を休み ( )だ。",
+      "prompt_html": "39. 田中さんは仕事が忙しいらしく、最近テニスクラブの練習を休み ( )だ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "かねない"
+        },
+        {
+          "id": 2,
+          "text": "がち"
+        },
+        {
+          "id": 3,
+          "text": "とのことだ"
+        },
+        {
+          "id": 4,
+          "text": "に違いない"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q40",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "grammar_m7",
+      "order": 40,
+      "source_num": 40,
+      "prompt_text": "40. 飼っている犬が最近よくしゃっくりする。心配になって病院で聞いてみたら、一時間以上続く場合は検査したほうがいいが、すぐに止まるなら(  )、と言われた。",
+      "prompt_html": "40. 飼っている犬が最近よくしゃっくりする。心配になって病院で聞いてみたら、一時間以上続く場合は検査したほうがいいが、すぐに止まるなら(  )、と言われた。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "心配しなければならない"
+        },
+        {
+          "id": 2,
+          "text": "心配しないでもない"
+        },
+        {
+          "id": 3,
+          "text": "心配するわけではない"
+        },
+        {
+          "id": 4,
+          "text": "心配することはない"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q41",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "grammar_m7",
+      "order": 41,
+      "source_num": 41,
+      "prompt_text": "41. 私が教えている経済学の講義では、去年から、毎回学生講義の感想や質問を書いて( )。そこから気づかされることも多いからだ。",
+      "prompt_html": "41. 私が教えている経済学の講義では、去年から、毎回学生講義の感想や質問を書いて( )。そこから気づかされることも多いからだ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "出してもらうことにしている"
+        },
+        {
+          "id": 2,
+          "text": "出してあげることになる"
+        },
+        {
+          "id": 3,
+          "text": "出してもらうことがある"
+        },
+        {
+          "id": 4,
+          "text": "出してあげることがある"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q42",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "grammar_m7",
+      "order": 42,
+      "source_num": 42,
+      "prompt_text": "42. A: 「ねぇ、大変。これから行くお寺、見学するには( )だよ、ガイドブックのここに書いてある」B: 「本当だ。今から予約できるか電話して聞いてみようか」",
+      "prompt_html": "42. A: 「ねぇ、大変。これから行くお寺、見学するには( )だよ、ガイドブックのここに書いてある」<br/>B: 「本当だ。今から予約できるか電話して聞いてみようか」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "予約しないといけないみたい"
+        },
+        {
+          "id": 2,
+          "text": "予約しないといけないはず"
+        },
+        {
+          "id": 3,
+          "text": "予約しなくてもいいみたい"
+        },
+        {
+          "id": 4,
+          "text": "予約しなくてもいいはず。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q43",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "grammar_m8",
+      "order": 43,
+      "source_num": 43,
+      "prompt_text": "43. この歌を聞く ___ ___ _★_ ___ ことだ。彼は\nカラオケに行くと必ずこの歌を歌っていた。",
+      "prompt_html": "43. この歌を聞く ___ ___ _★_ ___ ことだ。彼は\nカラオケに行くと必ずこの歌を歌っていた。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "のは"
+        },
+        {
+          "id": 2,
+          "text": "思い出す"
+        },
+        {
+          "id": 3,
+          "text": "たびに"
+        },
+        {
+          "id": 4,
+          "text": "高校時代の友人の"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: たびに 思い出すのは 高校時代の友人の"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q44",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "grammar_m8",
+      "order": 44,
+      "source_num": 44,
+      "prompt_text": "44. 昨日、アルバイトに遅刻しそうだったので ___ ___ _★_ ___ 結局遅刻してしまった。",
+      "prompt_html": "44. 昨日、アルバイトに遅刻しそうだったので ___ ___ _★_ ___ 結局遅刻してしまった。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "タクシーに乗ったら"
+        },
+        {
+          "id": 2,
+          "text": "かえって時間がかかり"
+        },
+        {
+          "id": 3,
+          "text": "急ごうと思って"
+        },
+        {
+          "id": 4,
+          "text": "道が渋滞していたせいで"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 急ごうと思って タクシーに乗ったら 道が渋滞していたせいで かえって時間がかかり"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q45",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "grammar_m8",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45. 来月結婚する友人に結婚式のスピーチを頼まれた。大勢の前で話す のは ___ ___ _★_ ___ 引き受けることにした。",
+      "prompt_html": "45. 来月結婚する友人に結婚式のスピーチを頼まれた。大勢の前で話す のは ___ ___ _★_ ___ 引き受けることにした。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "悩んだのだが"
+        },
+        {
+          "id": 2,
+          "text": "と言われて"
+        },
+        {
+          "id": 3,
+          "text": "どうしても"
+        },
+        {
+          "id": 4,
+          "text": "苦手なので"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 苦手なので 悩んだのだが どうしても と言われて"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q46",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "grammar_m8",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46. 先日の政治家 A 氏の発言はあまりに無責任だ。 ___ ___ _★_ ___ 、と思う。",
+      "prompt_html": "46. 先日の政治家 A 氏の発言はあまりに無責任だ。 ___ ___ _★_ ___ 、と思う。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "政治家としての"
+        },
+        {
+          "id": 2,
+          "text": "うえで"
+        },
+        {
+          "id": 3,
+          "text": "発言しなければならなかった"
+        },
+        {
+          "id": 4,
+          "text": "自分の立場をよく考えた"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 政治家として の 自分の立場をよく考えた うえで 発言しなければならなかった"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q47",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "grammar_m8",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47. 食事や睡眠などの生活習慣は一度乱てしまうと ___ ___ _★_ ___ 大切だ。",
+      "prompt_html": "47. 食事や睡眠などの生活習慣は一度乱てしまうと ___ ___ _★_ ___ 大切だ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "規則正しい生活を"
+        },
+        {
+          "id": 2,
+          "text": "戻そうとしても"
+        },
+        {
+          "id": 3,
+          "text": "普段から意識することが"
+        },
+        {
+          "id": 4,
+          "text": "なかなか戻せいないので"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 規則正しい生活を  戻そうとしても なかなか戻せいないので  普段から意識することが"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q48",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "grammar_m9",
+      "order": 48,
+      "source_num": null,
+      "prompt_text": "【48】",
+      "prompt_html": "【48】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "<center><b>地下駐輪場</b></center><br/><br/> 誰もが安全に、 そして快適に暮らせる街をつくるため、 各自治体はさまざまな取り組みを行っている。 特に都市部において、駅周辺の整備は重要な課題となる。<br/><br/> 今回取り上げるのは、 自転車の 【48】 出し。 多くの駅には駐輪場が設置されているが、スペースには限りがある。駐輪場を利用できない人が多くなると、道路や歩道など許可されていない場所に置かれる自転車が増え、車両や歩行者の通行の妨げになってしまう。<br/><br/> そこで有効になるのが地下空間の利用だ。地下に駐輪場があること自体はそれほど珍しくない。だが最近では、新しいタイプの地下駐輪場も見られる。それは、地下に 【49】。全自動式の地下駐輪場なのだ。自転車だけを運ぶエレベーターが設置されており、地上で自転車をエレベーターに乗せてボタンを押すと、機械によって地下の駐輪スペースへと運ばれる。そして、機械が判断して空いている場所へ収納してくれる。取り出すときも、暗証番号を入力すれば、機械が地上へ運んできてくれる。<br/><br/> 【50】 にはさまざまなメリットがある。 たとえば、出し入れの手軽さだ。 荷物が多い人や子供連れにとっては、駐輪場の中を移動せずに自転車を取り出せるというのは非常に便利だ。また、人が出入りしないので、盗難の心配もない。<br/><br/> 駐輪場不足を解決し、より快適で安全な街に 【51】、全自動式の地下駐輪場の設置は有効な手段の一つだといえる。今後も増えていきそうだ。",
+        "text_plain": "地下駐輪場 誰もが安全に、 そして快適に暮らせる街をつくるため、 各自治体はさまざまな取り組みを行っている。 特に都市部において、駅周辺の整備は重要な課題となる。 今回取り上げるのは、 自転車の 【48】 出し。 多くの駅には駐輪場が設置されているが、スペースには限りがある。駐輪場を利用できない人が多くなると、道路や歩道など許可されていない場所に置かれる自転車が増え、車両や歩行者の通行の妨げになってしまう。 そこで有効になるのが地下空間の利用だ。地下に駐輪場があること自体はそれほど珍しくない。だが最近では、新しいタイプの地下駐輪場も見られる。それは、地下に 【49】。全自動式の地下駐輪場なのだ。自転車だけを運ぶエレベーターが設置されており、地上で自転車をエレベーターに乗せてボタンを押すと、機械によって地下の駐輪スペースへと運ばれる。そして、機械が判断して空いている場所へ収納してくれる。取り出すときも、暗証番号を入力すれば、機械が地上へ運んできてくれる。 【50】 にはさまざまなメリットがある。 たとえば、出し入れの手軽さだ。 荷物が多い人や子供連れにとっては、駐輪場の中を移動せずに自転車を取り出せるというのは非常に便利だ。また、人が出入りしないので、盗難の心配もない。 駐輪場不足を解決し、より快適で安全な街に 【51】、全自動式の地下駐輪場の設置は有効な手段の一つだといえる。今後も増えていきそうだ。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "問題だろう"
+        },
+        {
+          "id": 2,
+          "text": "問題である"
+        },
+        {
+          "id": 3,
+          "text": "問題とのことだ"
+        },
+        {
+          "id": 4,
+          "text": "問題ではないか"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q49",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "grammar_m9",
+      "order": 49,
+      "source_num": null,
+      "prompt_text": "【49】",
+      "prompt_html": "【49】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "<center><b>地下駐輪場</b></center><br/><br/> 誰もが安全に、 そして快適に暮らせる街をつくるため、 各自治体はさまざまな取り組みを行っている。 特に都市部において、駅周辺の整備は重要な課題となる。<br/><br/> 今回取り上げるのは、 自転車の 【48】 出し。 多くの駅には駐輪場が設置されているが、スペースには限りがある。駐輪場を利用できない人が多くなると、道路や歩道など許可されていない場所に置かれる自転車が増え、車両や歩行者の通行の妨げになってしまう。<br/><br/> そこで有効になるのが地下空間の利用だ。地下に駐輪場があること自体はそれほど珍しくない。だが最近では、新しいタイプの地下駐輪場も見られる。それは、地下に 【49】。全自動式の地下駐輪場なのだ。自転車だけを運ぶエレベーターが設置されており、地上で自転車をエレベーターに乗せてボタンを押すと、機械によって地下の駐輪スペースへと運ばれる。そして、機械が判断して空いている場所へ収納してくれる。取り出すときも、暗証番号を入力すれば、機械が地上へ運んできてくれる。<br/><br/> 【50】 にはさまざまなメリットがある。 たとえば、出し入れの手軽さだ。 荷物が多い人や子供連れにとっては、駐輪場の中を移動せずに自転車を取り出せるというのは非常に便利だ。また、人が出入りしないので、盗難の心配もない。<br/><br/> 駐輪場不足を解決し、より快適で安全な街に 【51】、全自動式の地下駐輪場の設置は有効な手段の一つだといえる。今後も増えていきそうだ。",
+        "text_plain": "地下駐輪場 誰もが安全に、 そして快適に暮らせる街をつくるため、 各自治体はさまざまな取り組みを行っている。 特に都市部において、駅周辺の整備は重要な課題となる。 今回取り上げるのは、 自転車の 【48】 出し。 多くの駅には駐輪場が設置されているが、スペースには限りがある。駐輪場を利用できない人が多くなると、道路や歩道など許可されていない場所に置かれる自転車が増え、車両や歩行者の通行の妨げになってしまう。 そこで有効になるのが地下空間の利用だ。地下に駐輪場があること自体はそれほど珍しくない。だが最近では、新しいタイプの地下駐輪場も見られる。それは、地下に 【49】。全自動式の地下駐輪場なのだ。自転車だけを運ぶエレベーターが設置されており、地上で自転車をエレベーターに乗せてボタンを押すと、機械によって地下の駐輪スペースへと運ばれる。そして、機械が判断して空いている場所へ収納してくれる。取り出すときも、暗証番号を入力すれば、機械が地上へ運んできてくれる。 【50】 にはさまざまなメリットがある。 たとえば、出し入れの手軽さだ。 荷物が多い人や子供連れにとっては、駐輪場の中を移動せずに自転車を取り出せるというのは非常に便利だ。また、人が出入りしないので、盗難の心配もない。 駐輪場不足を解決し、より快適で安全な街に 【51】、全自動式の地下駐輪場の設置は有効な手段の一つだといえる。今後も増えていきそうだ。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "つくられているにすぎない"
+        },
+        {
+          "id": 2,
+          "text": "つくられているに違いない"
+        },
+        {
+          "id": 3,
+          "text": "つくられているといってもよい"
+        },
+        {
+          "id": 4,
+          "text": "つくられているというだけではない"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q50",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "grammar_m9",
+      "order": 50,
+      "source_num": null,
+      "prompt_text": "【50】",
+      "prompt_html": "【50】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "<center><b>地下駐輪場</b></center><br/><br/> 誰もが安全に、 そして快適に暮らせる街をつくるため、 各自治体はさまざまな取り組みを行っている。 特に都市部において、駅周辺の整備は重要な課題となる。<br/><br/> 今回取り上げるのは、 自転車の 【48】 出し。 多くの駅には駐輪場が設置されているが、スペースには限りがある。駐輪場を利用できない人が多くなると、道路や歩道など許可されていない場所に置かれる自転車が増え、車両や歩行者の通行の妨げになってしまう。<br/><br/> そこで有効になるのが地下空間の利用だ。地下に駐輪場があること自体はそれほど珍しくない。だが最近では、新しいタイプの地下駐輪場も見られる。それは、地下に 【49】。全自動式の地下駐輪場なのだ。自転車だけを運ぶエレベーターが設置されており、地上で自転車をエレベーターに乗せてボタンを押すと、機械によって地下の駐輪スペースへと運ばれる。そして、機械が判断して空いている場所へ収納してくれる。取り出すときも、暗証番号を入力すれば、機械が地上へ運んできてくれる。<br/><br/> 【50】 にはさまざまなメリットがある。 たとえば、出し入れの手軽さだ。 荷物が多い人や子供連れにとっては、駐輪場の中を移動せずに自転車を取り出せるというのは非常に便利だ。また、人が出入りしないので、盗難の心配もない。<br/><br/> 駐輪場不足を解決し、より快適で安全な街に 【51】、全自動式の地下駐輪場の設置は有効な手段の一つだといえる。今後も増えていきそうだ。",
+        "text_plain": "地下駐輪場 誰もが安全に、 そして快適に暮らせる街をつくるため、 各自治体はさまざまな取り組みを行っている。 特に都市部において、駅周辺の整備は重要な課題となる。 今回取り上げるのは、 自転車の 【48】 出し。 多くの駅には駐輪場が設置されているが、スペースには限りがある。駐輪場を利用できない人が多くなると、道路や歩道など許可されていない場所に置かれる自転車が増え、車両や歩行者の通行の妨げになってしまう。 そこで有効になるのが地下空間の利用だ。地下に駐輪場があること自体はそれほど珍しくない。だが最近では、新しいタイプの地下駐輪場も見られる。それは、地下に 【49】。全自動式の地下駐輪場なのだ。自転車だけを運ぶエレベーターが設置されており、地上で自転車をエレベーターに乗せてボタンを押すと、機械によって地下の駐輪スペースへと運ばれる。そして、機械が判断して空いている場所へ収納してくれる。取り出すときも、暗証番号を入力すれば、機械が地上へ運んできてくれる。 【50】 にはさまざまなメリットがある。 たとえば、出し入れの手軽さだ。 荷物が多い人や子供連れにとっては、駐輪場の中を移動せずに自転車を取り出せるというのは非常に便利だ。また、人が出入りしないので、盗難の心配もない。 駐輪場不足を解決し、より快適で安全な街に 【51】、全自動式の地下駐輪場の設置は有効な手段の一つだといえる。今後も増えていきそうだ。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "駐車場"
+        },
+        {
+          "id": 2,
+          "text": "ある駐車場"
+        },
+        {
+          "id": 3,
+          "text": "このような駐車場"
+        },
+        {
+          "id": 4,
+          "text": "そこの駐車場"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q51",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "grammar_m9",
+      "order": 51,
+      "source_num": null,
+      "prompt_text": "【51】",
+      "prompt_html": "【51】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "<center><b>地下駐輪場</b></center><br/><br/> 誰もが安全に、 そして快適に暮らせる街をつくるため、 各自治体はさまざまな取り組みを行っている。 特に都市部において、駅周辺の整備は重要な課題となる。<br/><br/> 今回取り上げるのは、 自転車の 【48】 出し。 多くの駅には駐輪場が設置されているが、スペースには限りがある。駐輪場を利用できない人が多くなると、道路や歩道など許可されていない場所に置かれる自転車が増え、車両や歩行者の通行の妨げになってしまう。<br/><br/> そこで有効になるのが地下空間の利用だ。地下に駐輪場があること自体はそれほど珍しくない。だが最近では、新しいタイプの地下駐輪場も見られる。それは、地下に 【49】。全自動式の地下駐輪場なのだ。自転車だけを運ぶエレベーターが設置されており、地上で自転車をエレベーターに乗せてボタンを押すと、機械によって地下の駐輪スペースへと運ばれる。そして、機械が判断して空いている場所へ収納してくれる。取り出すときも、暗証番号を入力すれば、機械が地上へ運んできてくれる。<br/><br/> 【50】 にはさまざまなメリットがある。 たとえば、出し入れの手軽さだ。 荷物が多い人や子供連れにとっては、駐輪場の中を移動せずに自転車を取り出せるというのは非常に便利だ。また、人が出入りしないので、盗難の心配もない。<br/><br/> 駐輪場不足を解決し、より快適で安全な街に 【51】、全自動式の地下駐輪場の設置は有効な手段の一つだといえる。今後も増えていきそうだ。",
+        "text_plain": "地下駐輪場 誰もが安全に、 そして快適に暮らせる街をつくるため、 各自治体はさまざまな取り組みを行っている。 特に都市部において、駅周辺の整備は重要な課題となる。 今回取り上げるのは、 自転車の 【48】 出し。 多くの駅には駐輪場が設置されているが、スペースには限りがある。駐輪場を利用できない人が多くなると、道路や歩道など許可されていない場所に置かれる自転車が増え、車両や歩行者の通行の妨げになってしまう。 そこで有効になるのが地下空間の利用だ。地下に駐輪場があること自体はそれほど珍しくない。だが最近では、新しいタイプの地下駐輪場も見られる。それは、地下に 【49】。全自動式の地下駐輪場なのだ。自転車だけを運ぶエレベーターが設置されており、地上で自転車をエレベーターに乗せてボタンを押すと、機械によって地下の駐輪スペースへと運ばれる。そして、機械が判断して空いている場所へ収納してくれる。取り出すときも、暗証番号を入力すれば、機械が地上へ運んできてくれる。 【50】 にはさまざまなメリットがある。 たとえば、出し入れの手軽さだ。 荷物が多い人や子供連れにとっては、駐輪場の中を移動せずに自転車を取り出せるというのは非常に便利だ。また、人が出入りしないので、盗難の心配もない。 駐輪場不足を解決し、より快適で安全な街に 【51】、全自動式の地下駐輪場の設置は有効な手段の一つだといえる。今後も増えていきそうだ。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "しても"
+        },
+        {
+          "id": 2,
+          "text": "するために"
+        },
+        {
+          "id": 3,
+          "text": "なったように"
+        },
+        {
+          "id": 4,
+          "text": "なってはじめて"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p3_q01",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "reading_m10",
+      "order": 1,
+      "source_num": 52,
+      "prompt_text": "52. 筆者の考えに合うのはどれか。",
+      "prompt_html": "52. 筆者の考えに合うのはどれか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(1)<br/>恐い、恥ずかしい、寂しい、腹が立つ(注1)、などなどは、不快な感情でありますが、単に取り除かれればよいもの、存在しなければよいものではありません。それらが一切(注 2) 存在しない理想の人生があると考えるのは間違いで、それらには存在する理由があるのです。どんなに悪まれた人生でも、恐いことはありますし、恥ずかしいこと、寂しいこと、 腹が立つことはあります。むしろそういう感情があることが豊かな人生だ とさえ言えます。<br/>\n(注1) 腹が立つ: 怒りを感じる<br/> (注2) 一切: またく",
+        "text_plain": "(1)恐い、恥ずかしい、寂しい、腹が立つ(注1)、などなどは、不快な感情でありますが、単に取り除かれればよいもの、存在しなければよいものではありません。それらが一切(注 2) 存在しない理想の人生があると考えるのは間違いで、それらには存在する理由があるのです。どんなに悪まれた人生でも、恐いことはありますし、恥ずかしいこと、寂しいこと、 腹が立つことはあります。むしろそういう感情があることが豊かな人生だ とさえ言えます。\n(注1) 腹が立つ: 怒りを感じる (注2) 一切: またく",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "不快な感情を持てば持つほど、人生はより豊かになる。"
+        },
+        {
+          "id": 2,
+          "text": "不快な感情を取り除ければ、理想に人生が送れる。"
+        },
+        {
+          "id": 3,
+          "text": "不快な感情がぞんざいする理由を考えることで、人生は豊かになる。"
+        },
+        {
+          "id": 4,
+          "text": "不快な感情があるからころ、人生は豊かになる"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p3_q02",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "reading_m10",
+      "order": 2,
+      "source_num": 53,
+      "prompt_text": "53.  「花」シリーズを買いたい場合、どうすればいいか。",
+      "prompt_html": "53.  「花」シリーズを買いたい場合、どうすればいいか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(2)<br/>以上は、ある店でもらったちらしである。\n<center>オリジナル帽子店「マリー」<br/> 期間限定・特別ショップのお知らせ</center><br/>このたび、4月1日から15日までの期間限定で、南野デパートに特別ショップを開店いたします。 <br/>特別ショップでは、通常の商品に加え、春の新商品を販売いたします。春の新商品のうち、「花」シリーズは、特別ショップのみでの販売となりますので、ぜひこの機会にご来店ください。 <br/>なお、そのほかの春の新商品は、4月16日から「マリー」各店で も販売を開始いたします。",
+        "text_plain": "(2)以上は、ある店でもらったちらしである。\nオリジナル帽子店「マリー」 期間限定・特別ショップのお知らせこのたび、4月1日から15日までの期間限定で、南野デパートに特別ショップを開店いたします。 特別ショップでは、通常の商品に加え、春の新商品を販売いたします。春の新商品のうち、「花」シリーズは、特別ショップのみでの販売となりますので、ぜひこの機会にご来店ください。 なお、そのほかの春の新商品は、4月16日から「マリー」各店で も販売を開始いたします。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "4月1日から15日までの間に特別ショップに行く。"
+        },
+        {
+          "id": 2,
+          "text": "4月1日から15日までの間に特別ショップにか「マリー」各店に行く。"
+        },
+        {
+          "id": 3,
+          "text": "4月1日から15日までの間は特別ショップに行き、16日以降は「マリー」各店に行く。"
+        },
+        {
+          "id": 4,
+          "text": "4月16日以降に特別ショップか「マリー」各店に行く。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p3_q03",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "reading_m10",
+      "order": 3,
+      "source_num": 54,
+      "prompt_text": "54. 本文の内容に合うのはどれか。",
+      "prompt_html": "54. 本文の内容に合うのはどれか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(3)<br/> 「適度に暖かく、発芽(注 1) に使える水があり、呼吸もできるという条件がそろえば、多くの植物のタネは発芽する」と思われがちです。しかし、実際には、そうではありません。多くの植物のタネは、発芽の三条件がそろったかといって、うかつに(注2)発芽しないのです。なぜなら、発芽の三条件の中には、「光が当たること」という条件が入っていないからです。もし、光の当たらない場所でタネが発芽すれば、発芽した芽生え(注3)がどんな運命をたどるか(注4)は、容易に想像がつきます。<br/>(注1) 発芽:芽を出すこと<br/>(注2)うかつに:ここでは、簡単に<br/>(注3)芽生え:ここでは、芽<br/>(注4)どんな運命をたどるか:ここでは、どうなっていくか",
+        "text_plain": "(3) 「適度に暖かく、発芽(注 1) に使える水があり、呼吸もできるという条件がそろえば、多くの植物のタネは発芽する」と思われがちです。しかし、実際には、そうではありません。多くの植物のタネは、発芽の三条件がそろったかといって、うかつに(注2)発芽しないのです。なぜなら、発芽の三条件の中には、「光が当たること」という条件が入っていないからです。もし、光の当たらない場所でタネが発芽すれば、発芽した芽生え(注3)がどんな運命をたどるか(注4)は、容易に想像がつきます。(注1) 発芽:芽を出すこと(注2)うかつに:ここでは、簡単に(注3)芽生え:ここでは、芽(注4)どんな運命をたどるか:ここでは、どうなっていくか",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "発芽の三条件がそろった状態で光が当たっても、かたないことが ある。"
+        },
+        {
+          "id": 2,
+          "text": "発芽の三条件がそろって発芽しても、光が当たらなければ成長しにくい。"
+        },
+        {
+          "id": 3,
+          "text": "発芽の三条件は、光が当たることよりも重要だ。"
+        },
+        {
+          "id": 4,
+          "text": "発芽の三条件は、光の当たらない場所ではそろいにくい。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p3_q04",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "reading_m10",
+      "order": 4,
+      "source_num": 55,
+      "prompt_text": "55. このメールで問い合わせていることは何か。",
+      "prompt_html": "55. このメールで問い合わせていることは何か。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(4)<br/><center>商品管理課安村様<br/>お疲れ様です。</center><br/>6月15日発売の「何でもハサミ」の件ですが、ミラ商会の担当者から連絡がありました。価格についての問題は解決したが、納品数については、最初の予定の50本ではなく、80本に変更してほしいとのことです。<br/><br/>今週中に返答しなければならないのですが、今から30本増やすことは可能でしょうか。納品日は5月20日で、変更ありません。<br/><br/>ご検討よろしくお願いします。",
+        "text_plain": "(4)商品管理課安村様お疲れ様です。6月15日発売の「何でもハサミ」の件ですが、ミラ商会の担当者から連絡がありました。価格についての問題は解決したが、納品数については、最初の予定の50本ではなく、80本に変更してほしいとのことです。今週中に返答しなければならないのですが、今から30本増やすことは可能でしょうか。納品日は5月20日で、変更ありません。ご検討よろしくお願いします。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "ミラ商会に、最初の予定より早く納品できるか。"
+        },
+        {
+          "id": 2,
+          "text": "ミラ商会の希望する価格で、納品できるか。"
+        },
+        {
+          "id": 3,
+          "text": "5月20日に、ミラ商会に 80 本を納品できるか。"
+        },
+        {
+          "id": 4,
+          "text": "今週中に、ミラ商会に 30 本を納品できるか。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p3_q05",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "reading_m10",
+      "order": 5,
+      "source_num": 56,
+      "prompt_text": "56. 筆者の考えに合うのはどれか。",
+      "prompt_html": "56. 筆者の考えに合うのはどれか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(5)<br/>仕事でも、人生でも、ようは(注1)降り掛かる(注2)問題をいかに(注3)解決していくか、という作業の繰返した。ある人は問題から逃げる。これも、その人にとって解決である。しかし、そういう人は逃げ続けなければならない。一度きちんと解決をした人は、同じ問題に遭遇したときに対処できる。このようにして、スキル(注4)が上がっていき、その後得をするだろう。<br/>\n(注1) ようは: 大切なことは<br/>\n(注2) 降り掛かる:ここでは、自分に起きる<br/>\n(注3) いかに:どうやって <br/>(注4) スキル: 能力や技術",
+        "text_plain": "(5)仕事でも、人生でも、ようは(注1)降り掛かる(注2)問題をいかに(注3)解決していくか、という作業の繰返した。ある人は問題から逃げる。これも、その人にとって解決である。しかし、そういう人は逃げ続けなければならない。一度きちんと解決をした人は、同じ問題に遭遇したときに対処できる。このようにして、スキル(注4)が上がっていき、その後得をするだろう。\n(注1) ようは: 大切なことは\n(注2) 降り掛かる:ここでは、自分に起きる\n(注3) いかに:どうやって (注4) スキル: 能力や技術",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "問題に取り組む経験を積むほど、問題に対処できるようになる。"
+        },
+        {
+          "id": 2,
+          "text": "問題から逃げることも、問題の解決には必要である。"
+        },
+        {
+          "id": 3,
+          "text": "人生で得をするために、難しい問題に積極的に取り組むべきだ。"
+        },
+        {
+          "id": 4,
+          "text": "解決できたかどうかより、問題解決に取り組む態度が大切だ。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p3_q06",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "reading_m11",
+      "order": 6,
+      "source_num": 57,
+      "prompt_text": "57. 筆者によると、親は何かを描こうとしている子供にどう接したらいいか。",
+      "prompt_html": "57. 筆者によると、親は何かを描こうとしている子供にどう接したらいいか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(1)<br/>もの心つくかつかないかというころの子供(注1)は、まだ言葉では表現できない自分の感情や欲求を、何らかの方法で吐き出そうとする。身近に鉛筆やクレヨンなどがあれば、そこらに何かを描きなぐる(注2)のもその一つだ。注意深く見ていると、その値段ですでに、絵の好きな子は、絵らしいもの(注3)を描き始めている。<br/><br/>そこですぐ、「あ、この子は絵が好きだ。画家にしょう」と考えるのは早すぎるが、大事なことは、「部屋がきたなくなる。そこらを汚すな」といって、子供の遊びをやみくもに禁じて(注4)しまわないことだ。<br/><br/>(中略)<br/><br/>絵を学ぼうとして大学にまで来た人たちは、子供のときに両親から、絵を描くことを禁じられなかった人たちであることは確かてある。画家になりたい、自分の芸術を発見したい、というところまでこぎつけた(注5)<br/><br/>この人々にとって、あとは自分自身の問題。調子よくいったときにどうかんがえるか、不調のときにどうかんがえるか。ただ、私はやはり、彼ら自身も、教える方としても、いやな勉強を無理に続けたり押し付けたりしても、いい結果は得られないと思う。人は、いやなことをさせられれば、早くそこを通り過ぎようとばかりするが、自分から喜んで、遊びをもってやることはよく身につき、蓄積されていくものだ。<br/><br/> 楽しく、遊び心でというのは、楽をするというのとは違う。それ自体 は非常に苦しいことでも、自分を一段高いところへ進ませてくれるものだ と、どこかで信じていれば、楽しくもなる。<br/><br/>(注 1) もの心つくかつかないかというころの子供: ここでは、幼い子供<br/>\n(注 2) 描きなぐる: 乱暴に描く<br/>(注 3) 絵らしきもの: 絵のようなもの<br/>(注 4) やみくもに禁じる: よく考えないでやめさせる<br/>(注 5) こぎつける: 到達する",
+        "text_plain": "(1)もの心つくかつかないかというころの子供(注1)は、まだ言葉では表現できない自分の感情や欲求を、何らかの方法で吐き出そうとする。身近に鉛筆やクレヨンなどがあれば、そこらに何かを描きなぐる(注2)のもその一つだ。注意深く見ていると、その値段ですでに、絵の好きな子は、絵らしいもの(注3)を描き始めている。そこですぐ、「あ、この子は絵が好きだ。画家にしょう」と考えるのは早すぎるが、大事なことは、「部屋がきたなくなる。そこらを汚すな」といって、子供の遊びをやみくもに禁じて(注4)しまわないことだ。(中略)絵を学ぼうとして大学にまで来た人たちは、子供のときに両親から、絵を描くことを禁じられなかった人たちであることは確かてある。画家になりたい、自分の芸術を発見したい、というところまでこぎつけた(注5)この人々にとって、あとは自分自身の問題。調子よくいったときにどうかんがえるか、不調のときにどうかんがえるか。ただ、私はやはり、彼ら自身も、教える方としても、いやな勉強を無理に続けたり押し付けたりしても、いい結果は得られないと思う。人は、いやなことをさせられれば、早くそこを通り過ぎようとばかりするが、自分から喜んで、遊びをもってやることはよく身につき、蓄積されていくものだ。 楽しく、遊び心でというのは、楽をするというのとは違う。それ自体 は非常に苦しいことでも、自分を一段高いところへ進ませてくれるものだ と、どこかで信じていれば、楽しくもなる。(注 1) もの心つくかつかないかというころの子供: ここでは、幼い子供\n(注 2) 描きなぐる: 乱暴に描く(注 3) 絵らしきもの: 絵のようなもの(注 4) やみくもに禁じる: よく考えないでやめさせる(注 5) こぎつける: 到達する",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "さらに描きたいきもちにさせる。"
+        },
+        {
+          "id": 2,
+          "text": "描きたがっているのを止めない。"
+        },
+        {
+          "id": 3,
+          "text": "描いているものを批判しない。"
+        },
+        {
+          "id": 4,
+          "text": "描く楽しみを教える。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p3_q07",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "reading_m11",
+      "order": 7,
+      "source_num": 58,
+      "prompt_text": "58. 絵を学ぶ人に対して、筆者が言いたいことは何か。",
+      "prompt_html": "58. 絵を学ぶ人に対して、筆者が言いたいことは何か。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(1)<br/>もの心つくかつかないかというころの子供(注1)は、まだ言葉では表現できない自分の感情や欲求を、何らかの方法で吐き出そうとする。身近に鉛筆やクレヨンなどがあれば、そこらに何かを描きなぐる(注2)のもその一つだ。注意深く見ていると、その値段ですでに、絵の好きな子は、絵らしいもの(注3)を描き始めている。<br/><br/>そこですぐ、「あ、この子は絵が好きだ。画家にしょう」と考えるのは早すぎるが、大事なことは、「部屋がきたなくなる。そこらを汚すな」といって、子供の遊びをやみくもに禁じて(注4)しまわないことだ。<br/><br/>(中略)<br/><br/>絵を学ぼうとして大学にまで来た人たちは、子供のときに両親から、絵を描くことを禁じられなかった人たちであることは確かてある。画家になりたい、自分の芸術を発見したい、というところまでこぎつけた(注5)<br/><br/>この人々にとって、あとは自分自身の問題。調子よくいったときにどうかんがえるか、不調のときにどうかんがえるか。ただ、私はやはり、彼ら自身も、教える方としても、いやな勉強を無理に続けたり押し付けたりしても、いい結果は得られないと思う。人は、いやなことをさせられれば、早くそこを通り過ぎようとばかりするが、自分から喜んで、遊びをもってやることはよく身につき、蓄積されていくものだ。<br/><br/> 楽しく、遊び心でというのは、楽をするというのとは違う。それ自体 は非常に苦しいことでも、自分を一段高いところへ進ませてくれるものだ と、どこかで信じていれば、楽しくもなる。<br/><br/>(注 1) もの心つくかつかないかというころの子供: ここでは、幼い子供<br/>\n(注 2) 描きなぐる: 乱暴に描く<br/>(注 3) 絵らしきもの: 絵のようなもの<br/>(注 4) やみくもに禁じる: よく考えないでやめさせる<br/>(注 5) こぎつける: 到達する",
+        "text_plain": "(1)もの心つくかつかないかというころの子供(注1)は、まだ言葉では表現できない自分の感情や欲求を、何らかの方法で吐き出そうとする。身近に鉛筆やクレヨンなどがあれば、そこらに何かを描きなぐる(注2)のもその一つだ。注意深く見ていると、その値段ですでに、絵の好きな子は、絵らしいもの(注3)を描き始めている。そこですぐ、「あ、この子は絵が好きだ。画家にしょう」と考えるのは早すぎるが、大事なことは、「部屋がきたなくなる。そこらを汚すな」といって、子供の遊びをやみくもに禁じて(注4)しまわないことだ。(中略)絵を学ぼうとして大学にまで来た人たちは、子供のときに両親から、絵を描くことを禁じられなかった人たちであることは確かてある。画家になりたい、自分の芸術を発見したい、というところまでこぎつけた(注5)この人々にとって、あとは自分自身の問題。調子よくいったときにどうかんがえるか、不調のときにどうかんがえるか。ただ、私はやはり、彼ら自身も、教える方としても、いやな勉強を無理に続けたり押し付けたりしても、いい結果は得られないと思う。人は、いやなことをさせられれば、早くそこを通り過ぎようとばかりするが、自分から喜んで、遊びをもってやることはよく身につき、蓄積されていくものだ。 楽しく、遊び心でというのは、楽をするというのとは違う。それ自体 は非常に苦しいことでも、自分を一段高いところへ進ませてくれるものだ と、どこかで信じていれば、楽しくもなる。(注 1) もの心つくかつかないかというころの子供: ここでは、幼い子供\n(注 2) 描きなぐる: 乱暴に描く(注 3) 絵らしきもの: 絵のようなもの(注 4) やみくもに禁じる: よく考えないでやめさせる(注 5) こぎつける: 到達する",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "楽をしようと考えなければ、自分を向上させられる。"
+        },
+        {
+          "id": 2,
+          "text": "画家になりたいという気持ちを持ち続けるべきだ。"
+        },
+        {
+          "id": 3,
+          "text": "不調のときにこそ、自分の芸術が発見できる。"
+        },
+        {
+          "id": 4,
+          "text": "自ら楽しんで取り組むことが大切だ。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p3_q08",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "reading_m11",
+      "order": 8,
+      "source_num": 59,
+      "prompt_text": "59. 1危険とあるが、どのような点が危険か。",
+      "prompt_html": "59. ①<u>危険</u>とあるが、どのような点が危険か。",
+      "target_word": "危険",
+      "images": [],
+      "passage": {
+        "text_html": "(2)<br/>読書は、本の書き手や登場人物のワールド(注 1)が自分の中に根づくことで、人生を豊かにしていくことができるものです。読書でワールドを増やしていけるのです。<br/><br/>一方で、他者が自分の中に入り込む怖さもあります。自分よりはるかに思考力がある人の考えを読み、その人が深く入り込んできたら・・・。自分がなくなってしまうくらい影響を受けるかもしれません。読み方を間違えれば①<u>危険</u>でもあるのです。<br/><br/>(中略)<br/><br/>言葉を使っているというのもポイントで、著者の思考をなぞる(注 2)ことができてしまう。それだけ深いレベルで影響を受けやすいのです。そう考えると、場合によっては「批判的に読む」ことも必要でしょう。ただ注意したいのは、何でも批判的に、ナナメに(注 3)読めば思考力が深まるわけではない\nということです。著者の思考、世界観をいったんはそのまま受け入れるほうが得るものは大きいはずです。<br/><br/>「どっぷり読書」も、それはどれも②<u>いいものです</u>。その世界にどっぶりはまる(注4)ことで、思考が深まる面もあります。そのうえで批判的に読む。ちょっと離れたところから見るような感じです。この規点は、さまざまな本を読んでいるうちに自然と身につくものでもあります。<br/><br/>一人の作家に入れ込んで(注5)、その作家のものばかり読んでいると、どうしても観点が偏りがちになります。その作家しか受け付けない(注6)、というのではやはり思考も深まりません。違うタイプの作家のものを読んだり、違うジャンル(注7)の本を読んでいると、同時にいくつかの観点を持てるようになります。<br/><br/>(注1) ワルド: 世界<br/>(注2) なぞる: ここでは、追う<br/>(注3) ナナメに: ここでは、悪い点を探そうとして<br/>(注4) どっぷりはまる:深く入り込む<br/> (注5) 入れ込む:夢中になる<br/>(注6) 受けつける:受けれる<br/>(注7) ジャンル: 分野",
+        "text_plain": "(2)読書は、本の書き手や登場人物のワールド(注 1)が自分の中に根づくことで、人生を豊かにしていくことができるものです。読書でワールドを増やしていけるのです。一方で、他者が自分の中に入り込む怖さもあります。自分よりはるかに思考力がある人の考えを読み、その人が深く入り込んできたら・・・。自分がなくなってしまうくらい影響を受けるかもしれません。読み方を間違えれば1危険でもあるのです。(中略)言葉を使っているというのもポイントで、著者の思考をなぞる(注 2)ことができてしまう。それだけ深いレベルで影響を受けやすいのです。そう考えると、場合によっては「批判的に読む」ことも必要でしょう。ただ注意したいのは、何でも批判的に、ナナメに(注 3)読めば思考力が深まるわけではない\nということです。著者の思考、世界観をいったんはそのまま受け入れるほうが得るものは大きいはずです。「どっぷり読書」も、それはどれも2いいものです。その世界にどっぶりはまる(注4)ことで、思考が深まる面もあります。そのうえで批判的に読む。ちょっと離れたところから見るような感じです。この規点は、さまざまな本を読んでいるうちに自然と身につくものでもあります。一人の作家に入れ込んで(注5)、その作家のものばかり読んでいると、どうしても観点が偏りがちになります。その作家しか受け付けない(注6)、というのではやはり思考も深まりません。違うタイプの作家のものを読んだり、違うジャンル(注7)の本を読んでいると、同時にいくつかの観点を持てるようになります。(注1) ワルド: 世界(注2) なぞる: ここでは、追う(注3) ナナメに: ここでは、悪い点を探そうとして(注4) どっぷりはまる:深く入り込む (注5) 入れ込む:夢中になる(注6) 受けつける:受けれる(注7) ジャンル: 分野",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "営者の考えに疑問を持つこと"
+        },
+        {
+          "id": 2,
+          "text": "筆者の考えに支配されてしまうこと"
+        },
+        {
+          "id": 3,
+          "text": "筆者の考えを読み間違えてしまうこと。"
+        },
+        {
+          "id": 4,
+          "text": "筆者の考えを理解することで満足してしまうこと。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p3_q09",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "reading_m11",
+      "order": 9,
+      "source_num": 60,
+      "prompt_text": "60. 2いいものですとあるが、なぜか。",
+      "prompt_html": "60. ②<u>いいものです</u>とあるが、なぜか。",
+      "target_word": "いいものです",
+      "images": [],
+      "passage": {
+        "text_html": "(2)<br/>読書は、本の書き手や登場人物のワールド(注 1)が自分の中に根づくことで、人生を豊かにしていくことができるものです。読書でワールドを増やしていけるのです。<br/><br/>一方で、他者が自分の中に入り込む怖さもあります。自分よりはるかに思考力がある人の考えを読み、その人が深く入り込んできたら・・・。自分がなくなってしまうくらい影響を受けるかもしれません。読み方を間違えれば①<u>危険</u>でもあるのです。<br/><br/>(中略)<br/><br/>言葉を使っているというのもポイントで、著者の思考をなぞる(注 2)ことができてしまう。それだけ深いレベルで影響を受けやすいのです。そう考えると、場合によっては「批判的に読む」ことも必要でしょう。ただ注意したいのは、何でも批判的に、ナナメに(注 3)読めば思考力が深まるわけではない\nということです。著者の思考、世界観をいったんはそのまま受け入れるほうが得るものは大きいはずです。<br/><br/>「どっぷり読書」も、それはどれも②<u>いいものです</u>。その世界にどっぶりはまる(注4)ことで、思考が深まる面もあります。そのうえで批判的に読む。ちょっと離れたところから見るような感じです。この規点は、さまざまな本を読んでいるうちに自然と身につくものでもあります。<br/><br/>一人の作家に入れ込んで(注5)、その作家のものばかり読んでいると、どうしても観点が偏りがちになります。その作家しか受け付けない(注6)、というのではやはり思考も深まりません。違うタイプの作家のものを読んだり、違うジャンル(注7)の本を読んでいると、同時にいくつかの観点を持てるようになります。<br/><br/>(注1) ワルド: 世界<br/>(注2) なぞる: ここでは、追う<br/>(注3) ナナメに: ここでは、悪い点を探そうとして<br/>(注4) どっぷりはまる:深く入り込む<br/> (注5) 入れ込む:夢中になる<br/>(注6) 受けつける:受けれる<br/>(注7) ジャンル: 分野",
+        "text_plain": "(2)読書は、本の書き手や登場人物のワールド(注 1)が自分の中に根づくことで、人生を豊かにしていくことができるものです。読書でワールドを増やしていけるのです。一方で、他者が自分の中に入り込む怖さもあります。自分よりはるかに思考力がある人の考えを読み、その人が深く入り込んできたら・・・。自分がなくなってしまうくらい影響を受けるかもしれません。読み方を間違えれば1危険でもあるのです。(中略)言葉を使っているというのもポイントで、著者の思考をなぞる(注 2)ことができてしまう。それだけ深いレベルで影響を受けやすいのです。そう考えると、場合によっては「批判的に読む」ことも必要でしょう。ただ注意したいのは、何でも批判的に、ナナメに(注 3)読めば思考力が深まるわけではない\nということです。著者の思考、世界観をいったんはそのまま受け入れるほうが得るものは大きいはずです。「どっぷり読書」も、それはどれも2いいものです。その世界にどっぶりはまる(注4)ことで、思考が深まる面もあります。そのうえで批判的に読む。ちょっと離れたところから見るような感じです。この規点は、さまざまな本を読んでいるうちに自然と身につくものでもあります。一人の作家に入れ込んで(注5)、その作家のものばかり読んでいると、どうしても観点が偏りがちになります。その作家しか受け付けない(注6)、というのではやはり思考も深まりません。違うタイプの作家のものを読んだり、違うジャンル(注7)の本を読んでいると、同時にいくつかの観点を持てるようになります。(注1) ワルド: 世界(注2) なぞる: ここでは、追う(注3) ナナメに: ここでは、悪い点を探そうとして(注4) どっぷりはまる:深く入り込む (注5) 入れ込む:夢中になる(注6) 受けつける:受けれる(注7) ジャンル: 分野",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "筆者の観点がすぐに見につくから。"
+        },
+        {
+          "id": 2,
+          "text": "筆者の問題点に気付くようになるから。"
+        },
+        {
+          "id": 3,
+          "text": "自分の考えも深まることがあるから。"
+        },
+        {
+          "id": 4,
+          "text": "自分の考えを筆者に近づけることもできるから。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p3_q10",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "reading_m11",
+      "order": 10,
+      "source_num": 61,
+      "prompt_text": "61. 読書について、筆者の考えに合うのはどれか。",
+      "prompt_html": "61. 読書について、筆者の考えに合うのはどれか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(2)<br/>読書は、本の書き手や登場人物のワールド(注 1)が自分の中に根づくことで、人生を豊かにしていくことができるものです。読書でワールドを増やしていけるのです。<br/><br/>一方で、他者が自分の中に入り込む怖さもあります。自分よりはるかに思考力がある人の考えを読み、その人が深く入り込んできたら・・・。自分がなくなってしまうくらい影響を受けるかもしれません。読み方を間違えれば①<u>危険</u>でもあるのです。<br/><br/>(中略)<br/><br/>言葉を使っているというのもポイントで、著者の思考をなぞる(注 2)ことができてしまう。それだけ深いレベルで影響を受けやすいのです。そう考えると、場合によっては「批判的に読む」ことも必要でしょう。ただ注意したいのは、何でも批判的に、ナナメに(注 3)読めば思考力が深まるわけではない\nということです。著者の思考、世界観をいったんはそのまま受け入れるほうが得るものは大きいはずです。<br/><br/>「どっぷり読書」も、それはどれも②<u>いいものです</u>。その世界にどっぶりはまる(注4)ことで、思考が深まる面もあります。そのうえで批判的に読む。ちょっと離れたところから見るような感じです。この規点は、さまざまな本を読んでいるうちに自然と身につくものでもあります。<br/><br/>一人の作家に入れ込んで(注5)、その作家のものばかり読んでいると、どうしても観点が偏りがちになります。その作家しか受け付けない(注6)、というのではやはり思考も深まりません。違うタイプの作家のものを読んだり、違うジャンル(注7)の本を読んでいると、同時にいくつかの観点を持てるようになります。<br/><br/>(注1) ワルド: 世界<br/>(注2) なぞる: ここでは、追う<br/>(注3) ナナメに: ここでは、悪い点を探そうとして<br/>(注4) どっぷりはまる:深く入り込む<br/> (注5) 入れ込む:夢中になる<br/>(注6) 受けつける:受けれる<br/>(注7) ジャンル: 分野",
+        "text_plain": "(2)読書は、本の書き手や登場人物のワールド(注 1)が自分の中に根づくことで、人生を豊かにしていくことができるものです。読書でワールドを増やしていけるのです。一方で、他者が自分の中に入り込む怖さもあります。自分よりはるかに思考力がある人の考えを読み、その人が深く入り込んできたら・・・。自分がなくなってしまうくらい影響を受けるかもしれません。読み方を間違えれば1危険でもあるのです。(中略)言葉を使っているというのもポイントで、著者の思考をなぞる(注 2)ことができてしまう。それだけ深いレベルで影響を受けやすいのです。そう考えると、場合によっては「批判的に読む」ことも必要でしょう。ただ注意したいのは、何でも批判的に、ナナメに(注 3)読めば思考力が深まるわけではない\nということです。著者の思考、世界観をいったんはそのまま受け入れるほうが得るものは大きいはずです。「どっぷり読書」も、それはどれも2いいものです。その世界にどっぶりはまる(注4)ことで、思考が深まる面もあります。そのうえで批判的に読む。ちょっと離れたところから見るような感じです。この規点は、さまざまな本を読んでいるうちに自然と身につくものでもあります。一人の作家に入れ込んで(注5)、その作家のものばかり読んでいると、どうしても観点が偏りがちになります。その作家しか受け付けない(注6)、というのではやはり思考も深まりません。違うタイプの作家のものを読んだり、違うジャンル(注7)の本を読んでいると、同時にいくつかの観点を持てるようになります。(注1) ワルド: 世界(注2) なぞる: ここでは、追う(注3) ナナメに: ここでは、悪い点を探そうとして(注4) どっぷりはまる:深く入り込む (注5) 入れ込む:夢中になる(注6) 受けつける:受けれる(注7) ジャンル: 分野",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "観点が偏らないように、さまざまな種類の本を読むことが大切だ"
+        },
+        {
+          "id": 2,
+          "text": "思考を深めるには、偏りのない観点で書かれた本を読むことが必要だ。"
+        },
+        {
+          "id": 3,
+          "text": "一人の作家を理解するには、その作家の違う類の本を読んだ方がいい。"
+        },
+        {
+          "id": 4,
+          "text": "作家から影響を受けすぎないように、常に批測的に読まないけれ ばいけない。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p3_q11",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "reading_m11",
+      "order": 11,
+      "source_num": 62,
+      "prompt_text": "62. 1長く同じ活動を行ってきた組織について、筆者が挙げている問題点は何か。",
+      "prompt_html": "62. ①<u>長く同じ活動を行ってきた組織</u>について、筆者が挙げている問題点は何か。",
+      "target_word": "長く同じ活動を行ってきた組織",
+      "images": [],
+      "passage": {
+        "text_html": "(3)<br/>以下は、企業の経営者に向けて書かれた文章である。<br/><br/>①<u>長く同じ活動を行ってきた組織</u>には、安定的な動きができるという長所があります。ところがこういう組織には同時に、ある一つの方向からの固定的な見方しかできないという欠点もあります。<br/><br/>この欠点はなかなかやっかいなものです。こうした見方が組織内に一度根づいて(注1)しまうと、なかなか変えることができない難しさがあるからです。よそから見れば危険極まりない(注2)状態なのに、組織の中では誰もそれにまったく気付かないということが起こるのはそのためです。<br/><br/>これは②<u>組織を支配する「気」</u>が原因です。言葉を変えると、明まれた本人は気づいていない、空気や雰囲気、あるいは文化といったものといえます。企業のように独特のぶんかを持つ組織の中ではこれが原因で気に明まれた人々が等しくおかしな見方をしてしまうことがよく起こります。<br/><br/>組織の中でふだんから慣れ親しんでいる価値観が、いつの間にかその人たちの価値観になってしまうのです。<br/><br/>この状況を変えることができるのは、じつはトップだけです。トップがやらなければならないのは、組織全体を包んでいる「気」に惑わされない(注3)ことです。そしてでされば見たくないものをぎゃくにしっかりと見るようにして、事業の全体像を正確に把握する(注4)ことです。その上でしっかりと価値付けを行い、組織の人たちが正しい方向に動けるように戦略を示すことができたら、つの時代も最高の力を発揮できる組織をつくることができます。<br/><br/>(注1) 根づく: 定着する<br/>(注2) 危険極まりない: 非常に危険な<br/>(注3) 惑わされる: 迷わされる<br/>(注4) 把握する: しつかりと理解する",
+        "text_plain": "(3)以下は、企業の経営者に向けて書かれた文章である。1長く同じ活動を行ってきた組織には、安定的な動きができるという長所があります。ところがこういう組織には同時に、ある一つの方向からの固定的な見方しかできないという欠点もあります。この欠点はなかなかやっかいなものです。こうした見方が組織内に一度根づいて(注1)しまうと、なかなか変えることができない難しさがあるからです。よそから見れば危険極まりない(注2)状態なのに、組織の中では誰もそれにまったく気付かないということが起こるのはそのためです。これは2組織を支配する「気」が原因です。言葉を変えると、明まれた本人は気づいていない、空気や雰囲気、あるいは文化といったものといえます。企業のように独特のぶんかを持つ組織の中ではこれが原因で気に明まれた人々が等しくおかしな見方をしてしまうことがよく起こります。組織の中でふだんから慣れ親しんでいる価値観が、いつの間にかその人たちの価値観になってしまうのです。この状況を変えることができるのは、じつはトップだけです。トップがやらなければならないのは、組織全体を包んでいる「気」に惑わされない(注3)ことです。そしてでされば見たくないものをぎゃくにしっかりと見るようにして、事業の全体像を正確に把握する(注4)ことです。その上でしっかりと価値付けを行い、組織の人たちが正しい方向に動けるように戦略を示すことができたら、つの時代も最高の力を発揮できる組織をつくることができます。(注1) 根づく: 定着する(注2) 危険極まりない: 非常に危険な(注3) 惑わされる: 迷わされる(注4) 把握する: しつかりと理解する",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "組織の中に間違った見方をしている人が多いことに誰も気づかないこと。"
+        },
+        {
+          "id": 2,
+          "text": "組織が非常に危険な状態なのに、そのことをだれも言い出せないこと。"
+        },
+        {
+          "id": 3,
+          "text": "組織全体が同じ見方をしていて、心のない状況であることにだれ 気づかないこと。"
+        },
+        {
+          "id": 4,
+          "text": "組織内の人が常に意識している価値観。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p3_q12",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "reading_m11",
+      "order": 12,
+      "source_num": 63,
+      "prompt_text": "63. 2組織を支配する「気」とはどのようなものか。",
+      "prompt_html": "63. ②<u>組織を支配する「気」</u>とはどのようなものか。",
+      "target_word": "組織を支配する「気」",
+      "images": [],
+      "passage": {
+        "text_html": "(3)<br/>以下は、企業の経営者に向けて書かれた文章である。<br/><br/>①<u>長く同じ活動を行ってきた組織</u>には、安定的な動きができるという長所があります。ところがこういう組織には同時に、ある一つの方向からの固定的な見方しかできないという欠点もあります。<br/><br/>この欠点はなかなかやっかいなものです。こうした見方が組織内に一度根づいて(注1)しまうと、なかなか変えることができない難しさがあるからです。よそから見れば危険極まりない(注2)状態なのに、組織の中では誰もそれにまったく気付かないということが起こるのはそのためです。<br/><br/>これは②<u>組織を支配する「気」</u>が原因です。言葉を変えると、明まれた本人は気づいていない、空気や雰囲気、あるいは文化といったものといえます。企業のように独特のぶんかを持つ組織の中ではこれが原因で気に明まれた人々が等しくおかしな見方をしてしまうことがよく起こります。<br/><br/>組織の中でふだんから慣れ親しんでいる価値観が、いつの間にかその人たちの価値観になってしまうのです。<br/><br/>この状況を変えることができるのは、じつはトップだけです。トップがやらなければならないのは、組織全体を包んでいる「気」に惑わされない(注3)ことです。そしてでされば見たくないものをぎゃくにしっかりと見るようにして、事業の全体像を正確に把握する(注4)ことです。その上でしっかりと価値付けを行い、組織の人たちが正しい方向に動けるように戦略を示すことができたら、つの時代も最高の力を発揮できる組織をつくることができます。<br/><br/>(注1) 根づく: 定着する<br/>(注2) 危険極まりない: 非常に危険な<br/>(注3) 惑わされる: 迷わされる<br/>(注4) 把握する: しつかりと理解する",
+        "text_plain": "(3)以下は、企業の経営者に向けて書かれた文章である。1長く同じ活動を行ってきた組織には、安定的な動きができるという長所があります。ところがこういう組織には同時に、ある一つの方向からの固定的な見方しかできないという欠点もあります。この欠点はなかなかやっかいなものです。こうした見方が組織内に一度根づいて(注1)しまうと、なかなか変えることができない難しさがあるからです。よそから見れば危険極まりない(注2)状態なのに、組織の中では誰もそれにまったく気付かないということが起こるのはそのためです。これは2組織を支配する「気」が原因です。言葉を変えると、明まれた本人は気づいていない、空気や雰囲気、あるいは文化といったものといえます。企業のように独特のぶんかを持つ組織の中ではこれが原因で気に明まれた人々が等しくおかしな見方をしてしまうことがよく起こります。組織の中でふだんから慣れ親しんでいる価値観が、いつの間にかその人たちの価値観になってしまうのです。この状況を変えることができるのは、じつはトップだけです。トップがやらなければならないのは、組織全体を包んでいる「気」に惑わされない(注3)ことです。そしてでされば見たくないものをぎゃくにしっかりと見るようにして、事業の全体像を正確に把握する(注4)ことです。その上でしっかりと価値付けを行い、組織の人たちが正しい方向に動けるように戦略を示すことができたら、つの時代も最高の力を発揮できる組織をつくることができます。(注1) 根づく: 定着する(注2) 危険極まりない: 非常に危険な(注3) 惑わされる: 迷わされる(注4) 把握する: しつかりと理解する",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "組織内で無意識に共有されている価値観。"
+        },
+        {
+          "id": 2,
+          "text": "組織内で押し付けられている貨観。"
+        },
+        {
+          "id": 3,
+          "text": "組織内の人が変えたいと思って価値観。"
+        },
+        {
+          "id": 4,
+          "text": "組織内の人が常に意識している価値観。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p3_q13",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "reading_m11",
+      "order": 13,
+      "source_num": 64,
+      "prompt_text": "64. 筆者によると、トップに求められることは何か。",
+      "prompt_html": "64. 筆者によると、トップに求められることは何か。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(3)<br/>以下は、企業の経営者に向けて書かれた文章である。<br/><br/>①<u>長く同じ活動を行ってきた組織</u>には、安定的な動きができるという長所があります。ところがこういう組織には同時に、ある一つの方向からの固定的な見方しかできないという欠点もあります。<br/><br/>この欠点はなかなかやっかいなものです。こうした見方が組織内に一度根づいて(注1)しまうと、なかなか変えることができない難しさがあるからです。よそから見れば危険極まりない(注2)状態なのに、組織の中では誰もそれにまったく気付かないということが起こるのはそのためです。<br/><br/>これは②<u>組織を支配する「気」</u>が原因です。言葉を変えると、明まれた本人は気づいていない、空気や雰囲気、あるいは文化といったものといえます。企業のように独特のぶんかを持つ組織の中ではこれが原因で気に明まれた人々が等しくおかしな見方をしてしまうことがよく起こります。<br/><br/>組織の中でふだんから慣れ親しんでいる価値観が、いつの間にかその人たちの価値観になってしまうのです。<br/><br/>この状況を変えることができるのは、じつはトップだけです。トップがやらなければならないのは、組織全体を包んでいる「気」に惑わされない(注3)ことです。そしてでされば見たくないものをぎゃくにしっかりと見るようにして、事業の全体像を正確に把握する(注4)ことです。その上でしっかりと価値付けを行い、組織の人たちが正しい方向に動けるように戦略を示すことができたら、つの時代も最高の力を発揮できる組織をつくることができます。<br/><br/>(注1) 根づく: 定着する<br/>(注2) 危険極まりない: 非常に危険な<br/>(注3) 惑わされる: 迷わされる<br/>(注4) 把握する: しつかりと理解する",
+        "text_plain": "(3)以下は、企業の経営者に向けて書かれた文章である。1長く同じ活動を行ってきた組織には、安定的な動きができるという長所があります。ところがこういう組織には同時に、ある一つの方向からの固定的な見方しかできないという欠点もあります。この欠点はなかなかやっかいなものです。こうした見方が組織内に一度根づいて(注1)しまうと、なかなか変えることができない難しさがあるからです。よそから見れば危険極まりない(注2)状態なのに、組織の中では誰もそれにまったく気付かないということが起こるのはそのためです。これは2組織を支配する「気」が原因です。言葉を変えると、明まれた本人は気づいていない、空気や雰囲気、あるいは文化といったものといえます。企業のように独特のぶんかを持つ組織の中ではこれが原因で気に明まれた人々が等しくおかしな見方をしてしまうことがよく起こります。組織の中でふだんから慣れ親しんでいる価値観が、いつの間にかその人たちの価値観になってしまうのです。この状況を変えることができるのは、じつはトップだけです。トップがやらなければならないのは、組織全体を包んでいる「気」に惑わされない(注3)ことです。そしてでされば見たくないものをぎゃくにしっかりと見るようにして、事業の全体像を正確に把握する(注4)ことです。その上でしっかりと価値付けを行い、組織の人たちが正しい方向に動けるように戦略を示すことができたら、つの時代も最高の力を発揮できる組織をつくることができます。(注1) 根づく: 定着する(注2) 危険極まりない: 非常に危険な(注3) 惑わされる: 迷わされる(注4) 把握する: しつかりと理解する",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "これまでの価値観を見直し、その良い点を伸ばした制舗にすること。"
+        },
+        {
+          "id": 2,
+          "text": "部下たちの価値観を認め、力を引き出せるような戦略を示すこと。"
+        },
+        {
+          "id": 3,
+          "text": "組織の文化を理解した上で、時代に合った組織をつくること。"
+        },
+        {
+          "id": 4,
+          "text": "組織の文化に流されずに、組織を適切な方向に導くこと。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p3_q14",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "reading_m12",
+      "order": 14,
+      "source_num": 65,
+      "prompt_text": "65. 感謝の手紙を書く際に形式的な表現や文を使うことについて、Aと B はどうのように述べているか。",
+      "prompt_html": "65. 感謝の手紙を書く際に形式的な表現や文を使うことについて、Aと B はどうのように述べているか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(B)<br/>感謝の思いは、手紙で伝えるのがいいと思う。ふだんとは違う丁寧に書かれた文章から、真剣な気持ちが伝わるからだ。手紙で思いを伝えるには、始まりや終わりの決まり文句など、形式的な表現や文を、正しく理解して使ったほうがいい。相手と自分との関係に合わせて適切に使い、相手が読んでどう感じるかもよく考えながら書くことが重要だ。<br/><br/> 手紙は個人なものだから、どのように買いても自由だと思うかもしれない。しかし、形式的な表現や文を正しく使い。礼儀正しい印象を持ってもらうことで、自分が伝えたいこともしっかり伝わるものだ。",
+        "text_plain": "(B)感謝の思いは、手紙で伝えるのがいいと思う。ふだんとは違う丁寧に書かれた文章から、真剣な気持ちが伝わるからだ。手紙で思いを伝えるには、始まりや終わりの決まり文句など、形式的な表現や文を、正しく理解して使ったほうがいい。相手と自分との関係に合わせて適切に使い、相手が読んでどう感じるかもよく考えながら書くことが重要だ。 手紙は個人なものだから、どのように買いても自由だと思うかもしれない。しかし、形式的な表現や文を正しく使い。礼儀正しい印象を持ってもらうことで、自分が伝えたいこともしっかり伝わるものだ。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "AもBも、礼儀正しすぎる印象を与えるのであまり使わないほうがいいと述べている。"
+        },
+        {
+          "id": 2,
+          "text": "AもBも、自分の思いをきちんと伝えるためにできるだけ使ったほうがいいと述べている。"
+        },
+        {
+          "id": 3,
+          "text": "Aは自分をよく見せようとしているだけなので使わないほいいと述べBは使い方を理解してうまく使ったほうがいいと述べている。"
+        },
+        {
+          "id": 4,
+          "text": "A人は正しく使うのは難しいので使わないほうがいいと延べ、Bは真剣な気持ちが伝わるので使ったほうがいいと述べている。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p3_q15",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "reading_m12",
+      "order": 15,
+      "source_num": 66,
+      "prompt_text": "66. 感謝の手紙を書く上で、AとBが共通して大切だと述べていることは何か。",
+      "prompt_html": "66. 感謝の手紙を書く上で、AとBが共通して大切だと述べていることは何か。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(B)<br/>感謝の思いは、手紙で伝えるのがいいと思う。ふだんとは違う丁寧に書かれた文章から、真剣な気持ちが伝わるからだ。手紙で思いを伝えるには、始まりや終わりの決まり文句など、形式的な表現や文を、正しく理解して使ったほうがいい。相手と自分との関係に合わせて適切に使い、相手が読んでどう感じるかもよく考えながら書くことが重要だ。<br/><br/> 手紙は個人なものだから、どのように買いても自由だと思うかもしれない。しかし、形式的な表現や文を正しく使い。礼儀正しい印象を持ってもらうことで、自分が伝えたいこともしっかり伝わるものだ。",
+        "text_plain": "(B)感謝の思いは、手紙で伝えるのがいいと思う。ふだんとは違う丁寧に書かれた文章から、真剣な気持ちが伝わるからだ。手紙で思いを伝えるには、始まりや終わりの決まり文句など、形式的な表現や文を、正しく理解して使ったほうがいい。相手と自分との関係に合わせて適切に使い、相手が読んでどう感じるかもよく考えながら書くことが重要だ。 手紙は個人なものだから、どのように買いても自由だと思うかもしれない。しかし、形式的な表現や文を正しく使い。礼儀正しい印象を持ってもらうことで、自分が伝えたいこともしっかり伝わるものだ。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "自分の思いを自由に表現すること。"
+        },
+        {
+          "id": 2,
+          "text": "自分らしい文章にすること。"
+        },
+        {
+          "id": 3,
+          "text": "相手との関係に合わせて書き方を変えること。"
+        },
+        {
+          "id": 4,
+          "text": "相手の気持ちを考えて書くこと。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p3_q16",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "reading_m13",
+      "order": 16,
+      "source_num": 67,
+      "prompt_text": "67. 1なかなか決断できない人とあるが、なぜ決断できないのか。",
+      "prompt_html": "67. ①<u>なかなか決断できない人</u>とあるが、なぜ決断できないのか。",
+      "target_word": "なかなか決断できない人",
+      "images": [],
+      "passage": {
+        "text_html": "決断力がないと、いつも誰かの指示や命令に黙って従って生きていくしかない。そんな人生は誰も望まないだろう。若いうちは人の上に立つ機会は少ないが、決断力のある人をよく観察して、「なるほど、ああいうふうにすればいいのか」などと参考にしたほうがいい。とにかく早くから決断するクセをつけておくことだ。<br/><br/>どうやって決断力を磨くか。これは難しい問題のようだが、実は簡単で、決断力とは「決断すればいい」だけのこと。要は(注 1)決断の勇気があるかどうかなのである。たとえば、「行く」「行かない」「断る」など、すべてその場で決める勇気なのだ。<br/><br/>このことを理解するためには、逆に①<u>なかなか決断できない人</u>を考えてみればいい。決断しなければならない場面で決断できない人は、何を考えているのだろうか。たとえば「行く」か「行かない」かという決断をするときに、その見通しをつけたいと思っているのだ。行けばどうなるか、行かないとどうか。つまり「正しい決断をしたい」と思っているのだ。だが、この気持ちこそが決断を遅らせる最大の原因である。<br/><br/>(中略)<br/><br/>わからないことをわかろうと無理する必要はない。エイヤッと(注 2)決めてしまえばそれですむ。哲学者のアミエルという人が「決心する前に、完全な見通しをつけようとする者は、決心することができない」といっている。そのとおりなのだ。決断で大切なことは、さっさと自分で 「決断する」ことのみである。自分が決断しなければ、人の決断に従うことになる。人の決断に従って、結果が悪ければ、自分ですればよかったと後悔する。あるいは人のせいにする。絶対にそんな人生を送ってはいけない。自分の人生ではないか。<br/><br/>A社からB社まで悩んだ②<u>就活生</u>(注3)がB社をえらんだとする。だが、三年で退職する羽目になった(注4)すると「A社にしておけばよかった」と思うかもしれない。だが、A社を選んで同じ結果が出れば、「B社にすればよかった」と思うに決まっている。<br/><br/>これは、おかしくないか。どっちを選んでも後悔しているからだ。うまくいかなかった原因は決断にあったのではなく、そのあとの処しかた(注5)が悪かったからだ。もし、うまくいっていれば、決断が正しかと思うだろうが、そうではなく、処しかたがよかったのだ。<br/><br/>こう考えてくると、決断の政体(注6)がだんだん見えてくるだろう。決断ですべてが決まるわけではない。決断した後の考え方や行動が大切。だが、決断しないことは何事もはじまらない。物事を前進させるためには決断が不可欠である。何がいけないといって、決断すべきときに決断しないのがいちばんいけない。<br/><br/>(注1) 要は: 大事なことは<br/>(注2) エイヤッと: ここでは、思い切って<br/>(注3) 就活生: 就職のための活動をする学生<br/>(注4) ~羽目になる： ~という困った状況になる<br/>\n(注5) 処し方: ここでは、対応<br/>(注6) 正体: 本当の姿<br/>\n(注7) 何事も: どんなことも",
+        "text_plain": "決断力がないと、いつも誰かの指示や命令に黙って従って生きていくしかない。そんな人生は誰も望まないだろう。若いうちは人の上に立つ機会は少ないが、決断力のある人をよく観察して、「なるほど、ああいうふうにすればいいのか」などと参考にしたほうがいい。とにかく早くから決断するクセをつけておくことだ。どうやって決断力を磨くか。これは難しい問題のようだが、実は簡単で、決断力とは「決断すればいい」だけのこと。要は(注 1)決断の勇気があるかどうかなのである。たとえば、「行く」「行かない」「断る」など、すべてその場で決める勇気なのだ。このことを理解するためには、逆に1なかなか決断できない人を考えてみればいい。決断しなければならない場面で決断できない人は、何を考えているのだろうか。たとえば「行く」か「行かない」かという決断をするときに、その見通しをつけたいと思っているのだ。行けばどうなるか、行かないとどうか。つまり「正しい決断をしたい」と思っているのだ。だが、この気持ちこそが決断を遅らせる最大の原因である。(中略)わからないことをわかろうと無理する必要はない。エイヤッと(注 2)決めてしまえばそれですむ。哲学者のアミエルという人が「決心する前に、完全な見通しをつけようとする者は、決心することができない」といっている。そのとおりなのだ。決断で大切なことは、さっさと自分で 「決断する」ことのみである。自分が決断しなければ、人の決断に従うことになる。人の決断に従って、結果が悪ければ、自分ですればよかったと後悔する。あるいは人のせいにする。絶対にそんな人生を送ってはいけない。自分の人生ではないか。A社からB社まで悩んだ2就活生(注3)がB社をえらんだとする。だが、三年で退職する羽目になった(注4)すると「A社にしておけばよかった」と思うかもしれない。だが、A社を選んで同じ結果が出れば、「B社にすればよかった」と思うに決まっている。これは、おかしくないか。どっちを選んでも後悔しているからだ。うまくいかなかった原因は決断にあったのではなく、そのあとの処しかた(注5)が悪かったからだ。もし、うまくいっていれば、決断が正しかと思うだろうが、そうではなく、処しかたがよかったのだ。こう考えてくると、決断の政体(注6)がだんだん見えてくるだろう。決断ですべてが決まるわけではない。決断した後の考え方や行動が大切。だが、決断しないことは何事もはじまらない。物事を前進させるためには決断が不可欠である。何がいけないといって、決断すべきときに決断しないのがいちばんいけない。(注1) 要は: 大事なことは(注2) エイヤッと: ここでは、思い切って(注3) 就活生: 就職のための活動をする学生(注4) ~羽目になる: ~という困った状況になる\n(注5) 処し方: ここでは、対応(注6) 正体: 本当の姿\n(注7) 何事も: どんなことも",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "自分が正しい決断ができるとは思えないから。"
+        },
+        {
+          "id": 2,
+          "text": "一度決断したら変えられないて思って迷うから。"
+        },
+        {
+          "id": 3,
+          "text": "その場で決断すべきことかどうかわからないから。"
+        },
+        {
+          "id": 4,
+          "text": "間違った決断をしたくないと思って考えすぎるから。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p3_q17",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "reading_m13",
+      "order": 17,
+      "source_num": 68,
+      "prompt_text": "68. 2就活生の例を挙げて、筆者が問題だと述べていることは何か。",
+      "prompt_html": "68. ②<u>就活生</u>の例を挙げて、筆者が問題だと述べていることは何か。",
+      "target_word": "就活生",
+      "images": [],
+      "passage": {
+        "text_html": "決断力がないと、いつも誰かの指示や命令に黙って従って生きていくしかない。そんな人生は誰も望まないだろう。若いうちは人の上に立つ機会は少ないが、決断力のある人をよく観察して、「なるほど、ああいうふうにすればいいのか」などと参考にしたほうがいい。とにかく早くから決断するクセをつけておくことだ。<br/><br/>どうやって決断力を磨くか。これは難しい問題のようだが、実は簡単で、決断力とは「決断すればいい」だけのこと。要は(注 1)決断の勇気があるかどうかなのである。たとえば、「行く」「行かない」「断る」など、すべてその場で決める勇気なのだ。<br/><br/>このことを理解するためには、逆に①<u>なかなか決断できない人</u>を考えてみればいい。決断しなければならない場面で決断できない人は、何を考えているのだろうか。たとえば「行く」か「行かない」かという決断をするときに、その見通しをつけたいと思っているのだ。行けばどうなるか、行かないとどうか。つまり「正しい決断をしたい」と思っているのだ。だが、この気持ちこそが決断を遅らせる最大の原因である。<br/><br/>(中略)<br/><br/>わからないことをわかろうと無理する必要はない。エイヤッと(注 2)決めてしまえばそれですむ。哲学者のアミエルという人が「決心する前に、完全な見通しをつけようとする者は、決心することができない」といっている。そのとおりなのだ。決断で大切なことは、さっさと自分で 「決断する」ことのみである。自分が決断しなければ、人の決断に従うことになる。人の決断に従って、結果が悪ければ、自分ですればよかったと後悔する。あるいは人のせいにする。絶対にそんな人生を送ってはいけない。自分の人生ではないか。<br/><br/>A社からB社まで悩んだ②<u>就活生</u>(注3)がB社をえらんだとする。だが、三年で退職する羽目になった(注4)すると「A社にしておけばよかった」と思うかもしれない。だが、A社を選んで同じ結果が出れば、「B社にすればよかった」と思うに決まっている。<br/><br/>これは、おかしくないか。どっちを選んでも後悔しているからだ。うまくいかなかった原因は決断にあったのではなく、そのあとの処しかた(注5)が悪かったからだ。もし、うまくいっていれば、決断が正しかと思うだろうが、そうではなく、処しかたがよかったのだ。<br/><br/>こう考えてくると、決断の政体(注6)がだんだん見えてくるだろう。決断ですべてが決まるわけではない。決断した後の考え方や行動が大切。だが、決断しないことは何事もはじまらない。物事を前進させるためには決断が不可欠である。何がいけないといって、決断すべきときに決断しないのがいちばんいけない。<br/><br/>(注1) 要は: 大事なことは<br/>(注2) エイヤッと: ここでは、思い切って<br/>(注3) 就活生: 就職のための活動をする学生<br/>(注4) ~羽目になる： ~という困った状況になる<br/>\n(注5) 処し方: ここでは、対応<br/>(注6) 正体: 本当の姿<br/>\n(注7) 何事も: どんなことも",
+        "text_plain": "決断力がないと、いつも誰かの指示や命令に黙って従って生きていくしかない。そんな人生は誰も望まないだろう。若いうちは人の上に立つ機会は少ないが、決断力のある人をよく観察して、「なるほど、ああいうふうにすればいいのか」などと参考にしたほうがいい。とにかく早くから決断するクセをつけておくことだ。どうやって決断力を磨くか。これは難しい問題のようだが、実は簡単で、決断力とは「決断すればいい」だけのこと。要は(注 1)決断の勇気があるかどうかなのである。たとえば、「行く」「行かない」「断る」など、すべてその場で決める勇気なのだ。このことを理解するためには、逆に1なかなか決断できない人を考えてみればいい。決断しなければならない場面で決断できない人は、何を考えているのだろうか。たとえば「行く」か「行かない」かという決断をするときに、その見通しをつけたいと思っているのだ。行けばどうなるか、行かないとどうか。つまり「正しい決断をしたい」と思っているのだ。だが、この気持ちこそが決断を遅らせる最大の原因である。(中略)わからないことをわかろうと無理する必要はない。エイヤッと(注 2)決めてしまえばそれですむ。哲学者のアミエルという人が「決心する前に、完全な見通しをつけようとする者は、決心することができない」といっている。そのとおりなのだ。決断で大切なことは、さっさと自分で 「決断する」ことのみである。自分が決断しなければ、人の決断に従うことになる。人の決断に従って、結果が悪ければ、自分ですればよかったと後悔する。あるいは人のせいにする。絶対にそんな人生を送ってはいけない。自分の人生ではないか。A社からB社まで悩んだ2就活生(注3)がB社をえらんだとする。だが、三年で退職する羽目になった(注4)すると「A社にしておけばよかった」と思うかもしれない。だが、A社を選んで同じ結果が出れば、「B社にすればよかった」と思うに決まっている。これは、おかしくないか。どっちを選んでも後悔しているからだ。うまくいかなかった原因は決断にあったのではなく、そのあとの処しかた(注5)が悪かったからだ。もし、うまくいっていれば、決断が正しかと思うだろうが、そうではなく、処しかたがよかったのだ。こう考えてくると、決断の政体(注6)がだんだん見えてくるだろう。決断ですべてが決まるわけではない。決断した後の考え方や行動が大切。だが、決断しないことは何事もはじまらない。物事を前進させるためには決断が不可欠である。何がいけないといって、決断すべきときに決断しないのがいちばんいけない。(注1) 要は: 大事なことは(注2) エイヤッと: ここでは、思い切って(注3) 就活生: 就職のための活動をする学生(注4) ~羽目になる: ~という困った状況になる\n(注5) 処し方: ここでは、対応(注6) 正体: 本当の姿\n(注7) 何事も: どんなことも",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "人の意見を出して決断すればよかったと思うこと。"
+        },
+        {
+          "id": 2,
+          "text": "悪い結果になったとき、それを認めようとしないこと。"
+        },
+        {
+          "id": 3,
+          "text": "決断を間違えたせいで悪い結果になったと思うこと。"
+        },
+        {
+          "id": 4,
+          "text": "決断は正しかったにもかかわらず、後悔をしていること。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p3_q18",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "reading_m13",
+      "order": 18,
+      "source_num": 69,
+      "prompt_text": "69. この文章で筆者が言いたいことは何か。",
+      "prompt_html": "69. この文章で筆者が言いたいことは何か。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "決断力がないと、いつも誰かの指示や命令に黙って従って生きていくしかない。そんな人生は誰も望まないだろう。若いうちは人の上に立つ機会は少ないが、決断力のある人をよく観察して、「なるほど、ああいうふうにすればいいのか」などと参考にしたほうがいい。とにかく早くから決断するクセをつけておくことだ。<br/><br/>どうやって決断力を磨くか。これは難しい問題のようだが、実は簡単で、決断力とは「決断すればいい」だけのこと。要は(注 1)決断の勇気があるかどうかなのである。たとえば、「行く」「行かない」「断る」など、すべてその場で決める勇気なのだ。<br/><br/>このことを理解するためには、逆に①<u>なかなか決断できない人</u>を考えてみればいい。決断しなければならない場面で決断できない人は、何を考えているのだろうか。たとえば「行く」か「行かない」かという決断をするときに、その見通しをつけたいと思っているのだ。行けばどうなるか、行かないとどうか。つまり「正しい決断をしたい」と思っているのだ。だが、この気持ちこそが決断を遅らせる最大の原因である。<br/><br/>(中略)<br/><br/>わからないことをわかろうと無理する必要はない。エイヤッと(注 2)決めてしまえばそれですむ。哲学者のアミエルという人が「決心する前に、完全な見通しをつけようとする者は、決心することができない」といっている。そのとおりなのだ。決断で大切なことは、さっさと自分で 「決断する」ことのみである。自分が決断しなければ、人の決断に従うことになる。人の決断に従って、結果が悪ければ、自分ですればよかったと後悔する。あるいは人のせいにする。絶対にそんな人生を送ってはいけない。自分の人生ではないか。<br/><br/>A社からB社まで悩んだ②<u>就活生</u>(注3)がB社をえらんだとする。だが、三年で退職する羽目になった(注4)すると「A社にしておけばよかった」と思うかもしれない。だが、A社を選んで同じ結果が出れば、「B社にすればよかった」と思うに決まっている。<br/><br/>これは、おかしくないか。どっちを選んでも後悔しているからだ。うまくいかなかった原因は決断にあったのではなく、そのあとの処しかた(注5)が悪かったからだ。もし、うまくいっていれば、決断が正しかと思うだろうが、そうではなく、処しかたがよかったのだ。<br/><br/>こう考えてくると、決断の政体(注6)がだんだん見えてくるだろう。決断ですべてが決まるわけではない。決断した後の考え方や行動が大切。だが、決断しないことは何事もはじまらない。物事を前進させるためには決断が不可欠である。何がいけないといって、決断すべきときに決断しないのがいちばんいけない。<br/><br/>(注1) 要は: 大事なことは<br/>(注2) エイヤッと: ここでは、思い切って<br/>(注3) 就活生: 就職のための活動をする学生<br/>(注4) ~羽目になる： ~という困った状況になる<br/>\n(注5) 処し方: ここでは、対応<br/>(注6) 正体: 本当の姿<br/>\n(注7) 何事も: どんなことも",
+        "text_plain": "決断力がないと、いつも誰かの指示や命令に黙って従って生きていくしかない。そんな人生は誰も望まないだろう。若いうちは人の上に立つ機会は少ないが、決断力のある人をよく観察して、「なるほど、ああいうふうにすればいいのか」などと参考にしたほうがいい。とにかく早くから決断するクセをつけておくことだ。どうやって決断力を磨くか。これは難しい問題のようだが、実は簡単で、決断力とは「決断すればいい」だけのこと。要は(注 1)決断の勇気があるかどうかなのである。たとえば、「行く」「行かない」「断る」など、すべてその場で決める勇気なのだ。このことを理解するためには、逆に1なかなか決断できない人を考えてみればいい。決断しなければならない場面で決断できない人は、何を考えているのだろうか。たとえば「行く」か「行かない」かという決断をするときに、その見通しをつけたいと思っているのだ。行けばどうなるか、行かないとどうか。つまり「正しい決断をしたい」と思っているのだ。だが、この気持ちこそが決断を遅らせる最大の原因である。(中略)わからないことをわかろうと無理する必要はない。エイヤッと(注 2)決めてしまえばそれですむ。哲学者のアミエルという人が「決心する前に、完全な見通しをつけようとする者は、決心することができない」といっている。そのとおりなのだ。決断で大切なことは、さっさと自分で 「決断する」ことのみである。自分が決断しなければ、人の決断に従うことになる。人の決断に従って、結果が悪ければ、自分ですればよかったと後悔する。あるいは人のせいにする。絶対にそんな人生を送ってはいけない。自分の人生ではないか。A社からB社まで悩んだ2就活生(注3)がB社をえらんだとする。だが、三年で退職する羽目になった(注4)すると「A社にしておけばよかった」と思うかもしれない。だが、A社を選んで同じ結果が出れば、「B社にすればよかった」と思うに決まっている。これは、おかしくないか。どっちを選んでも後悔しているからだ。うまくいかなかった原因は決断にあったのではなく、そのあとの処しかた(注5)が悪かったからだ。もし、うまくいっていれば、決断が正しかと思うだろうが、そうではなく、処しかたがよかったのだ。こう考えてくると、決断の政体(注6)がだんだん見えてくるだろう。決断ですべてが決まるわけではない。決断した後の考え方や行動が大切。だが、決断しないことは何事もはじまらない。物事を前進させるためには決断が不可欠である。何がいけないといって、決断すべきときに決断しないのがいちばんいけない。(注1) 要は: 大事なことは(注2) エイヤッと: ここでは、思い切って(注3) 就活生: 就職のための活動をする学生(注4) ~羽目になる: ~という困った状況になる\n(注5) 処し方: ここでは、対応(注6) 正体: 本当の姿\n(注7) 何事も: どんなことも",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "必要なときに決断したうえで、どのように対応するかが重要だ。"
+        },
+        {
+          "id": 2,
+          "text": "決断する前に、うまくいかなかった場合の対応を考えておくべきだ。"
+        },
+        {
+          "id": 3,
+          "text": "正しい決断ができるようになるには、決断するという経験を積べきだ。"
+        },
+        {
+          "id": 4,
+          "text": "どんな結果になっても後悔しないように、よく考えて決断することが華要だ。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p3_q19",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "reading_m14",
+      "order": 19,
+      "source_num": 70,
+      "prompt_text": "70. スマンさんは3歳の娘と一緒に8月の平日にプールに行き、10 時から12時まで遊ぶつもりである。スマンさんたちの料金はい くらになるか。",
+      "prompt_html": "70. スマンさんは3歳の娘と一緒に8月の平日にプールに行き、10 時から12時まで遊ぶつもりである。スマンさんたちの料金はい くらになるか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "<center><h3>料金案内</h3></center>プールをご利用になる場合は、入場券とプール利用券がセットになった、一日パスまたはショットパスをご購入ください。<br/><br/>\n<div class=\"”co_border”\">一日バス: 入場券+プール利用料(9時から20 時まで利用可能)<br/>ショットバス: 入場券+プール利用料 (14時以降のみ利用可能)</div><table class=\"table_dokai\"><tr><th>チケット</th><th>利用日</th><th>大人<br/>(13歳以上)</th><th>子供<br/>(5-12歳)</th><th>幼児<br/>( 0-4歳)</th></tr><tr><td rowspan=\"2\">一日バス</td> <td>通常</td><td> 3000円</td><td>2400円</td><td>1300円</td></tr>\n<tr><td>特別機関*1</td><td> 3500円</td><td>2900円</td><td>1800円</td></tr><tr><td rowspan=\"2\">ショットバス</td> <td>通常</td><td> 2300円</td><td>1700円</td><td>500円</td></tr>\n<tr> <td>特別機関*1</td><td> 2800円</td><td>2200円</td><td>1000円</td></tr><tr><td rowspan=\"2\">入場券* 2</td> <td>通常</td><td> 1600円</td><td>1000円</td><td>200円</td></tr>\n<tr> <td>特別機関*1</td><td> 2100円</td><td>1500円</td><td>700円</td></tr></table><br/><br/>\n*1 特別期間:7月1日~8月31日<br/>\n* 2 入場券だけでは: プールは利用になれません<br/><br/>\n<div class=\"”co_border”\"><b>平日限定割引サービス(特別期間も含める)</b><br/>一日バス・ショットバスの料金が300円割引となります<br/><br/><b>【団体割引について】</b><br/> ・20名以上の団体の場合、団体割引が利用されます。ご利用料金から一般団体は1割引、学校団体は3割引になります。<br/>\n・ 学校団体とは保育国、幼報国、小・中学校、高校の児生・生徒による 団体を指し、学校が発行する、学校にかかわる活動としての証明がある場 合に限り、割引を商用します。<br/> ・ 特別期間中(7月1日~8月31 日)の土日、祝日は、団体割引の対外となります。一般団体、学校団体にかかわらず、お電話で事前のご予約 をお願いいたします。 <br/><br/>団体予約センター: 02-1236-4569 (10 時~18時)</div>",
+        "text_plain": "料金案内プールをご利用になる場合は、入場券とプール利用券がセットになった、一日パスまたはショットパスをご購入ください。\n一日バス: 入場券+プール利用料(9時から20 時まで利用可能)ショットバス: 入場券+プール利用料 (14時以降のみ利用可能)チケット利用日大人(13歳以上)子供(5-12歳)幼児( 0-4歳)一日バス 通常 3000円2400円1300円\n特別機関*1 3500円2900円1800円ショットバス 通常 2300円1700円500円\n 特別機関*1 2800円2200円1000円入場券* 2 通常 1600円1000円200円\n 特別機関*1 2100円1500円700円\n*1 特別期間:7月1日~8月31日\n* 2 入場券だけでは: プールは利用になれません\n平日限定割引サービス(特別期間も含める)一日バス・ショットバスの料金が300円割引となります【団体割引について】 ・20名以上の団体の場合、団体割引が利用されます。ご利用料金から一般団体は1割引、学校団体は3割引になります。\n・ 学校団体とは保育国、幼報国、小・中学校、高校の児生・生徒による 団体を指し、学校が発行する、学校にかかわる活動としての証明がある場 合に限り、割引を商用します。 ・ 特別期間中(7月1日~8月31 日)の土日、祝日は、団体割引の対外となります。一般団体、学校団体にかかわらず、お電話で事前のご予約 をお願いいたします。 団体予約センター: 02-1236-4569 (10 時~18時)",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "スマンさん2800円、娘1000円から、それぞれ300えんを引いた金額。"
+        },
+        {
+          "id": 2,
+          "text": "スマンさん3000円、娘1300円から、それぞれ300円を引いた金額。"
+        },
+        {
+          "id": 3,
+          "text": "スマンさん3500円、娘1800円から、それぞれ300円を引いた金額。"
+        },
+        {
+          "id": 4,
+          "text": "スマンさん3500円、娘1800円。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p3_q20",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "reading_m14",
+      "order": 20,
+      "source_num": 71,
+      "prompt_text": "71. 次の四つの団体は、一日バスを購入しようと思っている。この中 で学校団体として割引が通用されるのはどの団体か。\n団体名証明書の有無合計人数\n利用予定日1 高下北小学校なし23名7月の平日2 高下南小学校あり30名8月の平日 3 高下第二中学校あり18名9月の日曜日4 高下学校あり45名8月の土曜日",
+      "prompt_html": "71. 次の四つの団体は、一日バスを購入しようと思っている。この中 で学校団体として割引が通用されるのはどの団体か。\n<table class=\"table_dokai\"><tr><th>団体名</th><th>証明書の有無</th><th>合計人数\n</th><th>利用予定日</th></tr><tr><td>① 高下北小学校</td><td>なし</td><td>23名</td><td>7月の平日</td></tr><tr><td>② 高下南小学校</td><td>あり</td><td>30名</td><td>8月の平日 </td></tr><tr><td>③ 高下第二中学校</td><td>あり</td><td>18名</td><td>9月の日曜日</td></tr><tr><td>④ 高下学校</td><td>あり</td><td>45名</td><td>8月の土曜日</td></tr></table>",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "<center><h3>料金案内</h3></center>プールをご利用になる場合は、入場券とプール利用券がセットになった、一日パスまたはショットパスをご購入ください。<br/><br/>\n<div class=\"”co_border”\">一日バス: 入場券+プール利用料(9時から20 時まで利用可能)<br/>ショットバス: 入場券+プール利用料 (14時以降のみ利用可能)</div><table class=\"table_dokai\"><tr><th>チケット</th><th>利用日</th><th>大人<br/>(13歳以上)</th><th>子供<br/>(5-12歳)</th><th>幼児<br/>( 0-4歳)</th></tr><tr><td rowspan=\"2\">一日バス</td> <td>通常</td><td> 3000円</td><td>2400円</td><td>1300円</td></tr>\n<tr><td>特別機関*1</td><td> 3500円</td><td>2900円</td><td>1800円</td></tr><tr><td rowspan=\"2\">ショットバス</td> <td>通常</td><td> 2300円</td><td>1700円</td><td>500円</td></tr>\n<tr> <td>特別機関*1</td><td> 2800円</td><td>2200円</td><td>1000円</td></tr><tr><td rowspan=\"2\">入場券* 2</td> <td>通常</td><td> 1600円</td><td>1000円</td><td>200円</td></tr>\n<tr> <td>特別機関*1</td><td> 2100円</td><td>1500円</td><td>700円</td></tr></table><br/><br/>\n*1 特別期間:7月1日~8月31日<br/>\n* 2 入場券だけでは: プールは利用になれません<br/><br/>\n<div class=\"”co_border”\"><b>平日限定割引サービス(特別期間も含める)</b><br/>一日バス・ショットバスの料金が300円割引となります<br/><br/><b>【団体割引について】</b><br/> ・20名以上の団体の場合、団体割引が利用されます。ご利用料金から一般団体は1割引、学校団体は3割引になります。<br/>\n・ 学校団体とは保育国、幼報国、小・中学校、高校の児生・生徒による 団体を指し、学校が発行する、学校にかかわる活動としての証明がある場 合に限り、割引を商用します。<br/> ・ 特別期間中(7月1日~8月31 日)の土日、祝日は、団体割引の対外となります。一般団体、学校団体にかかわらず、お電話で事前のご予約 をお願いいたします。 <br/><br/>団体予約センター: 02-1236-4569 (10 時~18時)</div>",
+        "text_plain": "料金案内プールをご利用になる場合は、入場券とプール利用券がセットになった、一日パスまたはショットパスをご購入ください。\n一日バス: 入場券+プール利用料(9時から20 時まで利用可能)ショットバス: 入場券+プール利用料 (14時以降のみ利用可能)チケット利用日大人(13歳以上)子供(5-12歳)幼児( 0-4歳)一日バス 通常 3000円2400円1300円\n特別機関*1 3500円2900円1800円ショットバス 通常 2300円1700円500円\n 特別機関*1 2800円2200円1000円入場券* 2 通常 1600円1000円200円\n 特別機関*1 2100円1500円700円\n*1 特別期間:7月1日~8月31日\n* 2 入場券だけでは: プールは利用になれません\n平日限定割引サービス(特別期間も含める)一日バス・ショットバスの料金が300円割引となります【団体割引について】 ・20名以上の団体の場合、団体割引が利用されます。ご利用料金から一般団体は1割引、学校団体は3割引になります。\n・ 学校団体とは保育国、幼報国、小・中学校、高校の児生・生徒による 団体を指し、学校が発行する、学校にかかわる活動としての証明がある場 合に限り、割引を商用します。 ・ 特別期間中(7月1日~8月31 日)の土日、祝日は、団体割引の対外となります。一般団体、学校団体にかかわらず、お電話で事前のご予約 をお願いいたします。 団体予約センター: 02-1236-4569 (10 時~18時)",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "1"
+        },
+        {
+          "id": 2,
+          "text": "2"
+        },
+        {
+          "id": 3,
+          "text": "3"
+        },
+        {
+          "id": 4,
+          "text": "4"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202207_p4_q01",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m1",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "テーマを決める"
+        },
+        {
+          "id": 2,
+          "text": "商店街の人に話を聞く"
+        },
+        {
+          "id": 3,
+          "text": "クラスで話し合う"
+        },
+        {
+          "id": 4,
+          "text": "町について調べる"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 日本語の授業で先生と学生が話しています。学生は今日の授業で何をしますか。この授業では学期末にまとめとしてレポートを書いてもらいますが、先週はそのテーマを「私たちの町」を決めましたね。次回の授業ではこの街に長く住んでいる商店街の方から昔と今どう変わったかなど色々話を聞いて、その内容についてクラスで話し合います。そのために、今回の授業は町の歴史などを各自図書館に行って、詳しく調べてみましょう。しっかりやりましょう。学生は今日の授業で何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1BLzs0w2u4Ye1j0klIKoNW9CxM4qnT9OC/preview",
+        "audio_drive_id": "1BLzs0w2u4Ye1j0klIKoNW9CxM4qnT9OC"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q02",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m1",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "前回のアンケートをまとめる"
+        },
+        {
+          "id": 2,
+          "text": "次会の申し込みの対応をする"
+        },
+        {
+          "id": 3,
+          "text": "次回の資料を発行する"
+        },
+        {
+          "id": 4,
+          "text": "前回の参加者のおれいのメールを送る"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話しています。男の人はこれからまず何をしなければなりませんか。女:山下さん、前回の会社説明会の参加アンケートなんだけど、結果をまとめる作業は終わった?明日の会議で報告するんで、今日中に見てきたいんだけど。男:え!今日中ですか。すみません、次回の説明会の申し込み対応と参加者への事前資料の発送の準備で忙しくて。女:そう。うんん、対応のほうが私がやるから。資料の発送のほうは、まだ時間があるから、今日じゃなくても大丈夫でしょう。とりあえず結果のほうに集中してくれるかな?あ!そうだ。参加者へのお礼のメールはもう送った?男:あ、それはもう。女:そう!じゃ、よろしくね。男の人はこれからまず何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1BLzs0w2u4Ye1j0klIKoNW9CxM4qnT9OC/preview",
+        "audio_drive_id": "1BLzs0w2u4Ye1j0klIKoNW9CxM4qnT9OC"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q03",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m1",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "商品名の文字の色を変える"
+        },
+        {
+          "id": 2,
+          "text": "商品の厚さの数字を大きく書く"
+        },
+        {
+          "id": 3,
+          "text": "以前の商品と比べた図を入れる"
+        },
+        {
+          "id": 4,
+          "text": "性能のへんこう点を加える"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と課長が商品のポスターについて話しています。女の人はポスターをどう直しますか。女:課長、今度発売するパソコンの宣伝用ポスターを作成したので、一度見ていただけますか。課長:はい。商品名の文字の色があんまり目立たないほうと、女:そうですか。課長:ああ。全体のバランスを見ると、統一感があるよね。今回の商品は今まで最もつながってるのがアピールポイントだから、それはもっと全面に出した方がいいね。厚さは具体的な数字は大きく目立つように書いてあるけど、これだけでは厚さは分かりにくいね。女:そうですか。課長:今までのものと図面...そういう感じのものがいいんじゃないか。女:はい、そうします。課長:前のモデルからの性能の変更点はわかりやすくまとめたらしい、他に付け加えるものはないね女:あ、ありがとうございます。課長:それじゃ、その一点だけ直しといてよ女:わかりました。女の人はポスターをどう直しますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1BLzs0w2u4Ye1j0klIKoNW9CxM4qnT9OC/preview",
+        "audio_drive_id": "1BLzs0w2u4Ye1j0klIKoNW9CxM4qnT9OC"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q04",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m1",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "かんきょう間題のアートを制作する"
+        },
+        {
+          "id": 2,
+          "text": "活動をまとめたぶんけんを読む"
+        },
+        {
+          "id": 3,
+          "text": "かんきょう問題のイベントに参加する"
+        },
+        {
+          "id": 4,
+          "text": "別の人に相談する"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で女の学生と男の学生が話しています。女の学生はこれからまず何をしますか。女:先輩、卒論の発表、お疲れさまでした。私も卒論に向けてそろそろ準備を考えているんですけど、どうしたらいいかわからなくて。男:そう。加藤さん、今度三年生になるんよね。テーマとかは決まったの?女:はい、先輩と同じように環境問題に興味があるので、環境を守る活動についてかけたらって思ってはいるんですが。男:環境を守る活動と言っても色々あるよね。例えば、文学作品やアートを通じて環境問題を訴えることもあるしね。文献とかはもういくつ読んだの?女:まだ授業でテキストを一冊読んだぐらいで。男:そう、じゃ、まず活動についてまとめた文献を読んでみて。それで、興味を感じるものがあったら、関係するイベントとかに参加してみて、イベントとかに参加したら、具体的な問題点も見えてくると思うよ。そしたら、それに関係ある研究をしている友達を紹介できるかもしれない。女:そうですか。その時はまた相談させてください。男:うん。何があるか、知ることからだね女:わかりました。ありがとうございます。女の学生はこれからまず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1BLzs0w2u4Ye1j0klIKoNW9CxM4qnT9OC/preview",
+        "audio_drive_id": "1BLzs0w2u4Ye1j0klIKoNW9CxM4qnT9OC"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q05",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m1",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "食品をふくろにつめる"
+        },
+        {
+          "id": 2,
+          "text": "机の下に段ボール箱を置く"
+        },
+        {
+          "id": 3,
+          "text": "食品を机の上にならべる"
+        },
+        {
+          "id": 4,
+          "text": "学生が取った食品の数をかくにんする"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で職員が話しています。ボランティアの参加者はこの後、まず何をしますか。学生へ食品を配るボランティア活動へのご参加、ありがとうございます。こちらの教室で授業用紙配ります。これまでは食品をまとめて袋に詰めたものを学生に渡しとなりましたが、一人当たりの数を決めて学生に自由に選んで持ち帰ってもらう方法に検討になりました。ええ、食品が入った段ボールをそれぞれの机の下に置いてときました。取りやすいように箱の中身を机の上に置いてください。配る際ですが、袋を持たずに来てしまった学生には袋の用意がないことを食品の数を取りすぎてしまった学生がいた場合は、数に限りがあることをお伝えいただけますでしょうか。それではよろしくお願いいたします。ボランティアの参加者はこの後、まず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1BLzs0w2u4Ye1j0klIKoNW9CxM4qnT9OC/preview",
+        "audio_drive_id": "1BLzs0w2u4Ye1j0klIKoNW9CxM4qnT9OC"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q06",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m2",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "面接中は明るい顔をするようにする"
+        },
+        {
+          "id": 2,
+          "text": "面接の前にメモを作る"
+        },
+        {
+          "id": 3,
+          "text": "面接の最初にあいさつする"
+        },
+        {
+          "id": 4,
+          "text": "日本人の友達と練習をする"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で、男の留学生と女の留学生が話しています。女の留学生は男の留学生に新しくどんなアドバイスをしましたか。男:ジョーナさんさん、この間、就職の面接試験に相談乗ってくれたんじゃない、なのに面接うまくいかなかったな。女:え、どうしたの男:最初はよかったんだけど、途中面接官の表情が気になり出したら、緊張して口が動かなくなっちゃって、何か他に対策をもらったら、教えてほしいんだけど、ジョーナさん、もう就職試験にいくつ受かっといたな。女:心理学の本で読んだんだけど、表情を意識的に変えると、それに合わせて気分が変えるんだって。だから、無理してでも笑顔で話してみたらどうかな。男:そうなんだ女:表情につられて、気持ちが明るくなって、緊張が解けるかもよ。面接官も笑顔の学生に、怖い顔はできないだろうし。あ、話したいことのメモは作ってから面接に行った?男:うん、メモを作るっていうアドバイス、役に立ったよ。それと、初めにきちんと挨拶するっていうのはちゃんとできたんだけど。女:そう!あ、事前に日本人の友たちとの練習はこれまで通りやってね、そのうえでってことだよ。男:うん、それはわかってる、ありがとう。女の留学生は男の留学生に新しくどんなアドバイスをしましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF/preview",
+        "audio_drive_id": "1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q07",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m2",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "音楽の専門学校の先生にすいせんされた"
+        },
+        {
+          "id": 2,
+          "text": "駅前で音楽関係の人に声をかけられた"
+        },
+        {
+          "id": 3,
+          "text": "音楽のじむしょに歌の録音を送った"
+        },
+        {
+          "id": 4,
+          "text": "音楽のコンテストでゆうしょうした"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオでアナウンサーが歌手の人にインタビューしています。女の人はどのようにしてプロの歌手になったと言っていますか?男:優花さんは小さい頃からプロの歌手になりたかったんですか?女:はい、小さい頃から歌手になったのが夢でした。それで、まずは有名な先生がいらっし\nゃる音楽の専門学校に入って、それからプロを目指そうと考えていました。でも泳ぎ、大学あげたほうがいいと言われて、それで大学に通いながら駅前でやっていました。音楽関係の人に声をかけられないかなど期待して、いろいろな音楽事務所に自分の歌を録音したものを起こったりもしていたんです。その頃出た音楽のコンテストに優勝したことから、今の事務所に所属して歌を仕事にすることができました。女の人はどのようにしてプロの歌手になったと言っていますか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF/preview",
+        "audio_drive_id": "1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q08",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m2",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "注文が遅れたこと"
+        },
+        {
+          "id": 2,
+          "text": "数を間違って工場にいらいしたこと"
+        },
+        {
+          "id": 3,
+          "text": "問題が起こったときに課長に報告しなかったこと"
+        },
+        {
+          "id": 4,
+          "text": "京都支店の小林部長に相談したこと"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で課長と男の人が話しています、課長は男の人の何が良くなかったと言っていますか?女:木下さんオフィスブレインの土方様から電話があったんだけど、椅子の納品、時間ぎりぎりだったんだって?男:あ、課長すみません、私が数を間違って工場に依頼してしまいました。それで同じ商品を扱っている京都支店に連絡して、なんとか間に合わせました。女:そうだったの、まぁ、ミスは誰でもあるけど、私は聞いてなかったから土方様と話が合わなくて、上司に一言も報告はなかったのはどうかな。男:本当にすみません。なんとかしなくちゃって焦ってしまって。女:そう。京都支店の小林部長には話通ってるの。男:はい、ご相談しました。ご連絡もしました。京都支店から借りていたものは、来週...ので工場から送ってもらうようにしています。女:そう、じゃあ大丈夫そうね。次から気をつけてね男:はい、すみませんでした。課長が男の人の何かよくないと言っていますか"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF/preview",
+        "audio_drive_id": "1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q09",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m2",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "おなかがすいたときに食べる"
+        },
+        {
+          "id": 2,
+          "text": "決まった時間に 3 回食べる"
+        },
+        {
+          "id": 3,
+          "text": "手軽で冷たい物を食べる"
+        },
+        {
+          "id": 4,
+          "text": "のどの通りがよい物を食べる"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで医者が話しています。夏の熱い時の食事で大切なことは何だと言っていますか?毎日こう暑い日が続くと、食欲もへたれてしまいますね。お腹がすいたら、食べ物は体が食事を受け付けるリズムが使わないよね。決まった時間に朝昼晩、毎日食べると。私はこのことから熱い夏を健康に過ごすために大切なことだといます。暑いときは手軽で冷たいものや、喉をとときが良いものを好んで食べましですが、そのようなものばかり食べていると、胃腸の働きが弱まってしまいますよ。夏の暑い時の食事で大切なことは何と言っていますか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF/preview",
+        "audio_drive_id": "1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q10",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m2",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "さくら駅に取りに行く"
+        },
+        {
+          "id": 2,
+          "text": "森川駅に電話をかける"
+        },
+        {
+          "id": 3,
+          "text": "けいさつしょに問い合わせる"
+        },
+        {
+          "id": 4,
+          "text": "西山駅で宅配便の手続きをする"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 電話で、駅の係りの人と女の人が話しています。女の人は落し物を受け取るまでに、どうしますか?男:はい、さくら駅、落し物センターです。女:すいません、昨日大学から帰る時に、定期券を森川駅で落としてしまったみたいなんですけど、落し物センターのあるそちらが桜駅に連絡してほしいって言われまして、取り合わせ番号は 1904 です。男:わかりました。昨日、17日の金曜日ですね、お調べしますので、少々お待ちください。はい、確かに、こちらに届いております。定期券は貴重品ですので、こちらでは一時的にお預かりするだけで、明日には警察署に落とし物として届けることになってるんですが、本日お越しになれますか?女:え?今日はちょっと。うちから遠いですよね。あの、因みに宅配便で送ってもらうことが可能だと伺ってるんですが。最寄り駅は西山駅ですが、宅配便の手続きできますか?男:はい、可能です。料金は千円程度、お日にちは二日ほどかかりますが、女:そうですが、二日のことにはなんとね。何とか今日中にそちらに伺います。男:承知いたしました。女の人は落し物を受け取るためにどうしますか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF/preview",
+        "audio_drive_id": "1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q11",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m2",
+      "order": 11,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ぼうさいグッズに関心を持つこと"
+        },
+        {
+          "id": 2,
+          "text": "ぼうさいグッズを買いそろえること"
+        },
+        {
+          "id": 3,
+          "text": "ぼうさいグッズを使ってみること"
+        },
+        {
+          "id": 4,
+          "text": "ぼうさいグッズを定期的に見直すこと"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 防災教室で講師が話しています。講師は防災グッズに対して一番大切なことは何だと言っていますか?年々、人々の防災意識は高まっていると思います。非常職や簡易トイレなど、防災グッズにも関心を持つ方が増えているようです。それはとてもいいことですが、防災グッズを買い揃えることが防災だと考える人が多く、普段の暮らしの中で実際に防災グッズを使ってみようと考える人は意外に少ないですね。でも、防災で一番大切なことは、実はこれで、防災グッズを定期的に見直すことは皆さん頭にあるんですが、幸いの際にちゃんと使うことができて、初めて意味があることを忘れずに言ってもらいたいです。講師は防災グッズに関して一番大切なものは何だと言っていますか?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF/preview",
+        "audio_drive_id": "1HZb7tdUgTUVIWMTjTCPl-s9oyISaiEiF"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q12",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m3",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の人と男の人が子供向けの絵本について話し合います。女:子供の絵本も電子書籍にたくさん出てるけど、うちはあまり使ってないんだよね。目には悪いかなって思って。吉田さんのうちはどう?男:うちは子供のお気に入りの本は紙や電子書籍を両方買ってるよ。料理やレストランで待ってる時間とか、長い移動の時は、電子書籍が必需品だなあ。何冊も持っていけるし、紙の本など重だから。でも、家は紙の本、だから全体的に見たら、紙の本を見て時間のほうがかかるんじゃないなあ。女:うん、そんなんだ。男の人は何について話していますか?1.電子書籍が目に与える影響2.電子書籍より紙の本のほうがいい理由3.子供が好きな電子書籍の特徴4.電子書籍と紙の本を使い分け"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1CcfV5U9Zh-AE6RnhelM4-JeauOSR7xam/preview",
+        "audio_drive_id": "1CcfV5U9Zh-AE6RnhelM4-JeauOSR7xam"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q13",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m3",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 市民講座でボランティア団体の男の人が話しています。私はここ、故郷の南島で十年前から海岸の清掃ボランティアを行っています。海岸にはいろんなゴミが落ちています。ペットボトルやビニール袋などです。私は、こういうゴミは島の外から流れてきて、ここに打ち上げられているとずっと思っていたんですが、実は島の川から海に流れてきたものがほとんどです。道端に捨てられたものとか風で飛んでしまったものが川に落ちて、そして海に。多くは地元からっていうのはショックでしたし、皆さんに知ってもらいたいと思います。海岸のゴミについて男の人は伝いたいことは何ですか?1.地元から流れてきたゴミが多いこと2.量は年々増えていること3.ボランティアが掃除していること4.種類ごとに分ける作業が大変であること"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1CcfV5U9Zh-AE6RnhelM4-JeauOSR7xam/preview",
+        "audio_drive_id": "1CcfV5U9Zh-AE6RnhelM4-JeauOSR7xam"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q14",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m3",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: シンポジウムで専門家が話しています。すっかり子供の生活の一部に定着したコンピュータゲームですが、暴力的な内容のものとある親としては心配になりますよね。確かにそういったゲームへの批判は新聞やテレビなどメディアでも取り上げられますし、対策を取ろうという声もありますが、暴力的なシーンと子供の攻撃性については、必ずしも関連性かあるとは限らないという研究結果も見られます。長時間一人でゲームばかりしているのは問題だと思いますが、ゲームには友達と情報交換をしたり、遊びだという教えたけど、人間関係やコミュニケーション能力を育てる面もあると考えられています。専門家が伝えたいことは何ですか?1.暴力的なゲームを減らすための取り組み2.ゲームにはよい側面があること3.ゲームをする子どもが抱える問題点4.子供のゲームに夢中になる理由"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1CcfV5U9Zh-AE6RnhelM4-JeauOSR7xam/preview",
+        "audio_drive_id": "1CcfV5U9Zh-AE6RnhelM4-JeauOSR7xam"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q15",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m3",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオでコックは話しています。私はレストランで働きながら、出張料理サービスにも登録して働いています。個人のお客様から指名を受けて、お客様の家のキッチンでご希望に合わせた料理を作ります。店よりお客様との距離が近く、常にお客様から見られていて緊張もしますが、刺激的で楽しいです。お客様の反応が直にわかるので、レストランだけで働いていた頃よりやりがいがあります。これからも指名をいただける料理人を目指したいです。コックは何について話していますか?1.出張サービスに登録したきっかけ2.出張サービスの料理の店の料理との違い3.出張サービスで指名を受ける方法4.出張サービスで働く魅力"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1CcfV5U9Zh-AE6RnhelM4-JeauOSR7xam/preview",
+        "audio_drive_id": "1CcfV5U9Zh-AE6RnhelM4-JeauOSR7xam"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q16",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m3",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 講演会でアナウンサーの男の人と専門家が話しています。男:人工知能がどんどん発達し、社会に大きく影響すると思われますが、先生はどのようにお考えですか?女:お店のレジ、ホテルの受付やスポーツの審判などはすでに人工知能を活用した機会が増えるものもありますね。今後、一人代わって人工知能が行う仕事はさらに増えていくでしょう。一方で、人間の仕事を奪うとか人間の能力が下がるといった不安の声を聞かれますが、私が否定的に考えずに別の側面を期待しています。男:とおっしゃいますと。女:例えば将棋のプロの中には人工知能を利用したコンピューターとの対決を通し、腕を鍛え、活躍が著しい人もいます。将棋だけではなく、外国語の能力を向上させるプログラムなども今後どんどん開発されるでしょう。能力の向上を目指す人はこれらを使わないてはないと思います。専門家は人工知能についてどう考えていますか?1.利点を積極的に活用すべきだ2.人間の仕事を奪う恐れがある3.使いすぎると人の能力が低下する4.開発のスピードをもっと速めるべきだ"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1CcfV5U9Zh-AE6RnhelM4-JeauOSR7xam/preview",
+        "audio_drive_id": "1CcfV5U9Zh-AE6RnhelM4-JeauOSR7xam"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q17",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m4",
+      "order": 17,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 明日漢字のテストなんだけど、全部は覚え切れないんだよね。1.全部覚えてるから、すごいね。2.え、1つも覚えてないの?3.多すぎておぼるのは大変だよね。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1u4zDnoRB19OmuQ31BFP46R1--g29E6Gz/preview",
+        "audio_drive_id": "1u4zDnoRB19OmuQ31BFP46R1--g29E6Gz"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q18",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m4",
+      "order": 18,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 森さん、森担当の桜川の橋のの建設は計画通りにいってないだよね。1.それは順調に進んでいることですね。2.はい、雨で工事が遅れまして。3.お陰様で、ありがとうございます。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1u4zDnoRB19OmuQ31BFP46R1--g29E6Gz/preview",
+        "audio_drive_id": "1u4zDnoRB19OmuQ31BFP46R1--g29E6Gz"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q19",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m4",
+      "order": 19,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 映画館、平日の人としては、多いよね。1.そう、いつもより込んでるよね。2.休日でもないのに、人が多かったね。3.平日だったら、もっと空いてるかもね。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1u4zDnoRB19OmuQ31BFP46R1--g29E6Gz/preview",
+        "audio_drive_id": "1u4zDnoRB19OmuQ31BFP46R1--g29E6Gz"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q20",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m4",
+      "order": 20,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 昨日の休みには、一日にだらだらしちゃったよ。1.一日充実してたんだね2.せっかくのお休みなので、忙しかったよね。3.たまには何もしないのもいいんじゃない。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1u4zDnoRB19OmuQ31BFP46R1--g29E6Gz/preview",
+        "audio_drive_id": "1u4zDnoRB19OmuQ31BFP46R1--g29E6Gz"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q21",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m4",
+      "order": 21,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: このコース料理、ちょっと物足りなくない?1.何か追加で注文する?2.満足してるの?3.量が多いで、食べきれないよね。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1u4zDnoRB19OmuQ31BFP46R1--g29E6Gz/preview",
+        "audio_drive_id": "1u4zDnoRB19OmuQ31BFP46R1--g29E6Gz"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q22",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m4",
+      "order": 22,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: あ、アパートのエアコン、つけっぱなして、出できっちゃった。1.あ、消してきたんだ。2.エアコン、つかれたの?3.え、一度帰って、消してくる?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1u4zDnoRB19OmuQ31BFP46R1--g29E6Gz/preview",
+        "audio_drive_id": "1u4zDnoRB19OmuQ31BFP46R1--g29E6Gz"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q23",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m4",
+      "order": 23,
+      "source_num": 7,
+      "prompt_text": "7番",
+      "prompt_html": "7番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 寒い時の旅行は温泉に限るのね。1.温泉に行かないの?2.温泉は一番だよね。3.温泉は苦手なんだね。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1u4zDnoRB19OmuQ31BFP46R1--g29E6Gz/preview",
+        "audio_drive_id": "1u4zDnoRB19OmuQ31BFP46R1--g29E6Gz"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q24",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m4",
+      "order": 24,
+      "source_num": 8,
+      "prompt_text": "8番",
+      "prompt_html": "8番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: さっきの映画、最後の音楽がすべてを台無しにしてたと思わない。1.音楽はだめで、最後まで映画が楽しめだよね。2.最後は、あの音楽じゃ、ちょっとね。3.最後の音楽だけがよかったよね。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1u4zDnoRB19OmuQ31BFP46R1--g29E6Gz/preview",
+        "audio_drive_id": "1u4zDnoRB19OmuQ31BFP46R1--g29E6Gz"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q25",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m4",
+      "order": 25,
+      "source_num": 9,
+      "prompt_text": "9番",
+      "prompt_html": "9番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 山本さん、週末のみどり公園でのイベントですが、雨だった場合に備えて、ジョギングを設定しましょうか?1.天気のことは考えなくていいですか?2.あらかじめ決めておくと安心ですね。3.雨になってから、考えればいいですね。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1u4zDnoRB19OmuQ31BFP46R1--g29E6Gz/preview",
+        "audio_drive_id": "1u4zDnoRB19OmuQ31BFP46R1--g29E6Gz"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q26",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m4",
+      "order": 26,
+      "source_num": 10,
+      "prompt_text": "10番",
+      "prompt_html": "10番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: アルバイトの募集、経験を問わずって書いてあるよ?1.経験なくていいから、応募してみようかな?2.経験がないと、難しいだね。3.え、どんな経験が必要?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1u4zDnoRB19OmuQ31BFP46R1--g29E6Gz/preview",
+        "audio_drive_id": "1u4zDnoRB19OmuQ31BFP46R1--g29E6Gz"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q27",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m4",
+      "order": 27,
+      "source_num": 11,
+      "prompt_text": "11番",
+      "prompt_html": "11番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: うちのチームが優勝なんで、できこないね。1.私達は勝つはずだって思ってる。2.優勝できるとは、思わなかったよね。3.そんなこと言わないで、頑張ろうよ!"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1u4zDnoRB19OmuQ31BFP46R1--g29E6Gz/preview",
+        "audio_drive_id": "1u4zDnoRB19OmuQ31BFP46R1--g29E6Gz"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q28",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m5",
+      "order": 28,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 高校で演劇部の生徒二人と先生が話しています。男:あのう、先生、あっさて公演のショーなんですが、主役に出された衣装が汚れちゃった\nんです。女1:すみません、さっきぺんきがついちゃって、ここ腕のあたり、少しだけなんですが。女2:茶色のペンキですか。ここに少しだけなんですか?白いドレスだから目立ちますね。この衣装、主役は最後までずっと着るなんですよね。女1:はい、洗剤で落ちそうでしょうか。それか、大きめの花がなんかの飾りをつけて、汚れを隠したらどうかと思うんですが、女2:ああ、そうですね。男:この衣装は諦めて、去年の劇で使った青いドレスにするのはどうでしょうか。女2:劇のなかで、衣装の白い色について話すセリフが何箇所かありましたよね?今からセリフの変更は、しないほうがいいですね。男:じゃあ、僕の母、合唱サークルに入ってて、白いドレスを持ってと思うので、聞いてみましょうか。女1:お母さんのドレス、大事なものなんじゃない?もし汚れちゃったら、申し訳ないわよ。女2:そうですよ。やっぱり、ペンキが見えないように、なにか塗り付けるのはないじゃないですか。洗って、生地がダメなったら、困りますからね。女 1:わかりました、そうします。問題を解決するためにどうすることにしましたか?1汚れところを洗剤で洗う2、飾りをつけて汚れを隠す。3青いドレスに変更する4、男の生徒のお母さんのドレスを借りる"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ANrcclvz64pFg2G0jnkj2J1EbiT9EzgK/preview",
+        "audio_drive_id": "1ANrcclvz64pFg2G0jnkj2J1EbiT9EzgK"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q29",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m5",
+      "order": 29,
+      "source_num": null,
+      "prompt_text": "質問1",
+      "prompt_html": "質問1",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "1 番のコース"
+        },
+        {
+          "id": 2,
+          "text": "2 番のコース"
+        },
+        {
+          "id": 3,
+          "text": "3 番のコース"
+        },
+        {
+          "id": 4,
+          "text": "4 番のコース"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 団体旅行で旅行会社の人の説明を聞いて、男の人と女の人が話しています。明日は自由行動です。観光コースを四つご用意しておりますので、ご希望の方はご参加ください。どのコースも半日コースで、一日二回午前と午後に行われます。一番のコースは市内の自然公園のハイキングです。きれいな湖の周りをガイドと一緒に歩きます。二番のコースは、この街出身の作家の生まれた家や作品に登場する場所を自転車で巡ります。三番のコースは市内の神社や寺をバスで回り、この地域の歴史に触れるコースです。四番のコースは市内の筆作り工場に行き、実際に書道の筆を作る体験ができます。男:どれも面白そうだね。午前と午後一ずつ選ぶよ。明日は天気が良さそうだから、外を歩いたり自転車に乗ったりするのにしない?女:うんん、湖のコースはハイキングに二時間近く歩くって書いてあったよ。ちょっと自信ないなぁ。作家の家とかを回るほうならいいけど。男:じゃあ午前中はそれにして、午後はどうする?お寺や神社にでも行く?女:今読んでいる歴史小説、主人公は書道の名人という設定で、筆とかの道具の話もよく出てくるんだ、だからすごく興味があって、午後はそれでいいなあ。男:じゃあ、そうしよう。質問 1 明日の午前、二人はどのコースに参加しますか質問 2 明日の午後、二人はどのコースに参加しますか"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ANrcclvz64pFg2G0jnkj2J1EbiT9EzgK/preview",
+        "audio_drive_id": "1ANrcclvz64pFg2G0jnkj2J1EbiT9EzgK"
+      }
+    },
+    {
+      "id": "n2_202207_p4_q30",
+      "level": "N2",
+      "exam_id": "202207",
+      "mondai_id": "listening_m5",
+      "order": 30,
+      "source_num": null,
+      "prompt_text": "質問2",
+      "prompt_html": "質問2",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "1 番のコース"
+        },
+        {
+          "id": 2,
+          "text": "2 番のコース"
+        },
+        {
+          "id": 3,
+          "text": "3 番のコース"
+        },
+        {
+          "id": 4,
+          "text": "4 番のコース"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1ANrcclvz64pFg2G0jnkj2J1EbiT9EzgK/preview",
+        "audio_drive_id": "1ANrcclvz64pFg2G0jnkj2J1EbiT9EzgK"
+      }
+    }
+  ]
+}

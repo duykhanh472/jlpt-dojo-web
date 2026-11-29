@@ -1,0 +1,77 @@
+{
+  "N3": {
+    "level": "N3",
+    "total_exams": 28,
+    "total_questions": 2816,
+    "mondai_breakdown": {
+      "vocab_m1": 223,
+      "vocab_m2": 168,
+      "vocab_m3": 308,
+      "vocab_m4": 140,
+      "vocab_m5": 140,
+      "grammar_m1": 364,
+      "grammar_m2": 140,
+      "grammar_m3": 131,
+      "reading_m4": 112,
+      "reading_m5": 168,
+      "reading_m6": 112,
+      "reading_m7": 56,
+      "listening_m1": 162,
+      "listening_m2": 162,
+      "listening_m3": 81,
+      "listening_m4": 108,
+      "listening_m5": 241
+    }
+  },
+  "N1": {
+    "level": "N1",
+    "total_exams": 29,
+    "total_questions": 2789,
+    "mondai_breakdown": {
+      "vocab_m1": 168,
+      "vocab_m2": 196,
+      "vocab_m3": 168,
+      "vocab_m4": 168,
+      "grammar_m5": 280,
+      "grammar_m6": 140,
+      "grammar_m7": 131,
+      "reading_m8": 116,
+      "reading_m9": 254,
+      "reading_m10": 109,
+      "reading_m11": 61,
+      "reading_m12": 110,
+      "reading_m13": 58,
+      "listening_m1": 139,
+      "listening_m2": 156,
+      "listening_m3": 136,
+      "listening_m4": 311,
+      "listening_m5": 88
+    }
+  },
+  "N2": {
+    "level": "N2",
+    "total_exams": 27,
+    "total_questions": 2502,
+    "mondai_breakdown": {
+      "vocab_m1": 125,
+      "vocab_m2": 125,
+      "vocab_m3": 107,
+      "vocab_m4": 173,
+      "vocab_m5": 125,
+      "vocab_m6": 125,
+      "grammar_m7": 300,
+      "grammar_m8": 125,
+      "grammar_m9": 118,
+      "reading_m10": 105,
+      "reading_m11": 184,
+      "reading_m12": 42,
+      "reading_m13": 63,
+      "reading_m14": 42,
+      "listening_m1": 120,
+      "listening_m2": 140,
+      "listening_m3": 119,
+      "listening_m4": 275,
+      "listening_m5": 89
+    }
+  }
+}

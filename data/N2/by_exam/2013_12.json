@@ -1,0 +1,3981 @@
+{
+  "level": "N2",
+  "exam_id": "201312",
+  "year": 2013,
+  "month": 12,
+  "title": "Đề thi JLPT N2 12/2013",
+  "total_questions": 107,
+  "questions": [
+    {
+      "id": "n2_201312_p1_q01",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m1",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1. そのホテルは古いですが、部屋はとても清潔でしたよ。",
+      "prompt_html": "1. そのホテルは古いですが、部屋はとても<u>清潔</u>でしたよ。",
+      "target_word": "清潔",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "せっきつ"
+        },
+        {
+          "id": 2,
+          "text": "せいきつ"
+        },
+        {
+          "id": 3,
+          "text": "せっけつ"
+        },
+        {
+          "id": 4,
+          "text": "せいけつ"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q02",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m1",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2. それは隠す必要がないですよ。",
+      "prompt_html": "2. それは<u>隠す</u>必要がないですよ。",
+      "target_word": "隠す",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "かくす"
+        },
+        {
+          "id": 2,
+          "text": "もどす"
+        },
+        {
+          "id": 3,
+          "text": "わたす"
+        },
+        {
+          "id": 4,
+          "text": "さがす"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q03",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m1",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3. 山田さんはいつも姿勢がいいですね。",
+      "prompt_html": "3. 山田さんはいつも<u>姿勢</u>がいいですね。",
+      "target_word": "姿勢",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "しぜい"
+        },
+        {
+          "id": 2,
+          "text": "しっぜい"
+        },
+        {
+          "id": 3,
+          "text": "しせい"
+        },
+        {
+          "id": 4,
+          "text": "しっせい"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q04",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m1",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4. もっと丁寧に積んでください。",
+      "prompt_html": "4. もっと丁寧に<u>積んで</u>ください。",
+      "target_word": "積んで",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "たたんで"
+        },
+        {
+          "id": 2,
+          "text": "あんで"
+        },
+        {
+          "id": 3,
+          "text": "むすんで"
+        },
+        {
+          "id": 4,
+          "text": "つんで"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q05",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m1",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5.  犯人は  10 年以上も逃亡生活を送っていた。",
+      "prompt_html": "5.  犯人は  10 年以上も<u>逃亡</u>生活を送っていた。",
+      "target_word": "逃亡",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "とうぼう"
+        },
+        {
+          "id": 2,
+          "text": "とぼう"
+        },
+        {
+          "id": 3,
+          "text": "とうそう"
+        },
+        {
+          "id": 4,
+          "text": "とそう"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q06",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m2",
+      "order": 6,
+      "source_num": 6,
+      "prompt_text": "6. あのころはまだ、将来のことをしんけんに考えていなかった。",
+      "prompt_html": "6. あのころはまだ、将来のことを<u>しんけん</u>に考えていなかった。",
+      "target_word": "しんけん",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "真険"
+        },
+        {
+          "id": 2,
+          "text": "真剣"
+        },
+        {
+          "id": 3,
+          "text": "信険"
+        },
+        {
+          "id": 4,
+          "text": "信剣"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q07",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m2",
+      "order": 7,
+      "source_num": 7,
+      "prompt_text": "7. 今後もサービス向上につとめて生きたいと思っています。",
+      "prompt_html": "7. 今後もサービス向上に<u>つとめて</u>生きたいと思っています。",
+      "target_word": "つとめて",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "志めて"
+        },
+        {
+          "id": 2,
+          "text": "勧めて"
+        },
+        {
+          "id": 3,
+          "text": "勤めて"
+        },
+        {
+          "id": 4,
+          "text": "努めて"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q08",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m2",
+      "order": 8,
+      "source_num": 8,
+      "prompt_text": "8. バザーの売り上げは全額きふしました。",
+      "prompt_html": "8. バザーの売り上げは全額<u>きふ</u>しました。",
+      "target_word": "きふ",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "寄符"
+        },
+        {
+          "id": 2,
+          "text": "貴付"
+        },
+        {
+          "id": 3,
+          "text": "寄付"
+        },
+        {
+          "id": 4,
+          "text": "貴符"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q09",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m2",
+      "order": 9,
+      "source_num": 9,
+      "prompt_text": "9.そのうわさについて本人に尋ねたら、そくざに否定された。",
+      "prompt_html": "9.そのうわさについて本人に尋ねたら、<u>そくざに</u>否定された。",
+      "target_word": "そくざに",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "即座に"
+        },
+        {
+          "id": 2,
+          "text": "速座に"
+        },
+        {
+          "id": 3,
+          "text": "即差に"
+        },
+        {
+          "id": 4,
+          "text": "速差に"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q10",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m2",
+      "order": 10,
+      "source_num": 10,
+      "prompt_text": "10. そんなにせめたらかわいそうだよ。",
+      "prompt_html": "10. そんなに<u>せめたら</u>かわいそうだよ。",
+      "target_word": "せめたら",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "疑めたら"
+        },
+        {
+          "id": 2,
+          "text": "怒めたら"
+        },
+        {
+          "id": 3,
+          "text": "憎めたら"
+        },
+        {
+          "id": 4,
+          "text": "責めたら"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q11",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m3",
+      "order": 11,
+      "source_num": 11,
+      "prompt_text": "11. 書類に記入ミスがあったので、直してから( )提出するように言われた。",
+      "prompt_html": "11. 書類に記入ミスがあったので、直してから( )提出するように言われた。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "改"
+        },
+        {
+          "id": 2,
+          "text": "次"
+        },
+        {
+          "id": 3,
+          "text": "再"
+        },
+        {
+          "id": 4,
+          "text": "復"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q12",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m3",
+      "order": 12,
+      "source_num": 12,
+      "prompt_text": "12. 3 時10 分東京駅( )の新幹線に乗る予定です。",
+      "prompt_html": "12. 3 時10 分東京駅( )の新幹線に乗る予定です。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "始"
+        },
+        {
+          "id": 2,
+          "text": "発"
+        },
+        {
+          "id": 3,
+          "text": "出"
+        },
+        {
+          "id": 4,
+          "text": "離"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q13",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m3",
+      "order": 13,
+      "source_num": 13,
+      "prompt_text": "13. 歌謡曲からクラシックまで、音楽( )に興味があります。",
+      "prompt_html": "13. 歌謡曲からクラシックまで、音楽( )に興味があります。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "共同"
+        },
+        {
+          "id": 2,
+          "text": "全面"
+        },
+        {
+          "id": 3,
+          "text": "共通"
+        },
+        {
+          "id": 4,
+          "text": "全般"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q14",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m3",
+      "order": 14,
+      "source_num": 14,
+      "prompt_text": "14. 会長候補の中では北川氏が( )有力だと言われている。",
+      "prompt_html": "14. 会長候補の中では北川氏が( )有力だと言われている。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "特"
+        },
+        {
+          "id": 2,
+          "text": "最"
+        },
+        {
+          "id": 3,
+          "text": "頂"
+        },
+        {
+          "id": 4,
+          "text": "極"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q15",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m3",
+      "order": 15,
+      "source_num": 15,
+      "prompt_text": "15. 宿題を夏休み( )に出さなければならない。",
+      "prompt_html": "15. 宿題を夏休み( )に出さなければならない。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "明け"
+        },
+        {
+          "id": 2,
+          "text": "閉め"
+        },
+        {
+          "id": 3,
+          "text": "分け"
+        },
+        {
+          "id": 4,
+          "text": "止め"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q16",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m4",
+      "order": 16,
+      "source_num": 16,
+      "prompt_text": "16. オリンピックの開会式の様子が、会場から世界中に( )された。",
+      "prompt_html": "16. オリンピックの開会式の様子が、会場から世界中に( )された。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "普及"
+        },
+        {
+          "id": 2,
+          "text": "接続"
+        },
+        {
+          "id": 3,
+          "text": "分配"
+        },
+        {
+          "id": 4,
+          "text": "中継"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q17",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m4",
+      "order": 17,
+      "source_num": 17,
+      "prompt_text": "17. 彼は最近かなりの収入があったらしく、( )生活をするようになった。",
+      "prompt_html": "17. 彼は最近かなりの収入があったらしく、( )生活をするようになった。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ぜいたく"
+        },
+        {
+          "id": 2,
+          "text": "豊富な"
+        },
+        {
+          "id": 3,
+          "text": "わずかな"
+        },
+        {
+          "id": 4,
+          "text": "質素な"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q18",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m4",
+      "order": 18,
+      "source_num": 18,
+      "prompt_text": "18. 絵のことはよく知らないので、この作品にどのくらいの価値があるのか( )がつ かない。",
+      "prompt_html": "18. 絵のことはよく知らないので、この作品にどのくらいの価値があるのか( )がつ かない。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "発想"
+        },
+        {
+          "id": 2,
+          "text": "仮定"
+        },
+        {
+          "id": 3,
+          "text": "見当"
+        },
+        {
+          "id": 4,
+          "text": "目印"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q19",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m4",
+      "order": 19,
+      "source_num": 19,
+      "prompt_text": "19. 不要な物を捨てて、散らかった部屋を整理したら、気分が( )した。",
+      "prompt_html": "19. 不要な物を捨てて、散らかった部屋を整理したら、気分が( )した。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ぎっしり"
+        },
+        {
+          "id": 2,
+          "text": "すっきり"
+        },
+        {
+          "id": 3,
+          "text": "ぶらぶら"
+        },
+        {
+          "id": 4,
+          "text": "きらきら"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q20",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m4",
+      "order": 20,
+      "source_num": 20,
+      "prompt_text": "20. 気温の上昇に( )して、エアコンの売上も伸びているらしい。",
+      "prompt_html": "20. 気温の上昇に( )して、エアコンの売上も伸びているらしい。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "比例"
+        },
+        {
+          "id": 2,
+          "text": "対応"
+        },
+        {
+          "id": 3,
+          "text": "比較"
+        },
+        {
+          "id": 4,
+          "text": "応答"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q21",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m4",
+      "order": 21,
+      "source_num": 21,
+      "prompt_text": "21. 地図を見ながら歩いていたら、小さな石に( )、転んでしまった。",
+      "prompt_html": "21. 地図を見ながら歩いていたら、小さな石に( )、転んでしまった。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "つっこんで"
+        },
+        {
+          "id": 2,
+          "text": "つまずいて"
+        },
+        {
+          "id": 3,
+          "text": "くっついて"
+        },
+        {
+          "id": 4,
+          "text": "かたむいて"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q22",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m4",
+      "order": 22,
+      "source_num": 22,
+      "prompt_text": "22. その会にはぜひ出席したいのですが、( )ほかに予定が入ってるんです。",
+      "prompt_html": "22. その会にはぜひ出席したいのですが、( )ほかに予定が入ってるんです。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "せっかく"
+        },
+        {
+          "id": 2,
+          "text": "うっかり"
+        },
+        {
+          "id": 3,
+          "text": "あいにく"
+        },
+        {
+          "id": 4,
+          "text": "わざわざ"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q23",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m5",
+      "order": 23,
+      "source_num": 23,
+      "prompt_text": "23. 荷物の重さはおよそ5キロでした。",
+      "prompt_html": "23. 荷物の重さは<u>およそ</u>5キロでした。",
+      "target_word": "およそ",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ぜんぶで"
+        },
+        {
+          "id": 2,
+          "text": "ぴったり"
+        },
+        {
+          "id": 3,
+          "text": "だいたい"
+        },
+        {
+          "id": 4,
+          "text": "それぞれ"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q24",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m5",
+      "order": 24,
+      "source_num": 24,
+      "prompt_text": "24. もう少し具体的なプランを教えてほしい。",
+      "prompt_html": "24. もう少し具体的な<u>プラン</u>を教えてほしい。",
+      "target_word": "プラン",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "理由"
+        },
+        {
+          "id": 2,
+          "text": "情報"
+        },
+        {
+          "id": 3,
+          "text": "特徴"
+        },
+        {
+          "id": 4,
+          "text": "計画"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q25",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m5",
+      "order": 25,
+      "source_num": 25,
+      "prompt_text": "25. 市の経済状況は依然として厳しいらしい。",
+      "prompt_html": "25. 市の経済状況は<u>依然として</u>厳しいらしい。",
+      "target_word": "依然として",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "相変わらず"
+        },
+        {
+          "id": 2,
+          "text": "思ったとおり"
+        },
+        {
+          "id": 3,
+          "text": "実際には"
+        },
+        {
+          "id": 4,
+          "text": "これまでより"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q26",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m5",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. あのときは本当に必死だった。",
+      "prompt_html": "26. あのときは本当に<u>必死だった</u>。",
+      "target_word": "必死だった",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "危なかった"
+        },
+        {
+          "id": 2,
+          "text": "一生懸命だった"
+        },
+        {
+          "id": 3,
+          "text": "緊張した"
+        },
+        {
+          "id": 4,
+          "text": "恐ろしかった"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q27",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m5",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. 山のふもとにきれいな湖があります。",
+      "prompt_html": "27. <u>山のふもと</u>にきれいな湖があります。",
+      "target_word": "山のふもと",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "山の向こう"
+        },
+        {
+          "id": 2,
+          "text": "山の上のほう"
+        },
+        {
+          "id": 3,
+          "text": "山の中間あたり"
+        },
+        {
+          "id": 4,
+          "text": "山の下のほう"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q28",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m6",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 補足",
+      "prompt_html": "28. 補足",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "スープの味が薄かったので、塩を補足しました。"
+        },
+        {
+          "id": 2,
+          "text": "資料には概要しか書かれていないので、少し説明を補足します。"
+        },
+        {
+          "id": 3,
+          "text": "新入社員の仕事を補足するのが私の役割です。"
+        },
+        {
+          "id": 4,
+          "text": "暗い部屋だったので、明るい色の家具を補足しました。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q29",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m6",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. あわただしい",
+      "prompt_html": "29. あわただしい",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "最近、寒かったり暑かったり気温の変化があわただしいので、風がひく人が多い"
+        },
+        {
+          "id": 2,
+          "text": "森さんはあわただしい人で、よく忘れ物したり、乗る電車を間違えたりする。"
+        },
+        {
+          "id": 3,
+          "text": "この町の発展はあわただしく、数年前とは様子がずいぶん変わりました。"
+        },
+        {
+          "id": 4,
+          "text": "山下さんは午前の会議が終わると、昼ご飯も食べずにあわただしく出かけていった"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q30",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m6",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. かすか",
+      "prompt_html": "30. かすか",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "財布の中にかすかなお金があったので、バスで帰った。"
+        },
+        {
+          "id": 2,
+          "text": "船に乗って1時間たつと、遠くに島がかすかに見えてきた。"
+        },
+        {
+          "id": 3,
+          "text": "今日は天気がいいので、かすかな時間で洗濯物が乾きそうだ。"
+        },
+        {
+          "id": 4,
+          "text": "私と田中さんは同じ年で、私のほうが誕生日がかすかに早い。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q31",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m6",
+      "order": 31,
+      "source_num": 31,
+      "prompt_text": "31. 催促",
+      "prompt_html": "31. 催促",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "30度を超える暑い日には、水分を十分とるように学校でも注意を催促している。"
+        },
+        {
+          "id": 2,
+          "text": "異文化交流の催促のために、ボランティア団体が毎月イベントを聞いている。"
+        },
+        {
+          "id": 3,
+          "text": "家賃を払うのをすっかり忘れていたら、催促の電話がかかってきた。"
+        },
+        {
+          "id": 4,
+          "text": "どこからか、おいしそうなにおいがしてきて、食欲が催促された。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q32",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "vocab_m6",
+      "order": 32,
+      "source_num": 32,
+      "prompt_text": "32. ものたりない",
+      "prompt_html": "32. ものたりない",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "少しうまくなってきたので、初心者向けのクラスだとものたりなくなってきた。"
+        },
+        {
+          "id": 2,
+          "text": "クラスメートが転校することになり、みんなものたりなく思っています。"
+        },
+        {
+          "id": 3,
+          "text": "日本に来てばかりで、いろいろものたりないでしょうが、すぐに慣れますよ。"
+        },
+        {
+          "id": 4,
+          "text": "楽しみにしていたパーティーなのに、中止なんて本当にものたりない。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q33",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "grammar_m7",
+      "order": 33,
+      "source_num": 33,
+      "prompt_text": "33. この料理はとても簡単で、鶏肉と卵( )あればすぐに作れます。",
+      "prompt_html": "33. この料理はとても簡単で、鶏肉と卵( )あればすぐに作れます。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "にも"
+        },
+        {
+          "id": 2,
+          "text": "こそ"
+        },
+        {
+          "id": 3,
+          "text": "とも"
+        },
+        {
+          "id": 4,
+          "text": "さえ"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q34",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "grammar_m7",
+      "order": 34,
+      "source_num": 34,
+      "prompt_text": "34. このメーカーのヘルメットは安全性( ) 、他のどメーカーの製品よりも優れている。",
+      "prompt_html": "34. このメーカーのヘルメットは安全性( ) 、他のどメーカーの製品よりも優れている。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "に沿って"
+        },
+        {
+          "id": 2,
+          "text": "に向けて"
+        },
+        {
+          "id": 3,
+          "text": "にわたって"
+        },
+        {
+          "id": 4,
+          "text": "において"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q35",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "grammar_m7",
+      "order": 35,
+      "source_num": 35,
+      "prompt_text": "35. 山田 「今度の連休、 木村さんは温泉にいくみたいだよ。 森さんはどこかいかないの?」 森さん「( )ものなら行きたいけど、今度の連休は仕事が入っちゃったんだよね。」",
+      "prompt_html": "35. 山田 「今度の連休、 木村さんは温泉にいくみたいだよ。 森さんはどこかいかないの?」 森さん「( )ものなら行きたいけど、今度の連休は仕事が入っちゃったんだよね。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "行く"
+        },
+        {
+          "id": 2,
+          "text": "行こう"
+        },
+        {
+          "id": 3,
+          "text": "行ける"
+        },
+        {
+          "id": 4,
+          "text": "行きたい"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q36",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "grammar_m7",
+      "order": 36,
+      "source_num": 36,
+      "prompt_text": "36. (セミナーの案内で)受講料は、無料です。( )、資料代500円をいただきます。",
+      "prompt_html": "36. (セミナーの案内で)受講料は、無料です。( )、資料代500円をいただきます。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ただし"
+        },
+        {
+          "id": 2,
+          "text": "および"
+        },
+        {
+          "id": 3,
+          "text": "すなわち"
+        },
+        {
+          "id": 4,
+          "text": "あるいは"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q37",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "grammar_m7",
+      "order": 37,
+      "source_num": 37,
+      "prompt_text": "37. 今年の映画祭の来場者は、開幕から3日で10万人に達した。八日間の開催期間で 最終的に は昨年の20万人を大幅に上回る( )。",
+      "prompt_html": "37. 今年の映画祭の来場者は、開幕から3日で10万人に達した。八日間の開催期間で 最終的に は昨年の20万人を大幅に上回る( )。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "までだ"
+        },
+        {
+          "id": 2,
+          "text": "次第だ"
+        },
+        {
+          "id": 3,
+          "text": "勢いだ"
+        },
+        {
+          "id": 4,
+          "text": "最中だ"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q38",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "grammar_m7",
+      "order": 38,
+      "source_num": 38,
+      "prompt_text": "38. 大西病院では、 現在事務職員を募集しています。 詳細は、 ホームページを ( ) か、 直接お電 話でお問い合わせください。",
+      "prompt_html": "38. 大西病院では、 現在事務職員を募集しています。 詳細は、 ホームページを ( ) か、 直接お電 話でお問い合わせください。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "拝見する"
+        },
+        {
+          "id": 2,
+          "text": "ご覧いただく"
+        },
+        {
+          "id": 3,
+          "text": "ご覧に入れる"
+        },
+        {
+          "id": 4,
+          "text": "見せてくださる"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q39",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "grammar_m7",
+      "order": 39,
+      "source_num": 39,
+      "prompt_text": "39. 北側市は、かつては人口5千人の小さな村( )が、今では人口50万人の大都市だ。",
+      "prompt_html": "39. 北側市は、かつては人口5千人の小さな村( )が、今では人口50万人の大都市だ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "でもなかった"
+        },
+        {
+          "id": 2,
+          "text": "よりほかなかった"
+        },
+        {
+          "id": 3,
+          "text": "にすぎなかった"
+        },
+        {
+          "id": 4,
+          "text": "ばかりではなかった"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q40",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "grammar_m7",
+      "order": 40,
+      "source_num": 40,
+      "prompt_text": "40. (店で)A :「このシャツ、かわいい。でも、会社に着ていくには派手かな。」B :「うん。デートで着る( )、仕事には派手すぎるよ。」",
+      "prompt_html": "40. (店で)A :「このシャツ、かわいい。でも、会社に着ていくには派手かな。」B :「うん。デートで着る( )、仕事には派手すぎるよ。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "にしては"
+        },
+        {
+          "id": 2,
+          "text": "としたら"
+        },
+        {
+          "id": 3,
+          "text": "ならともかく"
+        },
+        {
+          "id": 4,
+          "text": "からとはいえ"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q41",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "grammar_m7",
+      "order": 41,
+      "source_num": 41,
+      "prompt_text": "41. 悩んでいる時は、誰かに話を( )気持ちが楽になる場合もある。",
+      "prompt_html": "41. 悩んでいる時は、誰かに話を( )気持ちが楽になる場合もある。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "聞いてあげることは"
+        },
+        {
+          "id": 2,
+          "text": "聞いてもらうことで"
+        },
+        {
+          "id": 3,
+          "text": "聞いてくれることに"
+        },
+        {
+          "id": 4,
+          "text": "聞いてやることが"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q42",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "grammar_m7",
+      "order": 42,
+      "source_num": 42,
+      "prompt_text": "42.(駅で) A 「まだ切符ってないの?もう電車来ちゃうよ。はやくはやく」B 「まだ5分もあるでしょう。そんなに( )。」",
+      "prompt_html": "42.(駅で) A 「まだ切符ってないの?もう電車来ちゃうよ。はやくはやく」B 「まだ5分もあるでしょう。そんなに( )。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "急がせないよ"
+        },
+        {
+          "id": 2,
+          "text": "急がせられないのかな"
+        },
+        {
+          "id": 3,
+          "text": "急がなくちゃね"
+        },
+        {
+          "id": 4,
+          "text": "急がされるんだから"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q43",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "grammar_m7",
+      "order": 43,
+      "source_num": 43,
+      "prompt_text": "43.(電話で)A 「営業部の山下さんを御願いしたいのですが。」B 「申し訳ありません、山下はただいま会議で席を外しております。戻りましたらこちらからお電話( )。」",
+      "prompt_html": "43.(電話で)<br/>A 「営業部の山下さんを御願いしたいのですが。」B 「申し訳ありません、山下はただいま会議で席を外しております。戻りましたらこちらからお電話( )。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "いたしましょうか"
+        },
+        {
+          "id": 2,
+          "text": "申しましょうか"
+        },
+        {
+          "id": 3,
+          "text": "くださいませんか"
+        },
+        {
+          "id": 4,
+          "text": "いただきませんか"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q44",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "grammar_m7",
+      "order": 44,
+      "source_num": 44,
+      "prompt_text": "44.「自分がされてうれしいことは相手もうれしい」といつ( )だが、相手が嫌がる場合もあるので、気をつ けようと思う。",
+      "prompt_html": "44.「自分がされてうれしいことは相手もうれしい」といつ( )だが、相手が嫌がる場合もあるので、気をつ けようと思う。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "思ってところ"
+        },
+        {
+          "id": 2,
+          "text": "思ってしまいがち"
+        },
+        {
+          "id": 3,
+          "text": "思いたがるおそれ"
+        },
+        {
+          "id": 4,
+          "text": "思うしかないため"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q45",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "grammar_m8",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45. A「夏休み、あしたで終わりだね」B「そうだね。でもまだ___ ___ _★_ ___休みたいよね。」",
+      "prompt_html": "45. A「夏休み、あしたで終わりだね」B「そうだね。でもまだ___ ___ _★_ ___休みたいよね。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ぐらい"
+        },
+        {
+          "id": 2,
+          "text": "1週間"
+        },
+        {
+          "id": 3,
+          "text": "あと"
+        },
+        {
+          "id": 4,
+          "text": "は"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: あと1週間 ぐらい は"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q46",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "grammar_m8",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46. (北川先生へのメールで)昨日無事に帰国しました。日本に滞在中は___ ___ _★_ ___お世話になり、本当にありがとうございます。",
+      "prompt_html": "46. (北川先生へのメールで)昨日無事に帰国しました。日本に滞在中は___ ___ _★_ ___お世話になり、本当にありがとうございます。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "をはじめ"
+        },
+        {
+          "id": 2,
+          "text": "北川先生"
+        },
+        {
+          "id": 3,
+          "text": "に"
+        },
+        {
+          "id": 4,
+          "text": "多くの方々"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 北川先生をはじめ 多くの方々 に"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q47",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "grammar_m8",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47. 私の祖父は、風をひいでも、「風のときはあたたかく___ ___ _★_ ___。」と言って病院に行かない。",
+      "prompt_html": "47. 私の祖父は、風をひいでも、「風のときはあたたかく___ ___ _★_ ___。」と言って病院に行かない。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "に限る"
+        },
+        {
+          "id": 2,
+          "text": "早く"
+        },
+        {
+          "id": 3,
+          "text": "寝る"
+        },
+        {
+          "id": 4,
+          "text": "して"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: して早く 寝る に限る"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q48",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "grammar_m8",
+      "order": 48,
+      "source_num": 48,
+      "prompt_text": "48. 留学中、自分の国のことを聞かれて初めて、今まで___ ___ _★_ ___ことが多いのに気づいた。",
+      "prompt_html": "48. 留学中、自分の国のことを聞かれて初めて、今まで___ ___ _★_ ___ことが多いのに気づいた。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "思って"
+        },
+        {
+          "id": 2,
+          "text": "疑問にすら"
+        },
+        {
+          "id": 3,
+          "text": "思っていなかった"
+        },
+        {
+          "id": 4,
+          "text": "当たり前だと"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 当たり前だと思って 疑問にすら 思っていなかった"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q49",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "grammar_m8",
+      "order": 49,
+      "source_num": 49,
+      "prompt_text": "49. 彼が描いたライオンの絵は、___ ___ _★_ ___いる。",
+      "prompt_html": "49. 彼が描いたライオンの絵は、___ ___ _★_ ___いる。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "今にも動き出して"
+        },
+        {
+          "id": 2,
+          "text": "近づいてきそうなほど"
+        },
+        {
+          "id": 3,
+          "text": "描かれて"
+        },
+        {
+          "id": 4,
+          "text": "本物そっくりに"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 今にも動き出して近づいてきそうなほど 本物そっくりに 描かれて"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q50",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "grammar_m9",
+      "order": 50,
+      "source_num": null,
+      "prompt_text": "【50】",
+      "prompt_html": "【50】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以下は、留学生が書いた文章である<center><b>ポケットティッシュ</b></center>今日も新宿駅前でティッシュをもらった。\n小さな袋の中に10枚ほどのティッシュが入っていて、ポケットなどに入れて持ち歩けるポケットティッシュだ。\n新宿や渋谷などの大きな駅を出して少し歩くと、ポケットティッシュを配っている人にあちこちで【50】。\n彼らが配るのは、ティッシュでもあり広告でもある。\n受け取りティッシュの袋には、旅行会社の名前が印刷されていたり、美容院や居酒屋の広告の紙が入っていたりする。\n最初は無料で配っているとは知らなかったので、渡されたときは驚いた。ティッシュペーパーが日本で使われるようになったのは、1950年代。その十数年後、\n【51】が広告宣伝用に配るためのポケットティッシュを開発した。そして、1970年ごろにそれを道で配り始めた会社があり、それ以来、\nポケットティッシュを道で配ることが定着していったらしい。確かに、ポケットティッシュは優れた宣伝グッズだ。まず、道で直接配るから、歩い\nている人の性別・年齢を見て、渡すことができる。個人情報を集めなくても、宣伝したい相手に宣伝できる効果的な【52】。\nまた、ティッシュなら実用的で、ちらしだけよりも受け取ってもらいやすいし、使うたびに広告を見てもらえるという利点もある。【53】、私はポケットティッシュの広告を見て行動を起こしたことはない。もらう広告には全く興味がないが、無料だからついもらってしまい、たまっていく一方だ。だから、帰国したら友達に配りたい【54】。",
+        "text_plain": "以下は、留学生が書いた文章であるポケットティッシュ今日も新宿駅前でティッシュをもらった。\n小さな袋の中に10枚ほどのティッシュが入っていて、ポケットなどに入れて持ち歩けるポケットティッシュだ。\n新宿や渋谷などの大きな駅を出して少し歩くと、ポケットティッシュを配っている人にあちこちで【50】。\n彼らが配るのは、ティッシュでもあり広告でもある。\n受け取りティッシュの袋には、旅行会社の名前が印刷されていたり、美容院や居酒屋の広告の紙が入っていたりする。\n最初は無料で配っているとは知らなかったので、渡されたときは驚いた。ティッシュペーパーが日本で使われるようになったのは、1950年代。その十数年後、\n【51】が広告宣伝用に配るためのポケットティッシュを開発した。そして、1970年ごろにそれを道で配り始めた会社があり、それ以来、\nポケットティッシュを道で配ることが定着していったらしい。確かに、ポケットティッシュは優れた宣伝グッズだ。まず、道で直接配るから、歩い\nている人の性別・年齢を見て、渡すことができる。個人情報を集めなくても、宣伝したい相手に宣伝できる効果的な【52】。\nまた、ティッシュなら実用的で、ちらしだけよりも受け取ってもらいやすいし、使うたびに広告を見てもらえるという利点もある。【53】、私はポケットティッシュの広告を見て行動を起こしたことはない。もらう広告には全く興味がないが、無料だからついもらってしまい、たまっていく一方だ。だから、帰国したら友達に配りたい【54】。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "出会う"
+        },
+        {
+          "id": 2,
+          "text": "出合ったのか"
+        },
+        {
+          "id": 3,
+          "text": "出会うこともあった"
+        },
+        {
+          "id": 4,
+          "text": "出会うはずだった"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q51",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "grammar_m9",
+      "order": 51,
+      "source_num": null,
+      "prompt_text": "【51】",
+      "prompt_html": "【51】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以下は、留学生が書いた文章である<center><b>ポケットティッシュ</b></center>今日も新宿駅前でティッシュをもらった。\n小さな袋の中に10枚ほどのティッシュが入っていて、ポケットなどに入れて持ち歩けるポケットティッシュだ。\n新宿や渋谷などの大きな駅を出して少し歩くと、ポケットティッシュを配っている人にあちこちで【50】。\n彼らが配るのは、ティッシュでもあり広告でもある。\n受け取りティッシュの袋には、旅行会社の名前が印刷されていたり、美容院や居酒屋の広告の紙が入っていたりする。\n最初は無料で配っているとは知らなかったので、渡されたときは驚いた。ティッシュペーパーが日本で使われるようになったのは、1950年代。その十数年後、\n【51】が広告宣伝用に配るためのポケットティッシュを開発した。そして、1970年ごろにそれを道で配り始めた会社があり、それ以来、\nポケットティッシュを道で配ることが定着していったらしい。確かに、ポケットティッシュは優れた宣伝グッズだ。まず、道で直接配るから、歩い\nている人の性別・年齢を見て、渡すことができる。個人情報を集めなくても、宣伝したい相手に宣伝できる効果的な【52】。\nまた、ティッシュなら実用的で、ちらしだけよりも受け取ってもらいやすいし、使うたびに広告を見てもらえるという利点もある。【53】、私はポケットティッシュの広告を見て行動を起こしたことはない。もらう広告には全く興味がないが、無料だからついもらってしまい、たまっていく一方だ。だから、帰国したら友達に配りたい【54】。",
+        "text_plain": "以下は、留学生が書いた文章であるポケットティッシュ今日も新宿駅前でティッシュをもらった。\n小さな袋の中に10枚ほどのティッシュが入っていて、ポケットなどに入れて持ち歩けるポケットティッシュだ。\n新宿や渋谷などの大きな駅を出して少し歩くと、ポケットティッシュを配っている人にあちこちで【50】。\n彼らが配るのは、ティッシュでもあり広告でもある。\n受け取りティッシュの袋には、旅行会社の名前が印刷されていたり、美容院や居酒屋の広告の紙が入っていたりする。\n最初は無料で配っているとは知らなかったので、渡されたときは驚いた。ティッシュペーパーが日本で使われるようになったのは、1950年代。その十数年後、\n【51】が広告宣伝用に配るためのポケットティッシュを開発した。そして、1970年ごろにそれを道で配り始めた会社があり、それ以来、\nポケットティッシュを道で配ることが定着していったらしい。確かに、ポケットティッシュは優れた宣伝グッズだ。まず、道で直接配るから、歩い\nている人の性別・年齢を見て、渡すことができる。個人情報を集めなくても、宣伝したい相手に宣伝できる効果的な【52】。\nまた、ティッシュなら実用的で、ちらしだけよりも受け取ってもらいやすいし、使うたびに広告を見てもらえるという利点もある。【53】、私はポケットティッシュの広告を見て行動を起こしたことはない。もらう広告には全く興味がないが、無料だからついもらってしまい、たまっていく一方だ。だから、帰国したら友達に配りたい【54】。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "その会社"
+        },
+        {
+          "id": 2,
+          "text": "ある会社"
+        },
+        {
+          "id": 3,
+          "text": "彼らの会社"
+        },
+        {
+          "id": 4,
+          "text": "こういう会社"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q52",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "grammar_m9",
+      "order": 52,
+      "source_num": null,
+      "prompt_text": "【52】",
+      "prompt_html": "【52】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以下は、留学生が書いた文章である<center><b>ポケットティッシュ</b></center>今日も新宿駅前でティッシュをもらった。\n小さな袋の中に10枚ほどのティッシュが入っていて、ポケットなどに入れて持ち歩けるポケットティッシュだ。\n新宿や渋谷などの大きな駅を出して少し歩くと、ポケットティッシュを配っている人にあちこちで【50】。\n彼らが配るのは、ティッシュでもあり広告でもある。\n受け取りティッシュの袋には、旅行会社の名前が印刷されていたり、美容院や居酒屋の広告の紙が入っていたりする。\n最初は無料で配っているとは知らなかったので、渡されたときは驚いた。ティッシュペーパーが日本で使われるようになったのは、1950年代。その十数年後、\n【51】が広告宣伝用に配るためのポケットティッシュを開発した。そして、1970年ごろにそれを道で配り始めた会社があり、それ以来、\nポケットティッシュを道で配ることが定着していったらしい。確かに、ポケットティッシュは優れた宣伝グッズだ。まず、道で直接配るから、歩い\nている人の性別・年齢を見て、渡すことができる。個人情報を集めなくても、宣伝したい相手に宣伝できる効果的な【52】。\nまた、ティッシュなら実用的で、ちらしだけよりも受け取ってもらいやすいし、使うたびに広告を見てもらえるという利点もある。【53】、私はポケットティッシュの広告を見て行動を起こしたことはない。もらう広告には全く興味がないが、無料だからついもらってしまい、たまっていく一方だ。だから、帰国したら友達に配りたい【54】。",
+        "text_plain": "以下は、留学生が書いた文章であるポケットティッシュ今日も新宿駅前でティッシュをもらった。\n小さな袋の中に10枚ほどのティッシュが入っていて、ポケットなどに入れて持ち歩けるポケットティッシュだ。\n新宿や渋谷などの大きな駅を出して少し歩くと、ポケットティッシュを配っている人にあちこちで【50】。\n彼らが配るのは、ティッシュでもあり広告でもある。\n受け取りティッシュの袋には、旅行会社の名前が印刷されていたり、美容院や居酒屋の広告の紙が入っていたりする。\n最初は無料で配っているとは知らなかったので、渡されたときは驚いた。ティッシュペーパーが日本で使われるようになったのは、1950年代。その十数年後、\n【51】が広告宣伝用に配るためのポケットティッシュを開発した。そして、1970年ごろにそれを道で配り始めた会社があり、それ以来、\nポケットティッシュを道で配ることが定着していったらしい。確かに、ポケットティッシュは優れた宣伝グッズだ。まず、道で直接配るから、歩い\nている人の性別・年齢を見て、渡すことができる。個人情報を集めなくても、宣伝したい相手に宣伝できる効果的な【52】。\nまた、ティッシュなら実用的で、ちらしだけよりも受け取ってもらいやすいし、使うたびに広告を見てもらえるという利点もある。【53】、私はポケットティッシュの広告を見て行動を起こしたことはない。もらう広告には全く興味がないが、無料だからついもらってしまい、たまっていく一方だ。だから、帰国したら友達に配りたい【54】。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "方法にするべきだ"
+        },
+        {
+          "id": 2,
+          "text": "方法だと言える"
+        },
+        {
+          "id": 3,
+          "text": "方法になりかねない"
+        },
+        {
+          "id": 4,
+          "text": "方法があるに違いない"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q53",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "grammar_m9",
+      "order": 53,
+      "source_num": null,
+      "prompt_text": "【53】",
+      "prompt_html": "【53】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以下は、留学生が書いた文章である<center><b>ポケットティッシュ</b></center>今日も新宿駅前でティッシュをもらった。\n小さな袋の中に10枚ほどのティッシュが入っていて、ポケットなどに入れて持ち歩けるポケットティッシュだ。\n新宿や渋谷などの大きな駅を出して少し歩くと、ポケットティッシュを配っている人にあちこちで【50】。\n彼らが配るのは、ティッシュでもあり広告でもある。\n受け取りティッシュの袋には、旅行会社の名前が印刷されていたり、美容院や居酒屋の広告の紙が入っていたりする。\n最初は無料で配っているとは知らなかったので、渡されたときは驚いた。ティッシュペーパーが日本で使われるようになったのは、1950年代。その十数年後、\n【51】が広告宣伝用に配るためのポケットティッシュを開発した。そして、1970年ごろにそれを道で配り始めた会社があり、それ以来、\nポケットティッシュを道で配ることが定着していったらしい。確かに、ポケットティッシュは優れた宣伝グッズだ。まず、道で直接配るから、歩い\nている人の性別・年齢を見て、渡すことができる。個人情報を集めなくても、宣伝したい相手に宣伝できる効果的な【52】。\nまた、ティッシュなら実用的で、ちらしだけよりも受け取ってもらいやすいし、使うたびに広告を見てもらえるという利点もある。【53】、私はポケットティッシュの広告を見て行動を起こしたことはない。もらう広告には全く興味がないが、無料だからついもらってしまい、たまっていく一方だ。だから、帰国したら友達に配りたい【54】。",
+        "text_plain": "以下は、留学生が書いた文章であるポケットティッシュ今日も新宿駅前でティッシュをもらった。\n小さな袋の中に10枚ほどのティッシュが入っていて、ポケットなどに入れて持ち歩けるポケットティッシュだ。\n新宿や渋谷などの大きな駅を出して少し歩くと、ポケットティッシュを配っている人にあちこちで【50】。\n彼らが配るのは、ティッシュでもあり広告でもある。\n受け取りティッシュの袋には、旅行会社の名前が印刷されていたり、美容院や居酒屋の広告の紙が入っていたりする。\n最初は無料で配っているとは知らなかったので、渡されたときは驚いた。ティッシュペーパーが日本で使われるようになったのは、1950年代。その十数年後、\n【51】が広告宣伝用に配るためのポケットティッシュを開発した。そして、1970年ごろにそれを道で配り始めた会社があり、それ以来、\nポケットティッシュを道で配ることが定着していったらしい。確かに、ポケットティッシュは優れた宣伝グッズだ。まず、道で直接配るから、歩い\nている人の性別・年齢を見て、渡すことができる。個人情報を集めなくても、宣伝したい相手に宣伝できる効果的な【52】。\nまた、ティッシュなら実用的で、ちらしだけよりも受け取ってもらいやすいし、使うたびに広告を見てもらえるという利点もある。【53】、私はポケットティッシュの広告を見て行動を起こしたことはない。もらう広告には全く興味がないが、無料だからついもらってしまい、たまっていく一方だ。だから、帰国したら友達に配りたい【54】。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "むしろ"
+        },
+        {
+          "id": 2,
+          "text": "要するに"
+        },
+        {
+          "id": 3,
+          "text": "したがって"
+        },
+        {
+          "id": 4,
+          "text": "とはいえ"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q54",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "grammar_m9",
+      "order": 54,
+      "source_num": null,
+      "prompt_text": "【54】",
+      "prompt_html": "【54】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以下は、留学生が書いた文章である<center><b>ポケットティッシュ</b></center>今日も新宿駅前でティッシュをもらった。\n小さな袋の中に10枚ほどのティッシュが入っていて、ポケットなどに入れて持ち歩けるポケットティッシュだ。\n新宿や渋谷などの大きな駅を出して少し歩くと、ポケットティッシュを配っている人にあちこちで【50】。\n彼らが配るのは、ティッシュでもあり広告でもある。\n受け取りティッシュの袋には、旅行会社の名前が印刷されていたり、美容院や居酒屋の広告の紙が入っていたりする。\n最初は無料で配っているとは知らなかったので、渡されたときは驚いた。ティッシュペーパーが日本で使われるようになったのは、1950年代。その十数年後、\n【51】が広告宣伝用に配るためのポケットティッシュを開発した。そして、1970年ごろにそれを道で配り始めた会社があり、それ以来、\nポケットティッシュを道で配ることが定着していったらしい。確かに、ポケットティッシュは優れた宣伝グッズだ。まず、道で直接配るから、歩い\nている人の性別・年齢を見て、渡すことができる。個人情報を集めなくても、宣伝したい相手に宣伝できる効果的な【52】。\nまた、ティッシュなら実用的で、ちらしだけよりも受け取ってもらいやすいし、使うたびに広告を見てもらえるという利点もある。【53】、私はポケットティッシュの広告を見て行動を起こしたことはない。もらう広告には全く興味がないが、無料だからついもらってしまい、たまっていく一方だ。だから、帰国したら友達に配りたい【54】。",
+        "text_plain": "以下は、留学生が書いた文章であるポケットティッシュ今日も新宿駅前でティッシュをもらった。\n小さな袋の中に10枚ほどのティッシュが入っていて、ポケットなどに入れて持ち歩けるポケットティッシュだ。\n新宿や渋谷などの大きな駅を出して少し歩くと、ポケットティッシュを配っている人にあちこちで【50】。\n彼らが配るのは、ティッシュでもあり広告でもある。\n受け取りティッシュの袋には、旅行会社の名前が印刷されていたり、美容院や居酒屋の広告の紙が入っていたりする。\n最初は無料で配っているとは知らなかったので、渡されたときは驚いた。ティッシュペーパーが日本で使われるようになったのは、1950年代。その十数年後、\n【51】が広告宣伝用に配るためのポケットティッシュを開発した。そして、1970年ごろにそれを道で配り始めた会社があり、それ以来、\nポケットティッシュを道で配ることが定着していったらしい。確かに、ポケットティッシュは優れた宣伝グッズだ。まず、道で直接配るから、歩い\nている人の性別・年齢を見て、渡すことができる。個人情報を集めなくても、宣伝したい相手に宣伝できる効果的な【52】。\nまた、ティッシュなら実用的で、ちらしだけよりも受け取ってもらいやすいし、使うたびに広告を見てもらえるという利点もある。【53】、私はポケットティッシュの広告を見て行動を起こしたことはない。もらう広告には全く興味がないが、無料だからついもらってしまい、たまっていく一方だ。だから、帰国したら友達に配りたい【54】。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "紹介されたわけだ"
+        },
+        {
+          "id": 2,
+          "text": "紹介したからだ"
+        },
+        {
+          "id": 3,
+          "text": "紹介しようと思う"
+        },
+        {
+          "id": 4,
+          "text": "紹介されのだと思う"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p3_q01",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "reading_m10",
+      "order": 1,
+      "source_num": 55,
+      "prompt_text": "55. 最新の意味が、辞書に載っていないとあるが、なぜか。",
+      "prompt_html": "55. 最新の意味が、辞書に載っていないとあるが、なぜか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(1)  以下は、辞書の編集にかかわったことのある人が書いた文章である。最新の意味が、辞書に載ってない、とはよく言われることである。保守的 (注1)すぎる、と。辞書は、その点、小回り (注2) がきかない。けれども、最新の意味を辞 書に載せたとたん、その意味が消えてしまったらどうだろう。その辞書は、もう使われ もしない古い意味を載せていることになる。だから、辞書の編者は、 新しい意味が、 日本語の中に、 きちんと定着するかどうかを見極め (注3) ている。 保守的というより、 慎重だと言ってほしい。<div style=\"text-align:right\">　(小野正弘 『オノマトべがあるから日本語は楽しいー擬音語. 擬態語の豊かな世 界』による) </div>(注記1)保守的:新しいものを受け入れず、古いものを守ろうとするこ と。(注記 2)小回りがきく:状況にすぐに対応できる 。(注記 3)見極める:ここでは、十分に観察し、確かめる 。",
+        "text_plain": "(1)  以下は、辞書の編集にかかわったことのある人が書いた文章である。最新の意味が、辞書に載ってない、とはよく言われることである。保守的 (注1)すぎる、と。辞書は、その点、小回り (注2) がきかない。けれども、最新の意味を辞 書に載せたとたん、その意味が消えてしまったらどうだろう。その辞書は、もう使われ もしない古い意味を載せていることになる。だから、辞書の編者は、 新しい意味が、 日本語の中に、 きちんと定着するかどうかを見極め (注3) ている。 保守的というより、 慎重だと言ってほしい。 (小野正弘 『オノマトべがあるから日本語は楽しいー擬音語. 擬態語の豊かな世 界』による) (注記1)保守的:新しいものを受け入れず、古いものを守ろうとするこ と。(注記 2)小回りがきく:状況にすぐに対応できる 。(注記 3)見極める:ここでは、十分に観察し、確かめる 。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "新しい意味が将来残るかを注意深く判断しているから"
+        },
+        {
+          "id": 2,
+          "text": "新しい意味がどのように変化するかを考えているから"
+        },
+        {
+          "id": 3,
+          "text": "新しい意味をどう説明するかをじっくり考えているから"
+        },
+        {
+          "id": 4,
+          "text": "新しい意味は時間がたつといずれ消えると思っているから"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p3_q02",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "reading_m10",
+      "order": 2,
+      "source_num": 56,
+      "prompt_text": "56. この文章で最も伝えたいことは何か。",
+      "prompt_html": "56. この文章で最も伝えたいことは何か。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(2) 以下はある会社で回覧された文章である。2013年7月29日各位総経理皆さまのご協力のおかげで、\nごみの分別状況は改善されてきましたが、リサイクル可能な紙類の多くが、いまだに「燃えるごみ」のボックスに捨てられています。\n例えば、新聞、雑誌だけでなく、菓子箱、紙袋などもリサイクルが可能です。これらは必ず「リサイクル」のボックスに入れてください。\n詳しい分別方法は、ボックスの上に掲示しておきますので、捨てる前に再度ご確認ください。分別の徹底をお願いいたします。以上",
+        "text_plain": "(2) 以下はある会社で回覧された文章である。2013年7月29日各位総経理皆さまのご協力のおかげで、\nごみの分別状況は改善されてきましたが、リサイクル可能な紙類の多くが、いまだに「燃えるごみ」のボックスに捨てられています。\n例えば、新聞、雑誌だけでなく、菓子箱、紙袋などもリサイクルが可能です。これらは必ず「リサイクル」のボックスに入れてください。\n詳しい分別方法は、ボックスの上に掲示しておきますので、捨てる前に再度ご確認ください。分別の徹底をお願いいたします。以上",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "リサイクル可能な紙類をきちんと分別してほしい。"
+        },
+        {
+          "id": 2,
+          "text": "リサイクル可能なものの種類を一つ一つ覚えてほしい。"
+        },
+        {
+          "id": 3,
+          "text": "ごみの分別方法を変更するので、間違いなく分別してほしい。"
+        },
+        {
+          "id": 4,
+          "text": "「燃えるごみ」を「リサイクル」のボックスに捨てないでほしい。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p3_q03",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "reading_m10",
+      "order": 3,
+      "source_num": 57,
+      "prompt_text": "57. この案内から、多田庭園についてどんなことがわかるか。",
+      "prompt_html": "57. この案内から、多田庭園についてどんなことがわかるか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(3) 以下は、ある庭園の案内である。多田庭園は地元有力者多田家の別荘の庭を保存したもので、一般に公開されてい ます。庭の一 角には1800年代初めまで使用されていた伝統的な建物も残されて います。庭の中心には池があり、 滝が約3メートルの高さから流れ落ちています。 夏は滝の 音が涼しげで、暑さ を忘れさせてくれます。秋の夜にはライトアップが行われ、紅葉 と滝が光の中に浮んで見えて見事です。 そのため、この時期には多くの観光客が訪れ ます。",
+        "text_plain": "(3) 以下は、ある庭園の案内である。多田庭園は地元有力者多田家の別荘の庭を保存したもので、一般に公開されてい ます。庭の一 角には1800年代初めまで使用されていた伝統的な建物も残されて います。庭の中心には池があり、 滝が約3メートルの高さから流れ落ちています。 夏は滝の 音が涼しげで、暑さ を忘れさせてくれます。秋の夜にはライトアップが行われ、紅葉 と滝が光の中に浮んで見えて見事です。 そのため、この時期には多くの観光客が訪れ ます。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "1800年代初めに多田家によって造られた。"
+        },
+        {
+          "id": 2,
+          "text": "庭園は建物を中心として造られている。"
+        },
+        {
+          "id": 3,
+          "text": "年を通して多くの観光客が訪れる。"
+        },
+        {
+          "id": 4,
+          "text": "秋の夜には紅葉と滝が美しく見える。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p3_q04",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "reading_m10",
+      "order": 4,
+      "source_num": 58,
+      "prompt_text": "58. 筆者の考えに合うのはどれか?",
+      "prompt_html": "58. 筆者の考えに合うのはどれか?",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(4) 以下は、保護者に向けて書かれた文章である。最初に知っておきたいのは、保護者が嫌いなものは、子どもも好きになれないということです。\n普段から「まずい、嫌い」と聞かされているものを美味しいと思えないのは当然です。また、嫌がるものを無理に食べさせても、嫌な思い出が残るばかりで、\n良い結果は出ません。それに対して、最初は苦手だった食べ物でも、周囲の大人たちが「美味しいね」と笑顔で食べている姿を見て興味が湧き、\n食べられるようになることがあります。つまり、偏食をなくすには「親子で一緒に楽しみながら」がコツなのです。",
+        "text_plain": "(4) 以下は、保護者に向けて書かれた文章である。最初に知っておきたいのは、保護者が嫌いなものは、子どもも好きになれないということです。\n普段から「まずい、嫌い」と聞かされているものを美味しいと思えないのは当然です。また、嫌がるものを無理に食べさせても、嫌な思い出が残るばかりで、\n良い結果は出ません。それに対して、最初は苦手だった食べ物でも、周囲の大人たちが「美味しいね」と笑顔で食べている姿を見て興味が湧き、\n食べられるようになることがあります。つまり、偏食をなくすには「親子で一緒に楽しみながら」がコツなのです。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "大人は子どもの好き嫌いを気にしすぎない方が良い。"
+        },
+        {
+          "id": 2,
+          "text": "大人の食べ物に対する態度が、子どもの好き嫌いに影響する。"
+        },
+        {
+          "id": 3,
+          "text": "子どものころの好き嫌いは、大人になってからも変わらない。"
+        },
+        {
+          "id": 4,
+          "text": "子どもの好き嫌いをなくすより、食事を楽しむことの方が大切だ。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p3_q05",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "reading_m10",
+      "order": 5,
+      "source_num": 59,
+      "prompt_text": "59. この2タイプとあるが、この2タイプのどちらにも言えることはなにか。",
+      "prompt_html": "59. <u>この2タイプ</u>とあるが、この2タイプのどちらにも言えることはなにか。",
+      "target_word": "この2タイプ",
+      "images": [],
+      "passage": {
+        "text_html": "(5)  学歴があっても学力がない人は教えた仕事だけは本当にきちんとやります。 しか し、自分で考えることに積極的ではないので進歩が遅い。体力があっても根性がない人はあきらめが早い。それはいまの仕事で自分に何か求 められているかを突 き詰めて、 (注) 考えていないから、 やる気が湧いてこないのです。つまり、この2タイプは自分の仕事に対して無関係なのです。少なくとも上司の目には そう映ります。<div style=\"text-align:right\">　(長谷川和廣「社長のノート」による) </div>(注)突き詰めて:ここでは、徹底的に",
+        "text_plain": "(5)  学歴があっても学力がない人は教えた仕事だけは本当にきちんとやります。 しか し、自分で考えることに積極的ではないので進歩が遅い。体力があっても根性がない人はあきらめが早い。それはいまの仕事で自分に何か求 められているかを突 き詰めて、 (注) 考えていないから、 やる気が湧いてこないのです。つまり、この2タイプは自分の仕事に対して無関係なのです。少なくとも上司の目には そう映ります。 (長谷川和廣「社長のノート」による) (注)突き詰めて:ここでは、徹底的に",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "やる気がなくて、進歩が遅い。"
+        },
+        {
+          "id": 2,
+          "text": "考えようとする姿勢が足りない。"
+        },
+        {
+          "id": 3,
+          "text": "何が求められているかわからない。"
+        },
+        {
+          "id": 4,
+          "text": "深く考えず、すぐにあきらめる。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p3_q06",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "reading_m11",
+      "order": 6,
+      "source_num": 60,
+      "prompt_text": "60. 1面接の準備をする作業について、筆者はどのように考えているか。",
+      "prompt_html": "60. <u>①面接の準備をする作業</u>について、筆者はどのように考えているか。",
+      "target_word": "1面接の準備をする作業",
+      "images": [],
+      "passage": {
+        "text_html": "(1)<u>①面接の準備をする作業</u>は自分自身を見つめ直すいいきっかけになると私は思います。自分って要するになんなんだろう?何が人と違って、どこが優れているんだろう?普段は自分自身のことをそこまで考えないでしょうが、面接に臨む(注1)ためには、自分で自分を的確に語れるようになっていなくてはダメです。それも短い的確な言葉に絞り込まなければなりません。新聞記事をよく見てください。太い大見出しというのは10文字以下です。あれがニュースです。世界中に起きていること、国会で起きていること、大きな事件、それらをたった10文字以下で表現しているのです。一日の国会でどれだけたくさんの論戦が戦わされていることでしょう。その事実だけを列挙(注2)しても新聞にはなりません。すべてを書かれても、読み手はそのすべてを受け取ることもできません。そこで記者が膨大な事実の中からニュースと判断されるものを探し出し、たった一言でまとめてしまう、それがニュースであり、大見出しなのです。(中略)面接で自分を語るということは<u>②自分自身を見出しにする</u>ということです。自分の人生という長く膨大な時の流れと経験の数々、その都度(注3)、心に去来した(注4)ありとあらゆる(注5)思い、それをたったヒトコト(注6)で表現するのです。ヒトコトなんかじゃ語れないことは分かっています。でも、ヒトコトで語らなければならないのです。<div style=\"text-align:right\">　(黒石祐治「メッセージを高める黒石の法則」による)</div>(注1)面接に臨む:面接を受ける(注2)列挙する:並べる(注3)その都度:そのたびに(注4)心に去来する:ここでは、心に浮かぶ(注5)ありとあらゆる:すべての(注6)ヒトコト:普通「一言」と書く",
+        "text_plain": "(1)1面接の準備をする作業は自分自身を見つめ直すいいきっかけになると私は思います。自分って要するになんなんだろう?何が人と違って、どこが優れているんだろう?普段は自分自身のことをそこまで考えないでしょうが、面接に臨む(注1)ためには、自分で自分を的確に語れるようになっていなくてはダメです。それも短い的確な言葉に絞り込まなければなりません。新聞記事をよく見てください。太い大見出しというのは10文字以下です。あれがニュースです。世界中に起きていること、国会で起きていること、大きな事件、それらをたった10文字以下で表現しているのです。一日の国会でどれだけたくさんの論戦が戦わされていることでしょう。その事実だけを列挙(注2)しても新聞にはなりません。すべてを書かれても、読み手はそのすべてを受け取ることもできません。そこで記者が膨大な事実の中からニュースと判断されるものを探し出し、たった一言でまとめてしまう、それがニュースであり、大見出しなのです。(中略)面接で自分を語るということは2自分自身を見出しにするということです。自分の人生という長く膨大な時の流れと経験の数々、その都度(注3)、心に去来した(注4)ありとあらゆる(注5)思い、それをたったヒトコト(注6)で表現するのです。ヒトコトなんかじゃ語れないことは分かっています。でも、ヒトコトで語らなければならないのです。 (黒石祐治「メッセージを高める黒石の法則」による)(注1)面接に臨む:面接を受ける(注2)列挙する:並べる(注3)その都度:そのたびに(注4)心に去来する:ここでは、心に浮かぶ(注5)ありとあらゆる:すべての(注6)ヒトコト:普通「一言」と書く",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "人とは違う優れた能力を発見することにつながる。"
+        },
+        {
+          "id": 2,
+          "text": "自分の本当にしたいことが見えてくるようになる。"
+        },
+        {
+          "id": 3,
+          "text": "自分のことをありのままに語れるようになる。"
+        },
+        {
+          "id": 4,
+          "text": "自分のことをよりよく知ることにつながる。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p3_q07",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "reading_m11",
+      "order": 7,
+      "source_num": 61,
+      "prompt_text": "61. 面接と新聞の共通点は何か。",
+      "prompt_html": "61. 面接と新聞の共通点は何か。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(1)<u>①面接の準備をする作業</u>は自分自身を見つめ直すいいきっかけになると私は思います。自分って要するになんなんだろう?何が人と違って、どこが優れているんだろう?普段は自分自身のことをそこまで考えないでしょうが、面接に臨む(注1)ためには、自分で自分を的確に語れるようになっていなくてはダメです。それも短い的確な言葉に絞り込まなければなりません。新聞記事をよく見てください。太い大見出しというのは10文字以下です。あれがニュースです。世界中に起きていること、国会で起きていること、大きな事件、それらをたった10文字以下で表現しているのです。一日の国会でどれだけたくさんの論戦が戦わされていることでしょう。その事実だけを列挙(注2)しても新聞にはなりません。すべてを書かれても、読み手はそのすべてを受け取ることもできません。そこで記者が膨大な事実の中からニュースと判断されるものを探し出し、たった一言でまとめてしまう、それがニュースであり、大見出しなのです。(中略)面接で自分を語るということは<u>②自分自身を見出しにする</u>ということです。自分の人生という長く膨大な時の流れと経験の数々、その都度(注3)、心に去来した(注4)ありとあらゆる(注5)思い、それをたったヒトコト(注6)で表現するのです。ヒトコトなんかじゃ語れないことは分かっています。でも、ヒトコトで語らなければならないのです。<div style=\"text-align:right\">　(黒石祐治「メッセージを高める黒石の法則」による)</div>(注1)面接に臨む:面接を受ける(注2)列挙する:並べる(注3)その都度:そのたびに(注4)心に去来する:ここでは、心に浮かぶ(注5)ありとあらゆる:すべての(注6)ヒトコト:普通「一言」と書く",
+        "text_plain": "(1)1面接の準備をする作業は自分自身を見つめ直すいいきっかけになると私は思います。自分って要するになんなんだろう?何が人と違って、どこが優れているんだろう?普段は自分自身のことをそこまで考えないでしょうが、面接に臨む(注1)ためには、自分で自分を的確に語れるようになっていなくてはダメです。それも短い的確な言葉に絞り込まなければなりません。新聞記事をよく見てください。太い大見出しというのは10文字以下です。あれがニュースです。世界中に起きていること、国会で起きていること、大きな事件、それらをたった10文字以下で表現しているのです。一日の国会でどれだけたくさんの論戦が戦わされていることでしょう。その事実だけを列挙(注2)しても新聞にはなりません。すべてを書かれても、読み手はそのすべてを受け取ることもできません。そこで記者が膨大な事実の中からニュースと判断されるものを探し出し、たった一言でまとめてしまう、それがニュースであり、大見出しなのです。(中略)面接で自分を語るということは2自分自身を見出しにするということです。自分の人生という長く膨大な時の流れと経験の数々、その都度(注3)、心に去来した(注4)ありとあらゆる(注5)思い、それをたったヒトコト(注6)で表現するのです。ヒトコトなんかじゃ語れないことは分かっています。でも、ヒトコトで語らなければならないのです。 (黒石祐治「メッセージを高める黒石の法則」による)(注1)面接に臨む:面接を受ける(注2)列挙する:並べる(注3)その都度:そのたびに(注4)心に去来する:ここでは、心に浮かぶ(注5)ありとあらゆる:すべての(注6)ヒトコト:普通「一言」と書く",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "できるだけ多くのことを正確に伝えなければならない。"
+        },
+        {
+          "id": 2,
+          "text": "相手が何を知りたいかを考えて伝えなければならない。"
+        },
+        {
+          "id": 3,
+          "text": "伝えたいことを選んで簡潔に伝えなければならない。"
+        },
+        {
+          "id": 4,
+          "text": "実際にあったことだけを伝えなければならない。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p3_q08",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "reading_m11",
+      "order": 8,
+      "source_num": 62,
+      "prompt_text": "62. 2自分自身を見出しにするとあるが、どういうことか。",
+      "prompt_html": "62. <u>②自分自身を見出しにする</u>とあるが、どういうことか。",
+      "target_word": "2自分自身を見出しにする",
+      "images": [],
+      "passage": {
+        "text_html": "(1)<u>①面接の準備をする作業</u>は自分自身を見つめ直すいいきっかけになると私は思います。自分って要するになんなんだろう?何が人と違って、どこが優れているんだろう?普段は自分自身のことをそこまで考えないでしょうが、面接に臨む(注1)ためには、自分で自分を的確に語れるようになっていなくてはダメです。それも短い的確な言葉に絞り込まなければなりません。新聞記事をよく見てください。太い大見出しというのは10文字以下です。あれがニュースです。世界中に起きていること、国会で起きていること、大きな事件、それらをたった10文字以下で表現しているのです。一日の国会でどれだけたくさんの論戦が戦わされていることでしょう。その事実だけを列挙(注2)しても新聞にはなりません。すべてを書かれても、読み手はそのすべてを受け取ることもできません。そこで記者が膨大な事実の中からニュースと判断されるものを探し出し、たった一言でまとめてしまう、それがニュースであり、大見出しなのです。(中略)面接で自分を語るということは<u>②自分自身を見出しにする</u>ということです。自分の人生という長く膨大な時の流れと経験の数々、その都度(注3)、心に去来した(注4)ありとあらゆる(注5)思い、それをたったヒトコト(注6)で表現するのです。ヒトコトなんかじゃ語れないことは分かっています。でも、ヒトコトで語らなければならないのです。<div style=\"text-align:right\">　(黒石祐治「メッセージを高める黒石の法則」による)</div>(注1)面接に臨む:面接を受ける(注2)列挙する:並べる(注3)その都度:そのたびに(注4)心に去来する:ここでは、心に浮かぶ(注5)ありとあらゆる:すべての(注6)ヒトコト:普通「一言」と書く",
+        "text_plain": "(1)1面接の準備をする作業は自分自身を見つめ直すいいきっかけになると私は思います。自分って要するになんなんだろう?何が人と違って、どこが優れているんだろう?普段は自分自身のことをそこまで考えないでしょうが、面接に臨む(注1)ためには、自分で自分を的確に語れるようになっていなくてはダメです。それも短い的確な言葉に絞り込まなければなりません。新聞記事をよく見てください。太い大見出しというのは10文字以下です。あれがニュースです。世界中に起きていること、国会で起きていること、大きな事件、それらをたった10文字以下で表現しているのです。一日の国会でどれだけたくさんの論戦が戦わされていることでしょう。その事実だけを列挙(注2)しても新聞にはなりません。すべてを書かれても、読み手はそのすべてを受け取ることもできません。そこで記者が膨大な事実の中からニュースと判断されるものを探し出し、たった一言でまとめてしまう、それがニュースであり、大見出しなのです。(中略)面接で自分を語るということは2自分自身を見出しにするということです。自分の人生という長く膨大な時の流れと経験の数々、その都度(注3)、心に去来した(注4)ありとあらゆる(注5)思い、それをたったヒトコト(注6)で表現するのです。ヒトコトなんかじゃ語れないことは分かっています。でも、ヒトコトで語らなければならないのです。 (黒石祐治「メッセージを高める黒石の法則」による)(注1)面接に臨む:面接を受ける(注2)列挙する:並べる(注3)その都度:そのたびに(注4)心に去来する:ここでは、心に浮かぶ(注5)ありとあらゆる:すべての(注6)ヒトコト:普通「一言」と書く",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "これまで生きてきた自分について短く的確に語る。"
+        },
+        {
+          "id": 2,
+          "text": "これまでの人生で感動したことを印象的に伝える。"
+        },
+        {
+          "id": 3,
+          "text": "自身にとっての大きな出来事をまとめて説明する。"
+        },
+        {
+          "id": 4,
+          "text": "自身の経験を時の流れに沿って分かりやすく説明する。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p3_q09",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "reading_m11",
+      "order": 9,
+      "source_num": 63,
+      "prompt_text": "63. 筆者は、どのような芸術作品が優れていると述べているか。",
+      "prompt_html": "63. 筆者は、どのような芸術作品が優れていると述べているか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(2)美術館に展示(注1)してあるものに答案は一つもない。その作品をどう観るかはまったくの自由だ。もちろん、その作品を制作したアーティストの意図は存在する。しかし、それは決してただ一つの答案ではない。作者も考えていなかったような見方、読み方ができることが芸術作品の魅力(みりょく)なのだ。優れた作品は作者の意図を軽軽々を超えて、観客の心のなかで多様な気づきを生み出していく。多様な解釈(かいしゃく)ができることは、優れた美術作品の条件だと言ってもいい。しかし、日本人は、この「答えがない」ことが苦手なのだ。「美術が難しい」「絵がわからない」という声をよく聞くのは、多くの日本人が美術や絵の見方に「正確」があると思っているからである。欧米ではこうした声は聞かれない。「美術は好きじゃない」「絵には興味ない」という人はいる。しかし、「わからない」ものだと思っている人はあまりないのではないかと思う。ただし、「絵がわからない」と当惑(とうわく)(注記2)気味につぶやくのは大人たちだけだ。子供はそんなことは言わない。美術館で子供たちは、それぞれのやり方で作品を受け止める。(中略)面白いと思えばハマる(注記3)。思わなければ忘れてしまう。子供たちと美術の最初の出会いはそれでいいのだと思う。<div style=\"text-align:right\">　(衰豊『超(集客力)革命―人気美術館が知っているお客の呼び方』による)</div>(注記1)展示(てんじ)する:並べて見せる(注記2)当惑(とうわく)気味につぶやく:困ったように小声で言う(注記3)ハマる:ここでは、夢中になる",
+        "text_plain": "(2)美術館に展示(注1)してあるものに答案は一つもない。その作品をどう観るかはまったくの自由だ。もちろん、その作品を制作したアーティストの意図は存在する。しかし、それは決してただ一つの答案ではない。作者も考えていなかったような見方、読み方ができることが芸術作品の魅力(みりょく)なのだ。優れた作品は作者の意図を軽軽々を超えて、観客の心のなかで多様な気づきを生み出していく。多様な解釈(かいしゃく)ができることは、優れた美術作品の条件だと言ってもいい。しかし、日本人は、この「答えがない」ことが苦手なのだ。「美術が難しい」「絵がわからない」という声をよく聞くのは、多くの日本人が美術や絵の見方に「正確」があると思っているからである。欧米ではこうした声は聞かれない。「美術は好きじゃない」「絵には興味ない」という人はいる。しかし、「わからない」ものだと思っている人はあまりないのではないかと思う。ただし、「絵がわからない」と当惑(とうわく)(注記2)気味につぶやくのは大人たちだけだ。子供はそんなことは言わない。美術館で子供たちは、それぞれのやり方で作品を受け止める。(中略)面白いと思えばハマる(注記3)。思わなければ忘れてしまう。子供たちと美術の最初の出会いはそれでいいのだと思う。 (衰豊『超(集客力)革命―人気美術館が知っているお客の呼び方』による)(注記1)展示(てんじ)する:並べて見せる(注記2)当惑(とうわく)気味につぶやく:困ったように小声で言う(注記3)ハマる:ここでは、夢中になる",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "観る人が自由に解釈(かいしゃく)できる作品"
+        },
+        {
+          "id": 2,
+          "text": "観る人が共通の解釈(かいしゃく)を持てる作品"
+        },
+        {
+          "id": 3,
+          "text": "作者の意図が観る人の解釈(かいしゃく)を超える作品"
+        },
+        {
+          "id": 4,
+          "text": "作者の意図が明確で素直に解釈(かいしゃく)できる作品"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p3_q10",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "reading_m11",
+      "order": 10,
+      "source_num": 64,
+      "prompt_text": "64. 筆者によると、日本人の大人が美術を難しいと感じるのはなぜか。",
+      "prompt_html": "64. 筆者によると、日本人の大人が美術を難しいと感じるのはなぜか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(2)美術館に展示(注1)してあるものに答案は一つもない。その作品をどう観るかはまったくの自由だ。もちろん、その作品を制作したアーティストの意図は存在する。しかし、それは決してただ一つの答案ではない。作者も考えていなかったような見方、読み方ができることが芸術作品の魅力(みりょく)なのだ。優れた作品は作者の意図を軽軽々を超えて、観客の心のなかで多様な気づきを生み出していく。多様な解釈(かいしゃく)ができることは、優れた美術作品の条件だと言ってもいい。しかし、日本人は、この「答えがない」ことが苦手なのだ。「美術が難しい」「絵がわからない」という声をよく聞くのは、多くの日本人が美術や絵の見方に「正確」があると思っているからである。欧米ではこうした声は聞かれない。「美術は好きじゃない」「絵には興味ない」という人はいる。しかし、「わからない」ものだと思っている人はあまりないのではないかと思う。ただし、「絵がわからない」と当惑(とうわく)(注記2)気味につぶやくのは大人たちだけだ。子供はそんなことは言わない。美術館で子供たちは、それぞれのやり方で作品を受け止める。(中略)面白いと思えばハマる(注記3)。思わなければ忘れてしまう。子供たちと美術の最初の出会いはそれでいいのだと思う。<div style=\"text-align:right\">　(衰豊『超(集客力)革命―人気美術館が知っているお客の呼び方』による)</div>(注記1)展示(てんじ)する:並べて見せる(注記2)当惑(とうわく)気味につぶやく:困ったように小声で言う(注記3)ハマる:ここでは、夢中になる",
+        "text_plain": "(2)美術館に展示(注1)してあるものに答案は一つもない。その作品をどう観るかはまったくの自由だ。もちろん、その作品を制作したアーティストの意図は存在する。しかし、それは決してただ一つの答案ではない。作者も考えていなかったような見方、読み方ができることが芸術作品の魅力(みりょく)なのだ。優れた作品は作者の意図を軽軽々を超えて、観客の心のなかで多様な気づきを生み出していく。多様な解釈(かいしゃく)ができることは、優れた美術作品の条件だと言ってもいい。しかし、日本人は、この「答えがない」ことが苦手なのだ。「美術が難しい」「絵がわからない」という声をよく聞くのは、多くの日本人が美術や絵の見方に「正確」があると思っているからである。欧米ではこうした声は聞かれない。「美術は好きじゃない」「絵には興味ない」という人はいる。しかし、「わからない」ものだと思っている人はあまりないのではないかと思う。ただし、「絵がわからない」と当惑(とうわく)(注記2)気味につぶやくのは大人たちだけだ。子供はそんなことは言わない。美術館で子供たちは、それぞれのやり方で作品を受け止める。(中略)面白いと思えばハマる(注記3)。思わなければ忘れてしまう。子供たちと美術の最初の出会いはそれでいいのだと思う。 (衰豊『超(集客力)革命―人気美術館が知っているお客の呼び方』による)(注記1)展示(てんじ)する:並べて見せる(注記2)当惑(とうわく)気味につぶやく:困ったように小声で言う(注記3)ハマる:ここでは、夢中になる",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "決まった見方があるのに自由に観(み)ようとするから"
+        },
+        {
+          "id": 2,
+          "text": "見方に正しい答えがあるはずだと思っているから"
+        },
+        {
+          "id": 3,
+          "text": "誰も正しい見方を教えてくれないから"
+        },
+        {
+          "id": 4,
+          "text": "見方がいろいろあって選びなさい"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p3_q11",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "reading_m11",
+      "order": 11,
+      "source_num": 65,
+      "prompt_text": "65. 子供と美術の出会いについて、筆者はどのように考えているか。",
+      "prompt_html": "65. 子供と美術の出会いについて、筆者はどのように考えているか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(2)美術館に展示(注1)してあるものに答案は一つもない。その作品をどう観るかはまったくの自由だ。もちろん、その作品を制作したアーティストの意図は存在する。しかし、それは決してただ一つの答案ではない。作者も考えていなかったような見方、読み方ができることが芸術作品の魅力(みりょく)なのだ。優れた作品は作者の意図を軽軽々を超えて、観客の心のなかで多様な気づきを生み出していく。多様な解釈(かいしゃく)ができることは、優れた美術作品の条件だと言ってもいい。しかし、日本人は、この「答えがない」ことが苦手なのだ。「美術が難しい」「絵がわからない」という声をよく聞くのは、多くの日本人が美術や絵の見方に「正確」があると思っているからである。欧米ではこうした声は聞かれない。「美術は好きじゃない」「絵には興味ない」という人はいる。しかし、「わからない」ものだと思っている人はあまりないのではないかと思う。ただし、「絵がわからない」と当惑(とうわく)(注記2)気味につぶやくのは大人たちだけだ。子供はそんなことは言わない。美術館で子供たちは、それぞれのやり方で作品を受け止める。(中略)面白いと思えばハマる(注記3)。思わなければ忘れてしまう。子供たちと美術の最初の出会いはそれでいいのだと思う。<div style=\"text-align:right\">　(衰豊『超(集客力)革命―人気美術館が知っているお客の呼び方』による)</div>(注記1)展示(てんじ)する:並べて見せる(注記2)当惑(とうわく)気味につぶやく:困ったように小声で言う(注記3)ハマる:ここでは、夢中になる",
+        "text_plain": "(2)美術館に展示(注1)してあるものに答案は一つもない。その作品をどう観るかはまったくの自由だ。もちろん、その作品を制作したアーティストの意図は存在する。しかし、それは決してただ一つの答案ではない。作者も考えていなかったような見方、読み方ができることが芸術作品の魅力(みりょく)なのだ。優れた作品は作者の意図を軽軽々を超えて、観客の心のなかで多様な気づきを生み出していく。多様な解釈(かいしゃく)ができることは、優れた美術作品の条件だと言ってもいい。しかし、日本人は、この「答えがない」ことが苦手なのだ。「美術が難しい」「絵がわからない」という声をよく聞くのは、多くの日本人が美術や絵の見方に「正確」があると思っているからである。欧米ではこうした声は聞かれない。「美術は好きじゃない」「絵には興味ない」という人はいる。しかし、「わからない」ものだと思っている人はあまりないのではないかと思う。ただし、「絵がわからない」と当惑(とうわく)(注記2)気味につぶやくのは大人たちだけだ。子供はそんなことは言わない。美術館で子供たちは、それぞれのやり方で作品を受け止める。(中略)面白いと思えばハマる(注記3)。思わなければ忘れてしまう。子供たちと美術の最初の出会いはそれでいいのだと思う。 (衰豊『超(集客力)革命―人気美術館が知っているお客の呼び方』による)(注記1)展示(てんじ)する:並べて見せる(注記2)当惑(とうわく)気味につぶやく:困ったように小声で言う(注記3)ハマる:ここでは、夢中になる",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "絵がわからなくても大丈夫だ"
+        },
+        {
+          "id": 2,
+          "text": "絵がわかったという実感が大切だ"
+        },
+        {
+          "id": 3,
+          "text": "優れた作品に多く触れたほうがいい"
+        },
+        {
+          "id": 4,
+          "text": "興味を持ったものを観(み)ればいい"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p3_q12",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "reading_m11",
+      "order": 12,
+      "source_num": 66,
+      "prompt_text": "66. 1良いことではないとあるが、なぜか。",
+      "prompt_html": "66.　<u>①良いことではない</u>とあるが、なぜか。",
+      "target_word": "1良いことではない",
+      "images": [],
+      "passage": {
+        "text_html": "(3)  暑い夏、外を歩くと汗が出る。汗を止めるために冷房のきいた部屋に入る。誰もがしがちな行動だが、実は私たちの体にとっては<u>①良いことではない</u>。汗は汗腺によって作られるが、この汗腺は汗を作るだけだはなく、汗を体外に出す働きも持っている。 そして多くの汗腺が活発に働いていれば、 蒸発しやすいさらさらした汗が作られ、体温調節がスムーズに 行われる。 汗腺は人の体には200~500万か所ほどあるが、通常、そのうちの半分程度が働かずに 休んでいる。そして、通常でも半分しか働いていないのに、 冷房を多用するなどして汗を出さないでいると、 さらに休む 汗腺が増えていく。 働いている汗腺が100か所あって、そこで100ccの汗を作って出すという処理をしなければならないとして考えてみよう。その時にもし冷房のきいた部屋に入り<u>②汗腺が50か所しか働かなくなれば、</u>一カ所当たり1ccの処理のはずが、2倍の2ccの処理になる。そうなると、処理が問に合わず、塩分などの 体内に吸収されるべき成分 を含んだままの汗が体外出てしまうことになる。このような汗はべたべたとして おり、 蒸発しにくく、 「蒸発することで体温調節をする」 という汗の役割をうまく果たせない。休む汗腺を増やさないためには、日ごろから汗が出る時にはそのまま出すという生活をしたほうがいい。 飲食物に気をつけることも有効である。汗が出ている時に冷えたものをとると、脳が「体は冷えた」と判 断し、汗を止めてしまうので注意が必要だ。",
+        "text_plain": "(3)  暑い夏、外を歩くと汗が出る。汗を止めるために冷房のきいた部屋に入る。誰もがしがちな行動だが、実は私たちの体にとっては1良いことではない。汗は汗腺によって作られるが、この汗腺は汗を作るだけだはなく、汗を体外に出す働きも持っている。 そして多くの汗腺が活発に働いていれば、 蒸発しやすいさらさらした汗が作られ、体温調節がスムーズに 行われる。 汗腺は人の体には200~500万か所ほどあるが、通常、そのうちの半分程度が働かずに 休んでいる。そして、通常でも半分しか働いていないのに、 冷房を多用するなどして汗を出さないでいると、 さらに休む 汗腺が増えていく。 働いている汗腺が100か所あって、そこで100ccの汗を作って出すという処理をしなければならないとして考えてみよう。その時にもし冷房のきいた部屋に入り2汗腺が50か所しか働かなくなれば、一カ所当たり1ccの処理のはずが、2倍の2ccの処理になる。そうなると、処理が問に合わず、塩分などの 体内に吸収されるべき成分 を含んだままの汗が体外出てしまうことになる。このような汗はべたべたとして おり、 蒸発しにくく、 「蒸発することで体温調節をする」 という汗の役割をうまく果たせない。休む汗腺を増やさないためには、日ごろから汗が出る時にはそのまま出すという生活をしたほうがいい。 飲食物に気をつけることも有効である。汗が出ている時に冷えたものをとると、脳が「体は冷えた」と判 断し、汗を止めてしまうので注意が必要だ。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "汗腺の数が減ってしまうから"
+        },
+        {
+          "id": 2,
+          "text": "汗腺が汗を作れなくなるから。"
+        },
+        {
+          "id": 3,
+          "text": "働くべき汗腺が働かなくなるから"
+        },
+        {
+          "id": 4,
+          "text": "一つ一つの汗腺の働きが弱まるから。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p3_q13",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "reading_m11",
+      "order": 13,
+      "source_num": 67,
+      "prompt_text": "67. 2汗腺が50か所しか働かなくなればとあるが、そうなった場合どうなるか?",
+      "prompt_html": "67. <u>②汗腺が50か所しか働かなくなれば</u>とあるが、そうなった場合どうなるか?",
+      "target_word": "2汗腺が50か所しか働かなくなれば",
+      "images": [],
+      "passage": {
+        "text_html": "(3)  暑い夏、外を歩くと汗が出る。汗を止めるために冷房のきいた部屋に入る。誰もがしがちな行動だが、実は私たちの体にとっては<u>①良いことではない</u>。汗は汗腺によって作られるが、この汗腺は汗を作るだけだはなく、汗を体外に出す働きも持っている。 そして多くの汗腺が活発に働いていれば、 蒸発しやすいさらさらした汗が作られ、体温調節がスムーズに 行われる。 汗腺は人の体には200~500万か所ほどあるが、通常、そのうちの半分程度が働かずに 休んでいる。そして、通常でも半分しか働いていないのに、 冷房を多用するなどして汗を出さないでいると、 さらに休む 汗腺が増えていく。 働いている汗腺が100か所あって、そこで100ccの汗を作って出すという処理をしなければならないとして考えてみよう。その時にもし冷房のきいた部屋に入り<u>②汗腺が50か所しか働かなくなれば、</u>一カ所当たり1ccの処理のはずが、2倍の2ccの処理になる。そうなると、処理が問に合わず、塩分などの 体内に吸収されるべき成分 を含んだままの汗が体外出てしまうことになる。このような汗はべたべたとして おり、 蒸発しにくく、 「蒸発することで体温調節をする」 という汗の役割をうまく果たせない。休む汗腺を増やさないためには、日ごろから汗が出る時にはそのまま出すという生活をしたほうがいい。 飲食物に気をつけることも有効である。汗が出ている時に冷えたものをとると、脳が「体は冷えた」と判 断し、汗を止めてしまうので注意が必要だ。",
+        "text_plain": "(3)  暑い夏、外を歩くと汗が出る。汗を止めるために冷房のきいた部屋に入る。誰もがしがちな行動だが、実は私たちの体にとっては1良いことではない。汗は汗腺によって作られるが、この汗腺は汗を作るだけだはなく、汗を体外に出す働きも持っている。 そして多くの汗腺が活発に働いていれば、 蒸発しやすいさらさらした汗が作られ、体温調節がスムーズに 行われる。 汗腺は人の体には200~500万か所ほどあるが、通常、そのうちの半分程度が働かずに 休んでいる。そして、通常でも半分しか働いていないのに、 冷房を多用するなどして汗を出さないでいると、 さらに休む 汗腺が増えていく。 働いている汗腺が100か所あって、そこで100ccの汗を作って出すという処理をしなければならないとして考えてみよう。その時にもし冷房のきいた部屋に入り2汗腺が50か所しか働かなくなれば、一カ所当たり1ccの処理のはずが、2倍の2ccの処理になる。そうなると、処理が問に合わず、塩分などの 体内に吸収されるべき成分 を含んだままの汗が体外出てしまうことになる。このような汗はべたべたとして おり、 蒸発しにくく、 「蒸発することで体温調節をする」 という汗の役割をうまく果たせない。休む汗腺を増やさないためには、日ごろから汗が出る時にはそのまま出すという生活をしたほうがいい。 飲食物に気をつけることも有効である。汗が出ている時に冷えたものをとると、脳が「体は冷えた」と判 断し、汗を止めてしまうので注意が必要だ。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "汗の中の塩分などが増えて体温調節がしにくくなる。"
+        },
+        {
+          "id": 2,
+          "text": "汗の中の塩分などが減って蒸発しにくくなる。"
+        },
+        {
+          "id": 3,
+          "text": "汗の量が増えて蒸発しにくくなる。"
+        },
+        {
+          "id": 4,
+          "text": "汗の量が減って体温調節がしにくくなる。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p3_q14",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "reading_m11",
+      "order": 14,
+      "source_num": 68,
+      "prompt_text": "68. 筆者によると、良い汗を出すにはどうすればよいか。",
+      "prompt_html": "68. 筆者によると、良い汗を出すにはどうすればよいか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(3)  暑い夏、外を歩くと汗が出る。汗を止めるために冷房のきいた部屋に入る。誰もがしがちな行動だが、実は私たちの体にとっては<u>①良いことではない</u>。汗は汗腺によって作られるが、この汗腺は汗を作るだけだはなく、汗を体外に出す働きも持っている。 そして多くの汗腺が活発に働いていれば、 蒸発しやすいさらさらした汗が作られ、体温調節がスムーズに 行われる。 汗腺は人の体には200~500万か所ほどあるが、通常、そのうちの半分程度が働かずに 休んでいる。そして、通常でも半分しか働いていないのに、 冷房を多用するなどして汗を出さないでいると、 さらに休む 汗腺が増えていく。 働いている汗腺が100か所あって、そこで100ccの汗を作って出すという処理をしなければならないとして考えてみよう。その時にもし冷房のきいた部屋に入り<u>②汗腺が50か所しか働かなくなれば、</u>一カ所当たり1ccの処理のはずが、2倍の2ccの処理になる。そうなると、処理が問に合わず、塩分などの 体内に吸収されるべき成分 を含んだままの汗が体外出てしまうことになる。このような汗はべたべたとして おり、 蒸発しにくく、 「蒸発することで体温調節をする」 という汗の役割をうまく果たせない。休む汗腺を増やさないためには、日ごろから汗が出る時にはそのまま出すという生活をしたほうがいい。 飲食物に気をつけることも有効である。汗が出ている時に冷えたものをとると、脳が「体は冷えた」と判 断し、汗を止めてしまうので注意が必要だ。",
+        "text_plain": "(3)  暑い夏、外を歩くと汗が出る。汗を止めるために冷房のきいた部屋に入る。誰もがしがちな行動だが、実は私たちの体にとっては1良いことではない。汗は汗腺によって作られるが、この汗腺は汗を作るだけだはなく、汗を体外に出す働きも持っている。 そして多くの汗腺が活発に働いていれば、 蒸発しやすいさらさらした汗が作られ、体温調節がスムーズに 行われる。 汗腺は人の体には200~500万か所ほどあるが、通常、そのうちの半分程度が働かずに 休んでいる。そして、通常でも半分しか働いていないのに、 冷房を多用するなどして汗を出さないでいると、 さらに休む 汗腺が増えていく。 働いている汗腺が100か所あって、そこで100ccの汗を作って出すという処理をしなければならないとして考えてみよう。その時にもし冷房のきいた部屋に入り2汗腺が50か所しか働かなくなれば、一カ所当たり1ccの処理のはずが、2倍の2ccの処理になる。そうなると、処理が問に合わず、塩分などの 体内に吸収されるべき成分 を含んだままの汗が体外出てしまうことになる。このような汗はべたべたとして おり、 蒸発しにくく、 「蒸発することで体温調節をする」 という汗の役割をうまく果たせない。休む汗腺を増やさないためには、日ごろから汗が出る時にはそのまま出すという生活をしたほうがいい。 飲食物に気をつけることも有効である。汗が出ている時に冷えたものをとると、脳が「体は冷えた」と判 断し、汗を止めてしまうので注意が必要だ。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "日ごろから水分を多く取り、汗が出やすい状態にする。"
+        },
+        {
+          "id": 2,
+          "text": "汗をたくさん出して、働いている汗腺の機能を高める。"
+        },
+        {
+          "id": 3,
+          "text": "汗が出るときには、できるだけ止めないようにする。"
+        },
+        {
+          "id": 4,
+          "text": "脳を刺激し、汗腺への命令の伝わりをよくする。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p3_q15",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "reading_m12",
+      "order": 15,
+      "source_num": 69,
+      "prompt_text": "69. 宇宙開発に対する最 近の意見としてAとBで共通して触れられているのはどれか。",
+      "prompt_html": "69. 宇宙開発に対する最 近の意見としてAとBで共通して触れられているのはどれか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "B宇宙開発に伴い近年の科学技術が発展したと言ってもよい。宇宙開発は、特に気象観 測や通信、 通信、交通システムの分野で、人間生活の向上に大きく貢献してきた。人工衛星技術の進歩により信頼性の高い気象予測が可能になるなど、身近な生活でも、私た ち多くの恩恵を受けていることは誰 もが認める事実だろう。 しかし近ごろ宇宙開発に対して否定的な意見が多く聞かれるようになってきた。確かに、ばくだいな費用の割に目的も成果も不明瞭だ。 だが、宇宙開発は短期間で成果が得られるものではない。これまでの成果を活かす ためにも、長期的な視野に立って研究開発を進めていくべきではないだろうか?",
+        "text_plain": "B宇宙開発に伴い近年の科学技術が発展したと言ってもよい。宇宙開発は、特に気象観 測や通信、 通信、交通システムの分野で、人間生活の向上に大きく貢献してきた。人工衛星技術の進歩により信頼性の高い気象予測が可能になるなど、身近な生活でも、私た ち多くの恩恵を受けていることは誰 もが認める事実だろう。 しかし近ごろ宇宙開発に対して否定的な意見が多く聞かれるようになってきた。確かに、ばくだいな費用の割に目的も成果も不明瞭だ。 だが、宇宙開発は短期間で成果が得られるものではない。これまでの成果を活かす ためにも、長期的な視野に立って研究開発を進めていくべきではないだろうか?",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "宇宙開発は費用がかかるが、成果が明確ではない。"
+        },
+        {
+          "id": 2,
+          "text": "宇宙開発は費用がかかるが、科学技術の発展に貢献している。"
+        },
+        {
+          "id": 3,
+          "text": "宇宙開発には、夢はあっても実用的利益は少ない。"
+        },
+        {
+          "id": 4,
+          "text": "宇宙開発には、費用をかけても解決できない問題が多い。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p3_q16",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "reading_m12",
+      "order": 16,
+      "source_num": 70,
+      "prompt_text": "70. 宇宙開発について、 A と  B はどのように述べているか。",
+      "prompt_html": "70. 宇宙開発について、 A と  B はどのように述べているか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "B宇宙開発に伴い近年の科学技術が発展したと言ってもよい。宇宙開発は、特に気象観 測や通信、 通信、交通システムの分野で、人間生活の向上に大きく貢献してきた。人工衛星技術の進歩により信頼性の高い気象予測が可能になるなど、身近な生活でも、私た ち多くの恩恵を受けていることは誰 もが認める事実だろう。 しかし近ごろ宇宙開発に対して否定的な意見が多く聞かれるようになってきた。確かに、ばくだいな費用の割に目的も成果も不明瞭だ。 だが、宇宙開発は短期間で成果が得られるものではない。これまでの成果を活かす ためにも、長期的な視野に立って研究開発を進めていくべきではないだろうか?",
+        "text_plain": "B宇宙開発に伴い近年の科学技術が発展したと言ってもよい。宇宙開発は、特に気象観 測や通信、 通信、交通システムの分野で、人間生活の向上に大きく貢献してきた。人工衛星技術の進歩により信頼性の高い気象予測が可能になるなど、身近な生活でも、私た ち多くの恩恵を受けていることは誰 もが認める事実だろう。 しかし近ごろ宇宙開発に対して否定的な意見が多く聞かれるようになってきた。確かに、ばくだいな費用の割に目的も成果も不明瞭だ。 だが、宇宙開発は短期間で成果が得られるものではない。これまでの成果を活かす ためにも、長期的な視野に立って研究開発を進めていくべきではないだろうか?",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "AもBも、宇宙開発の成果を上げるためなら、時間がかかるのはやむをえないとのべている。"
+        },
+        {
+          "id": 2,
+          "text": "AもBも、世界には宇宙開発以外に、取り組まなければならない問題があると述べている。"
+        },
+        {
+          "id": 3,
+          "text": "Aは宇宙開発の成果を急ぐ必要はないと述べ、Bは早急に宇宙開発の成果を出すようにすべきだと述べている。"
+        },
+        {
+          "id": 4,
+          "text": "Aは宇宙開発よりも先に解決すべき課題があると述べ、Bはこれからも宇宙開発を続けるべきだと述べている。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p3_q17",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "reading_m13",
+      "order": 17,
+      "source_num": 71,
+      "prompt_text": "71. 空想と予測について、筆者はどのように述べているか。",
+      "prompt_html": "71. 空想と予測について、筆者はどのように述べているか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以下は、ある漫画家が書いた文章である。僕はいままで数多くの漫画やアニメで未来をイメージしてきた。 未来を「想像」し、そこから作品を「創造」してきた。僕ににとって想像と創造はごく近しい、混じり合ったものだと言っていいだろう。では、イメージすること、想像することについて考えてみよう。僕は想像には二種類あると考えている。 可能性が希薄 (注1) でも許される「空想」と、確度の高い(注 2)データに基づいた「予測」だ。空想は幻想的(注3)な意味での夢見る世界。予測はやがてこうなるだろうという 現実の延長線上に 浮かぶものだ。 このふたつが自分の頭の中で組み合わせられ、 出来上 がっていくものがぼくにとっての「想像」だ。「空想」の中には途方もない(注4)こともある。子どもの時に考えていたこととなんら変わりがない、突 拍子もない(注5)ものも含んでいる。「夢」と言い換えてもい いだろう。しかし、夢や空想だけではどこかものたりない。そこで、現実の延長線上に ある未来についての予測が必要になってくる。しかし、空想が現実からかけ離れるばかりかといえばそうではないし、予測が必ず現実を言い当てるというものでもない。 どちらも、未来をイメージする=想像することのうちにあるのだ。 (中略)  僕は空想も予測も好きな少年だった。子どもの頃から「想像」することが大好 きだった。しかし、ぼくが「想像」をただの「想像」に終わらせず、作品を作るという 「創造」 へと結びつけてきたのはなぜだろう。 僕自身はあまり意識してこなかったこと だが、こうして考えてみると、やはり「何のためにえがくのか」という言 葉が浮かび 上がってくる。「想像」するだけなら一人でしていけばいい。あるいは、友人たちとのおしゃべりで 十分だろう。しかし、「創造」するためには、そこに「何のために」という強い動機が 必要なのだ。僕が「想像」したことをもとに作品を「創造」することで、もしかしたら、その 作品をきっかけに何かが変わ るかもしれない。僕も人類の一人として、この地球がより よい方向に進み、幸福な未来へとつながってい いてほしい。大げさなことはあまり言いたくないが、 大きな目的で、 「地球の未来のために」 僕は 作品をえがいている のかもしれない。(松本零土「未来創造ー夢の発想法」による) (注1) 希薄でも:ここでは、低くても(注2)確度の高い:ここでは、確かな(注3)幻想的:現実から離れている(注4)途方もない:とんでもない(注5)突拍子もない:常識から外れた",
+        "text_plain": "以下は、ある漫画家が書いた文章である。僕はいままで数多くの漫画やアニメで未来をイメージしてきた。 未来を「想像」し、そこから作品を「創造」してきた。僕ににとって想像と創造はごく近しい、混じり合ったものだと言っていいだろう。では、イメージすること、想像することについて考えてみよう。僕は想像には二種類あると考えている。 可能性が希薄 (注1) でも許される「空想」と、確度の高い(注 2)データに基づいた「予測」だ。空想は幻想的(注3)な意味での夢見る世界。予測はやがてこうなるだろうという 現実の延長線上に 浮かぶものだ。 このふたつが自分の頭の中で組み合わせられ、 出来上 がっていくものがぼくにとっての「想像」だ。「空想」の中には途方もない(注4)こともある。子どもの時に考えていたこととなんら変わりがない、突 拍子もない(注5)ものも含んでいる。「夢」と言い換えてもい いだろう。しかし、夢や空想だけではどこかものたりない。そこで、現実の延長線上に ある未来についての予測が必要になってくる。しかし、空想が現実からかけ離れるばかりかといえばそうではないし、予測が必ず現実を言い当てるというものでもない。 どちらも、未来をイメージする=想像することのうちにあるのだ。 (中略)  僕は空想も予測も好きな少年だった。子どもの頃から「想像」することが大好 きだった。しかし、ぼくが「想像」をただの「想像」に終わらせず、作品を作るという 「創造」 へと結びつけてきたのはなぜだろう。 僕自身はあまり意識してこなかったこと だが、こうして考えてみると、やはり「何のためにえがくのか」という言 葉が浮かび 上がってくる。「想像」するだけなら一人でしていけばいい。あるいは、友人たちとのおしゃべりで 十分だろう。しかし、「創造」するためには、そこに「何のために」という強い動機が 必要なのだ。僕が「想像」したことをもとに作品を「創造」することで、もしかしたら、その 作品をきっかけに何かが変わ るかもしれない。僕も人類の一人として、この地球がより よい方向に進み、幸福な未来へとつながってい いてほしい。大げさなことはあまり言いたくないが、 大きな目的で、 「地球の未来のために」 僕は 作品をえがいている のかもしれない。(松本零土「未来創造ー夢の発想法」による) (注1) 希薄でも:ここでは、低くても(注2)確度の高い:ここでは、確かな(注3)幻想的:現実から離れている(注4)途方もない:とんでもない(注5)突拍子もない:常識から外れた",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "いずれも現実の延長線上にあるものである。"
+        },
+        {
+          "id": 2,
+          "text": "いずれも可能性の低い夢のようなものである。"
+        },
+        {
+          "id": 3,
+          "text": "いずれも未来のイメージを構成するものである。"
+        },
+        {
+          "id": 4,
+          "text": "いずれも未来のイメージを現実化させるものである。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p3_q18",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "reading_m13",
+      "order": 18,
+      "source_num": 72,
+      "prompt_text": "72. 筆者にとって、「創造」するとはどういうことか。",
+      "prompt_html": "72. 筆者にとって、「創造」するとはどういうことか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以下は、ある漫画家が書いた文章である。僕はいままで数多くの漫画やアニメで未来をイメージしてきた。 未来を「想像」し、そこから作品を「創造」してきた。僕ににとって想像と創造はごく近しい、混じり合ったものだと言っていいだろう。では、イメージすること、想像することについて考えてみよう。僕は想像には二種類あると考えている。 可能性が希薄 (注1) でも許される「空想」と、確度の高い(注 2)データに基づいた「予測」だ。空想は幻想的(注3)な意味での夢見る世界。予測はやがてこうなるだろうという 現実の延長線上に 浮かぶものだ。 このふたつが自分の頭の中で組み合わせられ、 出来上 がっていくものがぼくにとっての「想像」だ。「空想」の中には途方もない(注4)こともある。子どもの時に考えていたこととなんら変わりがない、突 拍子もない(注5)ものも含んでいる。「夢」と言い換えてもい いだろう。しかし、夢や空想だけではどこかものたりない。そこで、現実の延長線上に ある未来についての予測が必要になってくる。しかし、空想が現実からかけ離れるばかりかといえばそうではないし、予測が必ず現実を言い当てるというものでもない。 どちらも、未来をイメージする=想像することのうちにあるのだ。 (中略)  僕は空想も予測も好きな少年だった。子どもの頃から「想像」することが大好 きだった。しかし、ぼくが「想像」をただの「想像」に終わらせず、作品を作るという 「創造」 へと結びつけてきたのはなぜだろう。 僕自身はあまり意識してこなかったこと だが、こうして考えてみると、やはり「何のためにえがくのか」という言 葉が浮かび 上がってくる。「想像」するだけなら一人でしていけばいい。あるいは、友人たちとのおしゃべりで 十分だろう。しかし、「創造」するためには、そこに「何のために」という強い動機が 必要なのだ。僕が「想像」したことをもとに作品を「創造」することで、もしかしたら、その 作品をきっかけに何かが変わ るかもしれない。僕も人類の一人として、この地球がより よい方向に進み、幸福な未来へとつながってい いてほしい。大げさなことはあまり言いたくないが、 大きな目的で、 「地球の未来のために」 僕は 作品をえがいている のかもしれない。(松本零土「未来創造ー夢の発想法」による) (注1) 希薄でも:ここでは、低くても(注2)確度の高い:ここでは、確かな(注3)幻想的:現実から離れている(注4)途方もない:とんでもない(注5)突拍子もない:常識から外れた",
+        "text_plain": "以下は、ある漫画家が書いた文章である。僕はいままで数多くの漫画やアニメで未来をイメージしてきた。 未来を「想像」し、そこから作品を「創造」してきた。僕ににとって想像と創造はごく近しい、混じり合ったものだと言っていいだろう。では、イメージすること、想像することについて考えてみよう。僕は想像には二種類あると考えている。 可能性が希薄 (注1) でも許される「空想」と、確度の高い(注 2)データに基づいた「予測」だ。空想は幻想的(注3)な意味での夢見る世界。予測はやがてこうなるだろうという 現実の延長線上に 浮かぶものだ。 このふたつが自分の頭の中で組み合わせられ、 出来上 がっていくものがぼくにとっての「想像」だ。「空想」の中には途方もない(注4)こともある。子どもの時に考えていたこととなんら変わりがない、突 拍子もない(注5)ものも含んでいる。「夢」と言い換えてもい いだろう。しかし、夢や空想だけではどこかものたりない。そこで、現実の延長線上に ある未来についての予測が必要になってくる。しかし、空想が現実からかけ離れるばかりかといえばそうではないし、予測が必ず現実を言い当てるというものでもない。 どちらも、未来をイメージする=想像することのうちにあるのだ。 (中略)  僕は空想も予測も好きな少年だった。子どもの頃から「想像」することが大好 きだった。しかし、ぼくが「想像」をただの「想像」に終わらせず、作品を作るという 「創造」 へと結びつけてきたのはなぜだろう。 僕自身はあまり意識してこなかったこと だが、こうして考えてみると、やはり「何のためにえがくのか」という言 葉が浮かび 上がってくる。「想像」するだけなら一人でしていけばいい。あるいは、友人たちとのおしゃべりで 十分だろう。しかし、「創造」するためには、そこに「何のために」という強い動機が 必要なのだ。僕が「想像」したことをもとに作品を「創造」することで、もしかしたら、その 作品をきっかけに何かが変わ るかもしれない。僕も人類の一人として、この地球がより よい方向に進み、幸福な未来へとつながってい いてほしい。大げさなことはあまり言いたくないが、 大きな目的で、 「地球の未来のために」 僕は 作品をえがいている のかもしれない。(松本零土「未来創造ー夢の発想法」による) (注1) 希薄でも:ここでは、低くても(注2)確度の高い:ここでは、確かな(注3)幻想的:現実から離れている(注4)途方もない:とんでもない(注5)突拍子もない:常識から外れた",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "「想像」もしていなかったような作品を作ること"
+        },
+        {
+          "id": 2,
+          "text": "夢のような世界を「想像」しながら作品を作ること"
+        },
+        {
+          "id": 3,
+          "text": "「想像」したことをもとに、描く目的を持って作品を作ること"
+        },
+        {
+          "id": 4,
+          "text": "何のために描くのかを意識して、未来を「想像」できる作品を作ること"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p3_q19",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "reading_m13",
+      "order": 19,
+      "source_num": 73,
+      "prompt_text": "73. 筆者の考えに合うものはどれか。",
+      "prompt_html": "73. 筆者の考えに合うものはどれか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以下は、ある漫画家が書いた文章である。僕はいままで数多くの漫画やアニメで未来をイメージしてきた。 未来を「想像」し、そこから作品を「創造」してきた。僕ににとって想像と創造はごく近しい、混じり合ったものだと言っていいだろう。では、イメージすること、想像することについて考えてみよう。僕は想像には二種類あると考えている。 可能性が希薄 (注1) でも許される「空想」と、確度の高い(注 2)データに基づいた「予測」だ。空想は幻想的(注3)な意味での夢見る世界。予測はやがてこうなるだろうという 現実の延長線上に 浮かぶものだ。 このふたつが自分の頭の中で組み合わせられ、 出来上 がっていくものがぼくにとっての「想像」だ。「空想」の中には途方もない(注4)こともある。子どもの時に考えていたこととなんら変わりがない、突 拍子もない(注5)ものも含んでいる。「夢」と言い換えてもい いだろう。しかし、夢や空想だけではどこかものたりない。そこで、現実の延長線上に ある未来についての予測が必要になってくる。しかし、空想が現実からかけ離れるばかりかといえばそうではないし、予測が必ず現実を言い当てるというものでもない。 どちらも、未来をイメージする=想像することのうちにあるのだ。 (中略)  僕は空想も予測も好きな少年だった。子どもの頃から「想像」することが大好 きだった。しかし、ぼくが「想像」をただの「想像」に終わらせず、作品を作るという 「創造」 へと結びつけてきたのはなぜだろう。 僕自身はあまり意識してこなかったこと だが、こうして考えてみると、やはり「何のためにえがくのか」という言 葉が浮かび 上がってくる。「想像」するだけなら一人でしていけばいい。あるいは、友人たちとのおしゃべりで 十分だろう。しかし、「創造」するためには、そこに「何のために」という強い動機が 必要なのだ。僕が「想像」したことをもとに作品を「創造」することで、もしかしたら、その 作品をきっかけに何かが変わ るかもしれない。僕も人類の一人として、この地球がより よい方向に進み、幸福な未来へとつながってい いてほしい。大げさなことはあまり言いたくないが、 大きな目的で、 「地球の未来のために」 僕は 作品をえがいている のかもしれない。(松本零土「未来創造ー夢の発想法」による) (注1) 希薄でも:ここでは、低くても(注2)確度の高い:ここでは、確かな(注3)幻想的:現実から離れている(注4)途方もない:とんでもない(注5)突拍子もない:常識から外れた",
+        "text_plain": "以下は、ある漫画家が書いた文章である。僕はいままで数多くの漫画やアニメで未来をイメージしてきた。 未来を「想像」し、そこから作品を「創造」してきた。僕ににとって想像と創造はごく近しい、混じり合ったものだと言っていいだろう。では、イメージすること、想像することについて考えてみよう。僕は想像には二種類あると考えている。 可能性が希薄 (注1) でも許される「空想」と、確度の高い(注 2)データに基づいた「予測」だ。空想は幻想的(注3)な意味での夢見る世界。予測はやがてこうなるだろうという 現実の延長線上に 浮かぶものだ。 このふたつが自分の頭の中で組み合わせられ、 出来上 がっていくものがぼくにとっての「想像」だ。「空想」の中には途方もない(注4)こともある。子どもの時に考えていたこととなんら変わりがない、突 拍子もない(注5)ものも含んでいる。「夢」と言い換えてもい いだろう。しかし、夢や空想だけではどこかものたりない。そこで、現実の延長線上に ある未来についての予測が必要になってくる。しかし、空想が現実からかけ離れるばかりかといえばそうではないし、予測が必ず現実を言い当てるというものでもない。 どちらも、未来をイメージする=想像することのうちにあるのだ。 (中略)  僕は空想も予測も好きな少年だった。子どもの頃から「想像」することが大好 きだった。しかし、ぼくが「想像」をただの「想像」に終わらせず、作品を作るという 「創造」 へと結びつけてきたのはなぜだろう。 僕自身はあまり意識してこなかったこと だが、こうして考えてみると、やはり「何のためにえがくのか」という言 葉が浮かび 上がってくる。「想像」するだけなら一人でしていけばいい。あるいは、友人たちとのおしゃべりで 十分だろう。しかし、「創造」するためには、そこに「何のために」という強い動機が 必要なのだ。僕が「想像」したことをもとに作品を「創造」することで、もしかしたら、その 作品をきっかけに何かが変わ るかもしれない。僕も人類の一人として、この地球がより よい方向に進み、幸福な未来へとつながってい いてほしい。大げさなことはあまり言いたくないが、 大きな目的で、 「地球の未来のために」 僕は 作品をえがいている のかもしれない。(松本零土「未来創造ー夢の発想法」による) (注1) 希薄でも:ここでは、低くても(注2)確度の高い:ここでは、確かな(注3)幻想的:現実から離れている(注4)途方もない:とんでもない(注5)突拍子もない:常識から外れた",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "子供たちの夢が、幸せな未来につながっていってほしい。"
+        },
+        {
+          "id": 2,
+          "text": "自分の作品が、人類の幸福につながるきっかけになってほしい。"
+        },
+        {
+          "id": 3,
+          "text": "地球の未来のためには、自分が漫画やアニメを描き続けることが必要だ。"
+        },
+        {
+          "id": 4,
+          "text": "地球がより良い方向に進むには、子ども時代に想像力を育てることが必要だ。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p3_q20",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "reading_m14",
+      "order": 20,
+      "source_num": 74,
+      "prompt_text": "74. 次の学生のうち、このコンテストの応募条件を満たしているのは誰か。\n名前現在の留学先今後の予定小論文のテーマ\nチャン日本の高校日本の大学に進学自国でのごみを減らす取り組みについて\nアフマド日本の大学日本の大学院に進学日本のオフィスでの節電対策について\nローズ日本の大学日本で働く自国の資源の再利用について\nナタリア日本の大学院母国で働く日本人の夏用ビジネススーツについて",
+      "prompt_html": "74. 次の学生のうち、このコンテストの応募条件を満たしているのは誰か。<br/><table>\n<tr><th>名前</th><th>現在の留学先</th><th>今後の予定</th><th>小論文のテーマ</th></tr>\n<tr><td>チャン</td><td>日本の高校</td><td>日本の大学に進学</td><td>自国でのごみを減らす取り組みについて</td></tr>\n<tr><td>アフマド</td><td>日本の大学</td><td>日本の大学院に進学</td><td>日本のオフィスでの節電対策について</td></tr>\n<tr><td>ローズ</td><td>日本の大学</td><td>日本で働く</td><td>自国の資源の再利用について</td></tr>\n<tr><td>ナタリア</td><td>日本の大学院</td><td>母国で働く</td><td>日本人の夏用ビジネススーツについて</td></tr>\n</table>",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "<center><b>留学生小論文コンテスト<br/>\n小論文募集のご案内</b></center><br/>小森大学では、 日本の大学に留学中の学生を対象とした小論文コンテストを実施します。<br/><br/>\n「テーマ」自国における地球温暖化対策 <br/>　あなたの国の地球温暖化対策や、それについての意見を紹介してください。 <br/>\n例:国 の気候に合ったビジネススタイル(勤務時間、服装など) <br/>\n　　資源やエネルギーを節約 するための取り組み、工夫、習慣 <br/><br/>\n「応募資格」次の条件を両方とも満たす者 <br/>\n　・現在、日本の大学、大学院に留学している外国人学生 <br/>\n　・卒業後、日本で就職したいと考えている外国人学生 <br/><br/>\n「募集期間」2013年11月11日(月)~12月17日(火) (2月17日必着) <br/><br/>\n「賞及び賞品」 <br/>\n　　最優秀賞(一名:賞状および図書券3万円分) <br/>\n　　優秀賞(3名程度:賞状および図書券1万円分)<br/>\n　　入賞者には2014年1月中旬に郵便で通知します。2014年2月9日に、小森大学において賞状および賞品の授与式を行います。\n<br/><br/>「応募の決まり」 <br/>\n(1)小論文は日本語で作成してください。 <br/>\n　　文字数は4500~5000字で、 参考文献リストは文字数に含めません。 また、小論文とは別に、400字程度の要旨を応募用紙に記入してください。 \n<br/><br/>(2)小論文は、パソコンを使用して作成し、指定の応募用紙とともにEメールに添付して応募してください。応募用紙は、記入ホームページからダウンロードしてください。 \n<br/><br/>(3)小論文は未発表のものに限ります。(他のコンテスト等に出したものは不可)\n<br/><br/>(4)応募は１名１点とします。 <br/><br/>\n(応募先、 問い合わせ) 小森大学留学生センター 「留学生小論文コンテスト」係 <br/>\nホームページ: http://nihonngo.komori.ac.jp <br/>\nE メール:nihongo-komori@komori.ac.jp <br/>\n住所:〒 100-1234 小森市緑木町1丁目1番",
+        "text_plain": "留学生小論文コンテスト\n小論文募集のご案内小森大学では、 日本の大学に留学中の学生を対象とした小論文コンテストを実施します。\n「テーマ」自国における地球温暖化対策  あなたの国の地球温暖化対策や、それについての意見を紹介してください。 \n例:国 の気候に合ったビジネススタイル(勤務時間、服装など) \n  資源やエネルギーを節約 するための取り組み、工夫、習慣 \n「応募資格」次の条件を両方とも満たす者 \n ・現在、日本の大学、大学院に留学している外国人学生 \n ・卒業後、日本で就職したいと考えている外国人学生 \n「募集期間」2013年11月11日(月)~12月17日(火) (2月17日必着) \n「賞及び賞品」 \n  最優秀賞(一名:賞状および図書券3万円分) \n  優秀賞(3名程度:賞状および図書券1万円分)\n  入賞者には2014年1月中旬に郵便で通知します。2014年2月9日に、小森大学において賞状および賞品の授与式を行います。\n「応募の決まり」 \n(1)小論文は日本語で作成してください。 \n  文字数は4500~5000字で、 参考文献リストは文字数に含めません。 また、小論文とは別に、400字程度の要旨を応募用紙に記入してください。 \n(2)小論文は、パソコンを使用して作成し、指定の応募用紙とともにEメールに添付して応募してください。応募用紙は、記入ホームページからダウンロードしてください。 \n(3)小論文は未発表のものに限ります。(他のコンテスト等に出したものは不可)\n(4)応募は1名1点とします。 \n(応募先、 問い合わせ) 小森大学留学生センター 「留学生小論文コンテスト」係 \nホームページ: http://nihonngo.komori.ac.jp \nE メール:nihongo-komori@komori.ac.jp \n住所:〒 100-1234 小森市緑木町1丁目1番",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "チャンさん"
+        },
+        {
+          "id": 2,
+          "text": "アフマドさん"
+        },
+        {
+          "id": 3,
+          "text": "ローズさん"
+        },
+        {
+          "id": 4,
+          "text": "ナタリアさん"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 4,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p3_q21",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "reading_m14",
+      "order": 21,
+      "source_num": 75,
+      "prompt_text": "75. このコンテストに応募する際に注意しなければならないことは、次のうちどれか。",
+      "prompt_html": "75.　このコンテストに応募する際に注意しなければならないことは、次のうちどれか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "<center><b>留学生小論文コンテスト<br/>\n小論文募集のご案内</b></center><br/>小森大学では、 日本の大学に留学中の学生を対象とした小論文コンテストを実施します。<br/><br/>\n「テーマ」自国における地球温暖化対策 <br/>　あなたの国の地球温暖化対策や、それについての意見を紹介してください。 <br/>\n例:国 の気候に合ったビジネススタイル(勤務時間、服装など) <br/>\n　　資源やエネルギーを節約 するための取り組み、工夫、習慣 <br/><br/>\n「応募資格」次の条件を両方とも満たす者 <br/>\n　・現在、日本の大学、大学院に留学している外国人学生 <br/>\n　・卒業後、日本で就職したいと考えている外国人学生 <br/><br/>\n「募集期間」2013年11月11日(月)~12月17日(火) (2月17日必着) <br/><br/>\n「賞及び賞品」 <br/>\n　　最優秀賞(一名:賞状および図書券3万円分) <br/>\n　　優秀賞(3名程度:賞状および図書券1万円分)<br/>\n　　入賞者には2014年1月中旬に郵便で通知します。2014年2月9日に、小森大学において賞状および賞品の授与式を行います。\n<br/><br/>「応募の決まり」 <br/>\n(1)小論文は日本語で作成してください。 <br/>\n　　文字数は4500~5000字で、 参考文献リストは文字数に含めません。 また、小論文とは別に、400字程度の要旨を応募用紙に記入してください。 \n<br/><br/>(2)小論文は、パソコンを使用して作成し、指定の応募用紙とともにEメールに添付して応募してください。応募用紙は、記入ホームページからダウンロードしてください。 \n<br/><br/>(3)小論文は未発表のものに限ります。(他のコンテスト等に出したものは不可)\n<br/><br/>(4)応募は１名１点とします。 <br/><br/>\n(応募先、 問い合わせ) 小森大学留学生センター 「留学生小論文コンテスト」係 <br/>\nホームページ: http://nihonngo.komori.ac.jp <br/>\nE メール:nihongo-komori@komori.ac.jp <br/>\n住所:〒 100-1234 小森市緑木町1丁目1番",
+        "text_plain": "留学生小論文コンテスト\n小論文募集のご案内小森大学では、 日本の大学に留学中の学生を対象とした小論文コンテストを実施します。\n「テーマ」自国における地球温暖化対策  あなたの国の地球温暖化対策や、それについての意見を紹介してください。 \n例:国 の気候に合ったビジネススタイル(勤務時間、服装など) \n  資源やエネルギーを節約 するための取り組み、工夫、習慣 \n「応募資格」次の条件を両方とも満たす者 \n ・現在、日本の大学、大学院に留学している外国人学生 \n ・卒業後、日本で就職したいと考えている外国人学生 \n「募集期間」2013年11月11日(月)~12月17日(火) (2月17日必着) \n「賞及び賞品」 \n  最優秀賞(一名:賞状および図書券3万円分) \n  優秀賞(3名程度:賞状および図書券1万円分)\n  入賞者には2014年1月中旬に郵便で通知します。2014年2月9日に、小森大学において賞状および賞品の授与式を行います。\n「応募の決まり」 \n(1)小論文は日本語で作成してください。 \n  文字数は4500~5000字で、 参考文献リストは文字数に含めません。 また、小論文とは別に、400字程度の要旨を応募用紙に記入してください。 \n(2)小論文は、パソコンを使用して作成し、指定の応募用紙とともにEメールに添付して応募してください。応募用紙は、記入ホームページからダウンロードしてください。 \n(3)小論文は未発表のものに限ります。(他のコンテスト等に出したものは不可)\n(4)応募は1名1点とします。 \n(応募先、 問い合わせ) 小森大学留学生センター 「留学生小論文コンテスト」係 \nホームページ: http://nihonngo.komori.ac.jp \nE メール:nihongo-komori@komori.ac.jp \n住所:〒 100-1234 小森市緑木町1丁目1番",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "小論文は、要旨を含め5000字以内で書かなければならない。"
+        },
+        {
+          "id": 2,
+          "text": "応募用紙は、小論文より先に提出しなければならない。"
+        },
+        {
+          "id": 3,
+          "text": "応募用紙は、大学に連絡して取り寄せなければならない。"
+        },
+        {
+          "id": 4,
+          "text": "一人が応募する小論文は、一点だけにしなければならない。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 4,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201312_p4_q01",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m1",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "事務所で教室使用願の紙をもらう"
+        },
+        {
+          "id": 2,
+          "text": "クラブのミーティングに出席する"
+        },
+        {
+          "id": 3,
+          "text": "先生にはんこを押してもらう"
+        },
+        {
+          "id": 4,
+          "text": "女の学生にレシートを渡す"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で女の学生と男の学生が話しています。男の学生はこの後まず何をしなければなりませんか。 \n女:斉藤君、事務所に教室の使用願い出してくれた? 男:え?使用願い?何だっけ? 女:ほら、来週のクラブのミーティングで使う教室よ。結構出席者多いから、大きい教室借りないと。 男:ごめんごめん、忘れるところだった。えーと、手続きって? 女:事務所で用紙をもらってね。申し込むときは、先生のはんこもいるよ。それから斉藤君、新入生歓迎会の準備でお金立て替えてくれてたでしょう?この分返すから、レシートくれる? 男:今日は持ってないから、来週のミーティンの時持ってくる男の学生はこの後まず何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1otOMoVek429yq9GjI6UtkFEXkL9hTVzz/preview",
+        "audio_drive_id": "1otOMoVek429yq9GjI6UtkFEXkL9hTVzz"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q02",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m1",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "デザインを作り直す。"
+        },
+        {
+          "id": 2,
+          "text": "予算を見直す"
+        },
+        {
+          "id": 3,
+          "text": "デザインの意味を部長に話す"
+        },
+        {
+          "id": 4,
+          "text": "客観的なデータを取る"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話してしています。女の人はこの後まず何をしますか。女:先輩、あの缶ジュースのデザイン、やり直しになりそうなんです。この間のプレゼン、部長の反応が良くなくて、今までのから、あまり変えないほうがいいんじゃないかって。予算の問題は繰り返したんですけど。 男:新しいデザインの意味、ちゃんと部長に伝わったの? 女:ええ、デザインに込めた意味とか、色の持つ意味とか、力を入れて説明したつもりです。 男:うん。客観的なデータは示した? 女:あ、いいえ、特には。 男:消費者の声も大事だから、好感度とか調べてみたら?具体的な数字があれば、説得力もあるし、それでもだめなら、またいちから新しくデザインし直すしかないけど。 女:そうですね。至急取り掛かります。 女の人はこの後まず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1otOMoVek429yq9GjI6UtkFEXkL9hTVzz/preview",
+        "audio_drive_id": "1otOMoVek429yq9GjI6UtkFEXkL9hTVzz"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q03",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m1",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "飛行機の便を変える"
+        },
+        {
+          "id": 2,
+          "text": "ホテルの予約をキャンセルする"
+        },
+        {
+          "id": 3,
+          "text": "社長の出張の日程を確認する"
+        },
+        {
+          "id": 4,
+          "text": "社長にホテルで休むかどうかを聞く"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の人と女の人が話しています。女の人はまず何をしますか。 男:佐藤さん、この問お願いした社長の海外出張の件だけど、ちょっと日程変更が出ちゃったんだよね。飛行機の便を適当の時間に変更するようにって言われてるんだけど。 女:はい、どういう変更ですか。 男:社長は17日の午後に掛国する予定だったんだけど。その日の朝 10 時から日本で会議が入ったから、飛行機は前日の便にしてほしいんだっさて。16日は昼間でしか予定が入っていないから、夕方以降の便だったら、大丈夫だよね。 女:はい。ホテルもキャンセルですね。 男:いや、最終日の宿泊どうするかは、飛行機の時間次第だね、飛行機が深夜の出発だったら、それまですこしでもホテルで休まれたほうがいいんじゃない? 女:あっ、そうですね。 男:じゃ、帰国便が確定し次第、社長にご連絡して、ホテルで休まれるかどうか希望お伺いして。 女:はい、わかりました。女の人はこの後まず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1otOMoVek429yq9GjI6UtkFEXkL9hTVzz/preview",
+        "audio_drive_id": "1otOMoVek429yq9GjI6UtkFEXkL9hTVzz"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q04",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m1",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "アルバイト先の友達に譲る"
+        },
+        {
+          "id": 2,
+          "text": "ボランティア団体に寄付する"
+        },
+        {
+          "id": 3,
+          "text": "リサイクルショップに売る"
+        },
+        {
+          "id": 4,
+          "text": "インターネットで売る"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の留学生と男の留学生が話しています。女の留学生はいらなくなったものをどうしますか。 女:いよいよ卒業だね、国に帰るんで、家具とか電気製品、いらなくなるんだけど、どうしたらいいかな。 男:僕の場合は、アルバイト先の友達にゆずるんだ。 女:それはいいね。私のもまだ十分使えるから、捨てるのもったいなくて。 男:この間、大学の掲示板で見たんだけど、先輩の家具を引き取って新入生にあげる活動をしているボランティア団体があるんだって、連絡すれば、取りに来てくれるから、そこにきふすれば? \n女:ええ、いいね。 男:それが、リサイクルショップに売るっていうのもいいよね。ああ、だけど、電気製品の古いのは買い取ってくれないかも。 女:そうなんだ。あっ、インターネットでの販売はどう?写真載せて、買いたい人と直接やり取りするやつ。お店まで持っていく必要がないから、楽でいいかなって思ったんだけど。 男:ああ、それは避けたほうがいいと思うよ。受け渡すとか、お金のこととか、トラブルもあるって聞くし。女:そっか。 \n男:やっぱり、新入生に喜んでもらうのはいいんじゃない。手間かかんないし。 女:うん。じゃ、そうしよう。女の留学生はいらなくなったものをどうしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1otOMoVek429yq9GjI6UtkFEXkL9hTVzz/preview",
+        "audio_drive_id": "1otOMoVek429yq9GjI6UtkFEXkL9hTVzz"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q05",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m1",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "郵便局で資料を送る"
+        },
+        {
+          "id": 2,
+          "text": "資料の到着時間を調べる"
+        },
+        {
+          "id": 3,
+          "text": "山口課長に電話をかける"
+        },
+        {
+          "id": 4,
+          "text": "送り先の住所を調べる"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 山口課長からの留守番電話のメッセージを聞いています。課長からのメッセージを聞いたあと、まず何をしなければなりませんか。\n山口課長:あっ、もしもし、山口だけど、会社に電話したら、外出中ということだったんで、携帯のほうに連絡しました。今大阪に向かってるとこなんだけど、明日の会議で使う資料、会社に忘れちゃって。申し訳ないんだけど、資料の場所君しか分からないから、戻ったら、すぐに郵便局に行って速達で大阪のホテルに送ってほしいんだ。で、郵便出すとき、到着時間かくにんしてくれる?うん、とりあえず、これを聞いたら、折り返し僕のほうにかけてくれない?あて先も教えたいし、悪いけど、よろしく。課長からのメッセージを聞いたあと、まず何をしなければなりませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1otOMoVek429yq9GjI6UtkFEXkL9hTVzz/preview",
+        "audio_drive_id": "1otOMoVek429yq9GjI6UtkFEXkL9hTVzz"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q06",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m2",
+      "order": 6,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "田中君が差し入れにお菓子を持ってきたこと"
+        },
+        {
+          "id": 2,
+          "text": "田中君がくれたのが有名なお菓子だったこと"
+        },
+        {
+          "id": 3,
+          "text": "田中君が上手にお菓子を作ること"
+        },
+        {
+          "id": 4,
+          "text": "田中君が会社をやめてお菓子の店を始めること"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の社員と課長が話しています。課長は何に驚いていますか。 女:課長、今営業部の田中君から差し入れのおかしをいただきました。 男:おっ、いいね。ちょうど一段落したところだから、ちょっと休憩しようか。 女:はい。 男:田中君この前は、あの人気の行列のできる店のおかしを買ってきてくれたよなあ。これもどうかの有名な店のおかし? 女:田中君の手作りだそうですよ。 \n男:ええ、これはうまい。見た目も味もとても素人が作ったと思えないよ。田中君やるもんだな。そのうち、おかしの店を始めるので、会社をやめますなんて言い出したりするんじゃないか。 \n課長は何に驚いていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5/preview",
+        "audio_drive_id": "1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q07",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m2",
+      "order": 7,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "専門に関係があることをしたいから"
+        },
+        {
+          "id": 2,
+          "text": "持っていた資格を生かしたいから"
+        },
+        {
+          "id": 3,
+          "text": "人の役に立ちたいから"
+        },
+        {
+          "id": 4,
+          "text": "需要が高い仕事だから"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学の就職セミナで男の人が話しています。男の人はどうして今の仕事を選んだと言っていますか。男: 私はこの大学の卒業生で、社会人二年目です。ええ、実は私の大学時代の専門はコンピュータでした。ですから、今福祉の仕事をしているというと、当時の友人はみな驚きます。確かに、専門と直接関係があるわけじゃないし、新たに学んで資格をとらなくてはなりませんでしたからね。でも、子供のときから、人のためになる仕事がしたいという思いがあったんです。幸いこの仕事は需要が高く、未経験の私でもすぐに 仕事に就くことができました。 男の人はどうして今の仕事を選んだと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5/preview",
+        "audio_drive_id": "1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q08",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m2",
+      "order": 8,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "オイルを交換してもらう"
+        },
+        {
+          "id": 2,
+          "text": "タイヤを交換してもらう"
+        },
+        {
+          "id": 3,
+          "text": "ワイパーを交換してもらう"
+        },
+        {
+          "id": 4,
+          "text": "ライトを交換してもらう"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 電話で車の修理工場の男の人と客が話しています。客はどうすることにしましたか。男:あっ、もしもし、南自動車工場の中村と申します。伊藤さんのお宅でしょうか。 女:はい。 男:あのう、お預かりしている車の点検が今終わりまして、交換が必要なものがございますので、ご連絡いたしました。 女:あのう、交換って何のですか。オイル交換とか? 男:いいえ、オイルはきれいで問題なかったんですが、タイヤとワイパーがだいぶ消耗して傷んでおりまして、交換したほうがいいかと思うんですが。 女: ワイパーは自分で交換できるので、そのままでいいです。えーと、タイヤって結構高いですよね。 男:そうですね。種類にもよりますけど。 女:困ったなあ。この間ライトが使えなくなって交換したばかりだっていうのに。でもそのままにしおくと危ないし。わかりました。じゃ、お願いします。客はどうすることにしましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5/preview",
+        "audio_drive_id": "1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q09",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m2",
+      "order": 9,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "今週の土日に出勤すること"
+        },
+        {
+          "id": 2,
+          "text": "バレーボール大会に参加すること"
+        },
+        {
+          "id": 3,
+          "text": "青山君の代わりに営業に行くこと"
+        },
+        {
+          "id": 4,
+          "text": "一緒にお見舞いに行くこと"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話しています。女の人は男の人に何を頼みましたか。 女:来週の展覧会の準備どう?忙しくて、今週は土日も出勤しなきゃならないかもって言ってたけど。 男:何とか休日出動は避けられそうだよ。すこし余裕出てきた。 女:本当?じゃ、今度の土曜日パレーボール大会があるんだけど、出てよ。メンバーの青山君が足骨折しちゃって、今入院中なんだ。 男: 青山君って。営業の?うわー、僕は青山君にはいつもお世話になってるんだよ。すぐにでもお見舞い行きたいけど、今日は無理だな。 女:あっ、私今日お見舞い行くから。心配してたって伝えとくよ、で土曜日どう?男:うん、分かったよ。僕じゃ役に立たないかもしれないけどね。 \n女の人はちの人に何をみましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5/preview",
+        "audio_drive_id": "1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q10",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m2",
+      "order": 10,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "客との交流を深めること"
+        },
+        {
+          "id": 2,
+          "text": "調理の技術を上げること"
+        },
+        {
+          "id": 3,
+          "text": "料理の発想力を高めること"
+        },
+        {
+          "id": 4,
+          "text": "新しい料理長を決めること"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでレポーターが料理のコンクールについて話しています。このコンクールの目的は何だと言っていますか。テレビのレポーター: 今こちらのレストランでは店の料理人たちによる料理中コンクールが開かれています。優勝作品を選ぶのは常連のお客様たちです。料理人は普段からお客様が喜ぶ料理をと、日々調理の技術を磨いていますが、同じメニューではお客様に飽きられる。そうならないように新しい発想で料理を創作していくことが大事だ。ということで、料理長が開催をきめたしたそうです。優勝した料理は来月から新メニューとしてお店に登場します。このコンクールの目的は何だと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5/preview",
+        "audio_drive_id": "1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q11",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m2",
+      "order": 11,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "妻と猫と静かな生活を送りたい"
+        },
+        {
+          "id": 2,
+          "text": "猫のように自由に暮らしたい"
+        },
+        {
+          "id": 3,
+          "text": "家で自分の存在が小さい"
+        },
+        {
+          "id": 4,
+          "text": "妻がいるから安心できる"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオでアナウンサーが話しています。アナウンサーは画家がこの絵でどんなことを表現していると言っていますか。\nアナウンサー:先週、松田次郎氏のねこというタイトルの絵がお見に行ってきました。椅子に腰かけた女性の足元にねこが座っている絵で、これまでのダイナミックな作品とは違い、静かな生活の一瞬を切り取ったようです。絵の中の女性は奥様、ねこはご自身なのだという松田さんのお話を伺い、つい松田さんはうちの中では小さくなっているのかと思ってしまったのですが、実際は「いつもあなたがそばにいてくれて安心です」というメッセージが込められているのだそうです。アナウンサーは画家がこの絵でどんなことを表現していると言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5/preview",
+        "audio_drive_id": "1YtMzVgwQ6UY1LwyLqG6iOJnB1govOAC5"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q12",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m3",
+      "order": 12,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 高校の入学式で校長が話しています。\n男:新入生の皆さん、ご家族の皆さん、入学おめでとうございます。入学式にあたり、私たちの学校について、基本的な考えをお話したいと思います。本校は、1960年に創立して以来、心の教育を重視してきました。学校は勉強して学力を上げるためだけの場所ではありません。\n社会生活の中で必要な礼儀作法を身につけることにより、家族や友人を大切にする心を育てていきたいと思っています。ご家族も、ぜひご協力よろしくお願いします。 校長は何について話していますか。 1 学力を上げる方法2 この学校の歴史の長さ 3 家庭での学習の大切さ4 この学校の教育方針"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1QBqlArQ6OL-s4fDNUJMYtV-IpBrSvhfJ/preview",
+        "audio_drive_id": "1QBqlArQ6OL-s4fDNUJMYtV-IpBrSvhfJ"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q13",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m3",
+      "order": 13,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の人と男の人が話しています。女:新しい仕事、どう? 男:うん。だいぶ慣れたけど、けっこう忙しい。前の会社と違って、 会議とか出張も多いしね。女:へえ、じゃあ、疲れるでしょう。 男:うーん。不思議なんだけど、そうでもないんだよ。時間に追われて不規則な生活してるわりにね。やりたい仕事だからかな。 \n女:そうなんだ。前の会社にいた時は、ずいぶん悩んでたよね。やりたい仕事をするために、転職するかどうか。男:うん。悩んで決めた仕事だから、後悔しないように、精一杯やろうと思って...。 女:なんか前よりいきいきしてるね。 男:うん。やりがいがあるし、この仕事。男の人は新しい仕事について、どう思っていますか。 1 忙しいので、疲れる。2 忙しいが、充実している。 3 やりたい仕事ではないので、転職したい。4 やりたい仕事ではないが、頑張りたい。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1QBqlArQ6OL-s4fDNUJMYtV-IpBrSvhfJ/preview",
+        "audio_drive_id": "1QBqlArQ6OL-s4fDNUJMYtV-IpBrSvhfJ"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q14",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m3",
+      "order": 14,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: ラジオでアナウンサーが話しています。\n女:宇宙という言葉を聞くだけで、ワクワクするという人も多いと思いますが、そのような方に、ぜひ足を運んでいただいきたいのが、北山大学宇宙物理学研究場です。ここでは、毎月一般の方を対象に、特別講義を行なっています。地球誕生の秘密から、宇宙人は本当にいるのといった話しまで、最新の研究成果を取り入れながら、分かりやすく説明しています。参加は無料ですが、予約制になっています。興味のある方は大学まで、お問い合わせください。アナウンサーは何について話していますか。 1 宇宙物理学の学び方2 最新の研究成果3 特別講義の案内4 社会人のための入学案内"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1QBqlArQ6OL-s4fDNUJMYtV-IpBrSvhfJ/preview",
+        "audio_drive_id": "1QBqlArQ6OL-s4fDNUJMYtV-IpBrSvhfJ"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q15",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m3",
+      "order": 15,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビでレポーターが山川町について話しています。女:今日は山川町をご紹介します。山川町には東西大学があり、昔から落ち着いた学生の町として有名でした。ところが今、住宅地として注目を浴びています。住みやすい町といえば、昔から交通の便利さ、安全、静かさが重視されますが、山川町にはそれに加えて、大学病院もあります。\n近年の急速な高齢化にともない、病院や公共施設の充実した町に移り住む人が増えているということです。レポーターは山川町の何について話しています。 1 住宅地として人気が出てきた理由2 学生の町として人気が出てきた理由 3 学生が増えている理由4 病院が増えている理由"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1QBqlArQ6OL-s4fDNUJMYtV-IpBrSvhfJ/preview",
+        "audio_drive_id": "1QBqlArQ6OL-s4fDNUJMYtV-IpBrSvhfJ"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q16",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m3",
+      "order": 16,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで女の人が話しています。\n女:最近は野菜ジュースがよく売れています。忙しい現代人にとって、手軽に栄養が取れるということが魅力のようです。ただ、野菜ジュースに頼りすぎるのは好ましくありません。同じ量の野菜を生で食べるのと野菜ジュースにして取るのでは、ジュースのほうが栄養成分の種類も量も少ないため、ジュースのみでは栄養バランスが偏ってしまう恐れがあります。一日に必要な量の野菜を使っても、作る過程で絞ったり、加熱したりすることによって栄養成分は減ってしまいます。基本的にジュースは補助と考えることが大事でしょう。 女の人が伝えたいことは何ですか。 1 野菜ジュースの作り方2 現代人の栄養バランスの偏り3 一日に必要な野菜の量4 野菜ジュースを取る上での注意点"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1QBqlArQ6OL-s4fDNUJMYtV-IpBrSvhfJ/preview",
+        "audio_drive_id": "1QBqlArQ6OL-s4fDNUJMYtV-IpBrSvhfJ"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q17",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m4",
+      "order": 17,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 木村さん、君本社に行くの、明日だっけ? 1 かしこまりました。明日ですね。 2 突然明日と言われましても...... 3 いいえ、明日じゃなくて、あさってです。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE/preview",
+        "audio_drive_id": "1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q18",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m4",
+      "order": 18,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: あれ?今日出すレポート、かばんに入れてきたはずなのに。1 えっ?ないの?2 持ってきてよかったね。3 締め切り忘れてたの?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE/preview",
+        "audio_drive_id": "1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q19",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m4",
+      "order": 19,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 国際交流のイベントの準備、手伝ってくれるとありがたいんだけど。1 いいえ、気にしないでください。2 あ、はい、私でよければ。 3 ありがとうございます。助かります。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE/preview",
+        "audio_drive_id": "1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q20",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m4",
+      "order": 20,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: わたし、あしたが初めてのプレゼンまで、不安で仕方ないです。 1 まだ何か方法があるはずだよ。 2 大丈夫。きっとうまくいくよ。  3初めてなのに、自信あるんだね。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE/preview",
+        "audio_drive_id": "1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q21",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m4",
+      "order": 21,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 田中さん、店長がお呼びです。1 あ、今行きます。 2 じゃ、お呼びしましょう。 3 すぐ来てくれますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE/preview",
+        "audio_drive_id": "1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q22",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m4",
+      "order": 22,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 前田さん、市内のゴミ問題に関する資料、できるだけ多く集めてもらえないかな。 1 そんなに多く集めることができたんですか。 \n 2 たくさん集めても、無駄ってことですね。 3 集められるだけ集めてみます。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE/preview",
+        "audio_drive_id": "1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q23",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m4",
+      "order": 23,
+      "source_num": 7,
+      "prompt_text": "7番",
+      "prompt_html": "7番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: まさか部長が会社辞めるとは思わなかったよね。1 すごい。予想してたんだね。2 ほんとう、信じられないね。3 やめないことになったんだね。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE/preview",
+        "audio_drive_id": "1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q24",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m4",
+      "order": 24,
+      "source_num": 8,
+      "prompt_text": "8番",
+      "prompt_html": "8番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: この研修会、山田さんも来られればよかったのにね。1 山田さん、来なくてよかったね。2 山田さんと研修が一緒で心強いよ。\n3 山田さん、急の会議が入っちゃったからね。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE/preview",
+        "audio_drive_id": "1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q25",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m4",
+      "order": 25,
+      "source_num": 9,
+      "prompt_text": "9番",
+      "prompt_html": "9番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 今、お茶をご用意しますので、ちょっとお待ちくださいね。1 あ、おかまいなく。2 どうぞ、ご遠慮なく。3 お気の毒さま。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE/preview",
+        "audio_drive_id": "1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q26",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m4",
+      "order": 26,
+      "source_num": 10,
+      "prompt_text": "10番",
+      "prompt_html": "10番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 今度のシンポジウムの経費、ざっと見積もって、どのぐらいなりそう?1 だいたい5年ぐらいなりそうです。 2 もう支払いは済んだんですか。 3 夕方まに計算しておきます。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE/preview",
+        "audio_drive_id": "1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q27",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m4",
+      "order": 27,
+      "source_num": 11,
+      "prompt_text": "11番",
+      "prompt_html": "11番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: しまった、うっかり会社に書類を置いてきた。1 ちゃんと置いてきた?2 あ、会社で使うから?3 取りに戻ったら?"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE/preview",
+        "audio_drive_id": "1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q28",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m4",
+      "order": 28,
+      "source_num": 12,
+      "prompt_text": "12番",
+      "prompt_html": "12番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 加藤さん、加藤さんに借りてた本、今日返すつもりだったんだけど。 1 機会があれば、ぜひ。 2 よかった、返してくれて。 3 別に、いつでもいいよ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE/preview",
+        "audio_drive_id": "1eLH_IkEM4nbmjH0MSnNGfEvUpY5LOhWE"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q29",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m5",
+      "order": 29,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 4,
+      "explanation": {
+        "transcript_text": "Tham khảo: デパートで店員と客が話しています。\n女:いらっしゃいませ。 男:あのう、通勤で使えるかばんをさがしてるんですけど。パソコンが入れられて、背負えるタイプで、ふだん荷物が多いんで、軽いものがいいかな。それから、携帯とか財布などの小物を入れるポケットが二つはついてるのがいいんですけど。 女:うーん。そうですね。パソコンが入れられるタイプでしたら、こちらのシリーズの四つのモデルはすべてパソコンが入るサイズで、背負うことができて通勤にも便利です。へー、このモデル1はパソコンを収納する部分が頑丈に作られています。外側には、ポケットがたくさん についてるので、いろいろなものを整理できますし、それほど重くありません。 男:うーん。 女:軽い素材が使われているのがこちらのモデル2です。外側に小物を整理するポケットが二つついています。 男:ヘー。 女:それから、このモデル3も軽くて背負いやすいです。ショックを吸収する素材が使われているので、パソコンを入れても安心です。内側はポケットのないシンプルなデザインで、外側に大きめのポケットが一つついていて、携帯や財布が取り出しやすくなっています。あと、こちらのモデル4は、ベルトをつければ、ショルダーバックにもなります。素材が皮なので、ちょっと重いんですが、うち側に携帯と財布それぞれの専用ポケットがついてます。男:うーん。ポケットは一つじゃ足りないし、多すぎても、どこに何を入れたか分からなくなるからなあ。それに、やっぱり軽いほうが通勤には便利かな。じゃ、これにします。 客はどのかばんを買いますか。 1. モデル12. モデル23. モデル34. モデル4"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1kmd3s11_-6n2BCNtDeqfPdPcHl_AFynf/preview",
+        "audio_drive_id": "1kmd3s11_-6n2BCNtDeqfPdPcHl_AFynf"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q30",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m5",
+      "order": 30,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 4,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で、女の課長と若い社員二人が、食事について話しています。 女1:もう、9時ね。遅くなっちゃったから、帰りに食事して行かない? 男:いいですね、お腹がペコペコですよ。この間、中華のおいしい店を見つけたんですけど、どうですか? 女1:それ、先週、一緒に行ったところ?確かにおいしいけど、あそこ、この時間は結構込むよ。会社の時のパスタな店なら、すぐ入れると思いますけど。値段も手頃だし。女2:あ、ごめんなさい、パスタは私、今日お昼に食べちゃったの。 女1:そうですか、それなら、会社の向かいの和食の店はどうですか。雰囲気もいいし、料理の種類も多いし。 \n男:あそこ、ちょっと高級なんだよね。給料日前だし、きついな、駅の近くの焼肉の店はどうですか?二時間で肉食べ放題なんですよ。 \n女1:こんな時間に重いものは食べたくないな。野菜や魚のほうが胃にやさしいと思うけど。 女2:そうね、時間も遅いしね。うーん、メニューがいろいろあるところなら、好きなものを選べるんじゃない?二人とも頑張ってくれたし、今日は私がおごるから。 男: ありがとうございます。 三人はどの店に行くことにしましたか。 1.中華の店 2. パスタの店3. 和食の店4. 焼肉の店"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1kmd3s11_-6n2BCNtDeqfPdPcHl_AFynf/preview",
+        "audio_drive_id": "1kmd3s11_-6n2BCNtDeqfPdPcHl_AFynf"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q31",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m5",
+      "order": 31,
+      "source_num": null,
+      "prompt_text": "質問1",
+      "prompt_html": "質問1",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "第1会場"
+        },
+        {
+          "id": 2,
+          "text": "第2会場"
+        },
+        {
+          "id": 3,
+          "text": "第3会場"
+        },
+        {
+          "id": 4,
+          "text": "第4会場"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 4,
+      "explanation": {
+        "transcript_text": "Tham khảo: 農業のイベント会場で、アナウンスを聞いたあと、男の人と女の人が話しています。 女1:本日はご来場いただき、ありがとうございます。会場についてご案内いたします。第1会場では、地元でとれた新鮮な野菜の試食と販売を行っております。季節の果物も豊富に揃えれております。第2会場では、地元の野菜や肉などを使ったお料理を、会場のお席に座ってお召し上がりいただけます。ただし、毎年人気の野菜天ぷらは残り僅かとなっておりますので、お早めにお越しください。第3会場では、農業について知識を深める、様々なクイズやゲームをお楽しみいただけます。 本日は、お米一年分などがあたる巨大なかぼちゃの重さを当てるクイズも用意されている。第4会場では、可愛らしい動物たちがお客様をお待ちしております。馬に乗ったり、山羊や兎に餌をやったり、動物との触合いをお楽しみください。なお、本日は4時に終了の予定です。終了まで、どうぞ楽しい一時をお過ごしください。 男: 終わりまであと1時間か。うーん、ずいぶん混んでるし、あんまり時間もないから、会場一つしか見られないね。どこがいい? 女2:そうね、私は、いろいろな野菜が食べてみたいな。 男: え?さっき昼ごはん食べたばかりなのに、それに、人気あるって言ってたから、きっと行列が出来ているよ。 女2:ううん。そうじゃなくて、今日の夕食の材料が見たいの、とれたばかりので、なかなか買えないじゃない。男: ああ、そっちなんだ、じゃ、別々に見ようか、僕はせっかくだから、勉強していきたいし、何かいいものを当たるかもしれないから。 女2:うん、じゃ、そうしよう、動物はいいの?好きでしょう? 男: 動物も見たいけど、時間ないから、次の時でいいよ。質問1:女の人はこの後、どの会場へ行きますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1kmd3s11_-6n2BCNtDeqfPdPcHl_AFynf/preview",
+        "audio_drive_id": "1kmd3s11_-6n2BCNtDeqfPdPcHl_AFynf"
+      }
+    },
+    {
+      "id": "n2_201312_p4_q32",
+      "level": "N2",
+      "exam_id": "201312",
+      "mondai_id": "listening_m5",
+      "order": 32,
+      "source_num": null,
+      "prompt_text": "質問2",
+      "prompt_html": "質問2",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "第1会場"
+        },
+        {
+          "id": 2,
+          "text": "第2会場"
+        },
+        {
+          "id": 3,
+          "text": "第3会場"
+        },
+        {
+          "id": 4,
+          "text": "第4会場"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 4,
+      "explanation": {
+        "transcript_text": "Tham khảo: 質問2:男の人はこの後、どの会場へ行きますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1kmd3s11_-6n2BCNtDeqfPdPcHl_AFynf/preview",
+        "audio_drive_id": "1kmd3s11_-6n2BCNtDeqfPdPcHl_AFynf"
+      }
+    }
+  ]
+}

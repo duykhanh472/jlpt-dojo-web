@@ -1,0 +1,200 @@
+{
+  "vocab_m1": {
+    "mondai_id": "vocab_m1",
+    "section": "vocabulary",
+    "section_name_vi": "Từ vựng (文字・語彙)",
+    "mondai_num": 1,
+    "name_jp": "漢字読み",
+    "name_vi": "Cách đọc Kanji",
+    "description": "Chọn cách đọc Hiragana đúng nhất của từ viết bằng chữ Hán được gạch chân.",
+    "target_per_exam": 6,
+    "relative_path": "vocabulary/mondai_01_kanji_reading.json"
+  },
+  "vocab_m2": {
+    "mondai_id": "vocab_m2",
+    "section": "vocabulary",
+    "section_name_vi": "Từ vựng (文字・語彙)",
+    "mondai_num": 2,
+    "name_jp": "文脈規定",
+    "name_vi": "Điền từ theo ngữ cảnh",
+    "description": "Lựa chọn từ ngữ thích hợp nhất để điền vào chỗ trống theo mạch câu.",
+    "target_per_exam": 7,
+    "relative_path": "vocabulary/mondai_02_contextual_usage.json"
+  },
+  "vocab_m3": {
+    "mondai_id": "vocab_m3",
+    "section": "vocabulary",
+    "section_name_vi": "Từ vựng (文字・語彙)",
+    "mondai_num": 3,
+    "name_jp": "類義語",
+    "name_vi": "Từ đồng nghĩa / Gần nghĩa",
+    "description": "Chọn từ hoặc cụm từ có ý nghĩa tương đương hoặc gần nhất với phần gạch chân.",
+    "target_per_exam": 6,
+    "relative_path": "vocabulary/mondai_03_paraphrases.json"
+  },
+  "vocab_m4": {
+    "mondai_id": "vocab_m4",
+    "section": "vocabulary",
+    "section_name_vi": "Từ vựng (文字・語彙)",
+    "mondai_num": 4,
+    "name_jp": "用法",
+    "name_vi": "Cách dùng từ",
+    "description": "Chọn câu văn sử dụng từ cho trước một cách tự nhiên và chính xác nhất.",
+    "target_per_exam": 6,
+    "relative_path": "vocabulary/mondai_04_word_usage.json"
+  },
+  "grammar_m5": {
+    "mondai_id": "grammar_m5",
+    "section": "grammar",
+    "section_name_vi": "Ngữ pháp (文法)",
+    "mondai_num": 5,
+    "name_jp": "文法形式の判断",
+    "name_vi": "Phán đoán mẫu ngữ pháp",
+    "description": "Chọn dạng ngữ pháp chuẩn xác để hoàn chỉnh ý nghĩa của câu.",
+    "target_per_exam": 10,
+    "relative_path": "grammar/mondai_05_grammar_judgment.json"
+  },
+  "grammar_m6": {
+    "mondai_id": "grammar_m6",
+    "section": "grammar",
+    "section_name_vi": "Ngữ pháp (文法)",
+    "mondai_num": 6,
+    "name_jp": "文の組み立て",
+    "name_vi": "Sắp xếp câu tìm vị trí sao (★)",
+    "description": "Sắp xếp 4 cụm từ để tạo thành câu hoàn chỉnh và xác định cụm từ nằm ở vị trí ngôi sao (★).",
+    "target_per_exam": 5,
+    "relative_path": "grammar/mondai_06_sentence_ordering.json"
+  },
+  "grammar_m7": {
+    "mondai_id": "grammar_m7",
+    "section": "grammar",
+    "section_name_vi": "Ngữ pháp (文法)",
+    "mondai_num": 7,
+    "name_jp": "文章の文法",
+    "name_vi": "Ngữ pháp trong đoạn văn",
+    "description": "Đọc một đoạn văn ngắn và chọn liên từ, mẫu câu hoặc hình thức ngữ pháp phù hợp điền vào các chỗ trống 【41】-【45】.",
+    "target_per_exam": 4,
+    "relative_path": "grammar/mondai_07_passage_grammar.json"
+  },
+  "reading_m8": {
+    "mondai_id": "reading_m8",
+    "section": "reading",
+    "section_name_vi": "Đọc hiểu (読解)",
+    "mondai_num": 8,
+    "name_jp": "短文",
+    "name_vi": "Đọc hiểu đoạn ngắn",
+    "description": "Đọc khoảng 4 bài văn ngắn (~200 chữ/bài) về nhiều chủ đề và trả lời 1 câu hỏi cho mỗi bài.",
+    "target_per_exam": 4,
+    "relative_path": "reading/mondai_08_short_passage.json"
+  },
+  "reading_m9": {
+    "mondai_id": "reading_m9",
+    "section": "reading",
+    "section_name_vi": "Đọc hiểu (読解)",
+    "mondai_num": 9,
+    "name_jp": "中文",
+    "name_vi": "Đọc hiểu đoạn trung",
+    "description": "Đọc khoảng 3 bài văn trung bình (~500 chữ/bài) dạng giải thích, tùy bút và trả lời khoảng 3 câu hỏi cho mỗi bài.",
+    "target_per_exam": 9,
+    "relative_path": "reading/mondai_09_medium_passage.json"
+  },
+  "reading_m10": {
+    "mondai_id": "reading_m10",
+    "section": "reading",
+    "section_name_vi": "Đọc hiểu (読解)",
+    "mondai_num": 10,
+    "name_jp": "長文",
+    "name_vi": "Đọc hiểu đoạn dài",
+    "description": "Đọc 1 bài văn dài (~1.000 chữ) mang tính lập luận chặt chẽ và trả lời 3-4 câu hỏi.",
+    "target_per_exam": 4,
+    "relative_path": "reading/mondai_10_long_passage.json"
+  },
+  "reading_m11": {
+    "mondai_id": "reading_m11",
+    "section": "reading",
+    "section_name_vi": "Đọc hiểu (読解)",
+    "mondai_num": 11,
+    "name_jp": "統合理解",
+    "name_vi": "Đọc hiểu tổng hợp / So sánh",
+    "description": "Đọc đối chiếu 2 bài văn A và B (~600 chữ tổng cộng) bàn về cùng một đề tài để so sánh quan điểm.",
+    "target_per_exam": 3,
+    "relative_path": "reading/mondai_11_comparative_reading.json"
+  },
+  "reading_m12": {
+    "mondai_id": "reading_m12",
+    "section": "reading",
+    "section_name_vi": "Đọc hiểu (読解)",
+    "mondai_num": 12,
+    "name_jp": "主張理解・長文",
+    "name_vi": "Nắm bắt quan điểm tác giả (Đoạn dài)",
+    "description": "Đọc 1 bài văn dài (~1.000 - 1.200 chữ) mang tính nghị luận cao để tìm ra chủ kiến cốt lõi của tác giả.",
+    "target_per_exam": 4,
+    "relative_path": "reading/mondai_12_thematic_reading.json"
+  },
+  "reading_m13": {
+    "mondai_id": "reading_m13",
+    "section": "reading",
+    "section_name_vi": "Đọc hiểu (読解)",
+    "mondai_num": 13,
+    "name_jp": "情報検索",
+    "name_vi": "Tra cứu & Tìm kiếm thông tin",
+    "description": "Đọc văn bản ứng dụng thực tế (tờ rơi, thông báo, quy tắc, bảng thông số ~700 chữ) để giải quyết 2 câu hỏi tình huống.",
+    "target_per_exam": 2,
+    "relative_path": "reading/mondai_13_information_retrieval.json"
+  },
+  "listening_m1": {
+    "mondai_id": "listening_m1",
+    "section": "listening",
+    "section_name_vi": "Nghe hiểu (聴解)",
+    "mondai_num": 1,
+    "name_jp": "課題理解",
+    "name_vi": "Nghe hiểu nhiệm vụ",
+    "description": "Nghe câu hỏi trước, nắm bắt nội dung hội thoại để phán đoán hành động nhân vật sẽ thực hiện tiếp theo.",
+    "target_per_exam": 6,
+    "relative_path": "listening/mondai_01_task_based.json"
+  },
+  "listening_m2": {
+    "mondai_id": "listening_m2",
+    "section": "listening",
+    "section_name_vi": "Nghe hiểu (聴解)",
+    "mondai_num": 2,
+    "name_jp": "ポイント理解",
+    "name_vi": "Nghe hiểu điểm mấu chốt",
+    "description": "Nghe câu hỏi trước, có thời gian đọc đề trước khi nghe, nắm bắt lý do hoặc thông tin trọng tâm.",
+    "target_per_exam": 7,
+    "relative_path": "listening/mondai_02_point_based.json"
+  },
+  "listening_m3": {
+    "mondai_id": "listening_m3",
+    "section": "listening",
+    "section_name_vi": "Nghe hiểu (聴解)",
+    "mondai_num": 3,
+    "name_jp": "概要理解",
+    "name_vi": "Nghe hiểu khái quát",
+    "description": "Không có câu hỏi trước trên đề thi. Nghe trọn vẹn một đoạn nói/thuyết trình để nắm bắt ý chính hoặc chủ đề.",
+    "target_per_exam": 6,
+    "relative_path": "listening/mondai_03_summary.json"
+  },
+  "listening_m4": {
+    "mondai_id": "listening_m4",
+    "section": "listening",
+    "section_name_vi": "Nghe hiểu (聴解)",
+    "mondai_num": 4,
+    "name_jp": "即時応答",
+    "name_vi": "Phản xạ nhanh câu đối đáp",
+    "description": "Nghe một câu nói ngắn trong giao tiếp hàng ngày và chọn câu phản hồi tức thì hợp lý nhất (chỉ gồm 3 lựa chọn).",
+    "target_per_exam": 13,
+    "relative_path": "listening/mondai_04_quick_response.json"
+  },
+  "listening_m5": {
+    "mondai_id": "listening_m5",
+    "section": "listening",
+    "section_name_vi": "Nghe hiểu (聴解)",
+    "mondai_num": 5,
+    "name_jp": "統合理解",
+    "name_vi": "Nghe hiểu tổng hợp",
+    "description": "Đoạn hội thoại phức tạp hoặc nhiều người thảo luận về nhiều sự lựa chọn, thường có 2-3 câu hỏi phụ kèm theo.",
+    "target_per_exam": 4,
+    "relative_path": "listening/mondai_05_integrated.json"
+  }
+}

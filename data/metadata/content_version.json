@@ -1,0 +1,13 @@
+{
+  "content_version": "417b71a94348a481",
+  "schema_version": "2",
+  "question_count": 8107,
+  "option_count": 31500,
+  "passage_count": 862,
+  "db_sha256": "9d33febd96cc2065deeff5aa734217890412931b573de224a68ea64dfa88073b",
+  "manifests": {
+    "exam_availability_matrix": "exam_availability_matrix.json",
+    "audio_manifest": "audio_manifest.json",
+    "image_manifest": "image_manifest.json"
+  }
+}

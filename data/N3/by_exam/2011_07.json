@@ -1,0 +1,3736 @@
+{
+  "level": "N3",
+  "exam_id": "201107",
+  "year": 2011,
+  "month": 7,
+  "title": "Đề thi JLPT N3 07/2011",
+  "total_questions": 101,
+  "questions": [
+    {
+      "id": "n3_201107_p1_q01",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m1",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1. 日本の首都はどこですか。",
+      "prompt_html": "1. 日本の<u>首都</u>はどこですか。",
+      "target_word": "首都",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "しゅとう"
+        },
+        {
+          "id": 2,
+          "text": "しゅうと"
+        },
+        {
+          "id": 3,
+          "text": "しゅと"
+        },
+        {
+          "id": 4,
+          "text": "しゅうとう"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q02",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m1",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2. 地球は太陽のまわりを回っている。",
+      "prompt_html": "2. <u>地球</u>は太陽のまわりを回っている。",
+      "target_word": "地球",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "じきゅう"
+        },
+        {
+          "id": 2,
+          "text": "ちきゅう"
+        },
+        {
+          "id": 3,
+          "text": "じきゅ"
+        },
+        {
+          "id": 4,
+          "text": "ちきゅ"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q03",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m1",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3. あの時計は遅れている。",
+      "prompt_html": "3. あの時計は<u>遅れて</u>いる。",
+      "target_word": "遅れて",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "こわれて"
+        },
+        {
+          "id": 2,
+          "text": "おくれて"
+        },
+        {
+          "id": 3,
+          "text": "たおれて"
+        },
+        {
+          "id": 4,
+          "text": "よごれて"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q04",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m1",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4. 二人で協力すれば、仕事も早く終わるだろう。",
+      "prompt_html": "4. 二人で<u>協力</u>すれば、仕事も早く終わるだろう。",
+      "target_word": "協力",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "きょりょく"
+        },
+        {
+          "id": 2,
+          "text": "どりょく"
+        },
+        {
+          "id": 3,
+          "text": "きょうりょく"
+        },
+        {
+          "id": 4,
+          "text": "どうりょく"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q05",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m1",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5. 大学の奨学金(しょうがくきん)に応募した。",
+      "prompt_html": "5. 大学の奨学金(しょうがくきん)に<u>応募</u>した。",
+      "target_word": "応募",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "おうぼ"
+        },
+        {
+          "id": 2,
+          "text": "おうも"
+        },
+        {
+          "id": 3,
+          "text": "おうぼう"
+        },
+        {
+          "id": 4,
+          "text": "おうもう"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q06",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m1",
+      "order": 6,
+      "source_num": 6,
+      "prompt_text": "6. 子どもの疑問に答えた。",
+      "prompt_html": "6. 子どもの<u>疑問</u>に答えた。",
+      "target_word": "疑問",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "くもん"
+        },
+        {
+          "id": 2,
+          "text": "きもん"
+        },
+        {
+          "id": 3,
+          "text": "ぐもん"
+        },
+        {
+          "id": 4,
+          "text": "ぎもん"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q07",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m1",
+      "order": 7,
+      "source_num": 7,
+      "prompt_text": "7. 試験の成績(せいせき)が発表された。",
+      "prompt_html": "7. 試験の成績(せいせき)が<u>発表</u>された。",
+      "target_word": "発表",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "はっひょう"
+        },
+        {
+          "id": 2,
+          "text": "はっぴょう"
+        },
+        {
+          "id": 3,
+          "text": "はっひょ"
+        },
+        {
+          "id": 4,
+          "text": "はっぴょ"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q08",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m1",
+      "order": 8,
+      "source_num": 8,
+      "prompt_text": "8. 単語のリストはとなりのページにあります。",
+      "prompt_html": "8. <u>単語</u>のリストはとなりのページにあります。",
+      "target_word": "単語",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "げいご"
+        },
+        {
+          "id": 2,
+          "text": "けいご"
+        },
+        {
+          "id": 3,
+          "text": "だんご"
+        },
+        {
+          "id": 4,
+          "text": "たんご"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q09",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m2",
+      "order": 9,
+      "source_num": 9,
+      "prompt_text": "9. みんなで話し合って、問題をかいけつした。",
+      "prompt_html": "9. みんなで話し合って、問題を<u>かいけつ</u>した。",
+      "target_word": "かいけつ",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "改決"
+        },
+        {
+          "id": 2,
+          "text": "改結"
+        },
+        {
+          "id": 3,
+          "text": "解决"
+        },
+        {
+          "id": 4,
+          "text": "解結"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q10",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m2",
+      "order": 10,
+      "source_num": 10,
+      "prompt_text": "10. 山口(やまぐち)さんに束京(とうきょう)をあんないしてもらった。",
+      "prompt_html": "10. 山口(やまぐち)さんに束京(とうきょう)を<u>あんない</u>してもらった。",
+      "target_word": "あんない",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "安内"
+        },
+        {
+          "id": 2,
+          "text": "家内"
+        },
+        {
+          "id": 3,
+          "text": "室内"
+        },
+        {
+          "id": 4,
+          "text": "案内"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q11",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m2",
+      "order": 11,
+      "source_num": 11,
+      "prompt_text": "11. わたしはけんこうのために毎日走っています。",
+      "prompt_html": "11. わたしは<u>けんこう</u>のために毎日走っています。",
+      "target_word": "けんこう",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "健康"
+        },
+        {
+          "id": 2,
+          "text": "建康"
+        },
+        {
+          "id": 3,
+          "text": "健庫"
+        },
+        {
+          "id": 4,
+          "text": "建庫"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q12",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m2",
+      "order": 12,
+      "source_num": 12,
+      "prompt_text": "12. 今年の夏はきおんが高かった。",
+      "prompt_html": "12. 今年の夏は<u>きおん</u>が高かった。",
+      "target_word": "きおん",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "気湿"
+        },
+        {
+          "id": 2,
+          "text": "気温"
+        },
+        {
+          "id": 3,
+          "text": "気湯"
+        },
+        {
+          "id": 4,
+          "text": "気混"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q13",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m2",
+      "order": 13,
+      "source_num": 13,
+      "prompt_text": "13. 頭がいたいので、薬を飲んだ。",
+      "prompt_html": "13. 頭が<u>いたい</u>ので、薬を飲んだ。",
+      "target_word": "いたい",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "病い"
+        },
+        {
+          "id": 2,
+          "text": "痛い"
+        },
+        {
+          "id": 3,
+          "text": "疫い"
+        },
+        {
+          "id": 4,
+          "text": "症い"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q14",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m2",
+      "order": 14,
+      "source_num": 14,
+      "prompt_text": "14. このシャツは工場でたいりょうに作られている。",
+      "prompt_html": "14. このシャツは工場で<u>たいりょう</u>に作られている。",
+      "target_word": "たいりょう",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "多量"
+        },
+        {
+          "id": 2,
+          "text": "多料"
+        },
+        {
+          "id": 3,
+          "text": "大量"
+        },
+        {
+          "id": 4,
+          "text": "大料"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q15",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m3",
+      "order": 15,
+      "source_num": 15,
+      "prompt_text": "15. この携帯電話(けいたいでんわ)はボタンが押しにくいという( )を持つ利用者もいる。",
+      "prompt_html": "15. この携帯電話(けいたいでんわ)はボタンが押しにくいという( )を持つ利用者もいる。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "関心"
+        },
+        {
+          "id": 2,
+          "text": "不満"
+        },
+        {
+          "id": 3,
+          "text": "目標"
+        },
+        {
+          "id": 4,
+          "text": "我慢"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q16",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m3",
+      "order": 16,
+      "source_num": 16,
+      "prompt_text": "16. 街を( )していたら、山本さんに会った。",
+      "prompt_html": "16. 街を( )していたら、山本さんに会った。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ぐらぐら"
+        },
+        {
+          "id": 2,
+          "text": "がらがら"
+        },
+        {
+          "id": 3,
+          "text": "ばらぼら"
+        },
+        {
+          "id": 4,
+          "text": "ぶらぶら"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q17",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m3",
+      "order": 17,
+      "source_num": 17,
+      "prompt_text": "17. セミナーに参加したい人は、( )に住所、氏名、希望日を書いてください。",
+      "prompt_html": "17. セミナーに参加したい人は、( )に住所、氏名、希望日を書いてください。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "証明書"
+        },
+        {
+          "id": 2,
+          "text": "領収書"
+        },
+        {
+          "id": 3,
+          "text": "申込書"
+        },
+        {
+          "id": 4,
+          "text": "参考書"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q18",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m3",
+      "order": 18,
+      "source_num": 18,
+      "prompt_text": "18. この計算は ( ) なので、コンピューターを使っても時間がかかる。",
+      "prompt_html": "18. この計算は ( ) なので、コンピューターを使っても時間がかかる。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "意外"
+        },
+        {
+          "id": 2,
+          "text": "重大"
+        },
+        {
+          "id": 3,
+          "text": "複雑"
+        },
+        {
+          "id": 4,
+          "text": "正常"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q19",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m3",
+      "order": 19,
+      "source_num": 19,
+      "prompt_text": "19. この町には大きな川が(  )います。",
+      "prompt_html": "19. この町には大きな川が(  )います。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "流れて"
+        },
+        {
+          "id": 2,
+          "text": "しずんで"
+        },
+        {
+          "id": 3,
+          "text": "浮いて"
+        },
+        {
+          "id": 4,
+          "text": "こぼれて"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q20",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m3",
+      "order": 20,
+      "source_num": 20,
+      "prompt_text": "20. このオレンジはアメリカ ( )です。",
+      "prompt_html": "20. このオレンジはアメリカ ( )です。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "産"
+        },
+        {
+          "id": 2,
+          "text": "製"
+        },
+        {
+          "id": 3,
+          "text": "作"
+        },
+        {
+          "id": 4,
+          "text": "品"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q21",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m3",
+      "order": 21,
+      "source_num": 21,
+      "prompt_text": "21. 優勝した選手に( )をして記事を書いた。",
+      "prompt_html": "21. 優勝した選手に( )をして記事を書いた。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "スピーチ"
+        },
+        {
+          "id": 2,
+          "text": "インタビュー"
+        },
+        {
+          "id": 3,
+          "text": "メッセージ"
+        },
+        {
+          "id": 4,
+          "text": "コミュニケーション"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q22",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m3",
+      "order": 22,
+      "source_num": 22,
+      "prompt_text": "22. 全員が自分の意見を( ) したので、会議がなかなか終わらなかった。",
+      "prompt_html": "22. 全員が自分の意見を( ) したので、会議がなかなか終わらなかった。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "命令"
+        },
+        {
+          "id": 2,
+          "text": "返信"
+        },
+        {
+          "id": 3,
+          "text": "主張"
+        },
+        {
+          "id": 4,
+          "text": "注文"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q23",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m3",
+      "order": 23,
+      "source_num": 23,
+      "prompt_text": "23. 書類や本がきちんと( )されていて、きれいな部屋ですね。",
+      "prompt_html": "23. 書類や本がきちんと( )されていて、きれいな部屋ですね。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "準備"
+        },
+        {
+          "id": 2,
+          "text": "世話"
+        },
+        {
+          "id": 3,
+          "text": "選択"
+        },
+        {
+          "id": 4,
+          "text": "整理"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q24",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m3",
+      "order": 24,
+      "source_num": 24,
+      "prompt_text": "24. 朝から何も飲んでいないので、のどが ( )です。",
+      "prompt_html": "24. 朝から何も飲んでいないので、のどが ( )です。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ぺらぺら"
+        },
+        {
+          "id": 2,
+          "text": "からから"
+        },
+        {
+          "id": 3,
+          "text": "ふらふら"
+        },
+        {
+          "id": 4,
+          "text": "ぺこぺこ"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q25",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m3",
+      "order": 25,
+      "source_num": 25,
+      "prompt_text": "25. 将来のために、お金を( )います。",
+      "prompt_html": "25. 将来のために、お金を( )います。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ためて"
+        },
+        {
+          "id": 2,
+          "text": "のせて"
+        },
+        {
+          "id": 3,
+          "text": "かさねて"
+        },
+        {
+          "id": 4,
+          "text": "くわえて"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q26",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m4",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. わたしは妻と一緒に通勤しています。",
+      "prompt_html": "26. わたしは妻と一緒に<u>通勤</u>しています。",
+      "target_word": "通勤",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "仕事に行って"
+        },
+        {
+          "id": 2,
+          "text": "勉強に行って"
+        },
+        {
+          "id": 3,
+          "text": "買い物に行って"
+        },
+        {
+          "id": 4,
+          "text": "散歩に行って"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q27",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m4",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. とてもおそろしい経験をした。",
+      "prompt_html": "27. とても<u>おそろしい</u>経験をした。",
+      "target_word": "おそろしい",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "たのしい"
+        },
+        {
+          "id": 2,
+          "text": "うれしい"
+        },
+        {
+          "id": 3,
+          "text": "はずかしい"
+        },
+        {
+          "id": 4,
+          "text": "こわい"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q28",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m4",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 先生にわけを話した。",
+      "prompt_html": "28. 先生に<u>わけ</u>を話した。",
+      "target_word": "わけ",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "アイディア"
+        },
+        {
+          "id": 2,
+          "text": "ルール"
+        },
+        {
+          "id": 3,
+          "text": "理由"
+        },
+        {
+          "id": 4,
+          "text": "秘密"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q29",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m4",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 最近、この川は水がヘった気がする。",
+      "prompt_html": "29. 最近、この川は水が<u>ヘった</u>気がする。",
+      "target_word": "ヘった",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "多くなった"
+        },
+        {
+          "id": 2,
+          "text": "少なくなった"
+        },
+        {
+          "id": 3,
+          "text": "きれいになった"
+        },
+        {
+          "id": 4,
+          "text": "きたなくなった"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q30",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m4",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. 実験がうまくいかなかったので、やりなおした。",
+      "prompt_html": "30. 実験がうまくいかなかったので、<u>やりなおした</u>。",
+      "target_word": "やりなおした",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "やり方を調べた"
+        },
+        {
+          "id": 2,
+          "text": "やり方を教わった"
+        },
+        {
+          "id": 3,
+          "text": "もう一度やった"
+        },
+        {
+          "id": 4,
+          "text": "やるのを途中でやめた"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q31",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m5",
+      "order": 31,
+      "source_num": 31,
+      "prompt_text": "31. ころぶ",
+      "prompt_html": "31. ころぶ",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "今日ほ疲れたので、早めにベッドにころんだ。"
+        },
+        {
+          "id": 2,
+          "text": "仕事が入ったので、旅行の計画がころんでしまった。"
+        },
+        {
+          "id": 3,
+          "text": "台風で庭の木がころんだ。"
+        },
+        {
+          "id": 4,
+          "text": "階段でころんでけがをした。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q32",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m5",
+      "order": 32,
+      "source_num": 32,
+      "prompt_text": "32. 指示",
+      "prompt_html": "32. 指示",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "「この書類、30部コピーしておいて」と秘書に指示した。"
+        },
+        {
+          "id": 2,
+          "text": "「この作文を見ていただけませんか」と先生に指示した。"
+        },
+        {
+          "id": 3,
+          "text": "「あした映画を見に行こうよ」と友達に指示した。"
+        },
+        {
+          "id": 4,
+          "text": "「トイレはどこにありますか」と店員に指示した。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q33",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m5",
+      "order": 33,
+      "source_num": 33,
+      "prompt_text": "33. 見送る",
+      "prompt_html": "33. 見送る",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "毎日かならずメールを見送るようにしている。"
+        },
+        {
+          "id": 2,
+          "text": "何ページか見送ってみたが、むずかしくてわからなかった。"
+        },
+        {
+          "id": 3,
+          "text": "電車の窓から景色を見送るのが好きだ。"
+        },
+        {
+          "id": 4,
+          "text": "国に帰る友人を空港まで見送った。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q34",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m5",
+      "order": 34,
+      "source_num": 34,
+      "prompt_text": "34. 植える",
+      "prompt_html": "34. 植える",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "近所の公園にはいろいろな花が植えてある"
+        },
+        {
+          "id": 2,
+          "text": "ケーキにいちごやタリームをたくさん植えた。"
+        },
+        {
+          "id": 3,
+          "text": "この空港は海に土を植えて作られた。"
+        },
+        {
+          "id": 4,
+          "text": "道に電灯を植えたので明るくなった。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p1_q35",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "vocab_m5",
+      "order": 35,
+      "source_num": 35,
+      "prompt_text": "35. 正直",
+      "prompt_html": "35. 正直",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "小川さんは正直な人で、決してうそは言いません。"
+        },
+        {
+          "id": 2,
+          "text": "この商品の正直な使い方をこれから説明します。"
+        },
+        {
+          "id": 3,
+          "text": "これは正直な話なのに、だれも信じてくれません。"
+        },
+        {
+          "id": 4,
+          "text": "正直な距離は分かりませんが、10キロぐらいだと思います。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q01",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m1",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1. 今度の試合に勝てる(  )一生けんめいがんばります。",
+      "prompt_html": "1. 今度の試合に勝てる(  )一生けんめいがんばります。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ために"
+        },
+        {
+          "id": 2,
+          "text": "ように"
+        },
+        {
+          "id": 3,
+          "text": "ことに"
+        },
+        {
+          "id": 4,
+          "text": "みたいに"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q02",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m1",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2. 今のわたしの安い給料では、何年働いても自分の家は( )そうもない。",
+      "prompt_html": "2. 今のわたしの安い給料では、何年働いても自分の家は( )そうもない。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "買い"
+        },
+        {
+          "id": 2,
+          "text": "買え"
+        },
+        {
+          "id": 3,
+          "text": "買う"
+        },
+        {
+          "id": 4,
+          "text": "買える"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q03",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m1",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3. A「最近、山田さん元気ないね。」B 「うん。将来の ( )悩んでるらしいよ。」",
+      "prompt_html": "3. A「最近、山田さん元気ないね。」B 「うん。将来の ( )悩んでるらしいよ。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ほうに"
+        },
+        {
+          "id": 2,
+          "text": "場合に"
+        },
+        {
+          "id": 3,
+          "text": "ほかで"
+        },
+        {
+          "id": 4,
+          "text": "ことで"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q04",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m1",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4. A「ねえ、( ) どんな人?」B「とても親切でいい人だよ。」",
+      "prompt_html": "4. A「ねえ、( ) どんな人?」B「とても親切でいい人だよ。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "田中さんが"
+        },
+        {
+          "id": 2,
+          "text": "田中さんで"
+        },
+        {
+          "id": 3,
+          "text": "田中さんって"
+        },
+        {
+          "id": 4,
+          "text": "田中さんでも"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q05",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m1",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5. A 「沖縄旅行はどうだった?」B「海が青くて、料理もおいしくて、最高だったよ。」A「いいなあ。わたしも(  )一度行ってみたいなあ。」",
+      "prompt_html": "5. A 「沖縄旅行はどうだった?」B「海が青くて、料理もおいしくて、最高だったよ。」A「いいなあ。わたしも(  )一度行ってみたいなあ。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "いつのまにか"
+        },
+        {
+          "id": 2,
+          "text": "いつ"
+        },
+        {
+          "id": 3,
+          "text": "いつでも"
+        },
+        {
+          "id": 4,
+          "text": "いつか"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q06",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m1",
+      "order": 6,
+      "source_num": 6,
+      "prompt_text": "6. (デパートでシャツを選びながら) 山田 「明るい色のシャツが欲しいんだけど...」田中 「だったら、これ(  )どう?山田さんにすごく似合うと思うよ。」",
+      "prompt_html": "6. (デパートでシャツを選びながら) 山田 「明るい色のシャツが欲しいんだけど...」田中 「だったら、これ(  )どう?山田さんにすごく似合うと思うよ。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "なんか"
+        },
+        {
+          "id": 2,
+          "text": "ばかり"
+        },
+        {
+          "id": 3,
+          "text": "へ"
+        },
+        {
+          "id": 4,
+          "text": "に"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q07",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m1",
+      "order": 7,
+      "source_num": 7,
+      "prompt_text": "7. (スーパーで) 母親 「今、お菓子を買った子がタケルくん?」 子供 「ちがうよ。あそこで泣いて、お菓子を( )子だよ。」",
+      "prompt_html": "7. (スーパーで) 母親　「今、お菓子を買った子がタケルくん?」 子供　「ちがうよ。あそこで泣いて、お菓子を( )子だよ。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "欲しい"
+        },
+        {
+          "id": 2,
+          "text": "欲しがっている"
+        },
+        {
+          "id": 3,
+          "text": "欲しそうな"
+        },
+        {
+          "id": 4,
+          "text": "欲しがってみる"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q08",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m1",
+      "order": 8,
+      "source_num": 8,
+      "prompt_text": "8. 学生「先生、ご相談したいことがあるのですが、授業の後、先生の研究室に ( ) よろしいでしょうか。」 先生「はい、いいですよ。」",
+      "prompt_html": "8. 学生「先生、ご相談したいことがあるのですが、授業の後、先生の研究室に ( ) よろしいでしょうか。」 先生「はい、いいですよ。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "来られても"
+        },
+        {
+          "id": 2,
+          "text": "いらっしゃっても"
+        },
+        {
+          "id": 3,
+          "text": "うかがっても"
+        },
+        {
+          "id": 4,
+          "text": "行かれても"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q09",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m1",
+      "order": 9,
+      "source_num": 9,
+      "prompt_text": "9. A「昨日からずっと頭が痛いんですが、どこかいい病院を知りませんか。」 B「そうですねえ。ABC病院に行って ( )。」",
+      "prompt_html": "9. A「昨日からずっと頭が痛いんですが、どこかいい病院を知りませんか。」 B「そうですねえ。ABC病院に行って ( )。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "みさせてください"
+        },
+        {
+          "id": 2,
+          "text": "みてもいいでしょうか"
+        },
+        {
+          "id": 3,
+          "text": "みさせてほしいのですが"
+        },
+        {
+          "id": 4,
+          "text": "みたらどうでしょう"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q10",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m1",
+      "order": 10,
+      "source_num": 10,
+      "prompt_text": "10. このお菓子は小麦粉と卵と砂糖( )できています。バターや牛乳は使っていません。",
+      "prompt_html": "10. このお菓子は小麦粉と卵と砂糖( )できています。バターや牛乳は使っていません。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ほどが"
+        },
+        {
+          "id": 2,
+          "text": "ほどで"
+        },
+        {
+          "id": 3,
+          "text": "だけが"
+        },
+        {
+          "id": 4,
+          "text": "だけで"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q11",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m1",
+      "order": 11,
+      "source_num": 11,
+      "prompt_text": "11. (会社で) A「すみません、山田さんはどこですか。」B「山田さんは会議中ですが、会議は11時半(  )終わると思いますよ。」",
+      "prompt_html": "11. (会社で) A「すみません、山田さんはどこですか。」B「山田さんは会議中ですが、会議は11時半( 　)終わると思いますよ。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "までは"
+        },
+        {
+          "id": 2,
+          "text": "までには"
+        },
+        {
+          "id": 3,
+          "text": "までも"
+        },
+        {
+          "id": 4,
+          "text": "までにも"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q12",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m1",
+      "order": 12,
+      "source_num": 12,
+      "prompt_text": "12. 妹「今日は友だちと晩ご飯を食べてくるね。」兄「わかった。9時過ぎる「(  )。迎えに行くから、電話しろよ。」",
+      "prompt_html": "12. 妹「今日は友だちと晩ご飯を食べてくるね。」兄「わかった。9時過ぎる「(  )。迎えに行くから、電話しろよ。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "らしいなら"
+        },
+        {
+          "id": 2,
+          "text": "らしいのに"
+        },
+        {
+          "id": 3,
+          "text": "ようなら"
+        },
+        {
+          "id": 4,
+          "text": "ようなのに"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q13",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m1",
+      "order": 13,
+      "source_num": 13,
+      "prompt_text": "13. 弟「お父さん、どこにいるか知らない?」兄「さっき部屋にいたけど、忙しそうだったよ。」弟「そうか。じゃあ今は(  )。進学のこと、相談したかったんだけど。」",
+      "prompt_html": "13. 弟「お父さん、どこにいるか知らない?」兄「さっき部屋にいたけど、忙しそうだったよ。」弟「そうか。じゃあ今は(  )。進学のこと、相談したかったんだけど。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "話しかけないほうがよさそうだな"
+        },
+        {
+          "id": 2,
+          "text": "話しかけなくてもよさそうだな"
+        },
+        {
+          "id": 3,
+          "text": "話しかけないほうがいいそうだな"
+        },
+        {
+          "id": 4,
+          "text": "話しかけなくてもいいそうだな"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q14",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m2",
+      "order": 14,
+      "source_num": 14,
+      "prompt_text": "14. A「来週、試合___ ___ _★_ ___んですか。」 B「すみません。」",
+      "prompt_html": "14. A「来週、試合___ ___ _★_ ___んですか。」 B「すみません。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "何をやっていた"
+        },
+        {
+          "id": 2,
+          "text": "練習に来ないで"
+        },
+        {
+          "id": 3,
+          "text": "なのに"
+        },
+        {
+          "id": 4,
+          "text": "ちっとも"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: A「来週、試合なのにちっとも練習に来ないで何をやっていたんですか。」"
+      },
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q15",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m2",
+      "order": 15,
+      "source_num": 15,
+      "prompt_text": "15. あの美術館は曜日___ ___ _★_ ___窓口で確認したほうがいいよ。",
+      "prompt_html": "15. あの美術館は曜日___ ___ _★_ ___窓口で確認したほうがいいよ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "閉まる時間"
+        },
+        {
+          "id": 2,
+          "text": "違うから"
+        },
+        {
+          "id": 3,
+          "text": "によって"
+        },
+        {
+          "id": 4,
+          "text": "が"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: あの美術館は曜日によって閉まる時間が違うから窓口で確認したほうがいいよ。"
+      },
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q16",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m2",
+      "order": 16,
+      "source_num": 16,
+      "prompt_text": "16. 自分で野菜を作ってみて、おいしい野菜を育てる___ ___ _★_ ___わかりました。",
+      "prompt_html": "16. 自分で野菜を作ってみて、おいしい野菜を育てる___ ___ _★_ ___わかりました。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ことが"
+        },
+        {
+          "id": 2,
+          "text": "大変"
+        },
+        {
+          "id": 3,
+          "text": "ことか"
+        },
+        {
+          "id": 4,
+          "text": "どんなに"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 自分で野菜を作ってみて、おいしい野菜を育てることがどんなに大変なことかわかりました。"
+      },
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q17",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m2",
+      "order": 17,
+      "source_num": 17,
+      "prompt_text": "17. A「今度のさよならパーティーで、みんなで歌う歌は、これでいいですか」 B 「すみません。この歌は好きなんですが、少しむずかしいです___ ___ _★_ ___してほしいです。」",
+      "prompt_html": "17. A「今度のさよならパーティーで、みんなで歌う歌は、これでいいですか」 B 「すみません。この歌は好きなんですが、少しむずかしいです___ ___ _★_ ___してほしいです。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "の"
+        },
+        {
+          "id": 2,
+          "text": "ほか"
+        },
+        {
+          "id": 3,
+          "text": "に"
+        },
+        {
+          "id": 4,
+          "text": "から"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: すみません。この歌は好きなんですが、少しむずかしいですからほかのにしてほしいです。"
+      },
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q18",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m2",
+      "order": 18,
+      "source_num": 18,
+      "prompt_text": "18. 最近、子どもがピアノを習いたいと言いだした。わたしは、子どもが___ ___ _★_ ___と思っている。",
+      "prompt_html": "18. 最近、子どもがピアノを習いたいと言いだした。わたしは、子どもが___ ___ _★_ ___と思っている。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "したい"
+        },
+        {
+          "id": 2,
+          "text": "やりたい"
+        },
+        {
+          "id": 3,
+          "text": "やらせて"
+        },
+        {
+          "id": 4,
+          "text": "と思うことは"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 最近、子どもがピアノを習いたいと言いだした。わたしは、子どもがしたいと思うことはやらせてやりたいと思っている。"
+      },
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q19",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m3",
+      "order": 19,
+      "source_num": null,
+      "prompt_text": "【19】",
+      "prompt_html": "【19】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以下の文章は、3か月前に日本に来た留学生のダニルさんが、電車通学をして気がついたこと」について書いた作文である。<br/><br/>\n<center><b>東京の電車</b></center><br/><div style=\"text-align:right\">シュミット ダニエル</div><br/>\n東京に来で、電車を使う人がとても多いのにびっくりしました。ラッシュアワは、駅も電車も本当に混雑しています。最初は、人が多くて大変なのに、なぜみんなが電車を使おうとするのが不思議でした。しかし、東京に来て3か月たって、その理由が【19】。\n<br/><br/>まず、東京には、10種類以上の電車が走っていて、電車の駅は600以上あります。たくさん駅があるから、どこへでも行くことができます。【20】、電車が遅れることも少ないし、 あまり待たなくてもすぐに次の電車が来ます。実際に、わたしが使っている電車は3分に1本来ます。【21】なら、みんなが使いたくなる気持ちもわかります。\n<br/><br/>しかし、今でもわからないことが一つあります。東京では電車が次々来るから、電車の時間を気にして急ぐ必要はないはずです。ところが、駅の中や階段、ホームを、とても急いで歩いている人が多いです。わたしは、これが【22】わかりません。日本に長く住んでいたら、わたしも同じように【23】。留学生活が終わるころには、答えがわかるのかもしれません。",
+        "text_plain": "以下の文章は、3か月前に日本に来た留学生のダニルさんが、電車通学をして気がついたこと」について書いた作文である。\n東京の電車シュミット ダニエル\n東京に来で、電車を使う人がとても多いのにびっくりしました。ラッシュアワは、駅も電車も本当に混雑しています。最初は、人が多くて大変なのに、なぜみんなが電車を使おうとするのが不思議でした。しかし、東京に来て3か月たって、その理由が【19】。\nまず、東京には、10種類以上の電車が走っていて、電車の駅は600以上あります。たくさん駅があるから、どこへでも行くことができます。【20】、電車が遅れることも少ないし、 あまり待たなくてもすぐに次の電車が来ます。実際に、わたしが使っている電車は3分に1本来ます。【21】なら、みんなが使いたくなる気持ちもわかります。\nしかし、今でもわからないことが一つあります。東京では電車が次々来るから、電車の時間を気にして急ぐ必要はないはずです。ところが、駅の中や階段、ホームを、とても急いで歩いている人が多いです。わたしは、これが【22】わかりません。日本に長く住んでいたら、わたしも同じように【23】。留学生活が終わるころには、答えがわかるのかもしれません。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "わかってくるほずです"
+        },
+        {
+          "id": 2,
+          "text": "わかっていくそうです"
+        },
+        {
+          "id": 3,
+          "text": "わかってきました"
+        },
+        {
+          "id": 4,
+          "text": "わかっていったようです"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q20",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m3",
+      "order": 20,
+      "source_num": null,
+      "prompt_text": "【20】",
+      "prompt_html": "【20】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以下の文章は、3か月前に日本に来た留学生のダニルさんが、電車通学をして気がついたこと」について書いた作文である。<br/><br/>\n<center><b>東京の電車</b></center><br/><div style=\"text-align:right\">シュミット ダニエル</div><br/>\n東京に来で、電車を使う人がとても多いのにびっくりしました。ラッシュアワは、駅も電車も本当に混雑しています。最初は、人が多くて大変なのに、なぜみんなが電車を使おうとするのが不思議でした。しかし、東京に来て3か月たって、その理由が【19】。\n<br/><br/>まず、東京には、10種類以上の電車が走っていて、電車の駅は600以上あります。たくさん駅があるから、どこへでも行くことができます。【20】、電車が遅れることも少ないし、 あまり待たなくてもすぐに次の電車が来ます。実際に、わたしが使っている電車は3分に1本来ます。【21】なら、みんなが使いたくなる気持ちもわかります。\n<br/><br/>しかし、今でもわからないことが一つあります。東京では電車が次々来るから、電車の時間を気にして急ぐ必要はないはずです。ところが、駅の中や階段、ホームを、とても急いで歩いている人が多いです。わたしは、これが【22】わかりません。日本に長く住んでいたら、わたしも同じように【23】。留学生活が終わるころには、答えがわかるのかもしれません。",
+        "text_plain": "以下の文章は、3か月前に日本に来た留学生のダニルさんが、電車通学をして気がついたこと」について書いた作文である。\n東京の電車シュミット ダニエル\n東京に来で、電車を使う人がとても多いのにびっくりしました。ラッシュアワは、駅も電車も本当に混雑しています。最初は、人が多くて大変なのに、なぜみんなが電車を使おうとするのが不思議でした。しかし、東京に来て3か月たって、その理由が【19】。\nまず、東京には、10種類以上の電車が走っていて、電車の駅は600以上あります。たくさん駅があるから、どこへでも行くことができます。【20】、電車が遅れることも少ないし、 あまり待たなくてもすぐに次の電車が来ます。実際に、わたしが使っている電車は3分に1本来ます。【21】なら、みんなが使いたくなる気持ちもわかります。\nしかし、今でもわからないことが一つあります。東京では電車が次々来るから、電車の時間を気にして急ぐ必要はないはずです。ところが、駅の中や階段、ホームを、とても急いで歩いている人が多いです。わたしは、これが【22】わかりません。日本に長く住んでいたら、わたしも同じように【23】。留学生活が終わるころには、答えがわかるのかもしれません。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "したがって"
+        },
+        {
+          "id": 2,
+          "text": "つまり"
+        },
+        {
+          "id": 3,
+          "text": "たとえば"
+        },
+        {
+          "id": 4,
+          "text": "それから"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q21",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m3",
+      "order": 21,
+      "source_num": null,
+      "prompt_text": "【21】",
+      "prompt_html": "【21】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以下の文章は、3か月前に日本に来た留学生のダニルさんが、電車通学をして気がついたこと」について書いた作文である。<br/><br/>\n<center><b>東京の電車</b></center><br/><div style=\"text-align:right\">シュミット ダニエル</div><br/>\n東京に来で、電車を使う人がとても多いのにびっくりしました。ラッシュアワは、駅も電車も本当に混雑しています。最初は、人が多くて大変なのに、なぜみんなが電車を使おうとするのが不思議でした。しかし、東京に来て3か月たって、その理由が【19】。\n<br/><br/>まず、東京には、10種類以上の電車が走っていて、電車の駅は600以上あります。たくさん駅があるから、どこへでも行くことができます。【20】、電車が遅れることも少ないし、 あまり待たなくてもすぐに次の電車が来ます。実際に、わたしが使っている電車は3分に1本来ます。【21】なら、みんなが使いたくなる気持ちもわかります。\n<br/><br/>しかし、今でもわからないことが一つあります。東京では電車が次々来るから、電車の時間を気にして急ぐ必要はないはずです。ところが、駅の中や階段、ホームを、とても急いで歩いている人が多いです。わたしは、これが【22】わかりません。日本に長く住んでいたら、わたしも同じように【23】。留学生活が終わるころには、答えがわかるのかもしれません。",
+        "text_plain": "以下の文章は、3か月前に日本に来た留学生のダニルさんが、電車通学をして気がついたこと」について書いた作文である。\n東京の電車シュミット ダニエル\n東京に来で、電車を使う人がとても多いのにびっくりしました。ラッシュアワは、駅も電車も本当に混雑しています。最初は、人が多くて大変なのに、なぜみんなが電車を使おうとするのが不思議でした。しかし、東京に来て3か月たって、その理由が【19】。\nまず、東京には、10種類以上の電車が走っていて、電車の駅は600以上あります。たくさん駅があるから、どこへでも行くことができます。【20】、電車が遅れることも少ないし、 あまり待たなくてもすぐに次の電車が来ます。実際に、わたしが使っている電車は3分に1本来ます。【21】なら、みんなが使いたくなる気持ちもわかります。\nしかし、今でもわからないことが一つあります。東京では電車が次々来るから、電車の時間を気にして急ぐ必要はないはずです。ところが、駅の中や階段、ホームを、とても急いで歩いている人が多いです。わたしは、これが【22】わかりません。日本に長く住んでいたら、わたしも同じように【23】。留学生活が終わるころには、答えがわかるのかもしれません。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "ある電車"
+        },
+        {
+          "id": 2,
+          "text": "そこの電車"
+        },
+        {
+          "id": 3,
+          "text": "こういう電車"
+        },
+        {
+          "id": 4,
+          "text": "どちらかの電車"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q22",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m3",
+      "order": 22,
+      "source_num": null,
+      "prompt_text": "【22】",
+      "prompt_html": "【22】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以下の文章は、3か月前に日本に来た留学生のダニルさんが、電車通学をして気がついたこと」について書いた作文である。<br/><br/>\n<center><b>東京の電車</b></center><br/><div style=\"text-align:right\">シュミット ダニエル</div><br/>\n東京に来で、電車を使う人がとても多いのにびっくりしました。ラッシュアワは、駅も電車も本当に混雑しています。最初は、人が多くて大変なのに、なぜみんなが電車を使おうとするのが不思議でした。しかし、東京に来て3か月たって、その理由が【19】。\n<br/><br/>まず、東京には、10種類以上の電車が走っていて、電車の駅は600以上あります。たくさん駅があるから、どこへでも行くことができます。【20】、電車が遅れることも少ないし、 あまり待たなくてもすぐに次の電車が来ます。実際に、わたしが使っている電車は3分に1本来ます。【21】なら、みんなが使いたくなる気持ちもわかります。\n<br/><br/>しかし、今でもわからないことが一つあります。東京では電車が次々来るから、電車の時間を気にして急ぐ必要はないはずです。ところが、駅の中や階段、ホームを、とても急いで歩いている人が多いです。わたしは、これが【22】わかりません。日本に長く住んでいたら、わたしも同じように【23】。留学生活が終わるころには、答えがわかるのかもしれません。",
+        "text_plain": "以下の文章は、3か月前に日本に来た留学生のダニルさんが、電車通学をして気がついたこと」について書いた作文である。\n東京の電車シュミット ダニエル\n東京に来で、電車を使う人がとても多いのにびっくりしました。ラッシュアワは、駅も電車も本当に混雑しています。最初は、人が多くて大変なのに、なぜみんなが電車を使おうとするのが不思議でした。しかし、東京に来て3か月たって、その理由が【19】。\nまず、東京には、10種類以上の電車が走っていて、電車の駅は600以上あります。たくさん駅があるから、どこへでも行くことができます。【20】、電車が遅れることも少ないし、 あまり待たなくてもすぐに次の電車が来ます。実際に、わたしが使っている電車は3分に1本来ます。【21】なら、みんなが使いたくなる気持ちもわかります。\nしかし、今でもわからないことが一つあります。東京では電車が次々来るから、電車の時間を気にして急ぐ必要はないはずです。ところが、駅の中や階段、ホームを、とても急いで歩いている人が多いです。わたしは、これが【22】わかりません。日本に長く住んでいたら、わたしも同じように【23】。留学生活が終わるころには、答えがわかるのかもしれません。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "答えなのか"
+        },
+        {
+          "id": 2,
+          "text": "なぜなのか"
+        },
+        {
+          "id": 3,
+          "text": "理由なのか"
+        },
+        {
+          "id": 4,
+          "text": "だれなのか"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q23",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "grammar_m3",
+      "order": 23,
+      "source_num": null,
+      "prompt_text": "【23】",
+      "prompt_html": "【23】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以下の文章は、3か月前に日本に来た留学生のダニルさんが、電車通学をして気がついたこと」について書いた作文である。<br/><br/>\n<center><b>東京の電車</b></center><br/><div style=\"text-align:right\">シュミット ダニエル</div><br/>\n東京に来で、電車を使う人がとても多いのにびっくりしました。ラッシュアワは、駅も電車も本当に混雑しています。最初は、人が多くて大変なのに、なぜみんなが電車を使おうとするのが不思議でした。しかし、東京に来て3か月たって、その理由が【19】。\n<br/><br/>まず、東京には、10種類以上の電車が走っていて、電車の駅は600以上あります。たくさん駅があるから、どこへでも行くことができます。【20】、電車が遅れることも少ないし、 あまり待たなくてもすぐに次の電車が来ます。実際に、わたしが使っている電車は3分に1本来ます。【21】なら、みんなが使いたくなる気持ちもわかります。\n<br/><br/>しかし、今でもわからないことが一つあります。東京では電車が次々来るから、電車の時間を気にして急ぐ必要はないはずです。ところが、駅の中や階段、ホームを、とても急いで歩いている人が多いです。わたしは、これが【22】わかりません。日本に長く住んでいたら、わたしも同じように【23】。留学生活が終わるころには、答えがわかるのかもしれません。",
+        "text_plain": "以下の文章は、3か月前に日本に来た留学生のダニルさんが、電車通学をして気がついたこと」について書いた作文である。\n東京の電車シュミット ダニエル\n東京に来で、電車を使う人がとても多いのにびっくりしました。ラッシュアワは、駅も電車も本当に混雑しています。最初は、人が多くて大変なのに、なぜみんなが電車を使おうとするのが不思議でした。しかし、東京に来て3か月たって、その理由が【19】。\nまず、東京には、10種類以上の電車が走っていて、電車の駅は600以上あります。たくさん駅があるから、どこへでも行くことができます。【20】、電車が遅れることも少ないし、 あまり待たなくてもすぐに次の電車が来ます。実際に、わたしが使っている電車は3分に1本来ます。【21】なら、みんなが使いたくなる気持ちもわかります。\nしかし、今でもわからないことが一つあります。東京では電車が次々来るから、電車の時間を気にして急ぐ必要はないはずです。ところが、駅の中や階段、ホームを、とても急いで歩いている人が多いです。わたしは、これが【22】わかりません。日本に長く住んでいたら、わたしも同じように【23】。留学生活が終わるころには、答えがわかるのかもしれません。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "なるのでしょうか"
+        },
+        {
+          "id": 2,
+          "text": "なったでしょう"
+        },
+        {
+          "id": 3,
+          "text": "なってしまうのです"
+        },
+        {
+          "id": 4,
+          "text": "なってしまいました。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q24",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "reading_m4",
+      "order": 24,
+      "source_num": 24,
+      "prompt_text": "24. 修理の人が来たとき、中村さんがしなければならないことは何か",
+      "prompt_html": "24. 修理の人が来たとき、中村さんがしなければならないことは何か",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(1) 中村さんの机の上に、先生からのメモが置いてある。\n中村さん おはようございます。昨日プリンターが故障したので、川名電気に修理を頼みました。修理の人は、10時に来てくれるそうです。わたしは授業があるので、修理の人が来たら、プリンターの場所に案内をお願いします。故障の内容ですが、印刷するときに紙いインクの汚れがついてしまいます。実際に印刷した紙がプリンターのところに置いてありますから、それを修理の人に見せて説明してください。 修理がすんだら、午後のゼミの資料を人数分用意しておいてください。\n下田",
+        "text_plain": "(1) 中村さんの机の上に、先生からのメモが置いてある。\n中村さん おはようございます。昨日プリンターが故障したので、川名電気に修理を頼みました。修理の人は、10時に来てくれるそうです。わたしは授業があるので、修理の人が来たら、プリンターの場所に案内をお願いします。故障の内容ですが、印刷するときに紙いインクの汚れがついてしまいます。実際に印刷した紙がプリンターのところに置いてありますから、それを修理の人に見せて説明してください。 修理がすんだら、午後のゼミの資料を人数分用意しておいてください。\n下田",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "教室へ下田先生を呼びに行く。"
+        },
+        {
+          "id": 2,
+          "text": "印刷した紙をプリンターのところに置く。"
+        },
+        {
+          "id": 3,
+          "text": "修理の人に故障の状態を説明する。"
+        },
+        {
+          "id": 4,
+          "text": "修理の人にゼミの資料を印刷してもらう。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q25",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "reading_m4",
+      "order": 25,
+      "source_num": 25,
+      "prompt_text": "25. このメールを見て、参加しない人は、どうしなければならないか",
+      "prompt_html": "25. このメールを見て、参加しない人は、どうしなければならないか",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(2) これは、川島先生のゼミの学生に届いたメールである。\n川島先生のお別れ会について、詳しいことが決まりましたので、お知らせします。 7月8日 (金) までに参加するかどうかを返信してください。 \n日 時  :8月10日(水) 午後7時~9時\n会 場  : レストラン「春」\n会 費   :3,000円 \n記念品代: 500円(記念品としてネクタィを贈りたいと思います) \n 会費と記念品代は会場で集めます。\n参加できない人は、記念品代だけを7月中に払ってください。\n太田",
+        "text_plain": "(2) これは、川島先生のゼミの学生に届いたメールである。\n川島先生のお別れ会について、詳しいことが決まりましたので、お知らせします。 7月8日 (金) までに参加するかどうかを返信してください。 \n日 時  :8月10日(水) 午後7時~9時\n会 場  : レストラン「春」\n会 費   :3,000円 \n記念品代: 500円(記念品としてネクタィを贈りたいと思います) \n 会費と記念品代は会場で集めます。\n参加できない人は、記念品代だけを7月中に払ってください。\n太田",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "返信の必要ほないが、7月31日までに記念品代を払う。"
+        },
+        {
+          "id": 2,
+          "text": "返信の必要はないが、8月10日に記念品代を払う。"
+        },
+        {
+          "id": 3,
+          "text": "7月8日までに返信して、7月31日までに記念品代を払う。"
+        },
+        {
+          "id": 4,
+          "text": "7月8日までに返信して、8月10日に記念品代を払う。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q26",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "reading_m4",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. うれしいこととあるが、どのようなことか。",
+      "prompt_html": "26. <u>うれしいこと</u>とあるが、どのようなことか。",
+      "target_word": "うれしいこと",
+      "images": [],
+      "passage": {
+        "text_html": "(3) 先週、<u>れしいこと</u>があった。 支店で難しい問題が発生し、広島に出張することになった。三日目にやっと解決でき、ほっとして(注) ホテルに戻ったのだが、荷物を整理したとき、間違えて重要な書類を捨ててしまった。しかし、気がつかずにその日夜遅く東京に帰ってきた。翌朝気がついて、あわててホテルに電話をしたら、すぐに書類を見つけてくれた。そのホテルでは、客が チェックアウトしたあとも部屋のゴミはもう一泊させるのだそうだ。客のことをよく 考えたサービスだと感心し、本当にうれしかった。\n (注) ほっとする:安心する",
+        "text_plain": "(3) 先週、れしいことがあった。 支店で難しい問題が発生し、広島に出張することになった。三日目にやっと解決でき、ほっとして(注) ホテルに戻ったのだが、荷物を整理したとき、間違えて重要な書類を捨ててしまった。しかし、気がつかずにその日夜遅く東京に帰ってきた。翌朝気がついて、あわててホテルに電話をしたら、すぐに書類を見つけてくれた。そのホテルでは、客が チェックアウトしたあとも部屋のゴミはもう一泊させるのだそうだ。客のことをよく 考えたサービスだと感心し、本当にうれしかった。\n (注) ほっとする:安心する",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "会社の難しい問題がやっと解決できたこと"
+        },
+        {
+          "id": 2,
+          "text": "ホテルの人が書類の整理をしてくれていたこと"
+        },
+        {
+          "id": 3,
+          "text": "ホテルが書類を捨てずに残しておいてくれたこと"
+        },
+        {
+          "id": 4,
+          "text": "同じ部屋にもう一晩泊まることができたこと"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q27",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "reading_m4",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. この文章を書いた人は、どんな人が芸術家だと考えているか",
+      "prompt_html": "27. この文章を書いた人は、どんな人が芸術家だと考えているか",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(4) 子どものころのことを思い出してみてください。雲が動物の形に見えたり、壁のしみや汚れが顔に見えたりしたことはありませんか。また、雨や風の音を聞いて、音楽のようだと感じたことがある人もいるかもしれません。では、大人になった今はどうでしょう。 多くの人が、大人になると、そのように感じる「子どもの心」をなくしてしまいます。「子どもの心」を持ち続け、それによって感じたものを音楽や絵で表すことのできる人が、芸術家なのではないでしょうか。",
+        "text_plain": "(4) 子どものころのことを思い出してみてください。雲が動物の形に見えたり、壁のしみや汚れが顔に見えたりしたことはありませんか。また、雨や風の音を聞いて、音楽のようだと感じたことがある人もいるかもしれません。では、大人になった今はどうでしょう。 多くの人が、大人になると、そのように感じる「子どもの心」をなくしてしまいます。「子どもの心」を持ち続け、それによって感じたものを音楽や絵で表すことのできる人が、芸術家なのではないでしょうか。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "子どものころの経験を大人になっても思い出すことができる人"
+        },
+        {
+          "id": 2,
+          "text": "子どものころの経験を大人になっても音楽や絵で伝えられる人"
+        },
+        {
+          "id": 3,
+          "text": "大人になって「子どもの心」をほとんどなくしてしまった人"
+        },
+        {
+          "id": 4,
+          "text": "大人になっても「子どもの心」で感じたものを音楽や絵で表せる人"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 3,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q28",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "reading_m5",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 1それとあるが、何のことか",
+      "prompt_html": "28. ①<u>それ</u>とあるが、何のことか",
+      "target_word": "それ",
+      "images": [],
+      "passage": {
+        "text_html": "(1) \nわたしは、家の近くを毎日散歩していますが、今日はいつもと違う道を歩いてみました。 ぶらぶら歩いていると、どこからか花のいいにおいがしてきました。知っている香りなのに、 それがどんな花なのか思い出せませんでした。でも、そのとき自然に、昔住んでいた家のことを思い出しました。　① <u>それ</u>は、田舎の、広い庭がある家でした、祖父と祖母も一緒に住んでいて、にぎやかな毎日でした。隣の家の明子ちやんという女の子と、家の裏にある山に行ったり、近くの川に行ったりして、よく一緒に遊びました。②<u>なつかしい思い出</u>です。　どうしてあの時、昔住んでいた家のことを思い出したのか、わたしは不思議でした。家に帰ってから、昔の写真や祖父、祖母の写真を見ながら、しばらく考えました。そして、普住んでいた家の庭には、春になると、白くて小さな、かわいい花がたくさん咲いていたことを思い出しました。その花は、今日道を歩いていたときの、あの花と同じ香りだったのです。",
+        "text_plain": "(1) \nわたしは、家の近くを毎日散歩していますが、今日はいつもと違う道を歩いてみました。 ぶらぶら歩いていると、どこからか花のいいにおいがしてきました。知っている香りなのに、 それがどんな花なのか思い出せませんでした。でも、そのとき自然に、昔住んでいた家のことを思い出しました。 1 それは、田舎の、広い庭がある家でした、祖父と祖母も一緒に住んでいて、にぎやかな毎日でした。隣の家の明子ちやんという女の子と、家の裏にある山に行ったり、近くの川に行ったりして、よく一緒に遊びました。2なつかしい思い出です。 どうしてあの時、昔住んでいた家のことを思い出したのか、わたしは不思議でした。家に帰ってから、昔の写真や祖父、祖母の写真を見ながら、しばらく考えました。そして、普住んでいた家の庭には、春になると、白くて小さな、かわいい花がたくさん咲いていたことを思い出しました。その花は、今日道を歩いていたときの、あの花と同じ香りだったのです。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "散歩の途中で見た、花が咲いている家"
+        },
+        {
+          "id": 2,
+          "text": "昔住んでいた家によく似にている家"
+        },
+        {
+          "id": 3,
+          "text": "子どものころ、自分が住んでいた家"
+        },
+        {
+          "id": 4,
+          "text": "昔一緒によく遊んだ明子ちゃんの家"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 4,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q29",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "reading_m5",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 2なつかしい思い出とあるが、例えばどんな思い出だと言っているか、",
+      "prompt_html": "29. ②なつかしい思い出とあるが、例えばどんな思い出だと言っているか、",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(1) \nわたしは、家の近くを毎日散歩していますが、今日はいつもと違う道を歩いてみました。 ぶらぶら歩いていると、どこからか花のいいにおいがしてきました。知っている香りなのに、 それがどんな花なのか思い出せませんでした。でも、そのとき自然に、昔住んでいた家のことを思い出しました。　① <u>それ</u>は、田舎の、広い庭がある家でした、祖父と祖母も一緒に住んでいて、にぎやかな毎日でした。隣の家の明子ちやんという女の子と、家の裏にある山に行ったり、近くの川に行ったりして、よく一緒に遊びました。②<u>なつかしい思い出</u>です。　どうしてあの時、昔住んでいた家のことを思い出したのか、わたしは不思議でした。家に帰ってから、昔の写真や祖父、祖母の写真を見ながら、しばらく考えました。そして、普住んでいた家の庭には、春になると、白くて小さな、かわいい花がたくさん咲いていたことを思い出しました。その花は、今日道を歩いていたときの、あの花と同じ香りだったのです。",
+        "text_plain": "(1) \nわたしは、家の近くを毎日散歩していますが、今日はいつもと違う道を歩いてみました。 ぶらぶら歩いていると、どこからか花のいいにおいがしてきました。知っている香りなのに、 それがどんな花なのか思い出せませんでした。でも、そのとき自然に、昔住んでいた家のことを思い出しました。 1 それは、田舎の、広い庭がある家でした、祖父と祖母も一緒に住んでいて、にぎやかな毎日でした。隣の家の明子ちやんという女の子と、家の裏にある山に行ったり、近くの川に行ったりして、よく一緒に遊びました。2なつかしい思い出です。 どうしてあの時、昔住んでいた家のことを思い出したのか、わたしは不思議でした。家に帰ってから、昔の写真や祖父、祖母の写真を見ながら、しばらく考えました。そして、普住んでいた家の庭には、春になると、白くて小さな、かわいい花がたくさん咲いていたことを思い出しました。その花は、今日道を歩いていたときの、あの花と同じ香りだったのです。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "隣の家の広い庭によく行った。"
+        },
+        {
+          "id": 2,
+          "text": "祖父と祖母がよく遊びに来た。"
+        },
+        {
+          "id": 3,
+          "text": "庭で明子ちゃんと花を見た。"
+        },
+        {
+          "id": 4,
+          "text": "友達と一緒に山や川で遊んだ。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 4,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q30",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "reading_m5",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. この文章を書いた人は、散歩のときに昔住んでいた家のことを思い出したのはなぜだと考えているが。",
+      "prompt_html": "30.　この文章を書いた人は、散歩のときに昔住んでいた家のことを思い出したのはなぜだと考えているが。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(1) \nわたしは、家の近くを毎日散歩していますが、今日はいつもと違う道を歩いてみました。 ぶらぶら歩いていると、どこからか花のいいにおいがしてきました。知っている香りなのに、 それがどんな花なのか思い出せませんでした。でも、そのとき自然に、昔住んでいた家のことを思い出しました。　① <u>それ</u>は、田舎の、広い庭がある家でした、祖父と祖母も一緒に住んでいて、にぎやかな毎日でした。隣の家の明子ちやんという女の子と、家の裏にある山に行ったり、近くの川に行ったりして、よく一緒に遊びました。②<u>なつかしい思い出</u>です。　どうしてあの時、昔住んでいた家のことを思い出したのか、わたしは不思議でした。家に帰ってから、昔の写真や祖父、祖母の写真を見ながら、しばらく考えました。そして、普住んでいた家の庭には、春になると、白くて小さな、かわいい花がたくさん咲いていたことを思い出しました。その花は、今日道を歩いていたときの、あの花と同じ香りだったのです。",
+        "text_plain": "(1) \nわたしは、家の近くを毎日散歩していますが、今日はいつもと違う道を歩いてみました。 ぶらぶら歩いていると、どこからか花のいいにおいがしてきました。知っている香りなのに、 それがどんな花なのか思い出せませんでした。でも、そのとき自然に、昔住んでいた家のことを思い出しました。 1 それは、田舎の、広い庭がある家でした、祖父と祖母も一緒に住んでいて、にぎやかな毎日でした。隣の家の明子ちやんという女の子と、家の裏にある山に行ったり、近くの川に行ったりして、よく一緒に遊びました。2なつかしい思い出です。 どうしてあの時、昔住んでいた家のことを思い出したのか、わたしは不思議でした。家に帰ってから、昔の写真や祖父、祖母の写真を見ながら、しばらく考えました。そして、普住んでいた家の庭には、春になると、白くて小さな、かわいい花がたくさん咲いていたことを思い出しました。その花は、今日道を歩いていたときの、あの花と同じ香りだったのです。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "昔住んでいた家の庭に咲いていたのと同じ花の香りがしたから"
+        },
+        {
+          "id": 2,
+          "text": "昔住んでいた家の庭に咲さいていたのと同じ白い花を見たから"
+        },
+        {
+          "id": 3,
+          "text": "昔住んでいた家の近くの道に咲いていたのと同じ花の香りがしたから"
+        },
+        {
+          "id": 4,
+          "text": "昔住んでいた家の近くの道に咲いていたのと同じ白い花を見たから"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 4,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q31",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "reading_m5",
+      "order": 31,
+      "source_num": 31,
+      "prompt_text": "31. このことは、何を指しているか",
+      "prompt_html": "31. <u>このこと</u>は、何を指しているか",
+      "target_word": "このこと",
+      "images": [],
+      "passage": {
+        "text_html": "(2)日本では、1960年ごろから町に道路やビルが次々につくられ、公園や空き地（注）が少しずつ消えられてきた。このような町の変化によって、室外で子供の遊ぶ場所が減少した。そして、こどもの遊び方も変化してきた。昔は子どもは外で遊ぶことが多かったが、今は一人で室内でテレビを見たり、ゲームをしたりすることが多い。<u>このこと</u>は、二つの点で子どもたちに重大な影響を与えた。一つ目は「体力」への影響である。子どもの体力と運動に関する調査では、走る、跳ぶ、投げるなどの基礎的な体力は昔より落ちている。外で体を動かして遊ぶ機会が減ったことが、最大の原因だと考えられている。 二つ目は「付き合い方」への影響である。昔は、近所の子どもが一緒に外で遊び、年齢や個人による違いを受け入れて、付き合い方を学習した。しかし、今は部屋で一人で過ごす時間が長くなり、人間関係がうまく作れない子供が増えてしまった。 これからも日本の町は発展していくだろうが、それが子供に与える影響も忘れてはいけない。 (注) 空き地:建物が建っていない、使われていない土地",
+        "text_plain": "(2)日本では、1960年ごろから町に道路やビルが次々につくられ、公園や空き地(注)が少しずつ消えられてきた。このような町の変化によって、室外で子供の遊ぶ場所が減少した。そして、こどもの遊び方も変化してきた。昔は子どもは外で遊ぶことが多かったが、今は一人で室内でテレビを見たり、ゲームをしたりすることが多い。このことは、二つの点で子どもたちに重大な影響を与えた。一つ目は「体力」への影響である。子どもの体力と運動に関する調査では、走る、跳ぶ、投げるなどの基礎的な体力は昔より落ちている。外で体を動かして遊ぶ機会が減ったことが、最大の原因だと考えられている。 二つ目は「付き合い方」への影響である。昔は、近所の子どもが一緒に外で遊び、年齢や個人による違いを受け入れて、付き合い方を学習した。しかし、今は部屋で一人で過ごす時間が長くなり、人間関係がうまく作れない子供が増えてしまった。 これからも日本の町は発展していくだろうが、それが子供に与える影響も忘れてはいけない。 (注) 空き地:建物が建っていない、使われていない土地",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "町の中に公園や子どもの遊ぶ場所が増えてきたこと"
+        },
+        {
+          "id": 2,
+          "text": "昔は子どもが家の外で避ぶことが多かったこと"
+        },
+        {
+          "id": 3,
+          "text": "子どもが一人で家の中で遊ぶようになったこと"
+        },
+        {
+          "id": 4,
+          "text": "以前に比べて子どもの体力がなくなってきたこと"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 4,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q32",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "reading_m5",
+      "order": 32,
+      "source_num": 32,
+      "prompt_text": "32 この文章では、子どもに見られる変化には、例えばどんなものがあると言っているか",
+      "prompt_html": "32 この文章では、子どもに見られる変化には、例えばどんなものがあると言っているか",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(2)日本では、1960年ごろから町に道路やビルが次々につくられ、公園や空き地（注）が少しずつ消えられてきた。このような町の変化によって、室外で子供の遊ぶ場所が減少した。そして、こどもの遊び方も変化してきた。昔は子どもは外で遊ぶことが多かったが、今は一人で室内でテレビを見たり、ゲームをしたりすることが多い。<u>このこと</u>は、二つの点で子どもたちに重大な影響を与えた。一つ目は「体力」への影響である。子どもの体力と運動に関する調査では、走る、跳ぶ、投げるなどの基礎的な体力は昔より落ちている。外で体を動かして遊ぶ機会が減ったことが、最大の原因だと考えられている。 二つ目は「付き合い方」への影響である。昔は、近所の子どもが一緒に外で遊び、年齢や個人による違いを受け入れて、付き合い方を学習した。しかし、今は部屋で一人で過ごす時間が長くなり、人間関係がうまく作れない子供が増えてしまった。 これからも日本の町は発展していくだろうが、それが子供に与える影響も忘れてはいけない。 (注) 空き地:建物が建っていない、使われていない土地",
+        "text_plain": "(2)日本では、1960年ごろから町に道路やビルが次々につくられ、公園や空き地(注)が少しずつ消えられてきた。このような町の変化によって、室外で子供の遊ぶ場所が減少した。そして、こどもの遊び方も変化してきた。昔は子どもは外で遊ぶことが多かったが、今は一人で室内でテレビを見たり、ゲームをしたりすることが多い。このことは、二つの点で子どもたちに重大な影響を与えた。一つ目は「体力」への影響である。子どもの体力と運動に関する調査では、走る、跳ぶ、投げるなどの基礎的な体力は昔より落ちている。外で体を動かして遊ぶ機会が減ったことが、最大の原因だと考えられている。 二つ目は「付き合い方」への影響である。昔は、近所の子どもが一緒に外で遊び、年齢や個人による違いを受け入れて、付き合い方を学習した。しかし、今は部屋で一人で過ごす時間が長くなり、人間関係がうまく作れない子供が増えてしまった。 これからも日本の町は発展していくだろうが、それが子供に与える影響も忘れてはいけない。 (注) 空き地:建物が建っていない、使われていない土地",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "外で一人で遊ぶ時間が少なくなって、体力が落ちている。"
+        },
+        {
+          "id": 2,
+          "text": "体を動かさないで遊ぶことが増えて、体力が落ちている。"
+        },
+        {
+          "id": 3,
+          "text": "友達との遊びの中で、よい付き合い方が学習できるようになった。"
+        },
+        {
+          "id": 4,
+          "text": "テレビやゲームから、よい付き合い方が学習できるようになった。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 4,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q33",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "reading_m5",
+      "order": 33,
+      "source_num": 33,
+      "prompt_text": "33. この文章で一番言いたいことは何か。",
+      "prompt_html": "33. この文章で一番言いたいことは何か。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(2)日本では、1960年ごろから町に道路やビルが次々につくられ、公園や空き地（注）が少しずつ消えられてきた。このような町の変化によって、室外で子供の遊ぶ場所が減少した。そして、こどもの遊び方も変化してきた。昔は子どもは外で遊ぶことが多かったが、今は一人で室内でテレビを見たり、ゲームをしたりすることが多い。<u>このこと</u>は、二つの点で子どもたちに重大な影響を与えた。一つ目は「体力」への影響である。子どもの体力と運動に関する調査では、走る、跳ぶ、投げるなどの基礎的な体力は昔より落ちている。外で体を動かして遊ぶ機会が減ったことが、最大の原因だと考えられている。 二つ目は「付き合い方」への影響である。昔は、近所の子どもが一緒に外で遊び、年齢や個人による違いを受け入れて、付き合い方を学習した。しかし、今は部屋で一人で過ごす時間が長くなり、人間関係がうまく作れない子供が増えてしまった。 これからも日本の町は発展していくだろうが、それが子供に与える影響も忘れてはいけない。 (注) 空き地:建物が建っていない、使われていない土地",
+        "text_plain": "(2)日本では、1960年ごろから町に道路やビルが次々につくられ、公園や空き地(注)が少しずつ消えられてきた。このような町の変化によって、室外で子供の遊ぶ場所が減少した。そして、こどもの遊び方も変化してきた。昔は子どもは外で遊ぶことが多かったが、今は一人で室内でテレビを見たり、ゲームをしたりすることが多い。このことは、二つの点で子どもたちに重大な影響を与えた。一つ目は「体力」への影響である。子どもの体力と運動に関する調査では、走る、跳ぶ、投げるなどの基礎的な体力は昔より落ちている。外で体を動かして遊ぶ機会が減ったことが、最大の原因だと考えられている。 二つ目は「付き合い方」への影響である。昔は、近所の子どもが一緒に外で遊び、年齢や個人による違いを受け入れて、付き合い方を学習した。しかし、今は部屋で一人で過ごす時間が長くなり、人間関係がうまく作れない子供が増えてしまった。 これからも日本の町は発展していくだろうが、それが子供に与える影響も忘れてはいけない。 (注) 空き地:建物が建っていない、使われていない土地",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "町の発展が、子どもに悪い影響を与えていることに注意しなくてはいけない。"
+        },
+        {
+          "id": 2,
+          "text": "町が発展しない場合、子どもにも悪い影響が出ることを忘れてはいけない。"
+        },
+        {
+          "id": 3,
+          "text": "子どもに悪い影響が出ているので、町を発展する前の状態に戻したほうがいい。"
+        },
+        {
+          "id": 4,
+          "text": "子どもに悪い影響を与えてしまうことはあるが、町ほ発展したほうがいい。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 4,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q34",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "reading_m6",
+      "order": 34,
+      "source_num": 34,
+      "prompt_text": "34. 1この状態とあるが、何か。",
+      "prompt_html": "34. ①<u>この状態</u>とあるが、何か。",
+      "target_word": "この状態",
+      "images": [],
+      "passage": {
+        "text_html": "現在、日本で農業をしている人は、約200万人。40年前に比べると、その数は3分の1 以下に減っている。そして、農業をしている人の60%以上は65歳以上のお年寄りだ。①<u>この状態</u>を変えようと、最近いろいろな農業のやり方が考えられているそうだ。 その一つは、これまでのように家族で農業をするのではなく、多くの人が働く「会社」の形で農業をするというものだ。このような会社の一つに「あおぞら」がある。「あおぞら」では今までにない②<u>いくつかの工夫</u>によって、若者も働きやすい環境を作っている。 第一の工夫は「決まった給料を払うこと」。農業は自然が相手なので、どうしても収入が多い時と少ない時が出てしまう。しかし、一年中いろいろな種類の野菜を作ることで、一つがだめでも他の野菜でカバーできるようにし、毎月同じ給料が払えるようにする。 第二の工夫は「体めるようにすること」。社員はみんな違う日に休みを取る。社員が大勢いるので、それぞれが順番に休みを取るようにすれば、それほど多くはないが、みんながきちんと休めるのだ。 第三の工夫は「農業を数えること」。土に触ったことが全然ないような人には、経験者が農業を一からきちんと教える。 このような工夫は若者にも伝わり、③<u>「あおぞら」には毎年農業にチャレンジしたいという若者が大勢入ってきて</u>、経営もうまくいっているそうだ。 そして、それは新しい農業の形として期待されている。",
+        "text_plain": "現在、日本で農業をしている人は、約200万人。40年前に比べると、その数は3分の1 以下に減っている。そして、農業をしている人の60%以上は65歳以上のお年寄りだ。1この状態を変えようと、最近いろいろな農業のやり方が考えられているそうだ。 その一つは、これまでのように家族で農業をするのではなく、多くの人が働く「会社」の形で農業をするというものだ。このような会社の一つに「あおぞら」がある。「あおぞら」では今までにない2いくつかの工夫によって、若者も働きやすい環境を作っている。 第一の工夫は「決まった給料を払うこと」。農業は自然が相手なので、どうしても収入が多い時と少ない時が出てしまう。しかし、一年中いろいろな種類の野菜を作ることで、一つがだめでも他の野菜でカバーできるようにし、毎月同じ給料が払えるようにする。 第二の工夫は「体めるようにすること」。社員はみんな違う日に休みを取る。社員が大勢いるので、それぞれが順番に休みを取るようにすれば、それほど多くはないが、みんながきちんと休めるのだ。 第三の工夫は「農業を数えること」。土に触ったことが全然ないような人には、経験者が農業を一からきちんと教える。 このような工夫は若者にも伝わり、3「あおぞら」には毎年農業にチャレンジしたいという若者が大勢入ってきて、経営もうまくいっているそうだ。 そして、それは新しい農業の形として期待されている。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "農業をする人が大きく減っで、半分以上がお年し寄りになったこと"
+        },
+        {
+          "id": 2,
+          "text": "農業をする人が大きく減って、半分以上が若者になったこと"
+        },
+        {
+          "id": 3,
+          "text": "農業をする人が少し減って、お年し寄りの割合が増えていること"
+        },
+        {
+          "id": 4,
+          "text": "農業をする人が少し減って、若者の割合が増えていること"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 4,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q35",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "reading_m6",
+      "order": 35,
+      "source_num": 35,
+      "prompt_text": "35. 2いくつかの工夫とあるが、例えばどんな工夫か。",
+      "prompt_html": "35. ②<u>いくつかの工夫</u>とあるが、例えばどんな工夫か。",
+      "target_word": "いくつかの工夫",
+      "images": [],
+      "passage": {
+        "text_html": "現在、日本で農業をしている人は、約200万人。40年前に比べると、その数は3分の1 以下に減っている。そして、農業をしている人の60%以上は65歳以上のお年寄りだ。①<u>この状態</u>を変えようと、最近いろいろな農業のやり方が考えられているそうだ。 その一つは、これまでのように家族で農業をするのではなく、多くの人が働く「会社」の形で農業をするというものだ。このような会社の一つに「あおぞら」がある。「あおぞら」では今までにない②<u>いくつかの工夫</u>によって、若者も働きやすい環境を作っている。 第一の工夫は「決まった給料を払うこと」。農業は自然が相手なので、どうしても収入が多い時と少ない時が出てしまう。しかし、一年中いろいろな種類の野菜を作ることで、一つがだめでも他の野菜でカバーできるようにし、毎月同じ給料が払えるようにする。 第二の工夫は「体めるようにすること」。社員はみんな違う日に休みを取る。社員が大勢いるので、それぞれが順番に休みを取るようにすれば、それほど多くはないが、みんながきちんと休めるのだ。 第三の工夫は「農業を数えること」。土に触ったことが全然ないような人には、経験者が農業を一からきちんと教える。 このような工夫は若者にも伝わり、③<u>「あおぞら」には毎年農業にチャレンジしたいという若者が大勢入ってきて</u>、経営もうまくいっているそうだ。 そして、それは新しい農業の形として期待されている。",
+        "text_plain": "現在、日本で農業をしている人は、約200万人。40年前に比べると、その数は3分の1 以下に減っている。そして、農業をしている人の60%以上は65歳以上のお年寄りだ。1この状態を変えようと、最近いろいろな農業のやり方が考えられているそうだ。 その一つは、これまでのように家族で農業をするのではなく、多くの人が働く「会社」の形で農業をするというものだ。このような会社の一つに「あおぞら」がある。「あおぞら」では今までにない2いくつかの工夫によって、若者も働きやすい環境を作っている。 第一の工夫は「決まった給料を払うこと」。農業は自然が相手なので、どうしても収入が多い時と少ない時が出てしまう。しかし、一年中いろいろな種類の野菜を作ることで、一つがだめでも他の野菜でカバーできるようにし、毎月同じ給料が払えるようにする。 第二の工夫は「体めるようにすること」。社員はみんな違う日に休みを取る。社員が大勢いるので、それぞれが順番に休みを取るようにすれば、それほど多くはないが、みんながきちんと休めるのだ。 第三の工夫は「農業を数えること」。土に触ったことが全然ないような人には、経験者が農業を一からきちんと教える。 このような工夫は若者にも伝わり、3「あおぞら」には毎年農業にチャレンジしたいという若者が大勢入ってきて、経営もうまくいっているそうだ。 そして、それは新しい農業の形として期待されている。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "多い月や少ない月があるが、毎月給料が払えるよう"
+        },
+        {
+          "id": 2,
+          "text": "一年中、一種類の野菜を作り続けるようにする。"
+        },
+        {
+          "id": 3,
+          "text": "社員みんなが、土曜日と日曜日に休めるようにする"
+        },
+        {
+          "id": 4,
+          "text": "経験がない人には、農業の基礎から教えるようにする。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 4,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q36",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "reading_m6",
+      "order": 36,
+      "source_num": 36,
+      "prompt_text": "36. 3「あおぞら」には毎年農業にチャレンジしたいという若者が大勢入ってきてとあるが、それはどうしてだと言っているか。",
+      "prompt_html": "36. ③<u>「あおぞら」には毎年農業にチャレンジしたいという若者が大勢入ってきて</u>とあるが、それはどうしてだと言っているか。",
+      "target_word": "「あおぞら」には毎年農業にチャレンジしたいという若者が大勢入ってきて",
+      "images": [],
+      "passage": {
+        "text_html": "現在、日本で農業をしている人は、約200万人。40年前に比べると、その数は3分の1 以下に減っている。そして、農業をしている人の60%以上は65歳以上のお年寄りだ。①<u>この状態</u>を変えようと、最近いろいろな農業のやり方が考えられているそうだ。 その一つは、これまでのように家族で農業をするのではなく、多くの人が働く「会社」の形で農業をするというものだ。このような会社の一つに「あおぞら」がある。「あおぞら」では今までにない②<u>いくつかの工夫</u>によって、若者も働きやすい環境を作っている。 第一の工夫は「決まった給料を払うこと」。農業は自然が相手なので、どうしても収入が多い時と少ない時が出てしまう。しかし、一年中いろいろな種類の野菜を作ることで、一つがだめでも他の野菜でカバーできるようにし、毎月同じ給料が払えるようにする。 第二の工夫は「体めるようにすること」。社員はみんな違う日に休みを取る。社員が大勢いるので、それぞれが順番に休みを取るようにすれば、それほど多くはないが、みんながきちんと休めるのだ。 第三の工夫は「農業を数えること」。土に触ったことが全然ないような人には、経験者が農業を一からきちんと教える。 このような工夫は若者にも伝わり、③<u>「あおぞら」には毎年農業にチャレンジしたいという若者が大勢入ってきて</u>、経営もうまくいっているそうだ。 そして、それは新しい農業の形として期待されている。",
+        "text_plain": "現在、日本で農業をしている人は、約200万人。40年前に比べると、その数は3分の1 以下に減っている。そして、農業をしている人の60%以上は65歳以上のお年寄りだ。1この状態を変えようと、最近いろいろな農業のやり方が考えられているそうだ。 その一つは、これまでのように家族で農業をするのではなく、多くの人が働く「会社」の形で農業をするというものだ。このような会社の一つに「あおぞら」がある。「あおぞら」では今までにない2いくつかの工夫によって、若者も働きやすい環境を作っている。 第一の工夫は「決まった給料を払うこと」。農業は自然が相手なので、どうしても収入が多い時と少ない時が出てしまう。しかし、一年中いろいろな種類の野菜を作ることで、一つがだめでも他の野菜でカバーできるようにし、毎月同じ給料が払えるようにする。 第二の工夫は「体めるようにすること」。社員はみんな違う日に休みを取る。社員が大勢いるので、それぞれが順番に休みを取るようにすれば、それほど多くはないが、みんながきちんと休めるのだ。 第三の工夫は「農業を数えること」。土に触ったことが全然ないような人には、経験者が農業を一からきちんと教える。 このような工夫は若者にも伝わり、3「あおぞら」には毎年農業にチャレンジしたいという若者が大勢入ってきて、経営もうまくいっているそうだ。 そして、それは新しい農業の形として期待されている。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "「あおぞら」では、休みをたくさん取ることができるから"
+        },
+        {
+          "id": 2,
+          "text": "「あおぞら」では、会社経営の方法を数えてもらえるから"
+        },
+        {
+          "id": 3,
+          "text": "「あおぞら」は、若からの農業のやり方を守っているから"
+        },
+        {
+          "id": 4,
+          "text": "「あおぞら」は、仕事がしやすい環境を作っているから"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 4,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q37",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "reading_m6",
+      "order": 37,
+      "source_num": 37,
+      "prompt_text": "37. この文章全体のテーマは、何か。",
+      "prompt_html": "37. この文章全体のテーマは、何か。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "現在、日本で農業をしている人は、約200万人。40年前に比べると、その数は3分の1 以下に減っている。そして、農業をしている人の60%以上は65歳以上のお年寄りだ。①<u>この状態</u>を変えようと、最近いろいろな農業のやり方が考えられているそうだ。 その一つは、これまでのように家族で農業をするのではなく、多くの人が働く「会社」の形で農業をするというものだ。このような会社の一つに「あおぞら」がある。「あおぞら」では今までにない②<u>いくつかの工夫</u>によって、若者も働きやすい環境を作っている。 第一の工夫は「決まった給料を払うこと」。農業は自然が相手なので、どうしても収入が多い時と少ない時が出てしまう。しかし、一年中いろいろな種類の野菜を作ることで、一つがだめでも他の野菜でカバーできるようにし、毎月同じ給料が払えるようにする。 第二の工夫は「体めるようにすること」。社員はみんな違う日に休みを取る。社員が大勢いるので、それぞれが順番に休みを取るようにすれば、それほど多くはないが、みんながきちんと休めるのだ。 第三の工夫は「農業を数えること」。土に触ったことが全然ないような人には、経験者が農業を一からきちんと教える。 このような工夫は若者にも伝わり、③<u>「あおぞら」には毎年農業にチャレンジしたいという若者が大勢入ってきて</u>、経営もうまくいっているそうだ。 そして、それは新しい農業の形として期待されている。",
+        "text_plain": "現在、日本で農業をしている人は、約200万人。40年前に比べると、その数は3分の1 以下に減っている。そして、農業をしている人の60%以上は65歳以上のお年寄りだ。1この状態を変えようと、最近いろいろな農業のやり方が考えられているそうだ。 その一つは、これまでのように家族で農業をするのではなく、多くの人が働く「会社」の形で農業をするというものだ。このような会社の一つに「あおぞら」がある。「あおぞら」では今までにない2いくつかの工夫によって、若者も働きやすい環境を作っている。 第一の工夫は「決まった給料を払うこと」。農業は自然が相手なので、どうしても収入が多い時と少ない時が出てしまう。しかし、一年中いろいろな種類の野菜を作ることで、一つがだめでも他の野菜でカバーできるようにし、毎月同じ給料が払えるようにする。 第二の工夫は「体めるようにすること」。社員はみんな違う日に休みを取る。社員が大勢いるので、それぞれが順番に休みを取るようにすれば、それほど多くはないが、みんながきちんと休めるのだ。 第三の工夫は「農業を数えること」。土に触ったことが全然ないような人には、経験者が農業を一からきちんと教える。 このような工夫は若者にも伝わり、3「あおぞら」には毎年農業にチャレンジしたいという若者が大勢入ってきて、経営もうまくいっているそうだ。 そして、それは新しい農業の形として期待されている。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "お年し寄りと農業"
+        },
+        {
+          "id": 2,
+          "text": "これからの農業"
+        },
+        {
+          "id": 3,
+          "text": "家族で行う農業"
+        },
+        {
+          "id": 4,
+          "text": "経験者に教わる農業"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 4,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q38",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "reading_m7",
+      "order": 38,
+      "source_num": 38,
+      "prompt_text": "38. リンさんは、スキーをしたいと思っている。スキー用具を持っていないので、無料で用具を借りられる旅行がいい。また、ぜひ温泉旅館に泊まりたいと思っている。リンさんの希望に合うのは、どの旅行か。",
+      "prompt_html": "38. リンさんは、スキーをしたいと思っている。スキー用具を持っていないので、無料で用具を借りられる旅行がいい。また、ぜひ温泉旅館に泊まりたいと思っている。リンさんの希望に合うのは、どの旅行か。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "<center><b>XYZ旅行社2月の旅行(東京出発) 案内</b></center><br/>\n1. スキー旅行他<br/>\n<table><tr><th></th><th>旅行名</th><th>出発日</th><th>料金(円)</th><th></th></tr>\n<tr><td>①</td><td>飛行機で行く<br/>北海道スキーの旅<br/>4日間</td><td>4日、18日、25日 (金) </td><td>42000</td><td>・温泉旅館に泊まります<br/>・スキー用具の貸出は有料です</td></tr>\n<tr><td>②</td><td>新幹線で行く<br/>丸山スキー場<br/>4日間</td><td>4日、18日<br/>25日 (金)</td><td>28000</td><td>・お泊まりは温泉旅館です<br/>スキー用具が無料で借りられます</td></tr>\n<tr><td>③</td><td>パス旅行<br/>花見山スキー場<br/>3日間</td><td>4日、18日<br/>25日 (金)</td><td>21000</td><td>金曜日の夜出発。 ビジネスホテル利用<br/>・スキー用具が無料で借りられます</td></tr>\n<tr><td>④</td><td>パス旅行<br/>河口湖<br/>スケートの日</td><td>6日、20日<br/>27日 (日)</td><td>9800</td><td>・大型バスでの日帰り旅行<br/>・ホテルのランチと温泉が楽しめます。</td></tr></table>\n<br/><br/>\n2. 沖縄旅行<br/>\n<table><tr><th></th><th>旅行名</th><th>出発日</th><th>料金(円)</th><th></th></tr>\n<tr><td>⑤</td><td>ゆっくり沖縄<br/>3日間</td><td>5日、19日<br/>26日 (土)</td><td>29000</td><td>・夕食は沖縄料理のバイキングです<br/>・レンタカーが無料です</td></tr>\n<tr><td>⑥</td><td>みんなで沖縄<br/>4日間</td><td>4日、18日<br/>25日(金)</td><td>48000</td><td>・ホテルには屋内プールがあります<br/>・レンタカーが無料です</td></tr></table>\n<br/><br/>\n(このほかにも、 お楽しみいただける旅行を多数ご用意しております。 )<br/><br/>\n・お申し込みは旅行社窓口、電話、メールで、 出発日の一週間前までにお願いします。<br/>\n・料金のお支払いは、銀行またはコンビニの場合、出発の5日前までにお願いします。<br/> ・旅行社で直接お支払いされる場合、 出発の三日間までにお願いします。<br/>\n・お申し込みのキャンセルには、キャンセル料がかかります。",
+        "text_plain": "XYZ旅行社2月の旅行(東京出発) 案内\n1. スキー旅行他\n旅行名出発日料金(円)\n1飛行機で行く北海道スキーの旅4日間4日、18日、25日 (金) 42000・温泉旅館に泊まります・スキー用具の貸出は有料です\n2新幹線で行く丸山スキー場4日間4日、18日25日 (金)28000・お泊まりは温泉旅館ですスキー用具が無料で借りられます\n3パス旅行花見山スキー場3日間4日、18日25日 (金)21000金曜日の夜出発。 ビジネスホテル利用・スキー用具が無料で借りられます\n4パス旅行河口湖スケートの日6日、20日27日 (日)9800・大型バスでの日帰り旅行・ホテルのランチと温泉が楽しめます。\n\n2. 沖縄旅行\n旅行名出発日料金(円)\n5ゆっくり沖縄3日間5日、19日26日 (土)29000・夕食は沖縄料理のバイキングです・レンタカーが無料です\n6みんなで沖縄4日間4日、18日25日(金)48000・ホテルには屋内プールがあります・レンタカーが無料です\n\n(このほかにも、 お楽しみいただける旅行を多数ご用意しております。 )\n・お申し込みは旅行社窓口、電話、メールで、 出発日の一週間前までにお願いします。\n・料金のお支払いは、銀行またはコンビニの場合、出発の5日前までにお願いします。 ・旅行社で直接お支払いされる場合、 出発の三日間までにお願いします。\n・お申し込みのキャンセルには、キャンセル料がかかります。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "1"
+        },
+        {
+          "id": 2,
+          "text": "2"
+        },
+        {
+          "id": 3,
+          "text": "3"
+        },
+        {
+          "id": 4,
+          "text": "4"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 4,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p3_q39",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "reading_m7",
+      "order": 39,
+      "source_num": 39,
+      "prompt_text": "39. キムさんは、「みんなで沖縄4日間」の2月25日出発の旅行に参加する。料金を旅行社で支払う場合、いつまでに払わなければならないか。",
+      "prompt_html": "39. キムさんは、「みんなで沖縄4日間」の2月25日出発の旅行に参加する。料金を旅行社で支払う場合、いつまでに払わなければならないか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "<center><b>XYZ旅行社2月の旅行(東京出発) 案内</b></center><br/>\n1. スキー旅行他<br/>\n<table><tr><th></th><th>旅行名</th><th>出発日</th><th>料金(円)</th><th></th></tr>\n<tr><td>①</td><td>飛行機で行く<br/>北海道スキーの旅<br/>4日間</td><td>4日、18日、25日 (金) </td><td>42000</td><td>・温泉旅館に泊まります<br/>・スキー用具の貸出は有料です</td></tr>\n<tr><td>②</td><td>新幹線で行く<br/>丸山スキー場<br/>4日間</td><td>4日、18日<br/>25日 (金)</td><td>28000</td><td>・お泊まりは温泉旅館です<br/>スキー用具が無料で借りられます</td></tr>\n<tr><td>③</td><td>パス旅行<br/>花見山スキー場<br/>3日間</td><td>4日、18日<br/>25日 (金)</td><td>21000</td><td>金曜日の夜出発。 ビジネスホテル利用<br/>・スキー用具が無料で借りられます</td></tr>\n<tr><td>④</td><td>パス旅行<br/>河口湖<br/>スケートの日</td><td>6日、20日<br/>27日 (日)</td><td>9800</td><td>・大型バスでの日帰り旅行<br/>・ホテルのランチと温泉が楽しめます。</td></tr></table>\n<br/><br/>\n2. 沖縄旅行<br/>\n<table><tr><th></th><th>旅行名</th><th>出発日</th><th>料金(円)</th><th></th></tr>\n<tr><td>⑤</td><td>ゆっくり沖縄<br/>3日間</td><td>5日、19日<br/>26日 (土)</td><td>29000</td><td>・夕食は沖縄料理のバイキングです<br/>・レンタカーが無料です</td></tr>\n<tr><td>⑥</td><td>みんなで沖縄<br/>4日間</td><td>4日、18日<br/>25日(金)</td><td>48000</td><td>・ホテルには屋内プールがあります<br/>・レンタカーが無料です</td></tr></table>\n<br/><br/>\n(このほかにも、 お楽しみいただける旅行を多数ご用意しております。 )<br/><br/>\n・お申し込みは旅行社窓口、電話、メールで、 出発日の一週間前までにお願いします。<br/>\n・料金のお支払いは、銀行またはコンビニの場合、出発の5日前までにお願いします。<br/> ・旅行社で直接お支払いされる場合、 出発の三日間までにお願いします。<br/>\n・お申し込みのキャンセルには、キャンセル料がかかります。",
+        "text_plain": "XYZ旅行社2月の旅行(東京出発) 案内\n1. スキー旅行他\n旅行名出発日料金(円)\n1飛行機で行く北海道スキーの旅4日間4日、18日、25日 (金) 42000・温泉旅館に泊まります・スキー用具の貸出は有料です\n2新幹線で行く丸山スキー場4日間4日、18日25日 (金)28000・お泊まりは温泉旅館ですスキー用具が無料で借りられます\n3パス旅行花見山スキー場3日間4日、18日25日 (金)21000金曜日の夜出発。 ビジネスホテル利用・スキー用具が無料で借りられます\n4パス旅行河口湖スケートの日6日、20日27日 (日)9800・大型バスでの日帰り旅行・ホテルのランチと温泉が楽しめます。\n\n2. 沖縄旅行\n旅行名出発日料金(円)\n5ゆっくり沖縄3日間5日、19日26日 (土)29000・夕食は沖縄料理のバイキングです・レンタカーが無料です\n6みんなで沖縄4日間4日、18日25日(金)48000・ホテルには屋内プールがあります・レンタカーが無料です\n\n(このほかにも、 お楽しみいただける旅行を多数ご用意しております。 )\n・お申し込みは旅行社窓口、電話、メールで、 出発日の一週間前までにお願いします。\n・料金のお支払いは、銀行またはコンビニの場合、出発の5日前までにお願いします。 ・旅行社で直接お支払いされる場合、 出発の三日間までにお願いします。\n・お申し込みのキャンセルには、キャンセル料がかかります。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "2月18日"
+        },
+        {
+          "id": 2,
+          "text": "2月20日"
+        },
+        {
+          "id": 3,
+          "text": "2月22日"
+        },
+        {
+          "id": 4,
+          "text": "2月25日"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 4,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n3_201107_p4_q01",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m1",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番<img src=\"image/201107N31.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201107N31.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "アイウ"
+        },
+        {
+          "id": 2,
+          "text": "アウエ"
+        },
+        {
+          "id": 3,
+          "text": "アウオ"
+        },
+        {
+          "id": 4,
+          "text": "アエオ"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の人と女の人がメモを見ながら、話しています。男の人は何を注文しますか。 \nM : 必要な文房具書き出してみたんですけど、見ってもらえますか。 F:うん。ええと、のりとボールペン。あっ、ボールペンはいいわ。もう私のほうで注文して今日届くことになってるから。 \nM:はい。 F:それから、ノートと封筒。あれ、封筒はまだ結構残ってたようだけど。 M:まだあるんですが、今日午後大量に使うので、注文しといたほうがいいと思ったんですけど。 \nF:じゃあ、必要ね。それから、ページわる、毎月届14てもらってるが、さくでいいのよ。 M:はい。 F:じゃ、これで注文よろしくね。 M:はい、わかりました。 男の人は何を注文しますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q02",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m1",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "赤ちゃんのふく"
+        },
+        {
+          "id": 2,
+          "text": "赤ちゃんのおもちゃ"
+        },
+        {
+          "id": 3,
+          "text": "友だちのふく"
+        },
+        {
+          "id": 4,
+          "text": "友だちのバッグ"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の人と母親が話しています。女の人は友だちに何をプレゼントしますか。 F1 :お母さん、友だちに赤ちゃんが生まれたんだけど。お祝い何がいいと思う。 \nF2 :そうね。よく送るのは着るものとか、おもちゃだけどね。 F1 :そうだよね。私も服がいいなあって思うんだけど、ただみんな赤ちゃんの服やおもちゃをあげるでしょ?だから、友だちに使ってもらえるものをあげるのもいいんじゃない。 \nF1 :ええ、服とか? P2:服もいいけど、赤ちゃんが生まれると着替えとかタオルとか。いろいろも持ち歩くことが多くなるでしょう。だから、たくさん入るバックなんかどう?あなたが生まれるときもらってうれしかったわ。 \nF1:そうか、じゃあ、私もそうしよう。女の人は友だちに何をプレゼントしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q03",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m1",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "友だちにれんらくする"
+        },
+        {
+          "id": 2,
+          "text": "レストランをよやくする"
+        },
+        {
+          "id": 3,
+          "text": "旅行の計画を立てる"
+        },
+        {
+          "id": 4,
+          "text": "ひこうきをよやくする"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 友だちから留守番電話にメッセージが入っていました。このメッセージを開いた後、まず何をしますか。 \nF:もしもし、雅子です。急なんだけど、明日の夜ご飯一緒にどう?駅の近くにおいしいお店を見つけたから、そこで。そのお店結構込むから予約したいし、\n来られるかどうか、なるべく早く教えてくれる?できたらご飯食べながら今度一緒に行く旅行の計画立てない?\n飛行機の予約は早いほうがいいしね。じゃね このメッセージを聞いた後、まず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q04",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m1",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "映画を見る"
+        },
+        {
+          "id": 2,
+          "text": "にもつを出す"
+        },
+        {
+          "id": 3,
+          "text": "本屋に行く"
+        },
+        {
+          "id": 4,
+          "text": "ご飯を食べる"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 母親と息子が話しています。息子はこの後、まず何をしますか。 F:あっ、太郎、今から出かけるの? M:うん。駅前の映画館で友だちと映画見てくる。 \nF:あ、そう。それなら駅前の郵便局によってこの荷物出しててくれない? M:え?ちょっと本屋に寄ろうと思ってたのになあ。まあ、映画のあとにするか。じゃあ、出してきてあげるよ。 \nF:ありがとう。急ぎだから、映画の前に行ってね。はい、お金。 M:え?こんなにかかるの? F:余った分はご飯代にでも使いなさい。 M:やった! 息子はこの後まず何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q05",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m1",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "かさを用意する"
+        },
+        {
+          "id": 2,
+          "text": "リビングのエアコンをけす"
+        },
+        {
+          "id": 3,
+          "text": "台所の電気をけす"
+        },
+        {
+          "id": 4,
+          "text": "台所のまどを閉める"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: うちの玄関で男の留学生とホストファミリーのお母さんが話しています。留学生はこれから何をしますか。 男:雨降りそうですね。傘を持ってたほうがいいですか。 \n女:今日は天気がよくなるっていってたから、大丈夫よ。 男:はい。 女:あれ、リーピングのエアコンが消したよね。 男:ええ、消してありました。 \n女:ああ、そう。あっ、いけない。台所の電気つけたままだった。ごめんね、ちょっと消してきてくれる。 男:はい。 女:台所の小さい窓は開いてるけど、閉めなくていいわよ。 \n男:分かりました。 留学生はこれから何をしますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q06",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m1",
+      "order": 6,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "アンケートをとる"
+        },
+        {
+          "id": 2,
+          "text": "行く場所をさがす"
+        },
+        {
+          "id": 3,
+          "text": "何をするか決める"
+        },
+        {
+          "id": 4,
+          "text": "食事する店を決める"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で男の人と女の人が話しています。女の人はこれから、まず何をしますか。 男:鈴木さん、今年の新入社員歓迎会のことなんだけとね、今年は週末に日帰りでどこかに行くのはどうだろう。 \n女:日帰り旅行ですか。いいかもしれませんね。 男:じゃ、今年はそういうことで準備してくれる?まずはどこへ行きたいか皆に聞いてみて。 \n女:そうですね、アンケートでもとりましょうか。 男:あっ、いや、やっぱりそんな時間もないし、鈴木さんがよさそうな場所を決めてください。インターネットとかで探してくれる? \n女:はい。 男:で、そこで何をするかだなあ、食事しただけで終わるのはちょっとなあ 女:そうですね。 男:まあ、それは場所が決まってから考えよう。べたら教えてくれる?\n女:分かりました。 女の人はこれから、まず何をしますか"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q07",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m2",
+      "order": 7,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "来週の月曜日"
+        },
+        {
+          "id": 2,
+          "text": "来週の火曜日"
+        },
+        {
+          "id": 3,
+          "text": "来週の水曜日"
+        },
+        {
+          "id": 4,
+          "text": "週の木曜日"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社で女の人と男の人が話しています。二人はいつ相談しますか。 女:あのう、新しい商品について相談したいんですが。いつにしましょうか。 \n男:ああ、そうですね。 女:今日が金曜日でしょ?今日はもう余り時間がないから、じゃあ、来週の月曜日はどうですか。\n男:ああ、来週の月曜日と火曜日は出張なんです。木曜日なら時間とれますけど。 女:そう、木曜日は私がちょっと忙しいんで、あのう、出張から帰った次の日って忙しいですか? \n男:うーん、あっ、はい、大丈夫です。じゃあ、その日にしましょう。午後時間あけときます。 二人はいつ相談しますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q08",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m2",
+      "order": 8,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "いろいろな国の料理が作れるから"
+        },
+        {
+          "id": 2,
+          "text": "へいじつに教室があるから"
+        },
+        {
+          "id": 3,
+          "text": "一人で作れるから"
+        },
+        {
+          "id": 4,
+          "text": "料金が安いから"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の人と男の人が料理教室について話しています。女の人はどうしてこの教室に興味を持ちましたか。 女:佐藤さん、料理教室に行ってるそうですね。楽しいですか?\n男:ええ、いろんな国の料理を作るんですよ。 女:ええ、面白そう。私、日本料理は習ったことがあるので、ほかの国の料理を作ってみたいと思っていたんです。\nあのう、その教室はいつやってるんですか。 男:月に一回、最初の土曜日の午後です。先生の話を聞いたあと、小さなグループに分かれて料理を作ります。 \n女:そうですか。 男:料金はちょっと高いんですが、人気があるんですよ。あのう、よかったら、連絡先を教えましょうか。 \n女:ああ、ありがとうございます。 女の人はどうしてこの教室に興味を持ちましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q09",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m2",
+      "order": 9,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "朝早い仕事だったから"
+        },
+        {
+          "id": 2,
+          "text": "時給が安かったから"
+        },
+        {
+          "id": 3,
+          "text": "物を作る仕事がしたかったから"
+        },
+        {
+          "id": 4,
+          "text": "ほかの仕事も経験したかったから"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の学生と男の学生が話しています、男の学生はどうしてアルバイトを変えましたか。 女:今からアルバイト? 男:うん、実は、今日からコンビニでアルバイトすることにしたんだ。\n女:え、自動車工場のアルバイトは?朝早くからだったし、大変だったの? 男:いや、早起きは平気なんだ、それに、時給もまあまあよかったし。 \n女:じゃあ、何で? 男:うーん、物を作る仕事も楽しかったけど、学生のうちにいろいろな仕事をやってみたくてね。 女:そうか、がんばって。 男の学生はどうしてアルバイトを変えましたか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q10",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m2",
+      "order": 10,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "インターネットを使うこと"
+        },
+        {
+          "id": 2,
+          "text": "メールをすること"
+        },
+        {
+          "id": 3,
+          "text": "プリンターを使うこと"
+        },
+        {
+          "id": 4,
+          "text": "DVDを見ること"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 図書館で、男の学生と係りの人が話しています。図書館のパソコンコーナーで何をしてはいけませんか。 男:すみません、パソコンを使いたいんですが。 \n 女:はい、どうぞ。 男:あのう、インターネットは使えますか。 女:ええ、利用できます。でも、メールはご遠慮ください。 男:わかりました。後、プリンタは? \n 女:あっ、プリンタはお使えになれますが、有料です。 男:あっ、そうですか。それから、DVDは見られますか?\n女:はい、大丈夫ですよ。 図書館のパソコンコーナーで何をしてはいけませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q11",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m2",
+      "order": 11,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "もうしこみのしめきりがすぎたから"
+        },
+        {
+          "id": 2,
+          "text": "2回目のさんかだから"
+        },
+        {
+          "id": 3,
+          "text": "1か月後に帰国するから"
+        },
+        {
+          "id": 4,
+          "text": "来日して半年以上になるから"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 大学で、男の留学生が係りの人にホームステイについて聞いています。男の留学生はどうして、ホームステイに参加で きませんか。 \n男:すみません、このホームステイに申し込みをしたいんですが、締め切り、まだですよね。 女:はい、まだ間に合いますよ。参加は初めてですか。 \n男:いいえ、二回目です。二回目でも大丈夫ですか。 女:はい、大丈夫です、えー、日本に来て、どのぐらいになりますか。 \n男:十ヶ月を過ぎたところです。後、一ヶ月で帰国する予定です。 女:そうですか。うーん、実は、このホームステイは来日してから半年以内の留学生しか申し込みができないことになっているんですよ。 男:えっ、そんなんですか。 男の留学生はどうして、ホームステイに参加できませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q12",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m2",
+      "order": 12,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "新しい店ではたらけること"
+        },
+        {
+          "id": 2,
+          "text": "車を使って仕事ができること"
+        },
+        {
+          "id": 3,
+          "text": "しょうひんがたくさん売れること"
+        },
+        {
+          "id": 4,
+          "text": "村の人がよろこんでくれること"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: テレビで男の人が自分の仕事について話しています。男の人は何かりいいとしていますか。\n私は新しく町にできたスーパーの社員です。でも、店の中では、働いていません。毎日、車で、新鮮な肉や魚など、店の商品を遠くの村まで売りにいっています。\n一日に、五つぐらいの村に行きます。お客さんは多い日も、少ない日もありますが、私の車が来るのを楽しみに待っていてくださいます。\n皆さんに喜んでもらえるのがやっぱり私には一番うれしいです。 男の人は何がうれしいと言っていますか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q13",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m3",
+      "order": 13,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 留守番電話のメッセージを聞いています。\nもしもし、田中ですけど、あのう、明日映画に行くことになってたよね。でも、急に出張が入っちゃって、それで、悪いんだけど、来週にしてもらってもいいかな。\n僕から誘ったのに、ごめん。映画の後、食事ご馳走するから、じゃ、また電話するよ。ほんと、ごめんね。 田中さんが一番言いたいことはなんですか。 1 出張に行くこと。 2 映画に行く日を変えてほしいこと。 3 食事をご馳走すること。 4 また電話すること。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q14",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m3",
+      "order": 14,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 男の学生と女の学生が話しています。 男:今度の日曜日、みんなで海に行こうって話があるんだけど 女:海?いいね。楽しそう。 \n男:うん。海で花火もするよ。とりに来られたり 女:面白そう。でも、今度の日曜日だよね。月曜にテストがあるんだ。テストがなかったら行きたいんだけど。 \n男:土曜日に頑張ったら大丈夫だよ。 女:うーん、苦手な科目だから、一日じゃきついかも。また今度誘って。 女の学生は日曜日に海へ行くことについてどう思っていますか。 \n1 楽しそうだから、行くつもりだ。 2 楽しそうだが、行かない。 3 興味がないから、行かない。1 4 興味はないが、行くつもりだ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q15",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m3",
+      "order": 15,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        },
+        {
+          "id": 4,
+          "text": ""
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 女の人が男の人に旅行の感想を聞いています。\n女:週末、旅行に行ってきたんだって? 男:両親を温泉に連れて行ったんだ。桜のきれいな季節だしね。 女:偉いね。ご両親も喜んだでしょう。 \n男:うん。でも、向こうはもう暖かくて、桜はほとんど終わってたし、休日だから、渋滞してて。 女:そっか。男:温泉に入れば、疲れが取れると思ってたんだけど、僕はずっと運転だったからね。 女:うーん、大変だったね。 男: でもまあ、両親は久しぶりにゆっくりできてよかったって言ってくれたから。 女:じゃあ、それが一番じゃない。 男:まあね。 男の人は旅行についてどう思っていま了か。1 桜がきれいでよかった。2 温泉で疲れが取れてよかった。 3 両親が疲れたので、よくなかった。4 両親が満足してよかった。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q16",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m4",
+      "order": 16,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番<img src=\"image/201107N32.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201107N32.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 先輩が忙しそうなので、手伝いたいです。先輩になんと言いますか。 1 あのう、手伝ってくれませんか。2 あのう、手伝いましょうか。 3 あのう、手伝いませんか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q17",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m4",
+      "order": 17,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番<img src=\"image/201107N33.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201107N33.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 試験に合格したので、先生に伝えたいです。先生に何といいますか。 1 今回はおめでとうございます。 2 今度合格なさいました。 3 おかげさまで、試験に受かりました。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q18",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m4",
+      "order": 18,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番<img src=\"image/201107N34.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201107N34.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 友たちと食事をしています。醤油を使いたいです、友たちになんと言いますか。 1 醤油、とろうか。\n2 醤油、とってくれない? 3 醤油、とってもいいよ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q19",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m4",
+      "order": 19,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番<img src=\"image/201107N35.png\"/>",
+      "target_word": null,
+      "images": [
+        "image/201107N35.png"
+      ],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 3,
+      "explanation": {
+        "transcript_text": "Tham khảo: 会社でお客さんを部屋に案内しました。なんと言いますか。 1 どうぞおかけください。2 座らせていただきます。 3 席をお取りしましょうか。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q20",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m5",
+      "order": 20,
+      "source_num": 1,
+      "prompt_text": "1番",
+      "prompt_html": "1番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: リンさん、明日のアルバイト3時に来てほしいんですが。 1 いつでも来てください。 2 都合はどうですか。 3 はい、大丈夫です。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q21",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m5",
+      "order": 21,
+      "source_num": 2,
+      "prompt_text": "2番",
+      "prompt_html": "2番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 田中さん、明日の旅行は8時出発ですよ。遅れないようにね1 気をつけます。 2 そうしてください。\n3 よく気が付きます。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q22",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m5",
+      "order": 22,
+      "source_num": 3,
+      "prompt_text": "3番",
+      "prompt_html": "3番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: あれ、雨ですか?そんなに濡れちゃって。 1 じゃあ、傘はいりませんね。 2 いつ降るんでしょう。 3 急に降ってきたんです。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q23",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m5",
+      "order": 23,
+      "source_num": 4,
+      "prompt_text": "4番",
+      "prompt_html": "4番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 暑いので、ちょっと窓を開けてもよろしいでしょうか。 1 じゃあ、閉めましょう。 2 ええ、かまいませんよ。3 いいえ、どういたしまして。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q24",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m5",
+      "order": 24,
+      "source_num": 5,
+      "prompt_text": "5番",
+      "prompt_html": "5番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: お客さま、こちらで召し上がりますか、お持ち帰りになりますか。 1 はい、大丈夫です。 2 ここで食べます。3 いいえ、持ちますよ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q25",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m5",
+      "order": 25,
+      "source_num": 6,
+      "prompt_text": "6番",
+      "prompt_html": "6番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: バス、なかなか来ないですね 。 1 道が込んでるんでしょうか。2 バスにしてよかったですね。\n3 ずいぶんはやそうですね。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q26",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m5",
+      "order": 26,
+      "source_num": 7,
+      "prompt_text": "7番",
+      "prompt_html": "7番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: あの映画、もうやってないんだって。 1 じゃ、明日見に行こうよ。2 うん、まだやってないみたい。 3 えっ、終わっちゃったんだ。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    },
+    {
+      "id": "n3_201107_p4_q27",
+      "level": "N3",
+      "exam_id": "201107",
+      "mondai_id": "listening_m5",
+      "order": 27,
+      "source_num": 8,
+      "prompt_text": "8番",
+      "prompt_html": "8番",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": ""
+        },
+        {
+          "id": 2,
+          "text": ""
+        },
+        {
+          "id": 3,
+          "text": ""
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: このプリント、クラスのみんなに配っといてもらえますか。 1 あっ、とってあります。 2 はい、やっておきます。\n3 すぐもらえると思います。"
+      },
+      "media": {
+        "audio_url": "https://drive.google.com/file/d/1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6/preview",
+        "audio_drive_id": "1bY3Fe2ydnchJwCwEWhX1GF2mQ7Gha2A6"
+      }
+    }
+  ]
+}

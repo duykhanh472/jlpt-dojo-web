@@ -1,0 +1,2594 @@
+{
+  "level": "N1",
+  "exam_id": "201207",
+  "year": 2012,
+  "month": 7,
+  "title": "Đề thi JLPT N1 07/2012",
+  "total_questions": 70,
+  "questions": [
+    {
+      "id": "n1_201207_p1_q01",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m1",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1. 珍しいイベントがあると聞いて、広場に群衆が押し寄せた。",
+      "prompt_html": "1. 珍しいイベントがあると聞いて、広場に<u>群衆</u>が押し寄せた。",
+      "target_word": "群衆",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "かんしゅ"
+        },
+        {
+          "id": 2,
+          "text": "かんしゅう"
+        },
+        {
+          "id": 3,
+          "text": "ぐんしゅ"
+        },
+        {
+          "id": 4,
+          "text": "ぐんしゅう"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q02",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m1",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2. これまでの学説を覆すような新事実が発見された。",
+      "prompt_html": "2. これまでの学説を<u>覆す</u>ような新事実が発見された。",
+      "target_word": "覆す",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ひるがえす"
+        },
+        {
+          "id": 2,
+          "text": "くつがえす"
+        },
+        {
+          "id": 3,
+          "text": "まどわす"
+        },
+        {
+          "id": 4,
+          "text": "ゆるがす"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q03",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m1",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3. この文書には、当時の生活の様子が克明に記録されている。",
+      "prompt_html": "3. この文書には、当時の生活の様子が<u>克明</u>に記録されている。",
+      "target_word": "克明",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "きょくめい"
+        },
+        {
+          "id": 2,
+          "text": "きょうめい"
+        },
+        {
+          "id": 3,
+          "text": "こくめい"
+        },
+        {
+          "id": 4,
+          "text": "こうめい"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q04",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m1",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4. 窓を開けると、心地よい風が入ってきた。",
+      "prompt_html": "4. 窓を開けると、<u>心地よい</u>風が入ってきた。",
+      "target_word": "心地よい",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "こころちよい"
+        },
+        {
+          "id": 2,
+          "text": "こころじよい"
+        },
+        {
+          "id": 3,
+          "text": "ここちよい"
+        },
+        {
+          "id": 4,
+          "text": "ここじよい"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q05",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m1",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5. 新社長は、これまでの経営方針を踏襲すると述べた。",
+      "prompt_html": "5. 新社長は、これまでの経営方針を<u>踏襲</u>すると述べた。",
+      "target_word": "踏襲",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "とうしょう"
+        },
+        {
+          "id": 2,
+          "text": "とうしゅう"
+        },
+        {
+          "id": 3,
+          "text": "としょう"
+        },
+        {
+          "id": 4,
+          "text": "としゅう"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q06",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m1",
+      "order": 6,
+      "source_num": 6,
+      "prompt_text": "6. 新しい政権には、医療制度の改革が期待されている。",
+      "prompt_html": "6. 新しい政権には、医療制度の<u>改革</u>が期待されている。",
+      "target_word": "改革",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "かいかく"
+        },
+        {
+          "id": 2,
+          "text": "かいこく"
+        },
+        {
+          "id": 3,
+          "text": "かいがく"
+        },
+        {
+          "id": 4,
+          "text": "かいごく"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q07",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m2",
+      "order": 7,
+      "source_num": 7,
+      "prompt_text": "7. この本は内容が難しすぎて、初心者には( )が高いと思う。",
+      "prompt_html": "7. この本は内容が難しすぎて、初心者には（ ）が高いと思う。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "リミット"
+        },
+        {
+          "id": 2,
+          "text": "ブロック"
+        },
+        {
+          "id": 3,
+          "text": "ノルマ"
+        },
+        {
+          "id": 4,
+          "text": "ハードル"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q08",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m2",
+      "order": 8,
+      "source_num": 8,
+      "prompt_text": "8 プランの( )はすでに固まっています。",
+      "prompt_html": "8 プランの（ ）はすでに固まっています。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "大筋"
+        },
+        {
+          "id": 2,
+          "text": "大幅"
+        },
+        {
+          "id": 3,
+          "text": "大口"
+        },
+        {
+          "id": 4,
+          "text": "大台"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q09",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m2",
+      "order": 9,
+      "source_num": 9,
+      "prompt_text": "9. 本書の改訂( )は、9月上旬に発売の予定です。",
+      "prompt_html": "9. 本書の改訂（ ）は、９月上旬に発売の予定です。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "刷"
+        },
+        {
+          "id": 2,
+          "text": "刊"
+        },
+        {
+          "id": 3,
+          "text": "誌"
+        },
+        {
+          "id": 4,
+          "text": "版"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q10",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m2",
+      "order": 10,
+      "source_num": 10,
+      "prompt_text": "10. システムトラブルの原因を徹底的に( )し、再発防止に取り組みたい。",
+      "prompt_html": "10. システムトラブルの原因を徹底的に（ ）し、再発防止に取り組みたい。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "究明"
+        },
+        {
+          "id": 2,
+          "text": "釈明"
+        },
+        {
+          "id": 3,
+          "text": "察知"
+        },
+        {
+          "id": 4,
+          "text": "探知"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q11",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m2",
+      "order": 11,
+      "source_num": 11,
+      "prompt_text": "11. カタカナの「ソ」と「リ」は( )ので、名前を書くときは気をつけてください。",
+      "prompt_html": "11. カタカナの「ソ」と「リ」は（ ）ので、名前を書くときは気をつけてください。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "悩ましい"
+        },
+        {
+          "id": 2,
+          "text": "疑わしい"
+        },
+        {
+          "id": 3,
+          "text": "まぎらわしい"
+        },
+        {
+          "id": 4,
+          "text": "わずらわしい"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q12",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m2",
+      "order": 12,
+      "source_num": 12,
+      "prompt_text": "12. この業者は魚を缶詰に( )し、それを海外に輸出している。",
+      "prompt_html": "12. この業者は魚を缶詰に（ ）し、それを海外に輸出している。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "変換"
+        },
+        {
+          "id": 2,
+          "text": "転換"
+        },
+        {
+          "id": 3,
+          "text": "細工"
+        },
+        {
+          "id": 4,
+          "text": "加工"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q13",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m2",
+      "order": 13,
+      "source_num": 13,
+      "prompt_text": "13. 市役所のロビーで、アマチュア写真家による写真展が( )います。",
+      "prompt_html": "13. 市役所のロビーで、アマチュア写真家による写真展が（ ）います。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "施されて"
+        },
+        {
+          "id": 2,
+          "text": "催されて"
+        },
+        {
+          "id": 3,
+          "text": "設けられて"
+        },
+        {
+          "id": 4,
+          "text": "挙げられて"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q14",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m3",
+      "order": 14,
+      "source_num": 14,
+      "prompt_text": "14. 山田先生に触発されて、画家の道を志しました。",
+      "prompt_html": "14. 山田先生に<u>触発</u>されて、画家の道を志しました。",
+      "target_word": "触発",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "指導を受けて"
+        },
+        {
+          "id": 2,
+          "text": "刺激を受けて"
+        },
+        {
+          "id": 3,
+          "text": "援助を受けて"
+        },
+        {
+          "id": 4,
+          "text": "評価を受けて"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q15",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m3",
+      "order": 15,
+      "source_num": 15,
+      "prompt_text": "15. 試合後のインタビューで、選手たちはすがすがしい表情で質問に答えていた。",
+      "prompt_html": "15. 試合後のインタビューで、選手たちは<u>すがすがしい</u>表情で質問に答えていた。",
+      "target_word": "すがすがしい",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ほっとした"
+        },
+        {
+          "id": 2,
+          "text": "興奮した"
+        },
+        {
+          "id": 3,
+          "text": "さわやかな"
+        },
+        {
+          "id": 4,
+          "text": "真剣な"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q16",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m3",
+      "order": 16,
+      "source_num": 16,
+      "prompt_text": "16. この部屋にある家具は、どれも簡素なデザインのものだった。",
+      "prompt_html": "16. この部屋にある家具は、どれも<u>簡素な</u>デザインのものだった。",
+      "target_word": "簡素な",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "クールな"
+        },
+        {
+          "id": 2,
+          "text": "モダンな"
+        },
+        {
+          "id": 3,
+          "text": "ユニークな"
+        },
+        {
+          "id": 4,
+          "text": "シンプルな"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q17",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m3",
+      "order": 17,
+      "source_num": 17,
+      "prompt_text": "17 彼の誕生日パーティーの準備を、友人数人とひそかに進めている。",
+      "prompt_html": "17 彼の誕生日パーティーの準備を、友人数人と<u>ひそかに</u>進めている。",
+      "target_word": "ひそかに",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "こっそり"
+        },
+        {
+          "id": 2,
+          "text": "張り切って"
+        },
+        {
+          "id": 3,
+          "text": "のんびり"
+        },
+        {
+          "id": 4,
+          "text": "急いで"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q18",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m3",
+      "order": 18,
+      "source_num": 18,
+      "prompt_text": "18. 高橋選手は今年の大会への参加を断念したらしい。",
+      "prompt_html": "18. 高橋選手は今年の大会への参加を<u>断念した</u>らしい。",
+      "target_word": "断念した",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "きめた"
+        },
+        {
+          "id": 2,
+          "text": "あきらめた"
+        },
+        {
+          "id": 3,
+          "text": "ことわった"
+        },
+        {
+          "id": 4,
+          "text": "のぞんだ"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q19",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m3",
+      "order": 19,
+      "source_num": 19,
+      "prompt_text": "19. 努力をすればおのずと結果に表れてくる。",
+      "prompt_html": "19. 努力をすれば<u>おのずと</u>結果に表れてくる。",
+      "target_word": "おのずと",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "だんだん"
+        },
+        {
+          "id": 2,
+          "text": "はっきり"
+        },
+        {
+          "id": 3,
+          "text": "自然に"
+        },
+        {
+          "id": 4,
+          "text": "絶対に"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q20",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m4",
+      "order": 20,
+      "source_num": 20,
+      "prompt_text": "20.  免除",
+      "prompt_html": "20.  免除",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "会費を2年間滞納すると、自動的に会から免除されます。"
+        },
+        {
+          "id": 2,
+          "text": "3年後にもう一度試験を受けないと、この資格は免除されます。"
+        },
+        {
+          "id": 3,
+          "text": "入学試験の成績優秀者は、入学金が免除になります。"
+        },
+        {
+          "id": 4,
+          "text": "うがいをすれば、風邪の免除になります。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q21",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m4",
+      "order": 21,
+      "source_num": 21,
+      "prompt_text": "21. ブランク",
+      "prompt_html": "21. ブランク",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "2年のブランクがあり心配だったが、先月から職場に復帰した。"
+        },
+        {
+          "id": 2,
+          "text": "15分ほどブランクにしませんか。みんな疲れたようだし。"
+        },
+        {
+          "id": 3,
+          "text": "プレゼンの最中は緊張しちゃって、頭がブランクだったよ。"
+        },
+        {
+          "id": 4,
+          "text": "大事なデータをブランクしてしまった。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q22",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m4",
+      "order": 22,
+      "source_num": 22,
+      "prompt_text": "22. 怠る",
+      "prompt_html": "22. 怠る",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "昨日、会社を怠って映画を見に行ってしまった。"
+        },
+        {
+          "id": 2,
+          "text": "忙しいときは料理を怠って、買ってきた弁当で済ますこともある。"
+        },
+        {
+          "id": 3,
+          "text": "彼はどんな苦労も怠らずに、いつも積極的に仕事に取り組んでいる。"
+        },
+        {
+          "id": 4,
+          "text": "成功を勝ち取るためには、日々の努力を怠ってはいけない。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q23",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m4",
+      "order": 23,
+      "source_num": 23,
+      "prompt_text": "23. 見込み",
+      "prompt_html": "23. 見込み",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "今日はこれから取引先に打ち合わせに行く見込みです。"
+        },
+        {
+          "id": 2,
+          "text": "周囲の見込みに応えて、すばらしい仕事を成し遂げた。"
+        },
+        {
+          "id": 3,
+          "text": "田中さんは、来週には退院の見込みです。"
+        },
+        {
+          "id": 4,
+          "text": "見込みもしないところで昔の友人に会った。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q24",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m4",
+      "order": 24,
+      "source_num": 24,
+      "prompt_text": "24. 満たない",
+      "prompt_html": "24. 満たない",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "私が生まれたのは、人口500人に満たない小さな村です。"
+        },
+        {
+          "id": 2,
+          "text": "会議資料が3人分満たないから、コピーしてきて。"
+        },
+        {
+          "id": 3,
+          "text": "どうがんばっても、英語力では田中さんに満たない。"
+        },
+        {
+          "id": 4,
+          "text": "当店のサービスについて何か満たない点があればご記入ください。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q25",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "vocab_m4",
+      "order": 25,
+      "source_num": 25,
+      "prompt_text": "25. 有数",
+      "prompt_html": "25. 有数",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "この商品は有数ですので、売り切れの場合もございます。"
+        },
+        {
+          "id": 2,
+          "text": "この国は世界でも有数の小麦生産国だ。"
+        },
+        {
+          "id": 3,
+          "text": "会議で反対意見を述べた人は有数のみだった。"
+        },
+        {
+          "id": 4,
+          "text": "いくつもの案の比較、検討し、その中から有数の案を選んだ。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q26",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "grammar_m5",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 40代( )後半となり、わたしもとうとう中高年の仲間入りだ。",
+      "prompt_html": "26. 40代（ ）後半となり、わたしもとうとう中高年の仲間入りだ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "を"
+        },
+        {
+          "id": 2,
+          "text": "へ"
+        },
+        {
+          "id": 3,
+          "text": "も"
+        },
+        {
+          "id": 4,
+          "text": "まで"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q27",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "grammar_m5",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. 昔から「毒も( )薬になる」と言われている。",
+      "prompt_html": "27. 昔から「毒も（ ）薬になる」と言われている。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "使うとなると"
+        },
+        {
+          "id": 2,
+          "text": "使おうものなら"
+        },
+        {
+          "id": 3,
+          "text": "使わんばかりに"
+        },
+        {
+          "id": 4,
+          "text": "使いようによっては"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q28",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "grammar_m5",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. 映画『ブラック』は評判通りの面白さで、特に、主人公が( )ざる敵におびえる場面は圧巻だった。",
+      "prompt_html": "28. 映画『ブラック』は評判通りの面白さで、特に、主人公が（ ）ざる敵におびえる場面は圧巻だった。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "見て"
+        },
+        {
+          "id": 2,
+          "text": "見え"
+        },
+        {
+          "id": 3,
+          "text": "見る"
+        },
+        {
+          "id": 4,
+          "text": "見える"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q29",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "grammar_m5",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 山田さんがこの絵をいくらで手に入れたのかはわからないが、有名画家の作品であることから考えても、安くない値段で買ったことは( )間違いない。",
+      "prompt_html": "29. 山田さんがこの絵をいくらで手に入れたのかはわからないが、有名画家の作品であることから考えても、安くない値段で買ったことは（ ）間違いない。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "まず"
+        },
+        {
+          "id": 2,
+          "text": "よく"
+        },
+        {
+          "id": 3,
+          "text": "かりに"
+        },
+        {
+          "id": 4,
+          "text": "なかなか"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q30",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "grammar_m5",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30. お客様、ご希望のホテルが満室でしたので、他のホテルにご変更( )のですが......。よろしいでしょうか。",
+      "prompt_html": "30. お客様、ご希望のホテルが満室でしたので、他のホテルにご変更（ ）のですが……。よろしいでしょうか。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ねがいたい"
+        },
+        {
+          "id": 2,
+          "text": "なさりたい"
+        },
+        {
+          "id": 3,
+          "text": "くださりたい"
+        },
+        {
+          "id": 4,
+          "text": "になりたい"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q31",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "grammar_m5",
+      "order": 31,
+      "source_num": 31,
+      "prompt_text": "31. この祭りは長い伝統があるので、皆さんにはぜひこれからも( )。",
+      "prompt_html": "31. この祭りは長い伝統があるので、皆さんにはぜひこれからも（ ）。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "続けていくものです"
+        },
+        {
+          "id": 2,
+          "text": "続けていってほしいものです"
+        },
+        {
+          "id": 3,
+          "text": "続けていくことにしましょう"
+        },
+        {
+          "id": 4,
+          "text": "続けていくことでしょう"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q32",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "grammar_m5",
+      "order": 32,
+      "source_num": 32,
+      "prompt_text": "32. 商品ご使用後の返品対応は( )ので、ご了承ください。",
+      "prompt_html": "32. 商品ご使用後の返品対応は（ ）ので、ご了承ください。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "いたしかねます"
+        },
+        {
+          "id": 2,
+          "text": "いたしかねません"
+        },
+        {
+          "id": 3,
+          "text": "さしあげかねます"
+        },
+        {
+          "id": 4,
+          "text": "さしあげかねません"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q33",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "grammar_m5",
+      "order": 33,
+      "source_num": 33,
+      "prompt_text": "33. 他人の口座から不正に現金を( )、35歳の男が逮捕された。",
+      "prompt_html": "33. 他人の口座から不正に現金を（ ）、35歳の男が逮捕された。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "引き出したとするとして"
+        },
+        {
+          "id": 2,
+          "text": "引き出したとするのに対して"
+        },
+        {
+          "id": 3,
+          "text": "引き出そうとしたとして"
+        },
+        {
+          "id": 4,
+          "text": "引き出そうとしたのに対して"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q34",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "grammar_m5",
+      "order": 34,
+      "source_num": 34,
+      "prompt_text": "34. (本屋で)A「あ、この本、面白いよ。」B「どんな話?」  A「主人公と恋人が、親に無理やり( )話しなんだけど、すごくどきどきするんだ。」",
+      "prompt_html": "34. （本屋で）Ａ「あ、この本、面白いよ。」Ｂ「どんな話？」  Ａ「主人公と恋人が、親に無理やり（ ）話しなんだけど、すごくどきどきするんだ。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "別れそうになる"
+        },
+        {
+          "id": 2,
+          "text": "別れられそうになる"
+        },
+        {
+          "id": 3,
+          "text": "別れさせそうになる"
+        },
+        {
+          "id": 4,
+          "text": "別れさせられそうになる"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q35",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "grammar_m5",
+      "order": 35,
+      "source_num": 35,
+      "prompt_text": "35. 川村「石田さん、ギターがほしいって言っていましたよね。わたしの弟が使っていたギターがあるんですが、よければどうですか。」石田「いいんですか。」  川村「はい。弟に聞いたら、弾いてくれる方がいるなら、ぜひと言っていましたので、どうぞもらって( )。」",
+      "prompt_html": "35. 川村「石田さん、ギターがほしいって言っていましたよね。わたしの弟が使っていたギターがあるんですが、よければどうですか。」石田「いいんですか。」  川村「はい。弟に聞いたら、弾いてくれる方がいるなら、ぜひと言っていましたので、どうぞもらって（ ）。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "やりませんか"
+        },
+        {
+          "id": 2,
+          "text": "やってください"
+        },
+        {
+          "id": 3,
+          "text": "いただきませんか"
+        },
+        {
+          "id": 4,
+          "text": "いただいてください"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q36",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "grammar_m6",
+      "order": 36,
+      "source_num": 36,
+      "prompt_text": "36. ___ _★_ ___ ___ 良心は残っているはずだ。",
+      "prompt_html": "36. ___ ＿★＿ ___ ___ 良心は残っているはずだ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "どこかに"
+        },
+        {
+          "id": 2,
+          "text": "悪人で"
+        },
+        {
+          "id": 3,
+          "text": "あろうと"
+        },
+        {
+          "id": 4,
+          "text": "どんな"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: どんな 悪人で あろうとどこかに良心は残っているはずだ。"
+      },
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q37",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "grammar_m6",
+      "order": 37,
+      "source_num": 37,
+      "prompt_text": "37. インターネットの功罪といった議論があるが、インターネットはただの手段だ。その価値は ___ ___ _★_ ___ ものだと思う。",
+      "prompt_html": "37. インターネットの功罪といった議論があるが、インターネットはただの手段だ。その価値は ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ ものだと思う。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "人の使い方"
+        },
+        {
+          "id": 2,
+          "text": "使う"
+        },
+        {
+          "id": 3,
+          "text": "決まる"
+        },
+        {
+          "id": 4,
+          "text": "次第で"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: その価値は使う人の使い方 次第で 決まるものだと思う。"
+      },
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q38",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "grammar_m6",
+      "order": 38,
+      "source_num": 38,
+      "prompt_text": "38. たばこの値段が ___ ___ _★_ ___ ことだ。",
+      "prompt_html": "38. たばこの値段が ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ ことだ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "わたしにとっては"
+        },
+        {
+          "id": 2,
+          "text": "上がろうと下がろうと"
+        },
+        {
+          "id": 3,
+          "text": "どうでもいい"
+        },
+        {
+          "id": 4,
+          "text": "たばこを吸わない"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 上がろうと下がろうとたばこを吸わない わたしにとっては どうでもいいことだ"
+      },
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q39",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "grammar_m6",
+      "order": 39,
+      "source_num": 39,
+      "prompt_text": "39. A「見てみて。レストラン『夢』の無料券もらっちゃった。」B「いいなあ。ちょっと見せて。なんだ。デザート ___ ___ _★_ ___ じゃないか。」",
+      "prompt_html": "39. Ａ「見てみて。レストラン『夢』の無料券もらっちゃった。」Ｂ「いいなあ。ちょっと見せて。なんだ。デザート ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ じゃないか。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "が"
+        },
+        {
+          "id": 2,
+          "text": "だけ"
+        },
+        {
+          "id": 3,
+          "text": "いう"
+        },
+        {
+          "id": 4,
+          "text": "ただって"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: がただって いう だけ"
+      },
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q40",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "grammar_m6",
+      "order": 40,
+      "source_num": 40,
+      "prompt_text": "40. 1日午後4時ごろ、システムトラブルの影響により、一時メールサービスに障害が発生しました。お客様に ___ ___ _★_ ___ 願い申し上げます。",
+      "prompt_html": "40. 1日午後4時ごろ、システムトラブルの影響により、一時メールサービスに障害が発生しました。お客様に ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ 願い申し上げます。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "今後は再発防止に努めて参りますので"
+        },
+        {
+          "id": 2,
+          "text": "深くおわび申し上げますとともに"
+        },
+        {
+          "id": 3,
+          "text": "多大なご不使をおかけしましたことを"
+        },
+        {
+          "id": 4,
+          "text": "引き続き本サービスをご利用くださいますよう"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 多大なご不使をおかけしましたことを深くおわび申し上げますとともに 今後は再発防止に努めて参りますので 引き続き本サービスをご利用くださいますよう"
+      },
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q41",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "grammar_m7",
+      "order": 41,
+      "source_num": null,
+      "prompt_text": "【41】.",
+      "prompt_html": "【41】.",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "わが国では一般に、日本人が外国語を話せないのは、教育の技術が悪いからだと信じられている。はたしてし【41】。確かに教育にも問題があろう。しかし、たとえばつぎの四点を実行【42】、どんなに「会話」がうまくても、国際的な場所では傾聴 (注)されないだろう。 (1) 自分の考えを論理的に表現するし【43】。 (2) 遠慮せず議論に割りこむ【43】。 (3) 地の人とひと味違った発言をするし【43】。(4) 五分に一度は聴衆を笑わす【43】。この四点は、考えようによっては、外国語を話すよりも難しい。【44】 わが国では、語るには情をもってし、つねに控え目で、皆と同じことを行い、 まじめでふざけないことが評価され、美徳とされているからだ。こう考えてみると、日本人の外国語下手は、教育技術の問題というよりは、もっと深い文化の問題【45】と思うのである。<div style=\"text-align:right\"> (小林善彦 「なぜ下手か日本人の外国語』 1992)年 8月2)1日付朝日新聞タ刊による)</div> (注) 傾聴:　真剣に聞くこと。",
+        "text_plain": "わが国では一般に、日本人が外国語を話せないのは、教育の技術が悪いからだと信じられている。はたしてし【41】。確かに教育にも問題があろう。しかし、たとえばつぎの四点を実行【42】、どんなに「会話」がうまくても、国際的な場所では傾聴 (注)されないだろう。 (1) 自分の考えを論理的に表現するし【43】。 (2) 遠慮せず議論に割りこむ【43】。 (3) 地の人とひと味違った発言をするし【43】。(4) 五分に一度は聴衆を笑わす【43】。この四点は、考えようによっては、外国語を話すよりも難しい。【44】 わが国では、語るには情をもってし、つねに控え目で、皆と同じことを行い、 まじめでふざけないことが評価され、美徳とされているからだ。こう考えてみると、日本人の外国語下手は、教育技術の問題というよりは、もっと深い文化の問題【45】と思うのである。 (小林善彦 「なぜ下手か日本人の外国語』 1992)年 8月2)1日付朝日新聞タ刊による) (注) 傾聴: 真剣に聞くこと。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "そうであろう"
+        },
+        {
+          "id": 2,
+          "text": "何であろう"
+        },
+        {
+          "id": 3,
+          "text": "そうだろうか"
+        },
+        {
+          "id": 4,
+          "text": "何だろうか"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q42",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "grammar_m7",
+      "order": 42,
+      "source_num": null,
+      "prompt_text": "【42】",
+      "prompt_html": "【42】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "わが国では一般に、日本人が外国語を話せないのは、教育の技術が悪いからだと信じられている。はたしてし【41】。確かに教育にも問題があろう。しかし、たとえばつぎの四点を実行【42】、どんなに「会話」がうまくても、国際的な場所では傾聴 (注)されないだろう。 (1) 自分の考えを論理的に表現するし【43】。 (2) 遠慮せず議論に割りこむ【43】。 (3) 地の人とひと味違った発言をするし【43】。(4) 五分に一度は聴衆を笑わす【43】。この四点は、考えようによっては、外国語を話すよりも難しい。【44】 わが国では、語るには情をもってし、つねに控え目で、皆と同じことを行い、 まじめでふざけないことが評価され、美徳とされているからだ。こう考えてみると、日本人の外国語下手は、教育技術の問題というよりは、もっと深い文化の問題【45】と思うのである。<div style=\"text-align:right\"> (小林善彦 「なぜ下手か日本人の外国語』 1992)年 8月2)1日付朝日新聞タ刊による)</div> (注) 傾聴:　真剣に聞くこと。",
+        "text_plain": "わが国では一般に、日本人が外国語を話せないのは、教育の技術が悪いからだと信じられている。はたしてし【41】。確かに教育にも問題があろう。しかし、たとえばつぎの四点を実行【42】、どんなに「会話」がうまくても、国際的な場所では傾聴 (注)されないだろう。 (1) 自分の考えを論理的に表現するし【43】。 (2) 遠慮せず議論に割りこむ【43】。 (3) 地の人とひと味違った発言をするし【43】。(4) 五分に一度は聴衆を笑わす【43】。この四点は、考えようによっては、外国語を話すよりも難しい。【44】 わが国では、語るには情をもってし、つねに控え目で、皆と同じことを行い、 まじめでふざけないことが評価され、美徳とされているからだ。こう考えてみると、日本人の外国語下手は、教育技術の問題というよりは、もっと深い文化の問題【45】と思うのである。 (小林善彦 「なぜ下手か日本人の外国語』 1992)年 8月2)1日付朝日新聞タ刊による) (注) 傾聴: 真剣に聞くこと。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "すれば"
+        },
+        {
+          "id": 2,
+          "text": "しなければ"
+        },
+        {
+          "id": 3,
+          "text": "しても"
+        },
+        {
+          "id": 4,
+          "text": "しなくても"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q43",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "grammar_m7",
+      "order": 43,
+      "source_num": null,
+      "prompt_text": "【43】",
+      "prompt_html": "【43】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "わが国では一般に、日本人が外国語を話せないのは、教育の技術が悪いからだと信じられている。はたしてし【41】。確かに教育にも問題があろう。しかし、たとえばつぎの四点を実行【42】、どんなに「会話」がうまくても、国際的な場所では傾聴 (注)されないだろう。 (1) 自分の考えを論理的に表現するし【43】。 (2) 遠慮せず議論に割りこむ【43】。 (3) 地の人とひと味違った発言をするし【43】。(4) 五分に一度は聴衆を笑わす【43】。この四点は、考えようによっては、外国語を話すよりも難しい。【44】 わが国では、語るには情をもってし、つねに控え目で、皆と同じことを行い、 まじめでふざけないことが評価され、美徳とされているからだ。こう考えてみると、日本人の外国語下手は、教育技術の問題というよりは、もっと深い文化の問題【45】と思うのである。<div style=\"text-align:right\"> (小林善彦 「なぜ下手か日本人の外国語』 1992)年 8月2)1日付朝日新聞タ刊による)</div> (注) 傾聴:　真剣に聞くこと。",
+        "text_plain": "わが国では一般に、日本人が外国語を話せないのは、教育の技術が悪いからだと信じられている。はたしてし【41】。確かに教育にも問題があろう。しかし、たとえばつぎの四点を実行【42】、どんなに「会話」がうまくても、国際的な場所では傾聴 (注)されないだろう。 (1) 自分の考えを論理的に表現するし【43】。 (2) 遠慮せず議論に割りこむ【43】。 (3) 地の人とひと味違った発言をするし【43】。(4) 五分に一度は聴衆を笑わす【43】。この四点は、考えようによっては、外国語を話すよりも難しい。【44】 わが国では、語るには情をもってし、つねに控え目で、皆と同じことを行い、 まじめでふざけないことが評価され、美徳とされているからだ。こう考えてみると、日本人の外国語下手は、教育技術の問題というよりは、もっと深い文化の問題【45】と思うのである。 (小林善彦 「なぜ下手か日本人の外国語』 1992)年 8月2)1日付朝日新聞タ刊による) (注) 傾聴: 真剣に聞くこと。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "のだ"
+        },
+        {
+          "id": 2,
+          "text": "点"
+        },
+        {
+          "id": 3,
+          "text": "こと"
+        },
+        {
+          "id": 4,
+          "text": "ところ"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q44",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "grammar_m7",
+      "order": 44,
+      "source_num": null,
+      "prompt_text": "【44】",
+      "prompt_html": "【44】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "わが国では一般に、日本人が外国語を話せないのは、教育の技術が悪いからだと信じられている。はたしてし【41】。確かに教育にも問題があろう。しかし、たとえばつぎの四点を実行【42】、どんなに「会話」がうまくても、国際的な場所では傾聴 (注)されないだろう。 (1) 自分の考えを論理的に表現するし【43】。 (2) 遠慮せず議論に割りこむ【43】。 (3) 地の人とひと味違った発言をするし【43】。(4) 五分に一度は聴衆を笑わす【43】。この四点は、考えようによっては、外国語を話すよりも難しい。【44】 わが国では、語るには情をもってし、つねに控え目で、皆と同じことを行い、 まじめでふざけないことが評価され、美徳とされているからだ。こう考えてみると、日本人の外国語下手は、教育技術の問題というよりは、もっと深い文化の問題【45】と思うのである。<div style=\"text-align:right\"> (小林善彦 「なぜ下手か日本人の外国語』 1992)年 8月2)1日付朝日新聞タ刊による)</div> (注) 傾聴:　真剣に聞くこと。",
+        "text_plain": "わが国では一般に、日本人が外国語を話せないのは、教育の技術が悪いからだと信じられている。はたしてし【41】。確かに教育にも問題があろう。しかし、たとえばつぎの四点を実行【42】、どんなに「会話」がうまくても、国際的な場所では傾聴 (注)されないだろう。 (1) 自分の考えを論理的に表現するし【43】。 (2) 遠慮せず議論に割りこむ【43】。 (3) 地の人とひと味違った発言をするし【43】。(4) 五分に一度は聴衆を笑わす【43】。この四点は、考えようによっては、外国語を話すよりも難しい。【44】 わが国では、語るには情をもってし、つねに控え目で、皆と同じことを行い、 まじめでふざけないことが評価され、美徳とされているからだ。こう考えてみると、日本人の外国語下手は、教育技術の問題というよりは、もっと深い文化の問題【45】と思うのである。 (小林善彦 「なぜ下手か日本人の外国語』 1992)年 8月2)1日付朝日新聞タ刊による) (注) 傾聴: 真剣に聞くこと。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "それなら"
+        },
+        {
+          "id": 2,
+          "text": "したがって"
+        },
+        {
+          "id": 3,
+          "text": "このため"
+        },
+        {
+          "id": 4,
+          "text": "なぜならば"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p1_q45",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "grammar_m7",
+      "order": 45,
+      "source_num": null,
+      "prompt_text": "【45】",
+      "prompt_html": "【45】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "わが国では一般に、日本人が外国語を話せないのは、教育の技術が悪いからだと信じられている。はたしてし【41】。確かに教育にも問題があろう。しかし、たとえばつぎの四点を実行【42】、どんなに「会話」がうまくても、国際的な場所では傾聴 (注)されないだろう。 (1) 自分の考えを論理的に表現するし【43】。 (2) 遠慮せず議論に割りこむ【43】。 (3) 地の人とひと味違った発言をするし【43】。(4) 五分に一度は聴衆を笑わす【43】。この四点は、考えようによっては、外国語を話すよりも難しい。【44】 わが国では、語るには情をもってし、つねに控え目で、皆と同じことを行い、 まじめでふざけないことが評価され、美徳とされているからだ。こう考えてみると、日本人の外国語下手は、教育技術の問題というよりは、もっと深い文化の問題【45】と思うのである。<div style=\"text-align:right\"> (小林善彦 「なぜ下手か日本人の外国語』 1992)年 8月2)1日付朝日新聞タ刊による)</div> (注) 傾聴:　真剣に聞くこと。",
+        "text_plain": "わが国では一般に、日本人が外国語を話せないのは、教育の技術が悪いからだと信じられている。はたしてし【41】。確かに教育にも問題があろう。しかし、たとえばつぎの四点を実行【42】、どんなに「会話」がうまくても、国際的な場所では傾聴 (注)されないだろう。 (1) 自分の考えを論理的に表現するし【43】。 (2) 遠慮せず議論に割りこむ【43】。 (3) 地の人とひと味違った発言をするし【43】。(4) 五分に一度は聴衆を笑わす【43】。この四点は、考えようによっては、外国語を話すよりも難しい。【44】 わが国では、語るには情をもってし、つねに控え目で、皆と同じことを行い、 まじめでふざけないことが評価され、美徳とされているからだ。こう考えてみると、日本人の外国語下手は、教育技術の問題というよりは、もっと深い文化の問題【45】と思うのである。 (小林善彦 「なぜ下手か日本人の外国語』 1992)年 8月2)1日付朝日新聞タ刊による) (注) 傾聴: 真剣に聞くこと。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "ではないか"
+        },
+        {
+          "id": 2,
+          "text": "であるべきか"
+        },
+        {
+          "id": 3,
+          "text": "ではない"
+        },
+        {
+          "id": 4,
+          "text": "であるべきだ"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q01",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m8",
+      "order": 1,
+      "source_num": 46,
+      "prompt_text": "46. 食べることに関して筆者はどのように感じているか。",
+      "prompt_html": "46. 食べることに関して筆者はどのように感じているか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(1)   大人になっても、味覚は変わり続ける。二十代の血気盛んな頃、すき焼き鍋などを囲むと、肉ばかり食べている私を見て、「私たちはもう沢山。年をとると、キノコや野菜が一番おいしい」などと半ば私を、半ば自分自身を論すかのように言う年長者がいた。なるほど、私も、最近では肉の味のしみた野菜やキノコがおいしい。一方で、肉も相変わらず食べる。年長者だって、肉を食べなくなるわけではない。 <div style=\"text-align:right\">(茂本総一郎『食のクオリア』による) </div>",
+        "text_plain": "(1)   大人になっても、味覚は変わり続ける。二十代の血気盛んな頃、すき焼き鍋などを囲むと、肉ばかり食べている私を見て、「私たちはもう沢山。年をとると、キノコや野菜が一番おいしい」などと半ば私を、半ば自分自身を論すかのように言う年長者がいた。なるほど、私も、最近では肉の味のしみた野菜やキノコがおいしい。一方で、肉も相変わらず食べる。年長者だって、肉を食べなくなるわけではない。 (茂本総一郎『食のクオリア』による)",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "若い験肉が好きでよく食べた人も、年をとると食べ物の好みが変わる。"
+        },
+        {
+          "id": 2,
+          "text": "人は年齢を重ねるにつれて、野菜も肉も食べる量が少なくなってくる。"
+        },
+        {
+          "id": 3,
+          "text": "二十代の頃は肉よりも味のしみたキノコや野菜を好んで食べる人が多い。"
+        },
+        {
+          "id": 4,
+          "text": "年長者は肉と野菜を片寄りなく半分ずつ食べたほうがいいと思っている。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q02",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m8",
+      "order": 2,
+      "source_num": 47,
+      "prompt_text": "47. 暗黙のルールになっているのはどんなことか。",
+      "prompt_html": "47. <u>暗黙のルール</u>になっているのはどんなことか。",
+      "target_word": "暗黙のルール",
+      "images": [],
+      "passage": {
+        "text_html": "(2) 相手を思いやる気持ち、これも、「あいさつ」の心にちがいありません。先年、アフリカへ行ったとき、タンザニアで聞いたことですが、現地の人たちが道で知人とあいさつを交わすとき、おたがいに家族の安否をたずねますが、たとえ自分の家族に病人がいても、それをロに出さないのが<u>暗黙のルール</u>になっているのだそうです。相手の気持ちに負担をかけまいとする心からです。 <div style=\"text-align:right\">(川崎洋『ことばのカ』による)</div>",
+        "text_plain": "(2) 相手を思いやる気持ち、これも、「あいさつ」の心にちがいありません。先年、アフリカへ行ったとき、タンザニアで聞いたことですが、現地の人たちが道で知人とあいさつを交わすとき、おたがいに家族の安否をたずねますが、たとえ自分の家族に病人がいても、それをロに出さないのが暗黙のルールになっているのだそうです。相手の気持ちに負担をかけまいとする心からです。 (川崎洋『ことばのカ』による)",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "安否をたずねる際には、ことばをロに出さないこと"
+        },
+        {
+          "id": 2,
+          "text": "あいさつを交わすときは、まず安否をたずねること"
+        },
+        {
+          "id": 3,
+          "text": "あいさつのとき、家族の病気のことは言わないこと"
+        },
+        {
+          "id": 4,
+          "text": "病気の人がいる家族とはあいさつを交わさないこと"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q03",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m8",
+      "order": 3,
+      "source_num": 48,
+      "prompt_text": "48. そこは何を指しているか。",
+      "prompt_html": "48. そこは何を指しているか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(3) 毎年、花の種を蒔いたり、球根を植えたりする季節が近づくと、種苗を扱う農園から、色刷りのカタログが送られてくる。私には植物を実際に取り寄せて植える土地などはないから、それを眺めて空想庭園を楽しむのである。しかし、それらの誇らしげに咲いている花の見合い写真を次々に見ていくと、連中が一様にある傾向を有していることに嫌でも気がつく。つまり、すべての花を「品種改良」によって、より大輸にし、そして何でもかでも八重咲に造りかえてしまおうという、人間の趣味と努カと一種の意地が<u>そこ</u>に反映しているのである。 <div style=\"text-align:right\">(奥本大三郎『虫の字宙誌」による)</div>(注1) 連中:ここでは、花のこと(注2) 大輸:花の大きさが普通よりも大きいこと (注3) 八重咲:花ぴらが数多く重なっていること",
+        "text_plain": "(3) 毎年、花の種を蒔いたり、球根を植えたりする季節が近づくと、種苗を扱う農園から、色刷りのカタログが送られてくる。私には植物を実際に取り寄せて植える土地などはないから、それを眺めて空想庭園を楽しむのである。しかし、それらの誇らしげに咲いている花の見合い写真を次々に見ていくと、連中が一様にある傾向を有していることに嫌でも気がつく。つまり、すべての花を「品種改良」によって、より大輸にし、そして何でもかでも八重咲に造りかえてしまおうという、人間の趣味と努カと一種の意地がそこに反映しているのである。 (奥本大三郎『虫の字宙誌」による)(注1) 連中:ここでは、花のこと(注2) 大輸:花の大きさが普通よりも大きいこと (注3) 八重咲:花ぴらが数多く重なっていること",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "品種改良されていない花"
+        },
+        {
+          "id": 2,
+          "text": "カタログに掲載されている花"
+        },
+        {
+          "id": 3,
+          "text": "筆者が取り寄せたいと思った花"
+        },
+        {
+          "id": 4,
+          "text": "筆者が空想している庭園の花"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q04",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m8",
+      "order": 4,
+      "source_num": 49,
+      "prompt_text": "49. 人間について、この文章からわかることは何か。",
+      "prompt_html": "49. 人間について、この文章からわかることは何か。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(3) 毎年、花の種を蒔いたり、球根を植えたりする季節が近づくと、種苗を扱う農園から、色刷りのカタログが送られてくる。私には植物を実際に取り寄せて植える土地などはないから、それを眺めて空想庭園を楽しむのである。しかし、それらの誇らしげに咲いている花の見合い写真を次々に見ていくと、連中が一様にある傾向を有していることに嫌でも気がつく。つまり、すべての花を「品種改良」によって、より大輸にし、そして何でもかでも八重咲に造りかえてしまおうという、人間の趣味と努カと一種の意地が<u>そこ</u>に反映しているのである。 <div style=\"text-align:right\">(奥本大三郎『虫の字宙誌」による)</div>(注1) 連中:ここでは、花のこと(注2) 大輸:花の大きさが普通よりも大きいこと (注3) 八重咲:花ぴらが数多く重なっていること",
+        "text_plain": "(3) 毎年、花の種を蒔いたり、球根を植えたりする季節が近づくと、種苗を扱う農園から、色刷りのカタログが送られてくる。私には植物を実際に取り寄せて植える土地などはないから、それを眺めて空想庭園を楽しむのである。しかし、それらの誇らしげに咲いている花の見合い写真を次々に見ていくと、連中が一様にある傾向を有していることに嫌でも気がつく。つまり、すべての花を「品種改良」によって、より大輸にし、そして何でもかでも八重咲に造りかえてしまおうという、人間の趣味と努カと一種の意地がそこに反映しているのである。 (奥本大三郎『虫の字宙誌」による)(注1) 連中:ここでは、花のこと(注2) 大輸:花の大きさが普通よりも大きいこと (注3) 八重咲:花ぴらが数多く重なっていること",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "環境の変化に関係なく、協調性より自己利益を追求する。"
+        },
+        {
+          "id": 2,
+          "text": "生命の危機がなくなると、他者との協調性が薄れる。"
+        },
+        {
+          "id": 3,
+          "text": "文明が発展するにつれて、協調性が生まれる。"
+        },
+        {
+          "id": 4,
+          "text": "協調性を育てるために、集団生活をする。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q05",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m9",
+      "order": 5,
+      "source_num": 50,
+      "prompt_text": "50. 筆者の友人が、(「自分」-「仕事」=?)という設問に「ゼロや」と答えたそうだが、それはどのような意味か。",
+      "prompt_html": "50. 筆者の友人が、(「自分」-「仕事」＝?)という設問に「ゼロや」と答えたそうだが、それはどのような意味か。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(1)　定年に備えた企業の研修資料に（「自分」-「仕事」＝？） とあるのを見て、会社一筋に働いてきた人には厳しい設問だなあ、と思ったことがある。事実、会社人間だった大阪の友人はこの設問に「ゼロや」と苦笑して、定年後の近況を話す。「女房が出掛けようとすると、ワシも行くと言うもんやから、すっかり嫌がられてるよ」こういう定年亭主を「恐怖のウシも族」というのだそうだが、今やさぞかし①<u>「ワシも族」</u> がはびこっていることだろうと思いきや、ニッセイ基礎研究所の「定年前、定年後」という本にこんな調査結果が収められていた。数字は省くが、仕事に生きがいを持っていた人のほうが、そうでない人より定年後の社会活動にもずっと生きがいを感じているという内容で、要するに、会社人間ほど定年後も意欲的という分析だ。彼らの社会活動の生きがいは、交友関係の広がりによって生まれているようで、植木職人になったり、NPO やボランティア、地域活動に携わっている元銀行員をはじめ、多種多様なケースがいろいろ紹介されている。以前、あれは有力銀行の支店長であったか、定年退職した途端、年賀状も激減するなど一変した状況に喪失感を覚え、自ら命を絶ったという話を聞いたことがある。これなどは極端なケースだとしても、生きものは危機と遭遇しそれを乗り切ることで進化してきました。人間社会も同じく「会社」のために頑張る価値観は、「社会」のために頑張る価値観と合致するかもしれないと分析される先の調査結果などは、会社人間の「その後」に②<u>新しい視点をもたらす</u>ものだろう。<div style=\"text-align:right\"> (近藤勝重 「しあわせのトンボ:会社人間の『その後』2007年 1月14日付毎日新聞ダ刊による)</div> (注) ワシ:わたし",
+        "text_plain": "(1) 定年に備えた企業の研修資料に(「自分」-「仕事」=?) とあるのを見て、会社一筋に働いてきた人には厳しい設問だなあ、と思ったことがある。事実、会社人間だった大阪の友人はこの設問に「ゼロや」と苦笑して、定年後の近況を話す。「女房が出掛けようとすると、ワシも行くと言うもんやから、すっかり嫌がられてるよ」こういう定年亭主を「恐怖のウシも族」というのだそうだが、今やさぞかし1「ワシも族」 がはびこっていることだろうと思いきや、ニッセイ基礎研究所の「定年前、定年後」という本にこんな調査結果が収められていた。数字は省くが、仕事に生きがいを持っていた人のほうが、そうでない人より定年後の社会活動にもずっと生きがいを感じているという内容で、要するに、会社人間ほど定年後も意欲的という分析だ。彼らの社会活動の生きがいは、交友関係の広がりによって生まれているようで、植木職人になったり、NPO やボランティア、地域活動に携わっている元銀行員をはじめ、多種多様なケースがいろいろ紹介されている。以前、あれは有力銀行の支店長であったか、定年退職した途端、年賀状も激減するなど一変した状況に喪失感を覚え、自ら命を絶ったという話を聞いたことがある。これなどは極端なケースだとしても、生きものは危機と遭遇しそれを乗り切ることで進化してきました。人間社会も同じく「会社」のために頑張る価値観は、「社会」のために頑張る価値観と合致するかもしれないと分析される先の調査結果などは、会社人間の「その後」に2新しい視点をもたらすものだろう。 (近藤勝重 「しあわせのトンボ:会社人間の『その後』2007年 1月14日付毎日新聞ダ刊による) (注) ワシ:わたし",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "その友人はこれまで一つの仕事しかしてこなかったので、ほかの仕事は全然できないという意味"
+        },
+        {
+          "id": 2,
+          "text": "その友人は仕事一筋に生きてきたので、これからも家族と一緒に何かしようとは考えていないという意味"
+        },
+        {
+          "id": 3,
+          "text": "その友人は生活のすべてを仕事中心に送ってきたので、定年後は何もすることがないという意味"
+        },
+        {
+          "id": 4,
+          "text": "その友人は定年後に生きがいを見つけ、会社生活で得たものはゼロだったと感じているという意味"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q06",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m9",
+      "order": 6,
+      "source_num": 51,
+      "prompt_text": "51. 1「ワシも族」とは、どのような人たちのことか。",
+      "prompt_html": "51. ①<u>「ワシも族」</u>とは、どのような人たちのことか。",
+      "target_word": "「ワシも族」",
+      "images": [],
+      "passage": {
+        "text_html": "(1)　定年に備えた企業の研修資料に（「自分」-「仕事」＝？） とあるのを見て、会社一筋に働いてきた人には厳しい設問だなあ、と思ったことがある。事実、会社人間だった大阪の友人はこの設問に「ゼロや」と苦笑して、定年後の近況を話す。「女房が出掛けようとすると、ワシも行くと言うもんやから、すっかり嫌がられてるよ」こういう定年亭主を「恐怖のウシも族」というのだそうだが、今やさぞかし①<u>「ワシも族」</u> がはびこっていることだろうと思いきや、ニッセイ基礎研究所の「定年前、定年後」という本にこんな調査結果が収められていた。数字は省くが、仕事に生きがいを持っていた人のほうが、そうでない人より定年後の社会活動にもずっと生きがいを感じているという内容で、要するに、会社人間ほど定年後も意欲的という分析だ。彼らの社会活動の生きがいは、交友関係の広がりによって生まれているようで、植木職人になったり、NPO やボランティア、地域活動に携わっている元銀行員をはじめ、多種多様なケースがいろいろ紹介されている。以前、あれは有力銀行の支店長であったか、定年退職した途端、年賀状も激減するなど一変した状況に喪失感を覚え、自ら命を絶ったという話を聞いたことがある。これなどは極端なケースだとしても、生きものは危機と遭遇しそれを乗り切ることで進化してきました。人間社会も同じく「会社」のために頑張る価値観は、「社会」のために頑張る価値観と合致するかもしれないと分析される先の調査結果などは、会社人間の「その後」に②<u>新しい視点をもたらす</u>ものだろう。<div style=\"text-align:right\"> (近藤勝重 「しあわせのトンボ:会社人間の『その後』2007年 1月14日付毎日新聞ダ刊による)</div> (注) ワシ:わたし",
+        "text_plain": "(1) 定年に備えた企業の研修資料に(「自分」-「仕事」=?) とあるのを見て、会社一筋に働いてきた人には厳しい設問だなあ、と思ったことがある。事実、会社人間だった大阪の友人はこの設問に「ゼロや」と苦笑して、定年後の近況を話す。「女房が出掛けようとすると、ワシも行くと言うもんやから、すっかり嫌がられてるよ」こういう定年亭主を「恐怖のウシも族」というのだそうだが、今やさぞかし1「ワシも族」 がはびこっていることだろうと思いきや、ニッセイ基礎研究所の「定年前、定年後」という本にこんな調査結果が収められていた。数字は省くが、仕事に生きがいを持っていた人のほうが、そうでない人より定年後の社会活動にもずっと生きがいを感じているという内容で、要するに、会社人間ほど定年後も意欲的という分析だ。彼らの社会活動の生きがいは、交友関係の広がりによって生まれているようで、植木職人になったり、NPO やボランティア、地域活動に携わっている元銀行員をはじめ、多種多様なケースがいろいろ紹介されている。以前、あれは有力銀行の支店長であったか、定年退職した途端、年賀状も激減するなど一変した状況に喪失感を覚え、自ら命を絶ったという話を聞いたことがある。これなどは極端なケースだとしても、生きものは危機と遭遇しそれを乗り切ることで進化してきました。人間社会も同じく「会社」のために頑張る価値観は、「社会」のために頑張る価値観と合致するかもしれないと分析される先の調査結果などは、会社人間の「その後」に2新しい視点をもたらすものだろう。 (近藤勝重 「しあわせのトンボ:会社人間の『その後』2007年 1月14日付毎日新聞ダ刊による) (注) ワシ:わたし",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "奥さんが何かしようとすると、なんでも一緒にしたがる定年後の夫"
+        },
+        {
+          "id": 2,
+          "text": "奥さんばかりでなく、家族の皆からも嫌がられている定年後の父親"
+        },
+        {
+          "id": 3,
+          "text": "会社に出かけて行くよりも、家で奥さんと一緒にいるのが好きな夫"
+        },
+        {
+          "id": 4,
+          "text": "定年退職後、自ら進んで家事や社会活動に積極的に参加したがる夫"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q07",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m9",
+      "order": 7,
+      "source_num": 52,
+      "prompt_text": "52.   2新しい視点をもたらすとは、どのようなことか、",
+      "prompt_html": "52.   ②<u>新しい視点をもたらす</u>とは、どのようなことか、",
+      "target_word": "新しい視点をもたらす",
+      "images": [],
+      "passage": {
+        "text_html": "(1)　定年に備えた企業の研修資料に（「自分」-「仕事」＝？） とあるのを見て、会社一筋に働いてきた人には厳しい設問だなあ、と思ったことがある。事実、会社人間だった大阪の友人はこの設問に「ゼロや」と苦笑して、定年後の近況を話す。「女房が出掛けようとすると、ワシも行くと言うもんやから、すっかり嫌がられてるよ」こういう定年亭主を「恐怖のウシも族」というのだそうだが、今やさぞかし①<u>「ワシも族」</u> がはびこっていることだろうと思いきや、ニッセイ基礎研究所の「定年前、定年後」という本にこんな調査結果が収められていた。数字は省くが、仕事に生きがいを持っていた人のほうが、そうでない人より定年後の社会活動にもずっと生きがいを感じているという内容で、要するに、会社人間ほど定年後も意欲的という分析だ。彼らの社会活動の生きがいは、交友関係の広がりによって生まれているようで、植木職人になったり、NPO やボランティア、地域活動に携わっている元銀行員をはじめ、多種多様なケースがいろいろ紹介されている。以前、あれは有力銀行の支店長であったか、定年退職した途端、年賀状も激減するなど一変した状況に喪失感を覚え、自ら命を絶ったという話を聞いたことがある。これなどは極端なケースだとしても、生きものは危機と遭遇しそれを乗り切ることで進化してきました。人間社会も同じく「会社」のために頑張る価値観は、「社会」のために頑張る価値観と合致するかもしれないと分析される先の調査結果などは、会社人間の「その後」に②<u>新しい視点をもたらす</u>ものだろう。<div style=\"text-align:right\"> (近藤勝重 「しあわせのトンボ:会社人間の『その後』2007年 1月14日付毎日新聞ダ刊による)</div> (注) ワシ:わたし",
+        "text_plain": "(1) 定年に備えた企業の研修資料に(「自分」-「仕事」=?) とあるのを見て、会社一筋に働いてきた人には厳しい設問だなあ、と思ったことがある。事実、会社人間だった大阪の友人はこの設問に「ゼロや」と苦笑して、定年後の近況を話す。「女房が出掛けようとすると、ワシも行くと言うもんやから、すっかり嫌がられてるよ」こういう定年亭主を「恐怖のウシも族」というのだそうだが、今やさぞかし1「ワシも族」 がはびこっていることだろうと思いきや、ニッセイ基礎研究所の「定年前、定年後」という本にこんな調査結果が収められていた。数字は省くが、仕事に生きがいを持っていた人のほうが、そうでない人より定年後の社会活動にもずっと生きがいを感じているという内容で、要するに、会社人間ほど定年後も意欲的という分析だ。彼らの社会活動の生きがいは、交友関係の広がりによって生まれているようで、植木職人になったり、NPO やボランティア、地域活動に携わっている元銀行員をはじめ、多種多様なケースがいろいろ紹介されている。以前、あれは有力銀行の支店長であったか、定年退職した途端、年賀状も激減するなど一変した状況に喪失感を覚え、自ら命を絶ったという話を聞いたことがある。これなどは極端なケースだとしても、生きものは危機と遭遇しそれを乗り切ることで進化してきました。人間社会も同じく「会社」のために頑張る価値観は、「社会」のために頑張る価値観と合致するかもしれないと分析される先の調査結果などは、会社人間の「その後」に2新しい視点をもたらすものだろう。 (近藤勝重 「しあわせのトンボ:会社人間の『その後』2007年 1月14日付毎日新聞ダ刊による) (注) ワシ:わたし",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "退職後には多種多様な仕率の選択肢があるから明るいど感じること。"
+        },
+        {
+          "id": 2,
+          "text": "会社中心に過ごしてきた人ほど、家での仕事に積極的になれること。"
+        },
+        {
+          "id": 3,
+          "text": "会社人間ほど定年後の社会活に意欲的であるととらえられること。"
+        },
+        {
+          "id": 4,
+          "text": "定年後に生きがいがない人でも、社会的な活動には期待できること。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q08",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m9",
+      "order": 8,
+      "source_num": 53,
+      "prompt_text": "53. (1) どんな大メーカーを相手にも対等に優劣を争うことができるとあるが、なぜか",
+      "prompt_html": "53. (1) <u>どんな大メーカーを相手にも対等に優劣を争うことができる</u>とあるが、なぜか",
+      "target_word": "どんな大メーカーを相手にも対等に優劣を争うことができる",
+      "images": [],
+      "passage": {
+        "text_html": "(2)   技術者にとってレース車を開発するというのは、非常に魅力があるようなのだ。それはそうだるう。市販車の開発であれば、コストのことや工場のことを考えなければいけないので、自分の考え出した創意工夫を必ずしも反映できるわけではない。いいモデルを出したからといって、営業の力が弱ければ売れるとは限らない(少なくとも、多くの開発技術者はそう思って歯軋りをしているに違いない)。しかし、レース車であれば、ある程度、採算無視で色んなことにトライできる。何よりも、営業力とか他の要素に邪魔されることなく、(1) <u>どんな大メーカーを相手にも対等に優劣を争うことができる</u>わけだ。逆にいうと、言い訳のない世界でもある。敵よりコンマ1秒でも送れとれば負けるのだ。そして、それは、はっきりとその場で日に見える。(中略) 目標設定も単純だ。市販車開発なら、時にはアメリカと欧州の両市場で売れる車を作ってくれと営業から要求されたりする。そこでは 技術的に妥協せざるを得ないが、レースは絶対的な速さだけを日指せばいいのだ。その代わり、自分の実力が今どうであれ、敵の車が75秒でサーキットを1周していれば、それより速いタイムで走る車をつくらないと意味(注2) がないのだ。(2)<u>出来る、出来ない</u>を論じる余地は全くない。また、お分かりのように、地チームの車の真似だけをしていれば、決して「最速」にはならないのも真実なのだ。<div style=\"text-align:right\">(田中リー『ホンダの価値観一原点から守り続ける 0八』)</div> (注1) 歯軋りをする:ここでは、悔しく思う (注2) サーキット:レース用のコース。",
+        "text_plain": "(2)   技術者にとってレース車を開発するというのは、非常に魅力があるようなのだ。それはそうだるう。市販車の開発であれば、コストのことや工場のことを考えなければいけないので、自分の考え出した創意工夫を必ずしも反映できるわけではない。いいモデルを出したからといって、営業の力が弱ければ売れるとは限らない(少なくとも、多くの開発技術者はそう思って歯軋りをしているに違いない)。しかし、レース車であれば、ある程度、採算無視で色んなことにトライできる。何よりも、営業力とか他の要素に邪魔されることなく、(1) どんな大メーカーを相手にも対等に優劣を争うことができるわけだ。逆にいうと、言い訳のない世界でもある。敵よりコンマ1秒でも送れとれば負けるのだ。そして、それは、はっきりとその場で日に見える。(中略) 目標設定も単純だ。市販車開発なら、時にはアメリカと欧州の両市場で売れる車を作ってくれと営業から要求されたりする。そこでは 技術的に妥協せざるを得ないが、レースは絶対的な速さだけを日指せばいいのだ。その代わり、自分の実力が今どうであれ、敵の車が75秒でサーキットを1周していれば、それより速いタイムで走る車をつくらないと意味(注2) がないのだ。(2)出来る、出来ないを論じる余地は全くない。また、お分かりのように、地チームの車の真似だけをしていれば、決して「最速」にはならないのも真実なのだ。(田中リー『ホンダの価値観一原点から守り続ける 0八』) (注1) 歯軋りをする:ここでは、悔しく思う (注2) サーキット:レース用のコース。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "創意工夫する力さえあれば売れる車がつくれるから"
+        },
+        {
+          "id": 2,
+          "text": "性能さえよければ採算のとれるレース車がつくれるから"
+        },
+        {
+          "id": 3,
+          "text": "営業力に邪魔されずに価格で勝負できる車がつくれるから"
+        },
+        {
+          "id": 4,
+          "text": "コストなどの要素に影響されずにレースで競える車がつくれるから"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q09",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m9",
+      "order": 9,
+      "source_num": 54,
+      "prompt_text": "54. (2)出来る、出来ないとあるが、何が出来る、出来ないのか。",
+      "prompt_html": "54. (2)<u>出来る、出来ない</u>とあるが、何が出来る、出来ないのか。",
+      "target_word": "出来る、出来ない",
+      "images": [],
+      "passage": {
+        "text_html": "(2)   技術者にとってレース車を開発するというのは、非常に魅力があるようなのだ。それはそうだるう。市販車の開発であれば、コストのことや工場のことを考えなければいけないので、自分の考え出した創意工夫を必ずしも反映できるわけではない。いいモデルを出したからといって、営業の力が弱ければ売れるとは限らない(少なくとも、多くの開発技術者はそう思って歯軋りをしているに違いない)。しかし、レース車であれば、ある程度、採算無視で色んなことにトライできる。何よりも、営業力とか他の要素に邪魔されることなく、(1) <u>どんな大メーカーを相手にも対等に優劣を争うことができる</u>わけだ。逆にいうと、言い訳のない世界でもある。敵よりコンマ1秒でも送れとれば負けるのだ。そして、それは、はっきりとその場で日に見える。(中略) 目標設定も単純だ。市販車開発なら、時にはアメリカと欧州の両市場で売れる車を作ってくれと営業から要求されたりする。そこでは 技術的に妥協せざるを得ないが、レースは絶対的な速さだけを日指せばいいのだ。その代わり、自分の実力が今どうであれ、敵の車が75秒でサーキットを1周していれば、それより速いタイムで走る車をつくらないと意味(注2) がないのだ。(2)<u>出来る、出来ない</u>を論じる余地は全くない。また、お分かりのように、地チームの車の真似だけをしていれば、決して「最速」にはならないのも真実なのだ。<div style=\"text-align:right\">(田中リー『ホンダの価値観一原点から守り続ける 0八』)</div> (注1) 歯軋りをする:ここでは、悔しく思う (注2) サーキット:レース用のコース。",
+        "text_plain": "(2)   技術者にとってレース車を開発するというのは、非常に魅力があるようなのだ。それはそうだるう。市販車の開発であれば、コストのことや工場のことを考えなければいけないので、自分の考え出した創意工夫を必ずしも反映できるわけではない。いいモデルを出したからといって、営業の力が弱ければ売れるとは限らない(少なくとも、多くの開発技術者はそう思って歯軋りをしているに違いない)。しかし、レース車であれば、ある程度、採算無視で色んなことにトライできる。何よりも、営業力とか他の要素に邪魔されることなく、(1) どんな大メーカーを相手にも対等に優劣を争うことができるわけだ。逆にいうと、言い訳のない世界でもある。敵よりコンマ1秒でも送れとれば負けるのだ。そして、それは、はっきりとその場で日に見える。(中略) 目標設定も単純だ。市販車開発なら、時にはアメリカと欧州の両市場で売れる車を作ってくれと営業から要求されたりする。そこでは 技術的に妥協せざるを得ないが、レースは絶対的な速さだけを日指せばいいのだ。その代わり、自分の実力が今どうであれ、敵の車が75秒でサーキットを1周していれば、それより速いタイムで走る車をつくらないと意味(注2) がないのだ。(2)出来る、出来ないを論じる余地は全くない。また、お分かりのように、地チームの車の真似だけをしていれば、決して「最速」にはならないのも真実なのだ。(田中リー『ホンダの価値観一原点から守り続ける 0八』) (注1) 歯軋りをする:ここでは、悔しく思う (注2) サーキット:レース用のコース。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "自社の最高タイムを次のレースで上回ること。"
+        },
+        {
+          "id": 2,
+          "text": "技術的に妥協するしかない場合には妥協すること。"
+        },
+        {
+          "id": 3,
+          "text": "ライバル社より少しでも速く走れる車をつくること。"
+        },
+        {
+          "id": 4,
+          "text": "アメリカや欧州のレースでいい成績をおさめること。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q10",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m9",
+      "order": 10,
+      "source_num": 55,
+      "prompt_text": "55. この文章によると、レース車の開発は、技術者にとってなぜ魅力的なのか。",
+      "prompt_html": "55. この文章によると、レース車の開発は、技術者にとってなぜ魅力的なのか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(2)   技術者にとってレース車を開発するというのは、非常に魅力があるようなのだ。それはそうだるう。市販車の開発であれば、コストのことや工場のことを考えなければいけないので、自分の考え出した創意工夫を必ずしも反映できるわけではない。いいモデルを出したからといって、営業の力が弱ければ売れるとは限らない(少なくとも、多くの開発技術者はそう思って歯軋りをしているに違いない)。しかし、レース車であれば、ある程度、採算無視で色んなことにトライできる。何よりも、営業力とか他の要素に邪魔されることなく、(1) <u>どんな大メーカーを相手にも対等に優劣を争うことができる</u>わけだ。逆にいうと、言い訳のない世界でもある。敵よりコンマ1秒でも送れとれば負けるのだ。そして、それは、はっきりとその場で日に見える。(中略) 目標設定も単純だ。市販車開発なら、時にはアメリカと欧州の両市場で売れる車を作ってくれと営業から要求されたりする。そこでは 技術的に妥協せざるを得ないが、レースは絶対的な速さだけを日指せばいいのだ。その代わり、自分の実力が今どうであれ、敵の車が75秒でサーキットを1周していれば、それより速いタイムで走る車をつくらないと意味(注2) がないのだ。(2)<u>出来る、出来ない</u>を論じる余地は全くない。また、お分かりのように、地チームの車の真似だけをしていれば、決して「最速」にはならないのも真実なのだ。<div style=\"text-align:right\">(田中リー『ホンダの価値観一原点から守り続ける 0八』)</div> (注1) 歯軋りをする:ここでは、悔しく思う (注2) サーキット:レース用のコース。",
+        "text_plain": "(2)   技術者にとってレース車を開発するというのは、非常に魅力があるようなのだ。それはそうだるう。市販車の開発であれば、コストのことや工場のことを考えなければいけないので、自分の考え出した創意工夫を必ずしも反映できるわけではない。いいモデルを出したからといって、営業の力が弱ければ売れるとは限らない(少なくとも、多くの開発技術者はそう思って歯軋りをしているに違いない)。しかし、レース車であれば、ある程度、採算無視で色んなことにトライできる。何よりも、営業力とか他の要素に邪魔されることなく、(1) どんな大メーカーを相手にも対等に優劣を争うことができるわけだ。逆にいうと、言い訳のない世界でもある。敵よりコンマ1秒でも送れとれば負けるのだ。そして、それは、はっきりとその場で日に見える。(中略) 目標設定も単純だ。市販車開発なら、時にはアメリカと欧州の両市場で売れる車を作ってくれと営業から要求されたりする。そこでは 技術的に妥協せざるを得ないが、レースは絶対的な速さだけを日指せばいいのだ。その代わり、自分の実力が今どうであれ、敵の車が75秒でサーキットを1周していれば、それより速いタイムで走る車をつくらないと意味(注2) がないのだ。(2)出来る、出来ないを論じる余地は全くない。また、お分かりのように、地チームの車の真似だけをしていれば、決して「最速」にはならないのも真実なのだ。(田中リー『ホンダの価値観一原点から守り続ける 0八』) (注1) 歯軋りをする:ここでは、悔しく思う (注2) サーキット:レース用のコース。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "高い技術力が示せれば世界で認められるから"
+        },
+        {
+          "id": 2,
+          "text": "自社が持っている技術力の高さを証明できるから"
+        },
+        {
+          "id": 3,
+          "text": "明確な目標に向かって開発だけに集中できるから"
+        },
+        {
+          "id": 4,
+          "text": "開発者としての実力が大メーカーからも評価されるから"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q11",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m9",
+      "order": 11,
+      "source_num": 56,
+      "prompt_text": "56. 柳田が使う「空想|空想する」と「想像.想像する」にはどのような関係があると筆者は考えているか。",
+      "prompt_html": "56. 柳田が使う「空想｜空想する」と「想像.想像する」にはどのような関係があると筆者は考えているか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(3). わが国の文章の書き手として、想像. 想像するという言語をもっともよく使ったのは、おそらく柳田国男であろう。民衆に伝えられる生活の慣習、用具などに残る手がかりをつうじて、なつかしい古層 (注1) へとたどる民俗学の、わが国での開拓者として、柳田にはこの言葉がきわめてたいせつなものであった。柳田は、それと空想、空想するという言語とを区別しようとした。その文章の執筆の時期や、あつかう対象、また語りかける相手のちがいにつれて、柳田の行った空想.空想すると、想像．想像するの区別には、いかにもはっきりしている際と、そうでない場合がある。しかし後の場合も、空想。空想することをしだいに正確にしてゆけば、想像.想像するにいたるという、段階的なつながりにおいてーあい接し(注2)、境界がぼやけていることはあるにしても、その上辺と下辺では、ちがいがはっきりしている、という仕方で一使われている。具体的な根拠のない、あるいはあってもあいまいなものにたって行なう古層への心の動きを、空想 '空想するとし、よりはっきりした根拠にたつ、しっかりした心の動きを、想像-想像するとして、柳田は使いわけているのである。そこで時には、ややとか、あきもかにとかいう限定辞をかぶせねばならぬのではあるが、空想。空想するには、人間の心の働きとして、マイナス“消極的評価のしるしがついており、想像、想像するは、プラス 積極的評価のしるしがついている。<div style=\"text-align:right\">(大江健三郎『新しい文学のために』による)</div> (注1) 古層:ここでは、古い時代 (注2)あい接し: お互いに接し",
+        "text_plain": "(3). わが国の文章の書き手として、想像. 想像するという言語をもっともよく使ったのは、おそらく柳田国男であろう。民衆に伝えられる生活の慣習、用具などに残る手がかりをつうじて、なつかしい古層 (注1) へとたどる民俗学の、わが国での開拓者として、柳田にはこの言葉がきわめてたいせつなものであった。柳田は、それと空想、空想するという言語とを区別しようとした。その文章の執筆の時期や、あつかう対象、また語りかける相手のちがいにつれて、柳田の行った空想.空想すると、想像.想像するの区別には、いかにもはっきりしている際と、そうでない場合がある。しかし後の場合も、空想。空想することをしだいに正確にしてゆけば、想像.想像するにいたるという、段階的なつながりにおいてーあい接し(注2)、境界がぼやけていることはあるにしても、その上辺と下辺では、ちがいがはっきりしている、という仕方で一使われている。具体的な根拠のない、あるいはあってもあいまいなものにたって行なう古層への心の動きを、空想 '空想するとし、よりはっきりした根拠にたつ、しっかりした心の動きを、想像-想像するとして、柳田は使いわけているのである。そこで時には、ややとか、あきもかにとかいう限定辞をかぶせねばならぬのではあるが、空想。空想するには、人間の心の働きとして、マイナス“消極的評価のしるしがついており、想像、想像するは、プラス 積極的評価のしるしがついている。(大江健三郎『新しい文学のために』による) (注1) 古層:ここでは、古い時代 (注2)あい接し: お互いに接し",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "お互いに似ている部分があるが、『空想 空想する」から「想像.想像する」に変わることはない。"
+        },
+        {
+          "id": 2,
+          "text": "全く異なるものであり、「空想、空地ずる」と「想像想像する」との境界ははっきりしている。"
+        },
+        {
+          "id": 3,
+          "text": "両極も境もぼやけていて、「空想 空想する」と「想象 想像する」との坂界ははっきりしない。"
+        },
+        {
+          "id": 4,
+          "text": "両極は明確だが境はぼやけていて、「空想 空想する」から「想像想像する」に変わることがある。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q12",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m9",
+      "order": 12,
+      "source_num": 57,
+      "prompt_text": "57. 柳田が「空想 空想する」という言案を使うのはどのようなときだと筆者は考えているか。",
+      "prompt_html": "57. 柳田が「空想　空想する」という言案を使うのはどのようなときだと筆者は考えているか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(3). わが国の文章の書き手として、想像. 想像するという言語をもっともよく使ったのは、おそらく柳田国男であろう。民衆に伝えられる生活の慣習、用具などに残る手がかりをつうじて、なつかしい古層 (注1) へとたどる民俗学の、わが国での開拓者として、柳田にはこの言葉がきわめてたいせつなものであった。柳田は、それと空想、空想するという言語とを区別しようとした。その文章の執筆の時期や、あつかう対象、また語りかける相手のちがいにつれて、柳田の行った空想.空想すると、想像．想像するの区別には、いかにもはっきりしている際と、そうでない場合がある。しかし後の場合も、空想。空想することをしだいに正確にしてゆけば、想像.想像するにいたるという、段階的なつながりにおいてーあい接し(注2)、境界がぼやけていることはあるにしても、その上辺と下辺では、ちがいがはっきりしている、という仕方で一使われている。具体的な根拠のない、あるいはあってもあいまいなものにたって行なう古層への心の動きを、空想 '空想するとし、よりはっきりした根拠にたつ、しっかりした心の動きを、想像-想像するとして、柳田は使いわけているのである。そこで時には、ややとか、あきもかにとかいう限定辞をかぶせねばならぬのではあるが、空想。空想するには、人間の心の働きとして、マイナス“消極的評価のしるしがついており、想像、想像するは、プラス 積極的評価のしるしがついている。<div style=\"text-align:right\">(大江健三郎『新しい文学のために』による)</div> (注1) 古層:ここでは、古い時代 (注2)あい接し: お互いに接し",
+        "text_plain": "(3). わが国の文章の書き手として、想像. 想像するという言語をもっともよく使ったのは、おそらく柳田国男であろう。民衆に伝えられる生活の慣習、用具などに残る手がかりをつうじて、なつかしい古層 (注1) へとたどる民俗学の、わが国での開拓者として、柳田にはこの言葉がきわめてたいせつなものであった。柳田は、それと空想、空想するという言語とを区別しようとした。その文章の執筆の時期や、あつかう対象、また語りかける相手のちがいにつれて、柳田の行った空想.空想すると、想像.想像するの区別には、いかにもはっきりしている際と、そうでない場合がある。しかし後の場合も、空想。空想することをしだいに正確にしてゆけば、想像.想像するにいたるという、段階的なつながりにおいてーあい接し(注2)、境界がぼやけていることはあるにしても、その上辺と下辺では、ちがいがはっきりしている、という仕方で一使われている。具体的な根拠のない、あるいはあってもあいまいなものにたって行なう古層への心の動きを、空想 '空想するとし、よりはっきりした根拠にたつ、しっかりした心の動きを、想像-想像するとして、柳田は使いわけているのである。そこで時には、ややとか、あきもかにとかいう限定辞をかぶせねばならぬのではあるが、空想。空想するには、人間の心の働きとして、マイナス“消極的評価のしるしがついており、想像、想像するは、プラス 積極的評価のしるしがついている。(大江健三郎『新しい文学のために』による) (注1) 古層:ここでは、古い時代 (注2)あい接し: お互いに接し",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "はっきりしないものをもとに古い時代を考えるとき"
+        },
+        {
+          "id": 2,
+          "text": "はっきりしたものを根長に古い時代をたどるとき"
+        },
+        {
+          "id": 3,
+          "text": "現代に残されている手がかりから過去をたどるとき"
+        },
+        {
+          "id": 4,
+          "text": "過去の出来事を手がかりに現代を考えるとき"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q13",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m9",
+      "order": 13,
+      "source_num": 58,
+      "prompt_text": "58. 柳田が「想後想後する」という言葉を使うのはどのようなときだと筆者は考えているか",
+      "prompt_html": "58. 柳田が「想後想後する」という言葉を使うのはどのようなときだと筆者は考えているか",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "(3). わが国の文章の書き手として、想像. 想像するという言語をもっともよく使ったのは、おそらく柳田国男であろう。民衆に伝えられる生活の慣習、用具などに残る手がかりをつうじて、なつかしい古層 (注1) へとたどる民俗学の、わが国での開拓者として、柳田にはこの言葉がきわめてたいせつなものであった。柳田は、それと空想、空想するという言語とを区別しようとした。その文章の執筆の時期や、あつかう対象、また語りかける相手のちがいにつれて、柳田の行った空想.空想すると、想像．想像するの区別には、いかにもはっきりしている際と、そうでない場合がある。しかし後の場合も、空想。空想することをしだいに正確にしてゆけば、想像.想像するにいたるという、段階的なつながりにおいてーあい接し(注2)、境界がぼやけていることはあるにしても、その上辺と下辺では、ちがいがはっきりしている、という仕方で一使われている。具体的な根拠のない、あるいはあってもあいまいなものにたって行なう古層への心の動きを、空想 '空想するとし、よりはっきりした根拠にたつ、しっかりした心の動きを、想像-想像するとして、柳田は使いわけているのである。そこで時には、ややとか、あきもかにとかいう限定辞をかぶせねばならぬのではあるが、空想。空想するには、人間の心の働きとして、マイナス“消極的評価のしるしがついており、想像、想像するは、プラス 積極的評価のしるしがついている。<div style=\"text-align:right\">(大江健三郎『新しい文学のために』による)</div> (注1) 古層:ここでは、古い時代 (注2)あい接し: お互いに接し",
+        "text_plain": "(3). わが国の文章の書き手として、想像. 想像するという言語をもっともよく使ったのは、おそらく柳田国男であろう。民衆に伝えられる生活の慣習、用具などに残る手がかりをつうじて、なつかしい古層 (注1) へとたどる民俗学の、わが国での開拓者として、柳田にはこの言葉がきわめてたいせつなものであった。柳田は、それと空想、空想するという言語とを区別しようとした。その文章の執筆の時期や、あつかう対象、また語りかける相手のちがいにつれて、柳田の行った空想.空想すると、想像.想像するの区別には、いかにもはっきりしている際と、そうでない場合がある。しかし後の場合も、空想。空想することをしだいに正確にしてゆけば、想像.想像するにいたるという、段階的なつながりにおいてーあい接し(注2)、境界がぼやけていることはあるにしても、その上辺と下辺では、ちがいがはっきりしている、という仕方で一使われている。具体的な根拠のない、あるいはあってもあいまいなものにたって行なう古層への心の動きを、空想 '空想するとし、よりはっきりした根拠にたつ、しっかりした心の動きを、想像-想像するとして、柳田は使いわけているのである。そこで時には、ややとか、あきもかにとかいう限定辞をかぶせねばならぬのではあるが、空想。空想するには、人間の心の働きとして、マイナス“消極的評価のしるしがついており、想像、想像するは、プラス 積極的評価のしるしがついている。(大江健三郎『新しい文学のために』による) (注1) 古層:ここでは、古い時代 (注2)あい接し: お互いに接し",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "古い時代の民衆の心を伝えるとき"
+        },
+        {
+          "id": 2,
+          "text": "人間の心の動きを積極的に評価するとき"
+        },
+        {
+          "id": 3,
+          "text": "あいまいなイメージをはっきりさせるとき"
+        },
+        {
+          "id": 4,
+          "text": "明確な根拠にもとづく心の働きを表すとき"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q14",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m10",
+      "order": 14,
+      "source_num": 59,
+      "prompt_text": "59. 1シナジー効果とあるが、読者にとってのシナジー効果とはどのようなものか、",
+      "prompt_html": "59. ①<u>シナジー効果</u>とあるが、読者にとってのシナジー効果とはどのようなものか、",
+      "target_word": "シナジー効果",
+      "images": [],
+      "passage": {
+        "text_html": "理系の文章は明確な目的を持っている場合が多いので、その目的に応じて読者は文章を読む。このため、日的に合致した文章は満足感を読者に与える。たとえば、「東京都の交通渋滞に関する調査報告書」はそれを知りたい人が読み、その内容が過不足なく記述されていれば100点の評価となる。調査内容が不十分であれば評価は下がり、満足感は少なくなる。しかし、もし著者と読者のあいだで、その文章を媒体として記述されていること以上の事柄が発見できれば、読者にとって最高の満足感となる。言い換えると、読者が新しい知能を発見する喜びを支援する、あるいはそのきっかけとなる文章こそが、100点以上の評価となる。それは著者と読者の①<u>シナジー効果</u>(二つのものから、それらの合計以上のものが生み出される効果)であり、それをもたらすには、著者は常に読者を意識し、読者とともに問題の解決にあたるという姿勢を持つことで文章に磨きがかかる。いくら仕事や理系の文章だからといって「AはBだ、覚えておけ』という姿勢の文章では読者の満足感は少ない。むしろ、読者は自分の無知を知り、自己嫌悪に陥り、一方、著者への親近感はなくなり、読む気がしなくなる。 文章の目的を達成するために大事なことは、読者が最後まで読んでくれることである。いくら素晴らしい内容が書かれていても、読者が読む気のしない文章は目的を果たすことができない。学生のレポートで、②<u>それが一番よくわかる</u>。なにしろ提出数が多いので、すべてを完全に理解しようとして読むことは不可能である。結局、最初の数行を説んで、あるいは全体を見渡して、読む気が起こるかどうかが評価に大いに影響する。これは、上司に提出する企画書や、コンペに応募する提案書などでもまったく同じである。その意味で、人の読む気を誘う文章であるかどうかは重要である。では、読む気とは何か。それこそがシナジー効果である。(中略) 読者が自力で新しいことを発見することの支援はなかなか難しい。むしろ、自分の思考過程を深く分析し、読者と一緒に考えようという姿勢を持つことが最も重要である。読者に与える完全な解答はなくても、解答に向かうひたむきな姿勢を示すことができれば良いのだということである。言い換えれば、ごまかしがなく、技巧を弄ばず (注 2)、大げさにいえば著者の人生観を示すことで、真実に迫ろうという書き手の気持ちが読者に通じるのである。仕事の文学や理系の文章は、一般にはこういう行間の意味は不要と考えられているが、それでは無味乾燥の教科書文章となり、人の心に届かない。いくら人の③<u>脳に届いても、心に届かない</u>ものは読む気がしなくなり、結局、読者の脳にも届かなくなる。(注1) コンぺ:ここでは、仕事の依頼先を選ぶために企画を競争させるもの(注2) 弄ぶ:ここでは、必要でないのにむやみに使う (注3) 無味乾燥の:味わいがなくてつまらない。",
+        "text_plain": "理系の文章は明確な目的を持っている場合が多いので、その目的に応じて読者は文章を読む。このため、日的に合致した文章は満足感を読者に与える。たとえば、「東京都の交通渋滞に関する調査報告書」はそれを知りたい人が読み、その内容が過不足なく記述されていれば100点の評価となる。調査内容が不十分であれば評価は下がり、満足感は少なくなる。しかし、もし著者と読者のあいだで、その文章を媒体として記述されていること以上の事柄が発見できれば、読者にとって最高の満足感となる。言い換えると、読者が新しい知能を発見する喜びを支援する、あるいはそのきっかけとなる文章こそが、100点以上の評価となる。それは著者と読者の1シナジー効果(二つのものから、それらの合計以上のものが生み出される効果)であり、それをもたらすには、著者は常に読者を意識し、読者とともに問題の解決にあたるという姿勢を持つことで文章に磨きがかかる。いくら仕事や理系の文章だからといって「AはBだ、覚えておけ』という姿勢の文章では読者の満足感は少ない。むしろ、読者は自分の無知を知り、自己嫌悪に陥り、一方、著者への親近感はなくなり、読む気がしなくなる。 文章の目的を達成するために大事なことは、読者が最後まで読んでくれることである。いくら素晴らしい内容が書かれていても、読者が読む気のしない文章は目的を果たすことができない。学生のレポートで、2それが一番よくわかる。なにしろ提出数が多いので、すべてを完全に理解しようとして読むことは不可能である。結局、最初の数行を説んで、あるいは全体を見渡して、読む気が起こるかどうかが評価に大いに影響する。これは、上司に提出する企画書や、コンペに応募する提案書などでもまったく同じである。その意味で、人の読む気を誘う文章であるかどうかは重要である。では、読む気とは何か。それこそがシナジー効果である。(中略) 読者が自力で新しいことを発見することの支援はなかなか難しい。むしろ、自分の思考過程を深く分析し、読者と一緒に考えようという姿勢を持つことが最も重要である。読者に与える完全な解答はなくても、解答に向かうひたむきな姿勢を示すことができれば良いのだということである。言い換えれば、ごまかしがなく、技巧を弄ばず (注 2)、大げさにいえば著者の人生観を示すことで、真実に迫ろうという書き手の気持ちが読者に通じるのである。仕事の文学や理系の文章は、一般にはこういう行間の意味は不要と考えられているが、それでは無味乾燥の教科書文章となり、人の心に届かない。いくら人の3脳に届いても、心に届かないものは読む気がしなくなり、結局、読者の脳にも届かなくなる。(注1) コンぺ:ここでは、仕事の依頼先を選ぶために企画を競争させるもの(注2) 弄ぶ:ここでは、必要でないのにむやみに使う (注3) 無味乾燥の:味わいがなくてつまらない。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "記述されている内容から、求めていた以上のことが得られる。"
+        },
+        {
+          "id": 2,
+          "text": "著者が伝えようとしている仕柄を理解し、知識を増やす。"
+        },
+        {
+          "id": 3,
+          "text": "読むことを通して事実を知り、不十分な点を自覚する。"
+        },
+        {
+          "id": 4,
+          "text": "文章から足りない知識を補い、疑問を解消する。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q15",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m10",
+      "order": 15,
+      "source_num": 60,
+      "prompt_text": "60. 2それが一番よくわかるとあるが、何が一番よくわかるのか。",
+      "prompt_html": "60. ②<u>それが一番よくわかる</u>とあるが、何が一番よくわかるのか。",
+      "target_word": "それが一番よくわかる",
+      "images": [],
+      "passage": {
+        "text_html": "理系の文章は明確な目的を持っている場合が多いので、その目的に応じて読者は文章を読む。このため、日的に合致した文章は満足感を読者に与える。たとえば、「東京都の交通渋滞に関する調査報告書」はそれを知りたい人が読み、その内容が過不足なく記述されていれば100点の評価となる。調査内容が不十分であれば評価は下がり、満足感は少なくなる。しかし、もし著者と読者のあいだで、その文章を媒体として記述されていること以上の事柄が発見できれば、読者にとって最高の満足感となる。言い換えると、読者が新しい知能を発見する喜びを支援する、あるいはそのきっかけとなる文章こそが、100点以上の評価となる。それは著者と読者の①<u>シナジー効果</u>(二つのものから、それらの合計以上のものが生み出される効果)であり、それをもたらすには、著者は常に読者を意識し、読者とともに問題の解決にあたるという姿勢を持つことで文章に磨きがかかる。いくら仕事や理系の文章だからといって「AはBだ、覚えておけ』という姿勢の文章では読者の満足感は少ない。むしろ、読者は自分の無知を知り、自己嫌悪に陥り、一方、著者への親近感はなくなり、読む気がしなくなる。 文章の目的を達成するために大事なことは、読者が最後まで読んでくれることである。いくら素晴らしい内容が書かれていても、読者が読む気のしない文章は目的を果たすことができない。学生のレポートで、②<u>それが一番よくわかる</u>。なにしろ提出数が多いので、すべてを完全に理解しようとして読むことは不可能である。結局、最初の数行を説んで、あるいは全体を見渡して、読む気が起こるかどうかが評価に大いに影響する。これは、上司に提出する企画書や、コンペに応募する提案書などでもまったく同じである。その意味で、人の読む気を誘う文章であるかどうかは重要である。では、読む気とは何か。それこそがシナジー効果である。(中略) 読者が自力で新しいことを発見することの支援はなかなか難しい。むしろ、自分の思考過程を深く分析し、読者と一緒に考えようという姿勢を持つことが最も重要である。読者に与える完全な解答はなくても、解答に向かうひたむきな姿勢を示すことができれば良いのだということである。言い換えれば、ごまかしがなく、技巧を弄ばず (注 2)、大げさにいえば著者の人生観を示すことで、真実に迫ろうという書き手の気持ちが読者に通じるのである。仕事の文学や理系の文章は、一般にはこういう行間の意味は不要と考えられているが、それでは無味乾燥の教科書文章となり、人の心に届かない。いくら人の③<u>脳に届いても、心に届かない</u>ものは読む気がしなくなり、結局、読者の脳にも届かなくなる。(注1) コンぺ:ここでは、仕事の依頼先を選ぶために企画を競争させるもの(注2) 弄ぶ:ここでは、必要でないのにむやみに使う (注3) 無味乾燥の:味わいがなくてつまらない。",
+        "text_plain": "理系の文章は明確な目的を持っている場合が多いので、その目的に応じて読者は文章を読む。このため、日的に合致した文章は満足感を読者に与える。たとえば、「東京都の交通渋滞に関する調査報告書」はそれを知りたい人が読み、その内容が過不足なく記述されていれば100点の評価となる。調査内容が不十分であれば評価は下がり、満足感は少なくなる。しかし、もし著者と読者のあいだで、その文章を媒体として記述されていること以上の事柄が発見できれば、読者にとって最高の満足感となる。言い換えると、読者が新しい知能を発見する喜びを支援する、あるいはそのきっかけとなる文章こそが、100点以上の評価となる。それは著者と読者の1シナジー効果(二つのものから、それらの合計以上のものが生み出される効果)であり、それをもたらすには、著者は常に読者を意識し、読者とともに問題の解決にあたるという姿勢を持つことで文章に磨きがかかる。いくら仕事や理系の文章だからといって「AはBだ、覚えておけ』という姿勢の文章では読者の満足感は少ない。むしろ、読者は自分の無知を知り、自己嫌悪に陥り、一方、著者への親近感はなくなり、読む気がしなくなる。 文章の目的を達成するために大事なことは、読者が最後まで読んでくれることである。いくら素晴らしい内容が書かれていても、読者が読む気のしない文章は目的を果たすことができない。学生のレポートで、2それが一番よくわかる。なにしろ提出数が多いので、すべてを完全に理解しようとして読むことは不可能である。結局、最初の数行を説んで、あるいは全体を見渡して、読む気が起こるかどうかが評価に大いに影響する。これは、上司に提出する企画書や、コンペに応募する提案書などでもまったく同じである。その意味で、人の読む気を誘う文章であるかどうかは重要である。では、読む気とは何か。それこそがシナジー効果である。(中略) 読者が自力で新しいことを発見することの支援はなかなか難しい。むしろ、自分の思考過程を深く分析し、読者と一緒に考えようという姿勢を持つことが最も重要である。読者に与える完全な解答はなくても、解答に向かうひたむきな姿勢を示すことができれば良いのだということである。言い換えれば、ごまかしがなく、技巧を弄ばず (注 2)、大げさにいえば著者の人生観を示すことで、真実に迫ろうという書き手の気持ちが読者に通じるのである。仕事の文学や理系の文章は、一般にはこういう行間の意味は不要と考えられているが、それでは無味乾燥の教科書文章となり、人の心に届かない。いくら人の3脳に届いても、心に届かないものは読む気がしなくなり、結局、読者の脳にも届かなくなる。(注1) コンぺ:ここでは、仕事の依頼先を選ぶために企画を競争させるもの(注2) 弄ぶ:ここでは、必要でないのにむやみに使う (注3) 無味乾燥の:味わいがなくてつまらない。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "読み手に満足感を与えるのは難しいということ"
+        },
+        {
+          "id": 2,
+          "text": "素晴らしい内容でなければ読んでもらえないこと"
+        },
+        {
+          "id": 3,
+          "text": "読む気がしないものは終わりまで読んでもらえないこと"
+        },
+        {
+          "id": 4,
+          "text": "読んですべてを理解してもらうことは不可能だということ"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q16",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m10",
+      "order": 16,
+      "source_num": 61,
+      "prompt_text": "61. 3脳に届いても、心に屈かないとはどういうことか。",
+      "prompt_html": "61. ③<u>脳に届いても、心に屈かない</u>とはどういうことか。",
+      "target_word": "脳に届いても、心に屈かない",
+      "images": [],
+      "passage": {
+        "text_html": "理系の文章は明確な目的を持っている場合が多いので、その目的に応じて読者は文章を読む。このため、日的に合致した文章は満足感を読者に与える。たとえば、「東京都の交通渋滞に関する調査報告書」はそれを知りたい人が読み、その内容が過不足なく記述されていれば100点の評価となる。調査内容が不十分であれば評価は下がり、満足感は少なくなる。しかし、もし著者と読者のあいだで、その文章を媒体として記述されていること以上の事柄が発見できれば、読者にとって最高の満足感となる。言い換えると、読者が新しい知能を発見する喜びを支援する、あるいはそのきっかけとなる文章こそが、100点以上の評価となる。それは著者と読者の①<u>シナジー効果</u>(二つのものから、それらの合計以上のものが生み出される効果)であり、それをもたらすには、著者は常に読者を意識し、読者とともに問題の解決にあたるという姿勢を持つことで文章に磨きがかかる。いくら仕事や理系の文章だからといって「AはBだ、覚えておけ』という姿勢の文章では読者の満足感は少ない。むしろ、読者は自分の無知を知り、自己嫌悪に陥り、一方、著者への親近感はなくなり、読む気がしなくなる。 文章の目的を達成するために大事なことは、読者が最後まで読んでくれることである。いくら素晴らしい内容が書かれていても、読者が読む気のしない文章は目的を果たすことができない。学生のレポートで、②<u>それが一番よくわかる</u>。なにしろ提出数が多いので、すべてを完全に理解しようとして読むことは不可能である。結局、最初の数行を説んで、あるいは全体を見渡して、読む気が起こるかどうかが評価に大いに影響する。これは、上司に提出する企画書や、コンペに応募する提案書などでもまったく同じである。その意味で、人の読む気を誘う文章であるかどうかは重要である。では、読む気とは何か。それこそがシナジー効果である。(中略) 読者が自力で新しいことを発見することの支援はなかなか難しい。むしろ、自分の思考過程を深く分析し、読者と一緒に考えようという姿勢を持つことが最も重要である。読者に与える完全な解答はなくても、解答に向かうひたむきな姿勢を示すことができれば良いのだということである。言い換えれば、ごまかしがなく、技巧を弄ばず (注 2)、大げさにいえば著者の人生観を示すことで、真実に迫ろうという書き手の気持ちが読者に通じるのである。仕事の文学や理系の文章は、一般にはこういう行間の意味は不要と考えられているが、それでは無味乾燥の教科書文章となり、人の心に届かない。いくら人の③<u>脳に届いても、心に届かない</u>ものは読む気がしなくなり、結局、読者の脳にも届かなくなる。(注1) コンぺ:ここでは、仕事の依頼先を選ぶために企画を競争させるもの(注2) 弄ぶ:ここでは、必要でないのにむやみに使う (注3) 無味乾燥の:味わいがなくてつまらない。",
+        "text_plain": "理系の文章は明確な目的を持っている場合が多いので、その目的に応じて読者は文章を読む。このため、日的に合致した文章は満足感を読者に与える。たとえば、「東京都の交通渋滞に関する調査報告書」はそれを知りたい人が読み、その内容が過不足なく記述されていれば100点の評価となる。調査内容が不十分であれば評価は下がり、満足感は少なくなる。しかし、もし著者と読者のあいだで、その文章を媒体として記述されていること以上の事柄が発見できれば、読者にとって最高の満足感となる。言い換えると、読者が新しい知能を発見する喜びを支援する、あるいはそのきっかけとなる文章こそが、100点以上の評価となる。それは著者と読者の1シナジー効果(二つのものから、それらの合計以上のものが生み出される効果)であり、それをもたらすには、著者は常に読者を意識し、読者とともに問題の解決にあたるという姿勢を持つことで文章に磨きがかかる。いくら仕事や理系の文章だからといって「AはBだ、覚えておけ』という姿勢の文章では読者の満足感は少ない。むしろ、読者は自分の無知を知り、自己嫌悪に陥り、一方、著者への親近感はなくなり、読む気がしなくなる。 文章の目的を達成するために大事なことは、読者が最後まで読んでくれることである。いくら素晴らしい内容が書かれていても、読者が読む気のしない文章は目的を果たすことができない。学生のレポートで、2それが一番よくわかる。なにしろ提出数が多いので、すべてを完全に理解しようとして読むことは不可能である。結局、最初の数行を説んで、あるいは全体を見渡して、読む気が起こるかどうかが評価に大いに影響する。これは、上司に提出する企画書や、コンペに応募する提案書などでもまったく同じである。その意味で、人の読む気を誘う文章であるかどうかは重要である。では、読む気とは何か。それこそがシナジー効果である。(中略) 読者が自力で新しいことを発見することの支援はなかなか難しい。むしろ、自分の思考過程を深く分析し、読者と一緒に考えようという姿勢を持つことが最も重要である。読者に与える完全な解答はなくても、解答に向かうひたむきな姿勢を示すことができれば良いのだということである。言い換えれば、ごまかしがなく、技巧を弄ばず (注 2)、大げさにいえば著者の人生観を示すことで、真実に迫ろうという書き手の気持ちが読者に通じるのである。仕事の文学や理系の文章は、一般にはこういう行間の意味は不要と考えられているが、それでは無味乾燥の教科書文章となり、人の心に届かない。いくら人の3脳に届いても、心に届かないものは読む気がしなくなり、結局、読者の脳にも届かなくなる。(注1) コンぺ:ここでは、仕事の依頼先を選ぶために企画を競争させるもの(注2) 弄ぶ:ここでは、必要でないのにむやみに使う (注3) 無味乾燥の:味わいがなくてつまらない。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "技巧には感心しても、内容に共感できない。"
+        },
+        {
+          "id": 2,
+          "text": "行間の意味は理解できても、内容には感動できない。"
+        },
+        {
+          "id": 3,
+          "text": "書き手の姿勢は理解できても、気迫までは感じられない。"
+        },
+        {
+          "id": 4,
+          "text": "内容は理解できても、書き手の気持ちは伝わってこない。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q17",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m10",
+      "order": 17,
+      "source_num": 62,
+      "prompt_text": "62 理系の文章の書き手はどのような姿勢を持つべきだと筆者は述べているか。",
+      "prompt_html": "62 理系の文章の書き手はどのような姿勢を持つべきだと筆者は述べているか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "理系の文章は明確な目的を持っている場合が多いので、その目的に応じて読者は文章を読む。このため、日的に合致した文章は満足感を読者に与える。たとえば、「東京都の交通渋滞に関する調査報告書」はそれを知りたい人が読み、その内容が過不足なく記述されていれば100点の評価となる。調査内容が不十分であれば評価は下がり、満足感は少なくなる。しかし、もし著者と読者のあいだで、その文章を媒体として記述されていること以上の事柄が発見できれば、読者にとって最高の満足感となる。言い換えると、読者が新しい知能を発見する喜びを支援する、あるいはそのきっかけとなる文章こそが、100点以上の評価となる。それは著者と読者の①<u>シナジー効果</u>(二つのものから、それらの合計以上のものが生み出される効果)であり、それをもたらすには、著者は常に読者を意識し、読者とともに問題の解決にあたるという姿勢を持つことで文章に磨きがかかる。いくら仕事や理系の文章だからといって「AはBだ、覚えておけ』という姿勢の文章では読者の満足感は少ない。むしろ、読者は自分の無知を知り、自己嫌悪に陥り、一方、著者への親近感はなくなり、読む気がしなくなる。 文章の目的を達成するために大事なことは、読者が最後まで読んでくれることである。いくら素晴らしい内容が書かれていても、読者が読む気のしない文章は目的を果たすことができない。学生のレポートで、②<u>それが一番よくわかる</u>。なにしろ提出数が多いので、すべてを完全に理解しようとして読むことは不可能である。結局、最初の数行を説んで、あるいは全体を見渡して、読む気が起こるかどうかが評価に大いに影響する。これは、上司に提出する企画書や、コンペに応募する提案書などでもまったく同じである。その意味で、人の読む気を誘う文章であるかどうかは重要である。では、読む気とは何か。それこそがシナジー効果である。(中略) 読者が自力で新しいことを発見することの支援はなかなか難しい。むしろ、自分の思考過程を深く分析し、読者と一緒に考えようという姿勢を持つことが最も重要である。読者に与える完全な解答はなくても、解答に向かうひたむきな姿勢を示すことができれば良いのだということである。言い換えれば、ごまかしがなく、技巧を弄ばず (注 2)、大げさにいえば著者の人生観を示すことで、真実に迫ろうという書き手の気持ちが読者に通じるのである。仕事の文学や理系の文章は、一般にはこういう行間の意味は不要と考えられているが、それでは無味乾燥の教科書文章となり、人の心に届かない。いくら人の③<u>脳に届いても、心に届かない</u>ものは読む気がしなくなり、結局、読者の脳にも届かなくなる。(注1) コンぺ:ここでは、仕事の依頼先を選ぶために企画を競争させるもの(注2) 弄ぶ:ここでは、必要でないのにむやみに使う (注3) 無味乾燥の:味わいがなくてつまらない。",
+        "text_plain": "理系の文章は明確な目的を持っている場合が多いので、その目的に応じて読者は文章を読む。このため、日的に合致した文章は満足感を読者に与える。たとえば、「東京都の交通渋滞に関する調査報告書」はそれを知りたい人が読み、その内容が過不足なく記述されていれば100点の評価となる。調査内容が不十分であれば評価は下がり、満足感は少なくなる。しかし、もし著者と読者のあいだで、その文章を媒体として記述されていること以上の事柄が発見できれば、読者にとって最高の満足感となる。言い換えると、読者が新しい知能を発見する喜びを支援する、あるいはそのきっかけとなる文章こそが、100点以上の評価となる。それは著者と読者の1シナジー効果(二つのものから、それらの合計以上のものが生み出される効果)であり、それをもたらすには、著者は常に読者を意識し、読者とともに問題の解決にあたるという姿勢を持つことで文章に磨きがかかる。いくら仕事や理系の文章だからといって「AはBだ、覚えておけ』という姿勢の文章では読者の満足感は少ない。むしろ、読者は自分の無知を知り、自己嫌悪に陥り、一方、著者への親近感はなくなり、読む気がしなくなる。 文章の目的を達成するために大事なことは、読者が最後まで読んでくれることである。いくら素晴らしい内容が書かれていても、読者が読む気のしない文章は目的を果たすことができない。学生のレポートで、2それが一番よくわかる。なにしろ提出数が多いので、すべてを完全に理解しようとして読むことは不可能である。結局、最初の数行を説んで、あるいは全体を見渡して、読む気が起こるかどうかが評価に大いに影響する。これは、上司に提出する企画書や、コンペに応募する提案書などでもまったく同じである。その意味で、人の読む気を誘う文章であるかどうかは重要である。では、読む気とは何か。それこそがシナジー効果である。(中略) 読者が自力で新しいことを発見することの支援はなかなか難しい。むしろ、自分の思考過程を深く分析し、読者と一緒に考えようという姿勢を持つことが最も重要である。読者に与える完全な解答はなくても、解答に向かうひたむきな姿勢を示すことができれば良いのだということである。言い換えれば、ごまかしがなく、技巧を弄ばず (注 2)、大げさにいえば著者の人生観を示すことで、真実に迫ろうという書き手の気持ちが読者に通じるのである。仕事の文学や理系の文章は、一般にはこういう行間の意味は不要と考えられているが、それでは無味乾燥の教科書文章となり、人の心に届かない。いくら人の3脳に届いても、心に届かないものは読む気がしなくなり、結局、読者の脳にも届かなくなる。(注1) コンぺ:ここでは、仕事の依頼先を選ぶために企画を競争させるもの(注2) 弄ぶ:ここでは、必要でないのにむやみに使う (注3) 無味乾燥の:味わいがなくてつまらない。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "読者の読む目的を分析し、読者に過不足のない情報を与えようとする。"
+        },
+        {
+          "id": 2,
+          "text": "読者を意識しつつ、真に解答を求めてその気持ちを伝えようとする。"
+        },
+        {
+          "id": 3,
+          "text": "読者に満足感を与えるよう、妥協せずに完全な解答を提供しようとする。"
+        },
+        {
+          "id": 4,
+          "text": "読者の読む気を最後まで誘うよう、読者の思考過程を深く分析しようとする。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q18",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m11",
+      "order": 18,
+      "source_num": 63,
+      "prompt_text": "63. 生部系を構成する生物の保護について、AとBの文章で共通して述べられていることは何ですか。",
+      "prompt_html": "63. 生部系を構成する生物の保護について、AとBの文章で共通して述べられていることは何ですか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "B保全生物学の核となる概念である生物多様性は種の存続によって維持される。したがって、保全生物学では、希少種や減少過程にある固体群の保全に関する知識と方法が一つの重要な課題である。(中 略) しかし、個別の種をそれぞれ保護することは非常に困難である。一つの生態系をとっても、徴生物から植物、昆虫、哺乳動物など多くの種が生存しているが、それらの全ての生態を把握して保護することは不可能に近い。さらに、未分類の種や種レベル以下の遺伝的多様性は、個別の種を保護する方法では逆に保護されなくなってしまう恐れがある。そこで、多様な生物の相互関係を含む自然をそのまま保全することが重要になってくる。つまり、生態系を保全することで、そこに含まれる全ての生物を保護するという考えている。(注1)保全:ここでは、守ること。  (注2): 生息する:　生きる  (注3): 保全生物学:生態学の研究分野のひとつ",
+        "text_plain": "B保全生物学の核となる概念である生物多様性は種の存続によって維持される。したがって、保全生物学では、希少種や減少過程にある固体群の保全に関する知識と方法が一つの重要な課題である。(中 略) しかし、個別の種をそれぞれ保護することは非常に困難である。一つの生態系をとっても、徴生物から植物、昆虫、哺乳動物など多くの種が生存しているが、それらの全ての生態を把握して保護することは不可能に近い。さらに、未分類の種や種レベル以下の遺伝的多様性は、個別の種を保護する方法では逆に保護されなくなってしまう恐れがある。そこで、多様な生物の相互関係を含む自然をそのまま保全することが重要になってくる。つまり、生態系を保全することで、そこに含まれる全ての生物を保護するという考えている。(注1)保全:ここでは、守ること。  (注2): 生息する: 生きる  (注3): 保全生物学:生態学の研究分野のひとつ",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "多様な生物を含む自然全体を保護することが重要である"
+        },
+        {
+          "id": 2,
+          "text": "多様な生物種を一様に保護していくことは非常に難しい。"
+        },
+        {
+          "id": 3,
+          "text": "生物種を分類して保護することは生物間の差別につながる。"
+        },
+        {
+          "id": 4,
+          "text": "人類に利益を与える生物を保護するべきである。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q19",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m11",
+      "order": 19,
+      "source_num": 64,
+      "prompt_text": "64. 保護すべき対象についてAとBはどのように考えているか。",
+      "prompt_html": "64. 保護すべき対象についてAとBはどのように考えているか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "B保全生物学の核となる概念である生物多様性は種の存続によって維持される。したがって、保全生物学では、希少種や減少過程にある固体群の保全に関する知識と方法が一つの重要な課題である。(中 略) しかし、個別の種をそれぞれ保護することは非常に困難である。一つの生態系をとっても、徴生物から植物、昆虫、哺乳動物など多くの種が生存しているが、それらの全ての生態を把握して保護することは不可能に近い。さらに、未分類の種や種レベル以下の遺伝的多様性は、個別の種を保護する方法では逆に保護されなくなってしまう恐れがある。そこで、多様な生物の相互関係を含む自然をそのまま保全することが重要になってくる。つまり、生態系を保全することで、そこに含まれる全ての生物を保護するという考えている。(注1)保全:ここでは、守ること。  (注2): 生息する:　生きる  (注3): 保全生物学:生態学の研究分野のひとつ",
+        "text_plain": "B保全生物学の核となる概念である生物多様性は種の存続によって維持される。したがって、保全生物学では、希少種や減少過程にある固体群の保全に関する知識と方法が一つの重要な課題である。(中 略) しかし、個別の種をそれぞれ保護することは非常に困難である。一つの生態系をとっても、徴生物から植物、昆虫、哺乳動物など多くの種が生存しているが、それらの全ての生態を把握して保護することは不可能に近い。さらに、未分類の種や種レベル以下の遺伝的多様性は、個別の種を保護する方法では逆に保護されなくなってしまう恐れがある。そこで、多様な生物の相互関係を含む自然をそのまま保全することが重要になってくる。つまり、生態系を保全することで、そこに含まれる全ての生物を保護するという考えている。(注1)保全:ここでは、守ること。  (注2): 生息する: 生きる  (注3): 保全生物学:生態学の研究分野のひとつ",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "Aは地球生態系を、Bは遺伝的多様性のある種を保護すべきだと考えている。"
+        },
+        {
+          "id": 2,
+          "text": "Aは生態系の全生物を、Bは希少価値のある生物を保護すべきだと考えている。"
+        },
+        {
+          "id": 3,
+          "text": "Aは人類に利益を与える生物種を、Bは個別の種を保護すべきだと考えている。"
+        },
+        {
+          "id": 4,
+          "text": "Aは人類のために生態系を、Bは生態系全体を保護すべきだと考えている。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q20",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m12",
+      "order": 20,
+      "source_num": 65,
+      "prompt_text": "65 1お宅の坊ちゃんがまだ・・・とあるが、「まだ」の後に続く言葉はどれか",
+      "prompt_html": "65　①<u>お宅の坊ちゃんがまだ・・・</u>とあるが、「まだ」の後に続く言葉はどれか",
+      "target_word": "お宅の坊ちゃんがまだ・・・",
+      "images": [],
+      "passage": {
+        "text_html": "うちの犬は頭がよくないけれどむやみに吠えない。これは犬種の性格である。もうひとつ、絶対に噛みつかない。これは訓練士に仕込まれた成果である。大きな犬なので幼児に噛みついたら事件に なってしまう。訓練士は二十代の女性でスクーターに乗ってやってきた。訓練時間は週に4回、各30 分である。半年近く経っても訓練が終わらないので、いつになったら卒業できるんですか、と訊ねた。家庭内での序列がはっきりしたら、と説明する。序列ねえ、どういうことかな、とさらに質問すると、①<u>お宅の坊ちゃんがまだ…</u>。十年前なので息子は小学生である。体格的にも犬と息子に差がない。うちの犬はまず僕、つぎに妻と気の強い娘に隣参した(注1)のだ。だが息子は軟体動物のようにふにゃらふにゃらとしている。寝てばかりいる。起きてもあくびばかりしている。両者は最下位争いを演じたまま四つに組んで（注2）決着がつかないらしい。 動物は序列に敏感なのだ。(中略) 女性の訓練士が説明した。犬をかわいがっているつもりで甘やかし、②<u>腕をがぶりと噛みつかれた飼い主がいた</u>。甘やかせばつけ上がるだけ、自分が主人と信じ込んで飼い主をなめた結果である。動物はつねに威嚇しながら序列を確認しているから、仲間同士は本気でを喧嘩しない。相手が強い、とわかれば争わない。喧嘩したら互いに傷つき、厳しい自然界では生き残れないから。さすがに血のめぐりの悪いわが家の犬も、ある日、息子にゴジンと通を叩かれ、長下位が確定、平和的に棲み分けが決まり、予算オーバーの訓練は終了した。 動物から教訓を得たわけではないが、家族内でもタテマエとしての序列がないと混乱がはじまる。親父の権威の喪失が取り返しのつかないところまできたのは家父長制を否定し (注3) すぎた結果でもある。戦前は長子相続で、次男以下は相続権がなく女性にいたってはその他大勢の扱い、ひどいものだった。そういう状態を復活せよ、と述べているのではない。職場で女性がもっと管理職に進出できる環境は整えたほうがよいし、僕の経験からして共働きには賛成である。家事も分担したほうがよい。だが③<u>男女平等をはきちがえてはいけない</u>。家庭は動物の巣に似た面がある。権威としての父性、包容カの母性まで削り取ってはいけない。父親は筋肉質で髯をはやし、母親には柔らかな肌とやさしい笑顔があるように、それらしく演じ分けたほうがよい。頻発する家庭内暴力が役割構造の喪失と無縁ではないからである。 <div style=\"text-align:right\">(猪瀬直樹「家」1999年9月2)6日付朝日新聞朝刊による)</div>(注1): 経参する:負ける (注2) 四つに組む: しっかり向き合って闘うこと(注3): 家父長制:男性の年長者が家族を支記するという制度(注4)包容力:相手を寛大な気持ちで受け止めるカ",
+        "text_plain": "うちの犬は頭がよくないけれどむやみに吠えない。これは犬種の性格である。もうひとつ、絶対に噛みつかない。これは訓練士に仕込まれた成果である。大きな犬なので幼児に噛みついたら事件に なってしまう。訓練士は二十代の女性でスクーターに乗ってやってきた。訓練時間は週に4回、各30 分である。半年近く経っても訓練が終わらないので、いつになったら卒業できるんですか、と訊ねた。家庭内での序列がはっきりしたら、と説明する。序列ねえ、どういうことかな、とさらに質問すると、1お宅の坊ちゃんがまだ...。十年前なので息子は小学生である。体格的にも犬と息子に差がない。うちの犬はまず僕、つぎに妻と気の強い娘に隣参した(注1)のだ。だが息子は軟体動物のようにふにゃらふにゃらとしている。寝てばかりいる。起きてもあくびばかりしている。両者は最下位争いを演じたまま四つに組んで(注2)決着がつかないらしい。 動物は序列に敏感なのだ。(中略) 女性の訓練士が説明した。犬をかわいがっているつもりで甘やかし、2腕をがぶりと噛みつかれた飼い主がいた。甘やかせばつけ上がるだけ、自分が主人と信じ込んで飼い主をなめた結果である。動物はつねに威嚇しながら序列を確認しているから、仲間同士は本気でを喧嘩しない。相手が強い、とわかれば争わない。喧嘩したら互いに傷つき、厳しい自然界では生き残れないから。さすがに血のめぐりの悪いわが家の犬も、ある日、息子にゴジンと通を叩かれ、長下位が確定、平和的に棲み分けが決まり、予算オーバーの訓練は終了した。 動物から教訓を得たわけではないが、家族内でもタテマエとしての序列がないと混乱がはじまる。親父の権威の喪失が取り返しのつかないところまできたのは家父長制を否定し (注3) すぎた結果でもある。戦前は長子相続で、次男以下は相続権がなく女性にいたってはその他大勢の扱い、ひどいものだった。そういう状態を復活せよ、と述べているのではない。職場で女性がもっと管理職に進出できる環境は整えたほうがよいし、僕の経験からして共働きには賛成である。家事も分担したほうがよい。だが3男女平等をはきちがえてはいけない。家庭は動物の巣に似た面がある。権威としての父性、包容カの母性まで削り取ってはいけない。父親は筋肉質で髯をはやし、母親には柔らかな肌とやさしい笑顔があるように、それらしく演じ分けたほうがよい。頻発する家庭内暴力が役割構造の喪失と無縁ではないからである。 (猪瀬直樹「家」1999年9月2)6日付朝日新聞朝刊による)(注1): 経参する:負ける (注2) 四つに組む: しっかり向き合って闘うこと(注3): 家父長制:男性の年長者が家族を支記するという制度(注4)包容力:相手を寛大な気持ちで受け止めるカ",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "小学生で、犬の訓練が苦手ですから"
+        },
+        {
+          "id": 2,
+          "text": "序列が犬より上になっていませんから"
+        },
+        {
+          "id": 3,
+          "text": "小学生で、訓練が終わっていませんから"
+        },
+        {
+          "id": 4,
+          "text": "きょうだいの序列を理解していませんから"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q21",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m12",
+      "order": 21,
+      "source_num": 66,
+      "prompt_text": "66 2腕をがぶりと噛みつかれた飼い主がいたとあるが、この犬はどうして噛みついたか。",
+      "prompt_html": "66　②<u>腕をがぶりと噛みつかれた飼い主がいた</u>とあるが、この犬はどうして噛みついたか。",
+      "target_word": "腕をがぶりと噛みつかれた飼い主がいた",
+      "images": [],
+      "passage": {
+        "text_html": "うちの犬は頭がよくないけれどむやみに吠えない。これは犬種の性格である。もうひとつ、絶対に噛みつかない。これは訓練士に仕込まれた成果である。大きな犬なので幼児に噛みついたら事件に なってしまう。訓練士は二十代の女性でスクーターに乗ってやってきた。訓練時間は週に4回、各30 分である。半年近く経っても訓練が終わらないので、いつになったら卒業できるんですか、と訊ねた。家庭内での序列がはっきりしたら、と説明する。序列ねえ、どういうことかな、とさらに質問すると、①<u>お宅の坊ちゃんがまだ…</u>。十年前なので息子は小学生である。体格的にも犬と息子に差がない。うちの犬はまず僕、つぎに妻と気の強い娘に隣参した(注1)のだ。だが息子は軟体動物のようにふにゃらふにゃらとしている。寝てばかりいる。起きてもあくびばかりしている。両者は最下位争いを演じたまま四つに組んで（注2）決着がつかないらしい。 動物は序列に敏感なのだ。(中略) 女性の訓練士が説明した。犬をかわいがっているつもりで甘やかし、②<u>腕をがぶりと噛みつかれた飼い主がいた</u>。甘やかせばつけ上がるだけ、自分が主人と信じ込んで飼い主をなめた結果である。動物はつねに威嚇しながら序列を確認しているから、仲間同士は本気でを喧嘩しない。相手が強い、とわかれば争わない。喧嘩したら互いに傷つき、厳しい自然界では生き残れないから。さすがに血のめぐりの悪いわが家の犬も、ある日、息子にゴジンと通を叩かれ、長下位が確定、平和的に棲み分けが決まり、予算オーバーの訓練は終了した。 動物から教訓を得たわけではないが、家族内でもタテマエとしての序列がないと混乱がはじまる。親父の権威の喪失が取り返しのつかないところまできたのは家父長制を否定し (注3) すぎた結果でもある。戦前は長子相続で、次男以下は相続権がなく女性にいたってはその他大勢の扱い、ひどいものだった。そういう状態を復活せよ、と述べているのではない。職場で女性がもっと管理職に進出できる環境は整えたほうがよいし、僕の経験からして共働きには賛成である。家事も分担したほうがよい。だが③<u>男女平等をはきちがえてはいけない</u>。家庭は動物の巣に似た面がある。権威としての父性、包容カの母性まで削り取ってはいけない。父親は筋肉質で髯をはやし、母親には柔らかな肌とやさしい笑顔があるように、それらしく演じ分けたほうがよい。頻発する家庭内暴力が役割構造の喪失と無縁ではないからである。 <div style=\"text-align:right\">(猪瀬直樹「家」1999年9月2)6日付朝日新聞朝刊による)</div>(注1): 経参する:負ける (注2) 四つに組む: しっかり向き合って闘うこと(注3): 家父長制:男性の年長者が家族を支記するという制度(注4)包容力:相手を寛大な気持ちで受け止めるカ",
+        "text_plain": "うちの犬は頭がよくないけれどむやみに吠えない。これは犬種の性格である。もうひとつ、絶対に噛みつかない。これは訓練士に仕込まれた成果である。大きな犬なので幼児に噛みついたら事件に なってしまう。訓練士は二十代の女性でスクーターに乗ってやってきた。訓練時間は週に4回、各30 分である。半年近く経っても訓練が終わらないので、いつになったら卒業できるんですか、と訊ねた。家庭内での序列がはっきりしたら、と説明する。序列ねえ、どういうことかな、とさらに質問すると、1お宅の坊ちゃんがまだ...。十年前なので息子は小学生である。体格的にも犬と息子に差がない。うちの犬はまず僕、つぎに妻と気の強い娘に隣参した(注1)のだ。だが息子は軟体動物のようにふにゃらふにゃらとしている。寝てばかりいる。起きてもあくびばかりしている。両者は最下位争いを演じたまま四つに組んで(注2)決着がつかないらしい。 動物は序列に敏感なのだ。(中略) 女性の訓練士が説明した。犬をかわいがっているつもりで甘やかし、2腕をがぶりと噛みつかれた飼い主がいた。甘やかせばつけ上がるだけ、自分が主人と信じ込んで飼い主をなめた結果である。動物はつねに威嚇しながら序列を確認しているから、仲間同士は本気でを喧嘩しない。相手が強い、とわかれば争わない。喧嘩したら互いに傷つき、厳しい自然界では生き残れないから。さすがに血のめぐりの悪いわが家の犬も、ある日、息子にゴジンと通を叩かれ、長下位が確定、平和的に棲み分けが決まり、予算オーバーの訓練は終了した。 動物から教訓を得たわけではないが、家族内でもタテマエとしての序列がないと混乱がはじまる。親父の権威の喪失が取り返しのつかないところまできたのは家父長制を否定し (注3) すぎた結果でもある。戦前は長子相続で、次男以下は相続権がなく女性にいたってはその他大勢の扱い、ひどいものだった。そういう状態を復活せよ、と述べているのではない。職場で女性がもっと管理職に進出できる環境は整えたほうがよいし、僕の経験からして共働きには賛成である。家事も分担したほうがよい。だが3男女平等をはきちがえてはいけない。家庭は動物の巣に似た面がある。権威としての父性、包容カの母性まで削り取ってはいけない。父親は筋肉質で髯をはやし、母親には柔らかな肌とやさしい笑顔があるように、それらしく演じ分けたほうがよい。頻発する家庭内暴力が役割構造の喪失と無縁ではないからである。 (猪瀬直樹「家」1999年9月2)6日付朝日新聞朝刊による)(注1): 経参する:負ける (注2) 四つに組む: しっかり向き合って闘うこと(注3): 家父長制:男性の年長者が家族を支記するという制度(注4)包容力:相手を寛大な気持ちで受け止めるカ",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "この犬は自分の方が飼い主より上だと思っていたから"
+        },
+        {
+          "id": 2,
+          "text": "女性の訓練士に甘やかされて誰にでも噛みついていたから"
+        },
+        {
+          "id": 3,
+          "text": "強い相手に挑まなければ厳しい自然界では生きられないから"
+        },
+        {
+          "id": 4,
+          "text": "この犬は飼い主と自分の序列はまだ定まっていないと思ったから"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q22",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m12",
+      "order": 22,
+      "source_num": 67,
+      "prompt_text": "67 3男女平等をはきちがえてはいけないと言っているが、筆者は「はきちがえる」とどうなると考えているか。",
+      "prompt_html": "67　③<u>男女平等をはきちがえてはいけない</u>と言っているが、筆者は「はきちがえる」とどうなると考えているか。",
+      "target_word": "男女平等をはきちがえてはいけない",
+      "images": [],
+      "passage": {
+        "text_html": "うちの犬は頭がよくないけれどむやみに吠えない。これは犬種の性格である。もうひとつ、絶対に噛みつかない。これは訓練士に仕込まれた成果である。大きな犬なので幼児に噛みついたら事件に なってしまう。訓練士は二十代の女性でスクーターに乗ってやってきた。訓練時間は週に4回、各30 分である。半年近く経っても訓練が終わらないので、いつになったら卒業できるんですか、と訊ねた。家庭内での序列がはっきりしたら、と説明する。序列ねえ、どういうことかな、とさらに質問すると、①<u>お宅の坊ちゃんがまだ…</u>。十年前なので息子は小学生である。体格的にも犬と息子に差がない。うちの犬はまず僕、つぎに妻と気の強い娘に隣参した(注1)のだ。だが息子は軟体動物のようにふにゃらふにゃらとしている。寝てばかりいる。起きてもあくびばかりしている。両者は最下位争いを演じたまま四つに組んで（注2）決着がつかないらしい。 動物は序列に敏感なのだ。(中略) 女性の訓練士が説明した。犬をかわいがっているつもりで甘やかし、②<u>腕をがぶりと噛みつかれた飼い主がいた</u>。甘やかせばつけ上がるだけ、自分が主人と信じ込んで飼い主をなめた結果である。動物はつねに威嚇しながら序列を確認しているから、仲間同士は本気でを喧嘩しない。相手が強い、とわかれば争わない。喧嘩したら互いに傷つき、厳しい自然界では生き残れないから。さすがに血のめぐりの悪いわが家の犬も、ある日、息子にゴジンと通を叩かれ、長下位が確定、平和的に棲み分けが決まり、予算オーバーの訓練は終了した。 動物から教訓を得たわけではないが、家族内でもタテマエとしての序列がないと混乱がはじまる。親父の権威の喪失が取り返しのつかないところまできたのは家父長制を否定し (注3) すぎた結果でもある。戦前は長子相続で、次男以下は相続権がなく女性にいたってはその他大勢の扱い、ひどいものだった。そういう状態を復活せよ、と述べているのではない。職場で女性がもっと管理職に進出できる環境は整えたほうがよいし、僕の経験からして共働きには賛成である。家事も分担したほうがよい。だが③<u>男女平等をはきちがえてはいけない</u>。家庭は動物の巣に似た面がある。権威としての父性、包容カの母性まで削り取ってはいけない。父親は筋肉質で髯をはやし、母親には柔らかな肌とやさしい笑顔があるように、それらしく演じ分けたほうがよい。頻発する家庭内暴力が役割構造の喪失と無縁ではないからである。 <div style=\"text-align:right\">(猪瀬直樹「家」1999年9月2)6日付朝日新聞朝刊による)</div>(注1): 経参する:負ける (注2) 四つに組む: しっかり向き合って闘うこと(注3): 家父長制:男性の年長者が家族を支記するという制度(注4)包容力:相手を寛大な気持ちで受け止めるカ",
+        "text_plain": "うちの犬は頭がよくないけれどむやみに吠えない。これは犬種の性格である。もうひとつ、絶対に噛みつかない。これは訓練士に仕込まれた成果である。大きな犬なので幼児に噛みついたら事件に なってしまう。訓練士は二十代の女性でスクーターに乗ってやってきた。訓練時間は週に4回、各30 分である。半年近く経っても訓練が終わらないので、いつになったら卒業できるんですか、と訊ねた。家庭内での序列がはっきりしたら、と説明する。序列ねえ、どういうことかな、とさらに質問すると、1お宅の坊ちゃんがまだ...。十年前なので息子は小学生である。体格的にも犬と息子に差がない。うちの犬はまず僕、つぎに妻と気の強い娘に隣参した(注1)のだ。だが息子は軟体動物のようにふにゃらふにゃらとしている。寝てばかりいる。起きてもあくびばかりしている。両者は最下位争いを演じたまま四つに組んで(注2)決着がつかないらしい。 動物は序列に敏感なのだ。(中略) 女性の訓練士が説明した。犬をかわいがっているつもりで甘やかし、2腕をがぶりと噛みつかれた飼い主がいた。甘やかせばつけ上がるだけ、自分が主人と信じ込んで飼い主をなめた結果である。動物はつねに威嚇しながら序列を確認しているから、仲間同士は本気でを喧嘩しない。相手が強い、とわかれば争わない。喧嘩したら互いに傷つき、厳しい自然界では生き残れないから。さすがに血のめぐりの悪いわが家の犬も、ある日、息子にゴジンと通を叩かれ、長下位が確定、平和的に棲み分けが決まり、予算オーバーの訓練は終了した。 動物から教訓を得たわけではないが、家族内でもタテマエとしての序列がないと混乱がはじまる。親父の権威の喪失が取り返しのつかないところまできたのは家父長制を否定し (注3) すぎた結果でもある。戦前は長子相続で、次男以下は相続権がなく女性にいたってはその他大勢の扱い、ひどいものだった。そういう状態を復活せよ、と述べているのではない。職場で女性がもっと管理職に進出できる環境は整えたほうがよいし、僕の経験からして共働きには賛成である。家事も分担したほうがよい。だが3男女平等をはきちがえてはいけない。家庭は動物の巣に似た面がある。権威としての父性、包容カの母性まで削り取ってはいけない。父親は筋肉質で髯をはやし、母親には柔らかな肌とやさしい笑顔があるように、それらしく演じ分けたほうがよい。頻発する家庭内暴力が役割構造の喪失と無縁ではないからである。 (猪瀬直樹「家」1999年9月2)6日付朝日新聞朝刊による)(注1): 経参する:負ける (注2) 四つに組む: しっかり向き合って闘うこと(注3): 家父長制:男性の年長者が家族を支記するという制度(注4)包容力:相手を寛大な気持ちで受け止めるカ",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "共働きが普通になり、父親が家事を分担するようになる。"
+        },
+        {
+          "id": 2,
+          "text": "父親と母親の家庭内での役割が混乱し、問題が生まれる。"
+        },
+        {
+          "id": 3,
+          "text": "職場で女性がもっと管理職に進出できるような環境になる。"
+        },
+        {
+          "id": 4,
+          "text": "家父長制が復活して戦前の社会のように人が序列化される。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q23",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m12",
+      "order": 23,
+      "source_num": 68,
+      "prompt_text": "68. この文学で筆者が最も言いたいこは何か。",
+      "prompt_html": "68. この文学で筆者が最も言いたいこは何か。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "うちの犬は頭がよくないけれどむやみに吠えない。これは犬種の性格である。もうひとつ、絶対に噛みつかない。これは訓練士に仕込まれた成果である。大きな犬なので幼児に噛みついたら事件に なってしまう。訓練士は二十代の女性でスクーターに乗ってやってきた。訓練時間は週に4回、各30 分である。半年近く経っても訓練が終わらないので、いつになったら卒業できるんですか、と訊ねた。家庭内での序列がはっきりしたら、と説明する。序列ねえ、どういうことかな、とさらに質問すると、①<u>お宅の坊ちゃんがまだ…</u>。十年前なので息子は小学生である。体格的にも犬と息子に差がない。うちの犬はまず僕、つぎに妻と気の強い娘に隣参した(注1)のだ。だが息子は軟体動物のようにふにゃらふにゃらとしている。寝てばかりいる。起きてもあくびばかりしている。両者は最下位争いを演じたまま四つに組んで（注2）決着がつかないらしい。 動物は序列に敏感なのだ。(中略) 女性の訓練士が説明した。犬をかわいがっているつもりで甘やかし、②<u>腕をがぶりと噛みつかれた飼い主がいた</u>。甘やかせばつけ上がるだけ、自分が主人と信じ込んで飼い主をなめた結果である。動物はつねに威嚇しながら序列を確認しているから、仲間同士は本気でを喧嘩しない。相手が強い、とわかれば争わない。喧嘩したら互いに傷つき、厳しい自然界では生き残れないから。さすがに血のめぐりの悪いわが家の犬も、ある日、息子にゴジンと通を叩かれ、長下位が確定、平和的に棲み分けが決まり、予算オーバーの訓練は終了した。 動物から教訓を得たわけではないが、家族内でもタテマエとしての序列がないと混乱がはじまる。親父の権威の喪失が取り返しのつかないところまできたのは家父長制を否定し (注3) すぎた結果でもある。戦前は長子相続で、次男以下は相続権がなく女性にいたってはその他大勢の扱い、ひどいものだった。そういう状態を復活せよ、と述べているのではない。職場で女性がもっと管理職に進出できる環境は整えたほうがよいし、僕の経験からして共働きには賛成である。家事も分担したほうがよい。だが③<u>男女平等をはきちがえてはいけない</u>。家庭は動物の巣に似た面がある。権威としての父性、包容カの母性まで削り取ってはいけない。父親は筋肉質で髯をはやし、母親には柔らかな肌とやさしい笑顔があるように、それらしく演じ分けたほうがよい。頻発する家庭内暴力が役割構造の喪失と無縁ではないからである。 <div style=\"text-align:right\">(猪瀬直樹「家」1999年9月2)6日付朝日新聞朝刊による)</div>(注1): 経参する:負ける (注2) 四つに組む: しっかり向き合って闘うこと(注3): 家父長制:男性の年長者が家族を支記するという制度(注4)包容力:相手を寛大な気持ちで受け止めるカ",
+        "text_plain": "うちの犬は頭がよくないけれどむやみに吠えない。これは犬種の性格である。もうひとつ、絶対に噛みつかない。これは訓練士に仕込まれた成果である。大きな犬なので幼児に噛みついたら事件に なってしまう。訓練士は二十代の女性でスクーターに乗ってやってきた。訓練時間は週に4回、各30 分である。半年近く経っても訓練が終わらないので、いつになったら卒業できるんですか、と訊ねた。家庭内での序列がはっきりしたら、と説明する。序列ねえ、どういうことかな、とさらに質問すると、1お宅の坊ちゃんがまだ...。十年前なので息子は小学生である。体格的にも犬と息子に差がない。うちの犬はまず僕、つぎに妻と気の強い娘に隣参した(注1)のだ。だが息子は軟体動物のようにふにゃらふにゃらとしている。寝てばかりいる。起きてもあくびばかりしている。両者は最下位争いを演じたまま四つに組んで(注2)決着がつかないらしい。 動物は序列に敏感なのだ。(中略) 女性の訓練士が説明した。犬をかわいがっているつもりで甘やかし、2腕をがぶりと噛みつかれた飼い主がいた。甘やかせばつけ上がるだけ、自分が主人と信じ込んで飼い主をなめた結果である。動物はつねに威嚇しながら序列を確認しているから、仲間同士は本気でを喧嘩しない。相手が強い、とわかれば争わない。喧嘩したら互いに傷つき、厳しい自然界では生き残れないから。さすがに血のめぐりの悪いわが家の犬も、ある日、息子にゴジンと通を叩かれ、長下位が確定、平和的に棲み分けが決まり、予算オーバーの訓練は終了した。 動物から教訓を得たわけではないが、家族内でもタテマエとしての序列がないと混乱がはじまる。親父の権威の喪失が取り返しのつかないところまできたのは家父長制を否定し (注3) すぎた結果でもある。戦前は長子相続で、次男以下は相続権がなく女性にいたってはその他大勢の扱い、ひどいものだった。そういう状態を復活せよ、と述べているのではない。職場で女性がもっと管理職に進出できる環境は整えたほうがよいし、僕の経験からして共働きには賛成である。家事も分担したほうがよい。だが3男女平等をはきちがえてはいけない。家庭は動物の巣に似た面がある。権威としての父性、包容カの母性まで削り取ってはいけない。父親は筋肉質で髯をはやし、母親には柔らかな肌とやさしい笑顔があるように、それらしく演じ分けたほうがよい。頻発する家庭内暴力が役割構造の喪失と無縁ではないからである。 (猪瀬直樹「家」1999年9月2)6日付朝日新聞朝刊による)(注1): 経参する:負ける (注2) 四つに組む: しっかり向き合って闘うこと(注3): 家父長制:男性の年長者が家族を支記するという制度(注4)包容力:相手を寛大な気持ちで受け止めるカ",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "犬には訓練によって家庭内での序列を教え込むことが必要である。"
+        },
+        {
+          "id": 2,
+          "text": "父親と母親の役割を明確にするために、家父長制を復活すべきである。"
+        },
+        {
+          "id": 3,
+          "text": "家庭の問題を解決するためには動物と同じく序列化が必要である。"
+        },
+        {
+          "id": 4,
+          "text": "親は家族でそれぞれ父性や母性にもとづく役割を果たすべきである。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q24",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m13",
+      "order": 24,
+      "source_num": 69,
+      "prompt_text": "69 会社員の山田さんは英語で書かれた新聞を読めるようになりたいと思っている。週末は出張が多いので平日しか通えない。山田さんに合う講座はどれか。",
+      "prompt_html": "69　会社員の山田さんは英語で書かれた新聞を読めるようになりたいと思っている。週末は出張が多いので平日しか通えない。山田さんに合う講座はどれか。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "<a><img alt=\"DeThiTiengNhat\" src=\"/image/201207N101.png\"/></a>",
+        "text_plain": "",
+        "images": [
+          "/image/201207N101.png"
+        ]
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "1"
+        },
+        {
+          "id": 2,
+          "text": "2"
+        },
+        {
+          "id": 3,
+          "text": "3"
+        },
+        {
+          "id": 4,
+          "text": "4"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n1_201207_p3_q25",
+      "level": "N1",
+      "exam_id": "201207",
+      "mondai_id": "reading_m13",
+      "order": 25,
+      "source_num": 70,
+      "prompt_text": "70 4の講座を受講するためにはどのような手続きが必要か。",
+      "prompt_html": "70 ④の講座を受講するためにはどのような手続きが必要か。",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "<a><img alt=\"DeThiTiengNhat\" src=\"/image/201207N101.png\"/></a>",
+        "text_plain": "",
+        "images": [
+          "/image/201207N101.png"
+        ]
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "見学をしてレベルを確認してから、電話で受講を申し込む。"
+        },
+        {
+          "id": 2,
+          "text": "会館に行って総合パンフレットをもらい、窓口で申し込む。"
+        },
+        {
+          "id": 3,
+          "text": "電話で受講申込書を送ってもらい、会館に行って申し込む。"
+        },
+        {
+          "id": 4,
+          "text": "事前見学の予約をし、見学後、郵便局で受講料を振り込む。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    }
+  ]
+}

@@ -1,0 +1,1821 @@
+{
+  "level": "N2",
+  "exam_id": "202407",
+  "year": 2024,
+  "month": 7,
+  "title": "Đề thi JLPT N2 07/2024",
+  "total_questions": 51,
+  "questions": [
+    {
+      "id": "n2_202407_p1_q01",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m1",
+      "order": 1,
+      "source_num": 1,
+      "prompt_text": "1. 状況を詳細に書いてください。",
+      "prompt_html": "1. 状況を<u>詳細</u>に書いてください。",
+      "target_word": "詳細",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "そうざい"
+        },
+        {
+          "id": 2,
+          "text": "そうさい"
+        },
+        {
+          "id": 3,
+          "text": "しょうざい"
+        },
+        {
+          "id": 4,
+          "text": "しょうさい"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q02",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m1",
+      "order": 2,
+      "source_num": 2,
+      "prompt_text": "2. 分析には少し時間がかかります。",
+      "prompt_html": "2. <u>分析</u>には少し時間がかかります。",
+      "target_word": "分析",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ぶんせき"
+        },
+        {
+          "id": 2,
+          "text": "ぶんかい"
+        },
+        {
+          "id": 3,
+          "text": "ぶんせつ"
+        },
+        {
+          "id": 4,
+          "text": "ぶんかつ"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q03",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m1",
+      "order": 3,
+      "source_num": 3,
+      "prompt_text": "3. 髪の毛がに絡まってしまった。",
+      "prompt_html": "3. 髪の毛がに<u>絡まって</u>しまった。",
+      "target_word": "絡まって",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "はさまって"
+        },
+        {
+          "id": 2,
+          "text": "からまって"
+        },
+        {
+          "id": 3,
+          "text": "つまって"
+        },
+        {
+          "id": 4,
+          "text": "たまって"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q04",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m1",
+      "order": 4,
+      "source_num": 4,
+      "prompt_text": "4. ここでは農薬をまったく使わずに野菜を栽培している。",
+      "prompt_html": "4. ここでは<u>農薬</u>をまったく使わずに野菜を栽培している。",
+      "target_word": "農薬",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "のんやく"
+        },
+        {
+          "id": 2,
+          "text": "のうやく"
+        },
+        {
+          "id": 3,
+          "text": "のうらく"
+        },
+        {
+          "id": 4,
+          "text": "のんらく"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q05",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m1",
+      "order": 5,
+      "source_num": 5,
+      "prompt_text": "5. とても鮮やかだったことを覚えています。",
+      "prompt_html": "5. とても<u>鮮やか</u>だったことを覚えています。",
+      "target_word": "鮮やか",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "おだやか"
+        },
+        {
+          "id": 2,
+          "text": "さわやか"
+        },
+        {
+          "id": 3,
+          "text": "あざやか"
+        },
+        {
+          "id": 4,
+          "text": "なごやか"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q06",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m2",
+      "order": 6,
+      "source_num": 6,
+      "prompt_text": "6. この会社をしぼうした理由を教えてください。",
+      "prompt_html": "6. この会社を<u>しぼう</u>した理由を教えてください。",
+      "target_word": "しぼう",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "希望"
+        },
+        {
+          "id": 2,
+          "text": "志望"
+        },
+        {
+          "id": 3,
+          "text": "指望"
+        },
+        {
+          "id": 4,
+          "text": "貴望"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q07",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m2",
+      "order": 7,
+      "source_num": 7,
+      "prompt_text": "7. あの作家のたんぺん小説は、とても面白い。",
+      "prompt_html": "7. あの作家の<u>たんぺん</u>小説は、とても面白い。",
+      "target_word": "たんぺん",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "短編"
+        },
+        {
+          "id": 2,
+          "text": "単編"
+        },
+        {
+          "id": 3,
+          "text": "短遍"
+        },
+        {
+          "id": 4,
+          "text": "単遍"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q08",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m2",
+      "order": 8,
+      "source_num": 8,
+      "prompt_text": "8. 桜の花がちっていくのを眺める。",
+      "prompt_html": "8. 桜の花が<u>ちって</u>いくのを眺める。",
+      "target_word": "ちって",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "消って"
+        },
+        {
+          "id": 2,
+          "text": "去って"
+        },
+        {
+          "id": 3,
+          "text": "散って"
+        },
+        {
+          "id": 4,
+          "text": "失って"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q09",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m2",
+      "order": 9,
+      "source_num": 9,
+      "prompt_text": "9. このセーターにはとてもやわらかい毛糸が使われている。",
+      "prompt_html": "9. このセーターにはとても<u>やわらかい</u>毛糸が使われている。",
+      "target_word": "やわらかい",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "伸らかい"
+        },
+        {
+          "id": 2,
+          "text": "軽らかい"
+        },
+        {
+          "id": 3,
+          "text": "暖らかい"
+        },
+        {
+          "id": 4,
+          "text": "柔らかい"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q10",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m2",
+      "order": 10,
+      "source_num": 10,
+      "prompt_text": "10. 最近あまり体調がよくないのは、 ひろうのせいだろう。",
+      "prompt_html": "10. 最近あまり体調がよくないのは、 <u>ひろう</u>のせいだろう。",
+      "target_word": "ひろう",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "疲労"
+        },
+        {
+          "id": 2,
+          "text": "病労"
+        },
+        {
+          "id": 3,
+          "text": "疲老"
+        },
+        {
+          "id": 4,
+          "text": "病老"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q11",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m3",
+      "order": 11,
+      "source_num": 11,
+      "prompt_text": "11. しょうゆの(  ) 原料は大豆です。",
+      "prompt_html": "11. しょうゆの(　　) 原料は大豆です。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "主"
+        },
+        {
+          "id": 2,
+          "text": "要"
+        },
+        {
+          "id": 3,
+          "text": "正"
+        },
+        {
+          "id": 4,
+          "text": "本"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q12",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m3",
+      "order": 12,
+      "source_num": 12,
+      "prompt_text": "12. 子どもたちの読書 (  )が進んでいるらしい。",
+      "prompt_html": "12. 子どもたちの読書 (　　)が進んでいるらしい。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "抜け"
+        },
+        {
+          "id": 2,
+          "text": "逃げ"
+        },
+        {
+          "id": 3,
+          "text": "別れ"
+        },
+        {
+          "id": 4,
+          "text": "離れ"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q13",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m3",
+      "order": 13,
+      "source_num": 13,
+      "prompt_text": "13. 経営の方針については、社長が決定(  ) を持っている。",
+      "prompt_html": "13. 経営の方針については、社長が決定(　　) を持っている。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "任"
+        },
+        {
+          "id": 2,
+          "text": "手"
+        },
+        {
+          "id": 3,
+          "text": "権"
+        },
+        {
+          "id": 4,
+          "text": "裁"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q14",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m4",
+      "order": 14,
+      "source_num": 14,
+      "prompt_text": "14.  両親はおいしい料理で客を(  )のが好きだ。",
+      "prompt_html": "14.  両親はおいしい料理で客を(　　)のが好きだ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "もてなす"
+        },
+        {
+          "id": 2,
+          "text": "おだてる"
+        },
+        {
+          "id": 3,
+          "text": "許す"
+        },
+        {
+          "id": 4,
+          "text": "救う"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q15",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m4",
+      "order": 15,
+      "source_num": 15,
+      "prompt_text": "15. その駅は各駅停車の電車は止まりますが、 急行電車は(  )。",
+      "prompt_html": "15. その駅は各駅停車の電車は止まりますが、 急行電車は(　　)。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "温厚"
+        },
+        {
+          "id": 2,
+          "text": "直進"
+        },
+        {
+          "id": 3,
+          "text": "通過"
+        },
+        {
+          "id": 4,
+          "text": "横断"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q16",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m4",
+      "order": 16,
+      "source_num": 16,
+      "prompt_text": "16. 見た人の記憶に残るような(  )のあるボスターにしたい。",
+      "prompt_html": "16. 見た人の記憶に残るような(　　)のあるボスターにしたい。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "インパクト"
+        },
+        {
+          "id": 2,
+          "text": "プレッシャー"
+        },
+        {
+          "id": 3,
+          "text": "チャージ"
+        },
+        {
+          "id": 4,
+          "text": "ショック"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q17",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m4",
+      "order": 17,
+      "source_num": 17,
+      "prompt_text": "17. 地元の選手がオリンピックでメダルを獲得したことがテレビで()された。",
+      "prompt_html": "17. 地元の選手がオリンピックでメダルを獲得したことがテレビで()された。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "通信"
+        },
+        {
+          "id": 2,
+          "text": "普及"
+        },
+        {
+          "id": 3,
+          "text": "伝言"
+        },
+        {
+          "id": 4,
+          "text": "報道"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q18",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m4",
+      "order": 18,
+      "source_num": 18,
+      "prompt_text": "18. 台風で電車が運休になり、 通勤や通学で利用する人に(  )影響を与えた。",
+      "prompt_html": "18. 台風で電車が運休になり、 通勤や通学で利用する人に(　　)影響を与えた。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "大まかな"
+        },
+        {
+          "id": 2,
+          "text": "偉大な"
+        },
+        {
+          "id": 3,
+          "text": "大げさな"
+        },
+        {
+          "id": 4,
+          "text": "多大な"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q19",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m4",
+      "order": 19,
+      "source_num": 19,
+      "prompt_text": "19.  西川さんは転校してきたばかりだが、友達もできて、もうすっかりクラスに(  )ている。",
+      "prompt_html": "19.  西川さんは転校してきたばかりだが、友達もできて、もうすっかりクラスに(　　)ている。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "当てはまって"
+        },
+        {
+          "id": 2,
+          "text": "溶け込んで"
+        },
+        {
+          "id": 3,
+          "text": "結びついて"
+        },
+        {
+          "id": 4,
+          "text": "触れ合って"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q20",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m4",
+      "order": 20,
+      "source_num": 20,
+      "prompt_text": "20. 私は(  )性格なので、時々財布を持たずに買い物に出かけてしまうことがある。",
+      "prompt_html": "20. 私は(　　)性格なので、時々財布を持たずに買い物に出かけてしまうことがある。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "あつかましい"
+        },
+        {
+          "id": 2,
+          "text": "うっとうしい"
+        },
+        {
+          "id": 3,
+          "text": "そそっかしい"
+        },
+        {
+          "id": 4,
+          "text": "さわがしい"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q21",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m5",
+      "order": 21,
+      "source_num": 21,
+      "prompt_text": "21. 出張の日程はおおよそ決まりました。",
+      "prompt_html": "21. 出張の日程は<u>おおよそ</u>決まりました。",
+      "target_word": "おおよそ",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "だいたい"
+        },
+        {
+          "id": 2,
+          "text": "すべて"
+        },
+        {
+          "id": 3,
+          "text": "やっと"
+        },
+        {
+          "id": 4,
+          "text": "もう"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q22",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m5",
+      "order": 22,
+      "source_num": 22,
+      "prompt_text": "22. 彼女はとても行儀がいい。",
+      "prompt_html": "22. 彼女はとても<u>行儀</u>がいい。",
+      "target_word": "行儀",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "アイデア"
+        },
+        {
+          "id": 2,
+          "text": "サービス"
+        },
+        {
+          "id": 3,
+          "text": "マナー"
+        },
+        {
+          "id": 4,
+          "text": "イメージ"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q23",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m5",
+      "order": 23,
+      "source_num": 23,
+      "prompt_text": "23. 中西さんはいつも威張っている。",
+      "prompt_html": "23. 中西さんはいつも<u>威張って</u>いる。",
+      "target_word": "威張って",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "眠そうにして"
+        },
+        {
+          "id": 2,
+          "text": "偉そうにして"
+        },
+        {
+          "id": 3,
+          "text": "暇そうにして"
+        },
+        {
+          "id": 4,
+          "text": "嫌そうにして"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q24",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m5",
+      "order": 24,
+      "source_num": 24,
+      "prompt_text": "24. 使わない物は、 ここに収納してください。",
+      "prompt_html": "24. 使わない物は、 ここに<u>収納して</u>ください。",
+      "target_word": "収納して",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "並べて"
+        },
+        {
+          "id": 2,
+          "text": "捨てて"
+        },
+        {
+          "id": 3,
+          "text": "預けて"
+        },
+        {
+          "id": 4,
+          "text": "しまって"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q25",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m5",
+      "order": 25,
+      "source_num": 25,
+      "prompt_text": "25. 横山さんは不平を言うことが多い。",
+      "prompt_html": "25. 横山さんは<u>不平</u>を言うことが多い。",
+      "target_word": "不平",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "冗談"
+        },
+        {
+          "id": 2,
+          "text": "文句"
+        },
+        {
+          "id": 3,
+          "text": "うそ"
+        },
+        {
+          "id": 4,
+          "text": "わがまま"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q26",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m6",
+      "order": 26,
+      "source_num": 26,
+      "prompt_text": "26. 共有",
+      "prompt_html": "26. <u>共有</u>",
+      "target_word": "共有",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "市民ボランティアの共有で、 留学生のスピーチコンテストが行われた。"
+        },
+        {
+          "id": 2,
+          "text": "大学と企業が共有で新しい技術の研究を行っている。"
+        },
+        {
+          "id": 3,
+          "text": "これらの事件には、 発生場所に共有の特徴があることが分かった。"
+        },
+        {
+          "id": 4,
+          "text": "結婚してから購入した物は、 夫婦の共有の財産になる。"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q27",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m6",
+      "order": 27,
+      "source_num": 27,
+      "prompt_text": "27. 鋭い",
+      "prompt_html": "27. <u>鋭い</u>",
+      "target_word": "鋭い",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "動物たちが自然界で生きていくためには、鋭い感覚が必要だ。"
+        },
+        {
+          "id": 2,
+          "text": "弟は記憶が鋭くて、 本に載っているたくさんの国名や国旗をすぐに覚えた。"
+        },
+        {
+          "id": 3,
+          "text": "赤ちゃんの肌は鋭いから、少しの刺激で赤くなってしまう。"
+        },
+        {
+          "id": 4,
+          "text": "運動の能力が鋭い人は、どんなスポーツでもすぐに上達する。"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q28",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m6",
+      "order": 28,
+      "source_num": 28,
+      "prompt_text": "28. はきはき",
+      "prompt_html": "28. <u>はきはき</u>",
+      "target_word": "はきはき",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "よく眠ったので、今日は頭がはきはきとしている。"
+        },
+        {
+          "id": 2,
+          "text": "ビルの屋上から、遠くの山がはきはきと見える。"
+        },
+        {
+          "id": 3,
+          "text": "その学生は、聞かれたことにはきはきと答えた。"
+        },
+        {
+          "id": 4,
+          "text": "ミスの原因をはきはきとさせるために、 調査が行われた。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q29",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m6",
+      "order": 29,
+      "source_num": 29,
+      "prompt_text": "29. 鑑賞",
+      "prompt_html": "29. <u>鑑賞</u>",
+      "target_word": "鑑賞",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "学校の授業で、工場へ行って自動車を組み立てる様子を鑑賞した。"
+        },
+        {
+          "id": 2,
+          "text": "中学生のとき、市のコンサートホールでクラシック音楽を鑑賞した。"
+        },
+        {
+          "id": 3,
+          "text": "資料を読んで、自然を守るための国の活動について鑑賞した。"
+        },
+        {
+          "id": 4,
+          "text": "レストランで、素材の良さを生かした料理を舌でじっくり鑑賞した。"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q30",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "vocab_m6",
+      "order": 30,
+      "source_num": 30,
+      "prompt_text": "30.  着々",
+      "prompt_html": "30.  <u>着々</u>",
+      "target_word": "着々",
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ベランダが着々と古くなって危険なので、修理することにした。"
+        },
+        {
+          "id": 2,
+          "text": "ゲームに夢中になっていたら、 時間が着々とたっていた。"
+        },
+        {
+          "id": 3,
+          "text": "来週のパーティーの準備は着々と進んでいるようだ。"
+        },
+        {
+          "id": 4,
+          "text": "夕方になって、 外は着々と涼しくなって生きている。"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q31",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "grammar_m7",
+      "order": 31,
+      "source_num": 31,
+      "prompt_text": "31. 卓球クラブの山谷さんは大きな大会で何度も優勝しているのに「私(  )まだまだですよ」といつも言っている。",
+      "prompt_html": "31. 卓球クラブの山谷さんは大きな大会で何度も優勝しているのに「私(　　)まだまだですよ」といつも言っている。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "まで"
+        },
+        {
+          "id": 2,
+          "text": "さえ"
+        },
+        {
+          "id": 3,
+          "text": "ばかり"
+        },
+        {
+          "id": 4,
+          "text": "なんか"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q32",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "grammar_m7",
+      "order": 32,
+      "source_num": 32,
+      "prompt_text": "32. 携帯電話を一人一台持つのは当たり前と言われる現代で、私のように携帯電話なしで生活している人は(  )いるのだろうか。",
+      "prompt_html": "32. 携帯電話を一人一台持つのは当たり前と言われる現代で、私のように携帯電話なしで生活している人は(　　)いるのだろうか。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "どうも"
+        },
+        {
+          "id": 2,
+          "text": "どれほど"
+        },
+        {
+          "id": 3,
+          "text": "どうしても"
+        },
+        {
+          "id": 4,
+          "text": "どんなに"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q33",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "grammar_m7",
+      "order": 33,
+      "source_num": 33,
+      "prompt_text": "33. 花山市では、きゅうりやトマト なす (  ) 夏の野菜が多く生産されている。",
+      "prompt_html": "33. 花山市では、きゅうりやトマト なす (　　) 夏の野菜が多く生産されている。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "とする"
+        },
+        {
+          "id": 2,
+          "text": "に関する"
+        },
+        {
+          "id": 3,
+          "text": "といった"
+        },
+        {
+          "id": 4,
+          "text": "にそった"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q34",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "grammar_m7",
+      "order": 34,
+      "source_num": 34,
+      "prompt_text": "34. 彼とは数年前に先輩の結婚式で(  )、 ずっと会っていなかった  。",
+      "prompt_html": "34. 彼とは数年前に先輩の結婚式で(　　)、 ずっと会っていなかった  。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "会ったきりだ"
+        },
+        {
+          "id": 2,
+          "text": "会ったばかりか"
+        },
+        {
+          "id": 3,
+          "text": "会っただけに"
+        },
+        {
+          "id": 4,
+          "text": "合ったところ"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q35",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "grammar_m7",
+      "order": 35,
+      "source_num": 35,
+      "prompt_text": "35. 家の近所に子供向けのダンススクールができるらしい。 オープンしたら、娘を体験レッスンに(  )と話している。",
+      "prompt_html": "35. 家の近所に子供向けのダンススクールができるらしい。 オープンしたら、娘を体験レッスンに(　　)と話している。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "参加してみようか"
+        },
+        {
+          "id": 2,
+          "text": "参加させてみようか"
+        },
+        {
+          "id": 3,
+          "text": "参加してみてよかった"
+        },
+        {
+          "id": 4,
+          "text": "参加させてみてよかった"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q36",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "grammar_m7",
+      "order": 36,
+      "source_num": 36,
+      "prompt_text": "36. (カメラ屋で)\n客:「カメラを海に落としてしまって、 電源が入らないんです。 中に水が入ってしまったようなのですが...」。\n店員:「海水が入った(  )、修理は難しいかもしれませんが、一応見てみますね」",
+      "prompt_html": "36. (カメラ屋で)<br/>\n客:「カメラを海に落としてしまって、 電源が入らないんです。 中に水が入ってしまったようなのですが...」。<br/>\n店員:「海水が入った(　　)、修理は難しいかもしれませんが、一応見てみますね」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "のであれば"
+        },
+        {
+          "id": 2,
+          "text": "ことであれば"
+        },
+        {
+          "id": 3,
+          "text": "のであって"
+        },
+        {
+          "id": 4,
+          "text": "ことであって"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q37",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "grammar_m7",
+      "order": 37,
+      "source_num": 37,
+      "prompt_text": "37. 母:「引っ越しまでまだ時間はあるけど、 直前になってあわてないように(  )。 荷物の整理も進めておきなさい。」\n息子:「うん、分かった。」",
+      "prompt_html": "37. 母:「引っ越しまでまだ時間はあるけど、 直前になってあわてないように(　　)。 荷物の整理も進めておきなさい。」<br/>\n息子:「うん、分かった。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "しだけでいいのに"
+        },
+        {
+          "id": 2,
+          "text": "少しだけならよくでも"
+        },
+        {
+          "id": 3,
+          "text": "少しずつやっておこう"
+        },
+        {
+          "id": 4,
+          "text": "少しずつならよくて"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q38",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "grammar_m7",
+      "order": 38,
+      "source_num": 38,
+      "prompt_text": "38. 1896年の第1回オリンピックに参加した国と地域の数は 14だったが、 2004年には\n200を超える(  )。",
+      "prompt_html": "38. 1896年の第１回オリンピックに参加した国と地域の数は 14だったが、 2004年には\n200を超える(　　)。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "べきだった"
+        },
+        {
+          "id": 2,
+          "text": "つもりだった"
+        },
+        {
+          "id": 3,
+          "text": "ほかなかった"
+        },
+        {
+          "id": 4,
+          "text": "までになった"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q39",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "grammar_m7",
+      "order": 39,
+      "source_num": 39,
+      "prompt_text": "39. チームでの仕事をスムーズに進めるには、メンバー同士の十分なコミュニケーション(  )。",
+      "prompt_html": "39. チームでの仕事をスムーズに進めるには、メンバー同士の十分なコミュニケーション(　　)。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "にすぎない"
+        },
+        {
+          "id": 2,
+          "text": "が欠かせない"
+        },
+        {
+          "id": 3,
+          "text": "のおかげだ"
+        },
+        {
+          "id": 4,
+          "text": "とのことだ"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q40",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "grammar_m7",
+      "order": 40,
+      "source_num": 40,
+      "prompt_text": "40. 昨日、新しいできた遊地に行った。 電車より車のほうが早いだろうと思って車で行ったら、ひどい渋滞でかえって時間がかかってしまった。 やはり電車で(  )。",
+      "prompt_html": "40. 昨日、新しいできた遊地に行った。 電車より車のほうが早いだろうと思って車で行ったら、ひどい渋滞でかえって時間がかかってしまった。 やはり電車で(　　)。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "行けばよかった"
+        },
+        {
+          "id": 2,
+          "text": "行くはずだった"
+        },
+        {
+          "id": 3,
+          "text": "行かなくて済んだ"
+        },
+        {
+          "id": 4,
+          "text": "行きたくてしかたがなかった"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q41",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "grammar_m7",
+      "order": 41,
+      "source_num": 41,
+      "prompt_text": "41. 駅前に新しくできたカフェに友達を誘って行ってみたら、 定休日だった。事前に確認しておく(  )。",
+      "prompt_html": "41. 駅前に新しくできたカフェに友達を誘って行ってみたら、 定休日だった。事前に確認しておく(　　)。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "しかなかった"
+        },
+        {
+          "id": 2,
+          "text": "ほどではなかった"
+        },
+        {
+          "id": 3,
+          "text": "べきだった"
+        },
+        {
+          "id": 4,
+          "text": "せいだった"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q42",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "grammar_m7",
+      "order": 42,
+      "source_num": 42,
+      "prompt_text": "42. \n(電話で)\nA「お電話ありがとうございます。 建設営業課でございます」\nB 「高橋さんはいらっしゃいますか。」\nA 「失礼ですが、お名前を(  )。」",
+      "prompt_html": "42. \n(電話で)<br/>\nA「お電話ありがとうございます。 建設営業課でございます」<br/>\nB 「高橋さんはいらっしゃいますか。」<br/>\nA 「失礼ですが、お名前を(　　)。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "伺ったらいかがでしょうか"
+        },
+        {
+          "id": 2,
+          "text": "伺ってもよろしいでしょうか"
+        },
+        {
+          "id": 3,
+          "text": "お伝えしたらいかがでしょうか"
+        },
+        {
+          "id": 4,
+          "text": "お伝えしてもよろしいでしょうか"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q43",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "grammar_m8",
+      "order": 43,
+      "source_num": 43,
+      "prompt_text": "43.   「さわら」という魚は、 漢字で「鰆」 と書く ___ _★_ ___ ___ 魚の一つです。",
+      "prompt_html": "43.   「さわら」という魚は、 漢字で「鰆」 と書く ___ _★_ ___ ___ 魚の一つです。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ように"
+        },
+        {
+          "id": 2,
+          "text": "わかる。"
+        },
+        {
+          "id": 3,
+          "text": "ことから"
+        },
+        {
+          "id": 4,
+          "text": "春を代表する"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: ことから わかる ように春を代表する"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q44",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "grammar_m8",
+      "order": 44,
+      "source_num": 44,
+      "prompt_text": "44. 会議での西山さんのプレゼンは、普段はなかなか___ ___ _★_ ___素晴らしかった。",
+      "prompt_html": "44. 会議での西山さんのプレゼンは、普段はなかなか___ ___ _★_ ___素晴らしかった。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ぐらい"
+        },
+        {
+          "id": 2,
+          "text": "部長が"
+        },
+        {
+          "id": 3,
+          "text": "慰める"
+        },
+        {
+          "id": 4,
+          "text": "褒めることがない"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 褒めることがない部長が 慰める ぐらい"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q45",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "grammar_m8",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45. 同じ高温 ___ ___ _★_ ___ は大きく変わる。",
+      "prompt_html": "45. 同じ高温 ___ ___ _★_ ___ は大きく変わる。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "感じ方"
+        },
+        {
+          "id": 2,
+          "text": "でも"
+        },
+        {
+          "id": 3,
+          "text": "温度や風の強さなど"
+        },
+        {
+          "id": 4,
+          "text": "によって"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: でも温度や風の強さなど によって 感じ方"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q46",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "grammar_m8",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46. 「山川大学アニメ研究会」は ___ ___ _★_ ___ できた団体です。",
+      "prompt_html": "46. 「山川大学アニメ研究会」は ___ ___ _★_ ___ できた団体です。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "学生が"
+        },
+        {
+          "id": 2,
+          "text": "集まって"
+        },
+        {
+          "id": 3,
+          "text": "アニメが"
+        },
+        {
+          "id": 4,
+          "text": "好きでたまらないという"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: アニメが好きでたまらないという 学生が 集まって"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q47",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "grammar_m8",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47. 雪会社の今井先輩は、自分はミスが多いといつも言っているが、___ ___ _★_ ___ ように見える。",
+      "prompt_html": "47. 雪会社の今井先輩は、自分はミスが多いといつも言っているが、___ ___ _★_ ___ ように見える。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "新人で"
+        },
+        {
+          "id": 2,
+          "text": "何でも完璧にできている"
+        },
+        {
+          "id": 3,
+          "text": "私からすると"
+        },
+        {
+          "id": 4,
+          "text": "わからないことばかりの"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 集まってわからないことばかりの 私からすると 何でも完璧にできている"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q48",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "grammar_m9",
+      "order": 48,
+      "source_num": null,
+      "prompt_text": "【48 】",
+      "prompt_html": "【48 】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以下は、留学生がスピーチのために書いた文章である。<br/><br/><center><h4>紅葉の異変</h4></center><div style=\"text-align:right\">サリムソフィア</div><br/>私は日本の秋の景色が好きです。秋になって紅葉が始まり、緑だった葉が黄色やオレンジ、赤に変わると、とてもきれいです。秋の紅葉は、日本の四季の「変化を感じさせてくれるものです。<br/><br/>【48】ですが、先日テレビで、紅葉がピークを迎える時期が年々遅くなっているというニュースを見ました。中には、1月になってからピークを迎えたところもあるそうで、驚きました。温暖化によって平均気温が上昇していることが大きな原因だそうです。私は、 夏が過ぎて気温が下がってくれば、必ず紅葉が始まると思っていました。【49】、そうではありませんでした。紅葉には、条件となる気温の変化がありました。<br/><br/>葉の変色が始まるのは、1日の最低気温が大体8度以下になってからです。秋になっても、最低気温が一定の気温まで下がらなければ、紅葉は【50】。その後、さらに寒くなり、5~6度まで下がると、紅葉は一気に進みます。また、5度以下の日が続くと、最も美しい紅葉が見られるといわれています。<br/><br/>紅葉に起きている異変を知り、このまま温暖化が進むと、日本の秋の景色が変わってしまう可能性もあるのではないかと思いました。もしかしたら、紅葉自体が見られなくなる日も来るかもしれません。紅葉を通して、温暖化が身近な問題であることをより強く【51】。",
+        "text_plain": "以下は、留学生がスピーチのために書いた文章である。紅葉の異変サリムソフィア私は日本の秋の景色が好きです。秋になって紅葉が始まり、緑だった葉が黄色やオレンジ、赤に変わると、とてもきれいです。秋の紅葉は、日本の四季の「変化を感じさせてくれるものです。【48】ですが、先日テレビで、紅葉がピークを迎える時期が年々遅くなっているというニュースを見ました。中には、1月になってからピークを迎えたところもあるそうで、驚きました。温暖化によって平均気温が上昇していることが大きな原因だそうです。私は、 夏が過ぎて気温が下がってくれば、必ず紅葉が始まると思っていました。【49】、そうではありませんでした。紅葉には、条件となる気温の変化がありました。葉の変色が始まるのは、1日の最低気温が大体8度以下になってからです。秋になっても、最低気温が一定の気温まで下がらなければ、紅葉は【50】。その後、さらに寒くなり、5~6度まで下がると、紅葉は一気に進みます。また、5度以下の日が続くと、最も美しい紅葉が見られるといわれています。紅葉に起きている異変を知り、このまま温暖化が進むと、日本の秋の景色が変わってしまう可能性もあるのではないかと思いました。もしかしたら、紅葉自体が見られなくなる日も来るかもしれません。紅葉を通して、温暖化が身近な問題であることをより強く【51】。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "そこの紅葉"
+        },
+        {
+          "id": 2,
+          "text": "そんな紅葉"
+        },
+        {
+          "id": 3,
+          "text": "そちら"
+        },
+        {
+          "id": 4,
+          "text": "紅葉"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q49",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "grammar_m9",
+      "order": 49,
+      "source_num": null,
+      "prompt_text": "【49 】",
+      "prompt_html": "【49 】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以下は、留学生がスピーチのために書いた文章である。<br/><br/><center><h4>紅葉の異変</h4></center><div style=\"text-align:right\">サリムソフィア</div><br/>私は日本の秋の景色が好きです。秋になって紅葉が始まり、緑だった葉が黄色やオレンジ、赤に変わると、とてもきれいです。秋の紅葉は、日本の四季の「変化を感じさせてくれるものです。<br/><br/>【48】ですが、先日テレビで、紅葉がピークを迎える時期が年々遅くなっているというニュースを見ました。中には、1月になってからピークを迎えたところもあるそうで、驚きました。温暖化によって平均気温が上昇していることが大きな原因だそうです。私は、 夏が過ぎて気温が下がってくれば、必ず紅葉が始まると思っていました。【49】、そうではありませんでした。紅葉には、条件となる気温の変化がありました。<br/><br/>葉の変色が始まるのは、1日の最低気温が大体8度以下になってからです。秋になっても、最低気温が一定の気温まで下がらなければ、紅葉は【50】。その後、さらに寒くなり、5~6度まで下がると、紅葉は一気に進みます。また、5度以下の日が続くと、最も美しい紅葉が見られるといわれています。<br/><br/>紅葉に起きている異変を知り、このまま温暖化が進むと、日本の秋の景色が変わってしまう可能性もあるのではないかと思いました。もしかしたら、紅葉自体が見られなくなる日も来るかもしれません。紅葉を通して、温暖化が身近な問題であることをより強く【51】。",
+        "text_plain": "以下は、留学生がスピーチのために書いた文章である。紅葉の異変サリムソフィア私は日本の秋の景色が好きです。秋になって紅葉が始まり、緑だった葉が黄色やオレンジ、赤に変わると、とてもきれいです。秋の紅葉は、日本の四季の「変化を感じさせてくれるものです。【48】ですが、先日テレビで、紅葉がピークを迎える時期が年々遅くなっているというニュースを見ました。中には、1月になってからピークを迎えたところもあるそうで、驚きました。温暖化によって平均気温が上昇していることが大きな原因だそうです。私は、 夏が過ぎて気温が下がってくれば、必ず紅葉が始まると思っていました。【49】、そうではありませんでした。紅葉には、条件となる気温の変化がありました。葉の変色が始まるのは、1日の最低気温が大体8度以下になってからです。秋になっても、最低気温が一定の気温まで下がらなければ、紅葉は【50】。その後、さらに寒くなり、5~6度まで下がると、紅葉は一気に進みます。また、5度以下の日が続くと、最も美しい紅葉が見られるといわれています。紅葉に起きている異変を知り、このまま温暖化が進むと、日本の秋の景色が変わってしまう可能性もあるのではないかと思いました。もしかしたら、紅葉自体が見られなくなる日も来るかもしれません。紅葉を通して、温暖化が身近な問題であることをより強く【51】。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "結局"
+        },
+        {
+          "id": 2,
+          "text": "確かに"
+        },
+        {
+          "id": 3,
+          "text": "しかし"
+        },
+        {
+          "id": 4,
+          "text": "つまり"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q50",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "grammar_m9",
+      "order": 50,
+      "source_num": null,
+      "prompt_text": "【50 】",
+      "prompt_html": "【50 】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以下は、留学生がスピーチのために書いた文章である。<br/><br/><center><h4>紅葉の異変</h4></center><div style=\"text-align:right\">サリムソフィア</div><br/>私は日本の秋の景色が好きです。秋になって紅葉が始まり、緑だった葉が黄色やオレンジ、赤に変わると、とてもきれいです。秋の紅葉は、日本の四季の「変化を感じさせてくれるものです。<br/><br/>【48】ですが、先日テレビで、紅葉がピークを迎える時期が年々遅くなっているというニュースを見ました。中には、1月になってからピークを迎えたところもあるそうで、驚きました。温暖化によって平均気温が上昇していることが大きな原因だそうです。私は、 夏が過ぎて気温が下がってくれば、必ず紅葉が始まると思っていました。【49】、そうではありませんでした。紅葉には、条件となる気温の変化がありました。<br/><br/>葉の変色が始まるのは、1日の最低気温が大体8度以下になってからです。秋になっても、最低気温が一定の気温まで下がらなければ、紅葉は【50】。その後、さらに寒くなり、5~6度まで下がると、紅葉は一気に進みます。また、5度以下の日が続くと、最も美しい紅葉が見られるといわれています。<br/><br/>紅葉に起きている異変を知り、このまま温暖化が進むと、日本の秋の景色が変わってしまう可能性もあるのではないかと思いました。もしかしたら、紅葉自体が見られなくなる日も来るかもしれません。紅葉を通して、温暖化が身近な問題であることをより強く【51】。",
+        "text_plain": "以下は、留学生がスピーチのために書いた文章である。紅葉の異変サリムソフィア私は日本の秋の景色が好きです。秋になって紅葉が始まり、緑だった葉が黄色やオレンジ、赤に変わると、とてもきれいです。秋の紅葉は、日本の四季の「変化を感じさせてくれるものです。【48】ですが、先日テレビで、紅葉がピークを迎える時期が年々遅くなっているというニュースを見ました。中には、1月になってからピークを迎えたところもあるそうで、驚きました。温暖化によって平均気温が上昇していることが大きな原因だそうです。私は、 夏が過ぎて気温が下がってくれば、必ず紅葉が始まると思っていました。【49】、そうではありませんでした。紅葉には、条件となる気温の変化がありました。葉の変色が始まるのは、1日の最低気温が大体8度以下になってからです。秋になっても、最低気温が一定の気温まで下がらなければ、紅葉は【50】。その後、さらに寒くなり、5~6度まで下がると、紅葉は一気に進みます。また、5度以下の日が続くと、最も美しい紅葉が見られるといわれています。紅葉に起きている異変を知り、このまま温暖化が進むと、日本の秋の景色が変わってしまう可能性もあるのではないかと思いました。もしかしたら、紅葉自体が見られなくなる日も来るかもしれません。紅葉を通して、温暖化が身近な問題であることをより強く【51】。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "始まらないのです"
+        },
+        {
+          "id": 2,
+          "text": "始まらないためです"
+        },
+        {
+          "id": 3,
+          "text": "始まらないのでしょうか"
+        },
+        {
+          "id": 4,
+          "text": "始まらないためでしょうか"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q51",
+      "level": "N2",
+      "exam_id": "202407",
+      "mondai_id": "grammar_m9",
+      "order": 51,
+      "source_num": null,
+      "prompt_text": "【51 】",
+      "prompt_html": "【51 】",
+      "target_word": null,
+      "images": [],
+      "passage": {
+        "text_html": "以下は、留学生がスピーチのために書いた文章である。<br/><br/><center><h4>紅葉の異変</h4></center><div style=\"text-align:right\">サリムソフィア</div><br/>私は日本の秋の景色が好きです。秋になって紅葉が始まり、緑だった葉が黄色やオレンジ、赤に変わると、とてもきれいです。秋の紅葉は、日本の四季の「変化を感じさせてくれるものです。<br/><br/>【48】ですが、先日テレビで、紅葉がピークを迎える時期が年々遅くなっているというニュースを見ました。中には、1月になってからピークを迎えたところもあるそうで、驚きました。温暖化によって平均気温が上昇していることが大きな原因だそうです。私は、 夏が過ぎて気温が下がってくれば、必ず紅葉が始まると思っていました。【49】、そうではありませんでした。紅葉には、条件となる気温の変化がありました。<br/><br/>葉の変色が始まるのは、1日の最低気温が大体8度以下になってからです。秋になっても、最低気温が一定の気温まで下がらなければ、紅葉は【50】。その後、さらに寒くなり、5~6度まで下がると、紅葉は一気に進みます。また、5度以下の日が続くと、最も美しい紅葉が見られるといわれています。<br/><br/>紅葉に起きている異変を知り、このまま温暖化が進むと、日本の秋の景色が変わってしまう可能性もあるのではないかと思いました。もしかしたら、紅葉自体が見られなくなる日も来るかもしれません。紅葉を通して、温暖化が身近な問題であることをより強く【51】。",
+        "text_plain": "以下は、留学生がスピーチのために書いた文章である。紅葉の異変サリムソフィア私は日本の秋の景色が好きです。秋になって紅葉が始まり、緑だった葉が黄色やオレンジ、赤に変わると、とてもきれいです。秋の紅葉は、日本の四季の「変化を感じさせてくれるものです。【48】ですが、先日テレビで、紅葉がピークを迎える時期が年々遅くなっているというニュースを見ました。中には、1月になってからピークを迎えたところもあるそうで、驚きました。温暖化によって平均気温が上昇していることが大きな原因だそうです。私は、 夏が過ぎて気温が下がってくれば、必ず紅葉が始まると思っていました。【49】、そうではありませんでした。紅葉には、条件となる気温の変化がありました。葉の変色が始まるのは、1日の最低気温が大体8度以下になってからです。秋になっても、最低気温が一定の気温まで下がらなければ、紅葉は【50】。その後、さらに寒くなり、5~6度まで下がると、紅葉は一気に進みます。また、5度以下の日が続くと、最も美しい紅葉が見られるといわれています。紅葉に起きている異変を知り、このまま温暖化が進むと、日本の秋の景色が変わってしまう可能性もあるのではないかと思いました。もしかしたら、紅葉自体が見られなくなる日も来るかもしれません。紅葉を通して、温暖化が身近な問題であることをより強く【51】。",
+        "images": []
+      },
+      "options": [
+        {
+          "id": 1,
+          "text": "感じているからだと思います"
+        },
+        {
+          "id": 2,
+          "text": "感じられるところだと思います"
+        },
+        {
+          "id": 3,
+          "text": "感じさせることができました"
+        },
+        {
+          "id": 4,
+          "text": "感じるようになりました"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    }
+  ]
+}

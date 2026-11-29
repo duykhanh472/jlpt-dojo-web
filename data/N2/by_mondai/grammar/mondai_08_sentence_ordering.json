@@ -1,0 +1,4515 @@
+{
+  "level": "N2",
+  "mondai_info": {
+    "mondai_id": "grammar_m8",
+    "section": "grammar",
+    "section_name_vi": "Ngữ pháp (文法)",
+    "mondai_num": 8,
+    "name_jp": "文の組み立て",
+    "name_vi": "Sắp xếp câu tìm vị trí sao (★)",
+    "description": "Sắp xếp 4 cụm từ để tạo thành câu hoàn chỉnh và xác định cụm từ nằm ở vị trí ngôi sao (★).",
+    "target_per_exam": 5,
+    "relative_path": "grammar/mondai_08_sentence_ordering.json"
+  },
+  "total_questions": 125,
+  "questions": [
+    {
+      "id": "n2_201007_p1_q45",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45. A:「先週の授業、 どこまで進んだ?」 B:「3課の文法の練習問題を ___ ___ _★_ ___ 終わったよ。」",
+      "prompt_html": "45. A:「先週の授業、 どこまで進んだ?」<br/> B:「3課の文法の練習問題を ___ ___ _★_ ___ 終わったよ。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "で"
+        },
+        {
+          "id": 2,
+          "text": "解いた"
+        },
+        {
+          "id": 3,
+          "text": "ところ"
+        },
+        {
+          "id": 4,
+          "text": "まで"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 解いところ まで で"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201007_p1_q46",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46. ひとくちに ___ _★_ ___ ___材料はさまざまだ。",
+      "prompt_html": "46. ひとくちに ___ _★_ ___ ___材料はさまざまだ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "それぞれの店"
+        },
+        {
+          "id": 2,
+          "text": "といっても"
+        },
+        {
+          "id": 3,
+          "text": "によって"
+        },
+        {
+          "id": 4,
+          "text": "カレーライス"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: カレーライス といっても それぞれの店によって"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201007_p1_q47",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47. 田中さんはいつも ___ ___ _★_ ___ 自分では何もしない。",
+      "prompt_html": "47. 田中さんはいつも ___ ___ _★_ ___ 自分では何もしない。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "文句を言う"
+        },
+        {
+          "id": 2,
+          "text": "ばかりで"
+        },
+        {
+          "id": 3,
+          "text": "人の"
+        },
+        {
+          "id": 4,
+          "text": "やることに"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 人のやることに 文句を言う ばかりで"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201007_p1_q48",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 48,
+      "source_num": 48,
+      "prompt_text": "48. A: 「この『りかい』という言葉はどういう意味ですか。」\nB: 「ああ、確か 『わかる』 ___ _★_ ___ ___ んですけど。」",
+      "prompt_html": "48. A: 「この『りかい』という言葉はどういう意味ですか。」<br/>\nB: 「ああ、確か 『わかる』 ___ _★_ ___ ___ んですけど。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "意味だった"
+        },
+        {
+          "id": 2,
+          "text": "という"
+        },
+        {
+          "id": 3,
+          "text": "ような"
+        },
+        {
+          "id": 4,
+          "text": "と思う"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: という ような 意味だったと思う"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201007_p1_q49",
+      "level": "N2",
+      "exam_id": "201007",
+      "order": 49,
+      "source_num": 49,
+      "prompt_text": "49. 毎年、合格者の80パーセントが___ ___ _★_ ___  この試験に合格するのは簡単ではないだろう。",
+      "prompt_html": "49. 毎年、合格者の80パーセントが___ ___ _★_ ___  この試験に合格するのは簡単ではないだろう。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "実務経験者という"
+        },
+        {
+          "id": 2,
+          "text": "私が"
+        },
+        {
+          "id": 3,
+          "text": "ことからすると"
+        },
+        {
+          "id": 4,
+          "text": "未経験者の"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 実務経験者ということからすると 未経験者の 私が"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201012_p1_q45",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45. (テレビドラマを見ながら)弟 「このドラマの犯人、誰だと思う?」兄 「___ ___ _★_ ___ と思うんだけど、 ほかの人もみんな怪しいんだよなあ。」",
+      "prompt_html": "45. (テレビドラマを見ながら)<br/>弟 「このドラマの犯人、誰だと思う?」<br/>兄 「___ ___ _★_ ___ と思うんだけど、 ほかの人もみんな怪しいんだよなあ。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "中の"
+        },
+        {
+          "id": 2,
+          "text": "じゃないか"
+        },
+        {
+          "id": 3,
+          "text": "誰か"
+        },
+        {
+          "id": 4,
+          "text": "三姉妹の"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 三姉妹の中の 誰か じゃないか"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201012_p1_q46",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46. 新しいパソコンが欲しいが、___ ___ _★_ ___、 しばらく様子を見ようと思う。",
+      "prompt_html": "46. 新しいパソコンが欲しいが、___ ___ _★_ ___、　しばらく様子を見ようと思う。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "悔しいから"
+        },
+        {
+          "id": 2,
+          "text": "新しいのが出たりしたら"
+        },
+        {
+          "id": 3,
+          "text": "今慌てて買って"
+        },
+        {
+          "id": 4,
+          "text": "何カ月もしないうちに"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 今慌てて買って何カ月もしないうちに 新しいのが出たりしたら 悔しいから"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201012_p1_q47",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47. お互い感情的になっていると、___ ___ _★_ ___ ものだ。",
+      "prompt_html": "47. お互い感情的になっていると、___ ___ _★_ ___　ものだ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "うまく"
+        },
+        {
+          "id": 2,
+          "text": "冷静に話そう"
+        },
+        {
+          "id": 3,
+          "text": "いかない"
+        },
+        {
+          "id": 4,
+          "text": "としても"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 冷静に話そうとしても うまく いかない"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201012_p1_q48",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 48,
+      "source_num": 48,
+      "prompt_text": "48. 彼がそんなことをする人間でないことは、あなたが___ ___ _★_ ___ だ。",
+      "prompt_html": "48. 彼がそんなことをする人間でないことは、あなたが___ ___ _★_ ___　だ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "はず"
+        },
+        {
+          "id": 2,
+          "text": "ご存じ"
+        },
+        {
+          "id": 3,
+          "text": "いちばん"
+        },
+        {
+          "id": 4,
+          "text": "の"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: いちばんご存じ のはず"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201012_p1_q49",
+      "level": "N2",
+      "exam_id": "201012",
+      "order": 49,
+      "source_num": 49,
+      "prompt_text": "49. 田中監督が選手たちに厳しくするのは、一度は優勝を___ ___ _★_ ___ だ。",
+      "prompt_html": "49. 田中監督が選手たちに厳しくするのは、一度は優勝を___ ___ _★_ ___　だ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "と"
+        },
+        {
+          "id": 2,
+          "text": "経験させたい"
+        },
+        {
+          "id": 3,
+          "text": "からこそ"
+        },
+        {
+          "id": 4,
+          "text": "願う"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 経験させたいと 願う からこそ"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201107_p1_q45",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45. 不調だった山中選手がついにゴールを決めた。彼に ___ ___ _★_ ___ 相当あったはずだ。",
+      "prompt_html": "45. 不調だった山中選手がついにゴールを決めた。彼に ___ ___ _★_ ___ 相当あったはずだ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "したら"
+        },
+        {
+          "id": 2,
+          "text": "という"
+        },
+        {
+          "id": 3,
+          "text": "プレッシャーは"
+        },
+        {
+          "id": 4,
+          "text": "「もし、またミスをしたら」"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: したら「もし、またミスをしたら」 という プレッシャーは"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201107_p1_q46",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46.「これは地元ではよく知られた料理で、このすっぱさがおいしい。ただ、___ ___ _★_ ___ 増えていることだね。」と田中さんは語る。",
+      "prompt_html": "46.「これは地元ではよく知られた料理で、このすっぱさがおいしい。ただ、___ ___ _★_ ___ 増えていることだね。」と田中さんは語る。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "なんていう"
+        },
+        {
+          "id": 2,
+          "text": "残念なのは"
+        },
+        {
+          "id": 3,
+          "text": "若者が最近"
+        },
+        {
+          "id": 4,
+          "text": "すっぱいのが苦手だ"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 残念なのはすっぱいのが苦手だ なんていう 若者が最近"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201107_p1_q47",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47. 忘れられないプレゼントは、小学生のときに両親が買ってくれた自転車です。苦しい生活の中、___ ___ _★_ ___ 涙が出ます。",
+      "prompt_html": "47. 忘れられないプレゼントは、小学生のときに両親が買ってくれた自転車です。苦しい生活の中、___ ___ _★_ ___ 涙が出ます。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "それだけで"
+        },
+        {
+          "id": 2,
+          "text": "どんな思いで"
+        },
+        {
+          "id": 3,
+          "text": "買ってくれたのかと"
+        },
+        {
+          "id": 4,
+          "text": "思うと"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: どんな思いで買ってくれたのかと 思うと それだけで"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201107_p1_q48",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 48,
+      "source_num": 48,
+      "prompt_text": "48. 最近、子どもがピアノを習いたいと言いだした。わたしは、子どもが_____  _____  __★__  _____と思っている。",
+      "prompt_html": "48. 最近、子どもがピアノを習いたいと言いだした。わたしは、子どもが_____  _____  __★__  _____と思っている。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "したい"
+        },
+        {
+          "id": 2,
+          "text": "やりたい"
+        },
+        {
+          "id": 3,
+          "text": "やらせて"
+        },
+        {
+          "id": 4,
+          "text": "と思うことは"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: したいと思うことは やらせて やりたい"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201107_p1_q49",
+      "level": "N2",
+      "exam_id": "201107",
+      "order": 49,
+      "source_num": 49,
+      "prompt_text": "49. 国民の、政治 ___ ___ _★_ ___ 政治家は指導力を発揮できるのだ。",
+      "prompt_html": "49. 国民の、政治 ___ ___ _★_ ___ 政治家は指導力を発揮できるのだ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "初めて"
+        },
+        {
+          "id": 2,
+          "text": "に対する"
+        },
+        {
+          "id": 3,
+          "text": "があって"
+        },
+        {
+          "id": 4,
+          "text": "信頼"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: に対する信頼 があって 初めて"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201112_p1_q45",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45. もう秋になるの、今日の暑さは___ ___ _★_ ___エアコンをつけた家も多かったらしい",
+      "prompt_html": "45. もう秋になるの、今日の暑さは___ ___ _★_ ___エアコンをつけた家も多かったらしい",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "真夏"
+        },
+        {
+          "id": 2,
+          "text": "のようで"
+        },
+        {
+          "id": 3,
+          "text": "まるで"
+        },
+        {
+          "id": 4,
+          "text": "に戻ったか"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: まるで眞夏 に戻ったか のようで"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201112_p1_q46",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46.(ホテルで)\n支配人:「お客様を間違った部屋に案内してしまったそうだね」\n従業員:「はい。事前にリストをしっかり___ ___ _★_ ___ のに申し訳ありません」",
+      "prompt_html": "46.（ホテルで）\n支配人:「お客様を間違った部屋に案内してしまったそうだね」\n従業員:「はい。事前にリストをしっかり___ ___ _★_ ___ のに申し訳ありません」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "しておけば"
+        },
+        {
+          "id": 2,
+          "text": "確認さえ"
+        },
+        {
+          "id": 3,
+          "text": "ミスでした"
+        },
+        {
+          "id": 4,
+          "text": "防げる"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 確認さえしておけば 防げる ミスでした"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201112_p1_q47",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47. 今回失敗した ___ ___ _★_ ___ 必ずこの経験を生かしてほしい",
+      "prompt_html": "47. 今回失敗した ___ ___ _★_ ___ 必ずこの経験を生かしてほしい",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "としても"
+        },
+        {
+          "id": 2,
+          "text": "今後"
+        },
+        {
+          "id": 3,
+          "text": "ことは"
+        },
+        {
+          "id": 4,
+          "text": "仕方ない"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: ことは仕方ない としても 今後"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201112_p1_q48",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 48,
+      "source_num": 48,
+      "prompt_text": "48. 試合に負けて本当に悔しかったので、もっと強くなるため ___ ___ _★_ ___ 耐えようと思います。",
+      "prompt_html": "48. 試合に負けて本当に悔しかったので、もっと強くなるため ___ ___ _★_ ___ 耐えようと思います。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "だって"
+        },
+        {
+          "id": 2,
+          "text": "なら"
+        },
+        {
+          "id": 3,
+          "text": "厳しい練習に"
+        },
+        {
+          "id": 4,
+          "text": "どんな"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: だってどんな 厳しい練習に なら"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201112_p1_q49",
+      "level": "N2",
+      "exam_id": "201112",
+      "order": 49,
+      "source_num": 49,
+      "prompt_text": "49. 母は「風邪をひかないのは、 ___ ___ _★_ ___ 」とよく言っている",
+      "prompt_html": "49. 母は「風邪をひかないのは、 ___ ___ _★_ ___ 」とよく言っている",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ジョギングの"
+        },
+        {
+          "id": 2,
+          "text": "している"
+        },
+        {
+          "id": 3,
+          "text": "おかげだ"
+        },
+        {
+          "id": 4,
+          "text": "毎朝"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 毎朝している ジョギングのおかげだ"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201207_p1_q45",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45. 「わたし、辛いものを食べると、___ ___ _★_ ___ せきが出るんです。」",
+      "prompt_html": "45. 「わたし、辛いものを食べると、___ ___ _★_ ___ せきが出るんです。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ほど"
+        },
+        {
+          "id": 2,
+          "text": "必ず"
+        },
+        {
+          "id": 3,
+          "text": "いい"
+        },
+        {
+          "id": 4,
+          "text": "といって"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 必ずほど いい といって"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201207_p1_q46",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46. (学校の正門で)\nA「みんないますか。」\nB「田中さんがいません。」\nA 「授業のあと ___ ___ _★_ ___ のかな。」",
+      "prompt_html": "46. (学校の正門で)\nA「みんないますか。」\nB「田中さんがいません。」\nA 「授業のあと ___ ___ _★_ ___ のかな。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "なっていたのに"
+        },
+        {
+          "id": 2,
+          "text": "一人で行っちゃった"
+        },
+        {
+          "id": 3,
+          "text": "ここで待ち合わせて"
+        },
+        {
+          "id": 4,
+          "text": "一緒に行くことに"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: ここで待ち合わせて一緒に行くことに なっていたのに 一人で行っちゃった"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201207_p1_q47",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47. A 「あ、今から行く博物館、一週間前に予約してないと入れないってガイドブックに書いてあるよ。」B 「え、そうなの?困ったなあ。」A 「行く___ ___ _★_ ___ みようか。」",
+      "prompt_html": "47. A 「あ、今から行く博物館、一週間前に予約してないと入れないってガイドブックに書いてあるよ。」B 「え、そうなの?困ったなあ。」A 「行く___ ___ _★_ ___ みようか。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "行って"
+        },
+        {
+          "id": 2,
+          "text": "だけ"
+        },
+        {
+          "id": 3,
+          "text": "交渉して"
+        },
+        {
+          "id": 4,
+          "text": "入れてもらえないか"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: だけ行って 入れてもらえないか 交渉して"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201207_p1_q48",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 48,
+      "source_num": 48,
+      "prompt_text": "48. (電話で)\nA 「すみません、来週の2時からの会議ですが、その時間、別の用件が入ってしまいまして・・・。もしそちらのご部合が___ ___ _★_ ___ 、いかがでしよ うか。」\nB 「こちらは大丈夫ですよ。」",
+      "prompt_html": "48. (電話で)<br/>\nA 「すみません、来週の2時からの会議ですが、その時間、別の用件が入ってしまいまして・・・。もしそちらのご部合が___ ___ _★_ ___ 、いかがでしよ うか。」\nB 「こちらは大丈夫ですよ。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ありがたいんですが"
+        },
+        {
+          "id": 2,
+          "text": "変更していただけると"
+        },
+        {
+          "id": 3,
+          "text": "4時以降に"
+        },
+        {
+          "id": 4,
+          "text": "よろしければ"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: ろしければ4時以降に 変更していただけると ありがたいんですが"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201207_p1_q49",
+      "level": "N2",
+      "exam_id": "201207",
+      "order": 49,
+      "source_num": 49,
+      "prompt_text": "49. このコンサートの警備には、警備員___ ___ _★_ ___ 十分です。",
+      "prompt_html": "49. このコンサートの警備には、警備員___ ___ _★_ ___ 十分です。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "いれば"
+        },
+        {
+          "id": 2,
+          "text": "も"
+        },
+        {
+          "id": 3,
+          "text": "が"
+        },
+        {
+          "id": 4,
+          "text": "20人"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: が20人 も いれば"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201212_p1_q45",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45.    A「あ、飲み物がなくなってしまいましたね。」B「じゃあ、私がちょっとコンビニに_____ __★__ _____ _____いてください。」A「私もいっしょに買いに行きますよ。」",
+      "prompt_html": "45.    A「あ、飲み物がなくなってしまいましたね。」<br/>B「じゃあ、私がちょっとコンビニに_____ __★__ _____ _____いてください。」<br/>A「私もいっしょに買いに行きますよ。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "きますから"
+        },
+        {
+          "id": 2,
+          "text": "行って"
+        },
+        {
+          "id": 3,
+          "text": "待って"
+        },
+        {
+          "id": 4,
+          "text": "買って"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 行って 買って  きますから待って"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201212_p1_q46",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46. この計画をこのまま____  _____  __★__  _____だろう。",
+      "prompt_html": "46. この計画をこのまま____  _____  __★__  _____だろう。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "必要がある"
+        },
+        {
+          "id": 2,
+          "text": "いずれにしても"
+        },
+        {
+          "id": 3,
+          "text": "早急に結論を出す"
+        },
+        {
+          "id": 4,
+          "text": "進めるかやめるか"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 進めるかやめるかいずれにしても 早急に結論を出す 必要がある"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201212_p1_q47",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47. 「来週の登山の持ち物について質問があります。配られたプリントに、ピニール袋を持参 ____  _____  __★__  _____ 足りるのでしょうか。」",
+      "prompt_html": "47. 「来週の登山の持ち物について質問があります。配られたプリントに、ピニール袋を持参 ____  _____  __★__  _____ 足りるのでしょうか。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ありますが"
+        },
+        {
+          "id": 2,
+          "text": "だいたい何枚ぐらい"
+        },
+        {
+          "id": 3,
+          "text": "のことと"
+        },
+        {
+          "id": 4,
+          "text": "用意すれば"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: のこととありますが だいたい何枚ぐらい 用意すれば"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201212_p1_q48",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 48,
+      "source_num": 48,
+      "prompt_text": "48. 何か目的があって  ____  _____  __★__  _____ ということがよくある。",
+      "prompt_html": "48. 何か目的があって  ____  _____  __★__  _____ ということがよくある。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "何をしに行ったのか"
+        },
+        {
+          "id": 2,
+          "text": "忘れてしまう"
+        },
+        {
+          "id": 3,
+          "text": "はずなのに"
+        },
+        {
+          "id": 4,
+          "text": "その場所に行った"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: その場所に行ったはずなのに 何をしに行ったのか 忘れてしまう"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201212_p1_q49",
+      "level": "N2",
+      "exam_id": "201212",
+      "order": 49,
+      "source_num": 49,
+      "prompt_text": "49. 日本の食卓(しょくたく)に ____ _____ __★__ _____ 大豆だが、日本国内で作られているも のはわずかで、その多くを海外からの輸入に頼っているという。",
+      "prompt_html": "49. 日本の食卓(しょくたく)に ____ _____ __★__ _____ 大豆だが、日本国内で作られているも のはわずかで、その多くを海外からの輸入に頼っているという。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "欠かせない"
+        },
+        {
+          "id": 2,
+          "text": "原料となる"
+        },
+        {
+          "id": 3,
+          "text": "調味料の"
+        },
+        {
+          "id": 4,
+          "text": "みそやしょうゆといった"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 欠かせないみそやしょうゆといった 調味料の 原料となる"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201307_p1_q45",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45. この国でサッカー_____  _____  __★__  _____野球だ。",
+      "prompt_html": "45. この国でサッカー_____  _____  __★__  _____野球だ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "スポーツ"
+        },
+        {
+          "id": 2,
+          "text": "に次いで"
+        },
+        {
+          "id": 3,
+          "text": "といえば"
+        },
+        {
+          "id": 4,
+          "text": "人気のある"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: に次いで人気のある スポーツ といえば"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201307_p1_q46",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46. 田中「あれ?木村さん、だいぶ髪が伸びましたね」\n木村「ええ、半年前に_____  _____  __★__  _____ないんですよ。」",
+      "prompt_html": "46. 田中「あれ？木村さん、だいぶ髪が伸びましたね」\n木村「ええ、半年前に_____  _____  __★__  _____ないんですよ。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "きり"
+        },
+        {
+          "id": 2,
+          "text": "一度も"
+        },
+        {
+          "id": 3,
+          "text": "切って"
+        },
+        {
+          "id": 4,
+          "text": "切った"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 切ったきり 一度も 切って"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201307_p1_q47",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47. 私たちの学校には指導熱心な先生方が多いが、中でも、経験豊富な_____  _______★__  _____信頼も厚い。",
+      "prompt_html": "47. 私たちの学校には指導熱心な先生方が多いが、中でも、経験豊富な_____  _______★__  _____信頼も厚い。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "生徒は"
+        },
+        {
+          "id": 2,
+          "text": "山田先生は"
+        },
+        {
+          "id": 3,
+          "text": "もとより"
+        },
+        {
+          "id": 4,
+          "text": "保護者からの"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 山田先生は生徒は もとより 保護者からの"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201307_p1_q48",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 48,
+      "source_num": 48,
+      "prompt_text": "48. 宇宙にはこれだけ_____  _____  __★__  _____としても不思議ではないと思う。",
+      "prompt_html": "48. 宇宙にはこれだけ_____  _____  __★__  _____としても不思議ではないと思う。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "多くの星がある"
+        },
+        {
+          "id": 2,
+          "text": "生物がいた"
+        },
+        {
+          "id": 3,
+          "text": "のだから"
+        },
+        {
+          "id": 4,
+          "text": "どこかの星に"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 多くの星があるのだから どこかの星に 生物がいた"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201307_p1_q49",
+      "level": "N2",
+      "exam_id": "201307",
+      "order": 49,
+      "source_num": 49,
+      "prompt_text": "49. 仕事の_____  _____  __★__  _____山田さんと林さんだが、プライベートではとても仲がいい。",
+      "prompt_html": "49. 仕事の_____  _____  __★__  _____山田さんと林さんだが、プライベートではとても仲がいい。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "対立する"
+        },
+        {
+          "id": 2,
+          "text": "ことの"
+        },
+        {
+          "id": 3,
+          "text": "上では"
+        },
+        {
+          "id": 4,
+          "text": "多い"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 上では対立する ことの 多い"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q45",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45. A「夏休み、あしたで終わりだね」B「そうだね。でもまだ___ ___ _★_ ___休みたいよね。」",
+      "prompt_html": "45. A「夏休み、あしたで終わりだね」B「そうだね。でもまだ___ ___ _★_ ___休みたいよね。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ぐらい"
+        },
+        {
+          "id": 2,
+          "text": "1週間"
+        },
+        {
+          "id": 3,
+          "text": "あと"
+        },
+        {
+          "id": 4,
+          "text": "は"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: あと1週間 ぐらい は"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q46",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46. (北川先生へのメールで)昨日無事に帰国しました。日本に滞在中は___ ___ _★_ ___お世話になり、本当にありがとうございます。",
+      "prompt_html": "46. (北川先生へのメールで)昨日無事に帰国しました。日本に滞在中は___ ___ _★_ ___お世話になり、本当にありがとうございます。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "をはじめ"
+        },
+        {
+          "id": 2,
+          "text": "北川先生"
+        },
+        {
+          "id": 3,
+          "text": "に"
+        },
+        {
+          "id": 4,
+          "text": "多くの方々"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 北川先生をはじめ 多くの方々 に"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q47",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47. 私の祖父は、風をひいでも、「風のときはあたたかく___ ___ _★_ ___。」と言って病院に行かない。",
+      "prompt_html": "47. 私の祖父は、風をひいでも、「風のときはあたたかく___ ___ _★_ ___。」と言って病院に行かない。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "に限る"
+        },
+        {
+          "id": 2,
+          "text": "早く"
+        },
+        {
+          "id": 3,
+          "text": "寝る"
+        },
+        {
+          "id": 4,
+          "text": "して"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: して早く 寝る に限る"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q48",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 48,
+      "source_num": 48,
+      "prompt_text": "48. 留学中、自分の国のことを聞かれて初めて、今まで___ ___ _★_ ___ことが多いのに気づいた。",
+      "prompt_html": "48. 留学中、自分の国のことを聞かれて初めて、今まで___ ___ _★_ ___ことが多いのに気づいた。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "思って"
+        },
+        {
+          "id": 2,
+          "text": "疑問にすら"
+        },
+        {
+          "id": 3,
+          "text": "思っていなかった"
+        },
+        {
+          "id": 4,
+          "text": "当たり前だと"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 当たり前だと思って 疑問にすら 思っていなかった"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201312_p1_q49",
+      "level": "N2",
+      "exam_id": "201312",
+      "order": 49,
+      "source_num": 49,
+      "prompt_text": "49. 彼が描いたライオンの絵は、___ ___ _★_ ___いる。",
+      "prompt_html": "49. 彼が描いたライオンの絵は、___ ___ _★_ ___いる。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "今にも動き出して"
+        },
+        {
+          "id": 2,
+          "text": "近づいてきそうなほど"
+        },
+        {
+          "id": 3,
+          "text": "描かれて"
+        },
+        {
+          "id": 4,
+          "text": "本物そっくりに"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 今にも動き出して近づいてきそうなほど 本物そっくりに 描かれて"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201407_p1_q45",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45.A「じゃあ、そろそろ帰るね。お茶、ごちそうさまでした。」 B「え、もう帰るの? せっかく___ _★_ ___ ___いいのに。」",
+      "prompt_html": "45.A「じゃあ、そろそろ帰るね。お茶、ごちそうさまでした。」 B「え、もう帰るの? せっかく___ _★_ ___ ___いいのに。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "もう少し"
+        },
+        {
+          "id": 2,
+          "text": "いけば"
+        },
+        {
+          "id": 3,
+          "text": "来たんだから"
+        },
+        {
+          "id": 4,
+          "text": "ゆっくりして"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 来たんだから もう少し ゆっくりしていけば"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201407_p1_q46",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46. レポートを作成___ ___ _★_ ___ことは、事実なのか意見なのかを明確 にすることだ。",
+      "prompt_html": "46. レポートを作成___ ___ _★_ ___ことは、事実なのか意見なのかを明確 にすることだ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "注意"
+        },
+        {
+          "id": 2,
+          "text": "上で"
+        },
+        {
+          "id": 3,
+          "text": "する"
+        },
+        {
+          "id": 4,
+          "text": "すべき"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: する 上で 注意 すべき"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201407_p1_q47",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47.私は、どんなに___ ___ _★_ ___",
+      "prompt_html": "47.私は、どんなに___ ___ _★_ ___",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "つらいことがあっても"
+        },
+        {
+          "id": 2,
+          "text": "いつもにこにこしている"
+        },
+        {
+          "id": 3,
+          "text": "石川さんを尊敬している"
+        },
+        {
+          "id": 4,
+          "text": "そんな様子を全く見せず"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: つらいことがあってもそんな様子を全く見せず いつもにこにこしている 石川さんを尊敬している"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201407_p1_q48",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 48,
+      "source_num": 48,
+      "prompt_text": "48. A「サラリーマンから農家___ ___ _★_ ___があるんだね。」 B「自分の夢をどうしてもあきらめきれなくてね。」",
+      "prompt_html": "48. A「サラリーマンから農家___ ___ _★_ ___があるんだね。」 B「自分の夢をどうしてもあきらめきれなくてね。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "勇気"
+        },
+        {
+          "id": 2,
+          "text": "とは"
+        },
+        {
+          "id": 3,
+          "text": "ずいぶん"
+        },
+        {
+          "id": 4,
+          "text": "になる"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: になるとは ずいぶん 勇気"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201407_p1_q49",
+      "level": "N2",
+      "exam_id": "201407",
+      "order": 49,
+      "source_num": 49,
+      "prompt_text": "49. A「昨日、また仕事で失敗しちゃったんだよね。この仕事、私には向いていな いんだろうね。やっぱり転職しようかな。」 B「私は反対しないよ。本当に向いていないと___ ___ _★_ ___思うから ね。」",
+      "prompt_html": "49. A「昨日、また仕事で失敗しちゃったんだよね。この仕事、私には向いていな いんだろうね。やっぱり転職しようかな。」 B「私は反対しないよ。本当に向いていないと___ ___ _★_ ___思うから ね。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "こともないと"
+        },
+        {
+          "id": 2,
+          "text": "思う"
+        },
+        {
+          "id": 3,
+          "text": "んだったら"
+        },
+        {
+          "id": 4,
+          "text": "続ける"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 思うんだったら 続ける こともないと"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201412_p1_q45",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 45,
+      "source_num": null,
+      "prompt_text": "(45).X社から新しく発売される腕時計は、これまでのどの時計にも_____  _____  __★__  _____そうで、非常に楽しみだ。",
+      "prompt_html": "(45).X社から新しく発売される腕時計は、これまでのどの時計にも_____  _____  __★__  _____そうで、非常に楽しみだ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "なっている"
+        },
+        {
+          "id": 2,
+          "text": "デザインに"
+        },
+        {
+          "id": 3,
+          "text": "なかった"
+        },
+        {
+          "id": 4,
+          "text": "全く新しい"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: なかった全く新しい デザインに なっている"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201412_p1_q46",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 46,
+      "source_num": null,
+      "prompt_text": "(46).姉の_____  _____  __★__  _____、私にはとてもできない。",
+      "prompt_html": "(46).姉の_____  _____  __★__  _____、私にはとてもできない。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "欠かさず"
+        },
+        {
+          "id": 2,
+          "text": "ように"
+        },
+        {
+          "id": 3,
+          "text": "10年以上一日も"
+        },
+        {
+          "id": 4,
+          "text": "日記を書くなんて"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: ように10年以上一日も 欠かさず 日記を書くなんて"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201412_p1_q47",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 47,
+      "source_num": null,
+      "prompt_text": "(47) 朝、開花したときには_____  _____  __★__  _____珍しい花があります。",
+      "prompt_html": "(47) 朝、開花したときには_____  _____  __★__  _____珍しい花があります。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "花が"
+        },
+        {
+          "id": 2,
+          "text": "真っ白だった"
+        },
+        {
+          "id": 3,
+          "text": "次第にピンクへと変化していく"
+        },
+        {
+          "id": 4,
+          "text": "夕方が近づくにつれて"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 真っ白だった花が 夕方が近づくにつれて 次第にピンクへと変化していく"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201412_p1_q48",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 48,
+      "source_num": null,
+      "prompt_text": "(48) 部下の作った書類にミスがあるとき、部下にもう一度_____  _____  __★__  _____多い",
+      "prompt_html": "(48) 部下の作った書類にミスがあるとき、部下にもう一度_____  _____  __★__  _____多い",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "書き直させるより"
+        },
+        {
+          "id": 2,
+          "text": "つい自分で直してしまうことも"
+        },
+        {
+          "id": 3,
+          "text": "早いと思って"
+        },
+        {
+          "id": 4,
+          "text": "自分でやってしまったほうが"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 書き直させるより自分でやってしまったほうが 早いと思って つい自分で直してしまうことも"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201412_p1_q49",
+      "level": "N2",
+      "exam_id": "201412",
+      "order": 49,
+      "source_num": null,
+      "prompt_text": "(49).友人に_____  ____  __★__  ____が、やってみたら意外に面白くて、自分に向いていると感じた。",
+      "prompt_html": "(49).友人に_____  ____  __★__  ____が、やってみたら意外に面白くて、自分に向いていると感じた。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "塾講師の仕事だった"
+        },
+        {
+          "id": 2,
+          "text": "どうしても"
+        },
+        {
+          "id": 3,
+          "text": "引き受けた"
+        },
+        {
+          "id": 4,
+          "text": "と頼まれて"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: どうしてもと頼まれて 引き受けた 塾講師の仕事だった"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201507_p1_q45",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45. 優しい子になってほしい。娘の ___ _★_ ___ ___ 込めたからだ。",
+      "prompt_html": "45. 優しい子になってほしい。娘の ___ _★_ ___ ___ 込めたからだ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "優子に"
+        },
+        {
+          "id": 2,
+          "text": "そういった願いを"
+        },
+        {
+          "id": 3,
+          "text": "名前を"
+        },
+        {
+          "id": 4,
+          "text": "したのは"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 名前を 優子に したのはそういった願いを"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201507_p1_q46",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46. 日本で携帯電話が発売されて約20年。いまや携帯電話は___ ___ _★_ ___ 定着したといえるのではないか。",
+      "prompt_html": "46. 日本で携帯電話が発売されて約20年。いまや携帯電話は___ ___ _★_ ___ 定着したといえるのではないか。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "に欠かせない。"
+        },
+        {
+          "id": 2,
+          "text": "道具"
+        },
+        {
+          "id": 3,
+          "text": "として"
+        },
+        {
+          "id": 4,
+          "text": "生活"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 生活に欠かせない 道具 として"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201507_p1_q47",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47. 私は、スケジュール ___ ___ _★_ ___ 常も考えながら作業をしている。",
+      "prompt_html": "47. 私は、スケジュール ___ ___ _★_ ___ 常も考えながら作業をしている。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "どうすればいいか"
+        },
+        {
+          "id": 2,
+          "text": "どおりに"
+        },
+        {
+          "id": 3,
+          "text": "には"
+        },
+        {
+          "id": 4,
+          "text": "仕事を進める"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: どおりに仕事を進める には どうすればいいか"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201507_p1_q48",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 48,
+      "source_num": 48,
+      "prompt_text": "48. 筋肉トレーニングを ___ ___ _★_ ___ 効果は全く違います。",
+      "prompt_html": "48. 筋肉トレーニングを ___ ___ _★_ ___ 効果は全く違います。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "今自分がどこを鍛えているのか"
+        },
+        {
+          "id": 2,
+          "text": "しているとき"
+        },
+        {
+          "id": 3,
+          "text": "しないのでは"
+        },
+        {
+          "id": 4,
+          "text": "意識するのと"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: しているとき今自分がどこを鍛えているのか 意識するのと しないのでは"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201507_p1_q49",
+      "level": "N2",
+      "exam_id": "201507",
+      "order": 49,
+      "source_num": 49,
+      "prompt_text": "49.「みるく屋」は、A市に ___ ___ _★_ ___ です。",
+      "prompt_html": "49.「みるく屋」は、A市に ___ ___ _★_ ___ です。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "有名な"
+        },
+        {
+          "id": 2,
+          "text": "住んでいる人なら"
+        },
+        {
+          "id": 3,
+          "text": "知らない人はいないくらい"
+        },
+        {
+          "id": 4,
+          "text": "お菓子屋さん"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 住んでいる人なら知らない人はいないくらい 有名な お菓子屋さん"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201512_p1_q45",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45. 狭い部屋でもテーブルの上に物を置かない___ ___ _★_ ___本に書いて あった。",
+      "prompt_html": "45. 狭い部屋でもテーブルの上に物を置かない___ ___ _★_ ___本に書いて あった。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "だけで"
+        },
+        {
+          "id": 2,
+          "text": "ようになると"
+        },
+        {
+          "id": 3,
+          "text": "ようにする"
+        },
+        {
+          "id": 4,
+          "text": "広く感じられる"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: ようにするだけで 広く感じられる ようになると"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201512_p1_q46",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46. レストランでアルバイトを始めてから___ ___ _★_ ___ミスまでしてしまった。",
+      "prompt_html": "46. レストランでアルバイトを始めてから___ ___ _★_ ___ミスまでしてしまった。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "今日で1年たつのに"
+        },
+        {
+          "id": 2,
+          "text": "皿を割るという"
+        },
+        {
+          "id": 3,
+          "text": "うえに"
+        },
+        {
+          "id": 4,
+          "text": "客の注文を間違えた"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 今日で1年たつのに 客の注文を間違えた うえに 皿を割るという"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201512_p1_q47",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47. 大雨の中を傘を差さずに___ ___ _★_ ___今朝からずっと鼻水が止まらない。",
+      "prompt_html": "47. 大雨の中を傘を差さずに___ ___ _★_ ___今朝からずっと鼻水が止まらない。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "風邪が"
+        },
+        {
+          "id": 2,
+          "text": "治りかけていた"
+        },
+        {
+          "id": 3,
+          "text": "またひどくなって"
+        },
+        {
+          "id": 4,
+          "text": "帰ったせいか"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 帰ったせいか治りかけていた 風邪が またひどくなって"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201512_p1_q48",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 48,
+      "source_num": 48,
+      "prompt_text": "48. ___ ___ _★_ ___ものが思い浮かぶと思いますが、大豆にもたくさん含まれています。",
+      "prompt_html": "48. ___ ___ _★_ ___ものが思い浮かぶと思いますが、大豆にもたくさん含まれています。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "肉や魚や卵といった"
+        },
+        {
+          "id": 2,
+          "text": "たんぱく質が"
+        },
+        {
+          "id": 3,
+          "text": "食べ物というと"
+        },
+        {
+          "id": 4,
+          "text": "多く含まれる"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: たんぱく質が多く含まれる 食べ物というと 肉や魚や卵といった"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201512_p1_q49",
+      "level": "N2",
+      "exam_id": "201512",
+      "order": 49,
+      "source_num": 49,
+      "prompt_text": "49. イベントの準備には___ ___ _★_ ___スケジュールに余裕ができた。",
+      "prompt_html": "49. イベントの準備には___ ___ _★_ ___スケジュールに余裕ができた。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "二日はかかるだろうと思われたが"
+        },
+        {
+          "id": 2,
+          "text": "多くのボランティアの方の協力で"
+        },
+        {
+          "id": 3,
+          "text": "最低でも"
+        },
+        {
+          "id": 4,
+          "text": "一日で終わったので"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 最低でも二日はかかるだろうと思われたが 多くのボランティアの方の協力で 一日で終わったので"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201607_p1_q45",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45. 一人暮らしを始めたころは、料理も洗濯もすべて自分でするのが大変で、これまでずっと___ _★_ ___ ___。",
+      "prompt_html": "45. 一人暮らしを始めたころは、料理も洗濯もすべて自分でするのが大変で、これまでずっと___ _★_ ___ ___。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "環境にいたか"
+        },
+        {
+          "id": 2,
+          "text": "毎日だった"
+        },
+        {
+          "id": 3,
+          "text": "どんなに恵まれた"
+        },
+        {
+          "id": 4,
+          "text": "と感じさせられる"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: どんなに恵まれた 環境にいたか と感じさせられる毎日だった"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201607_p1_q46",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46. このお菓子はとても簡単に作れるから初心者でも失敗する___ _★_ ___ ___友人の話を聞いて、作ってみようと思った。",
+      "prompt_html": "46. このお菓子はとても簡単に作れるから初心者でも失敗する___ _★_ ___ ___友人の話を聞いて、作ってみようと思った。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ことは"
+        },
+        {
+          "id": 2,
+          "text": "という"
+        },
+        {
+          "id": 3,
+          "text": "ない"
+        },
+        {
+          "id": 4,
+          "text": "まず"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: ことは まず ないという"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201607_p1_q47",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47. 近所のスーパーの隣にはクリーニング屋がある。スーパーもクリーニング屋も私が___ ___ _★_ ___ 助かる。",
+      "prompt_html": "47. 近所のスーパーの隣にはクリーニング屋がある。スーパーもクリーニング屋も私が___ ___ _★_ ___ 助かる。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "開いていて"
+        },
+        {
+          "id": 2,
+          "text": "買い物するついでに"
+        },
+        {
+          "id": 3,
+          "text": "預けた服を取りに行けるのが"
+        },
+        {
+          "id": 4,
+          "text": "仕事から帰る時間でも"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 仕事から帰る時間でも 開いていて 買い物するついでに 預けた服を取りに行けるのが"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201607_p1_q48",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 48,
+      "source_num": 48,
+      "prompt_text": "48. 薬を正しく___ ___ _★_ ___状態を悪化させてしまう危険もある。",
+      "prompt_html": "48. 薬を正しく___ ___ _★_ ___状態を悪化させてしまう危険もある。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "効果が"
+        },
+        {
+          "id": 2,
+          "text": "飲まないと"
+        },
+        {
+          "id": 3,
+          "text": "得られるはずの"
+        },
+        {
+          "id": 4,
+          "text": "得られないだけでなく"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 飲まないと、得られるはずの 効果が 得られないだけでなく、"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201607_p1_q49",
+      "level": "N2",
+      "exam_id": "201607",
+      "order": 49,
+      "source_num": 49,
+      "prompt_text": "49. いつ行っても長い行列ができているラーメン屋なのに___ ___ _★_ ___だ。",
+      "prompt_html": "49. いつ行っても長い行列ができているラーメン屋なのに___ ___ _★_ ___だ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "行ったから"
+        },
+        {
+          "id": 2,
+          "text": "何時ごろがすいているか"
+        },
+        {
+          "id": 3,
+          "text": "事前に確認してから"
+        },
+        {
+          "id": 4,
+          "text": "今回あまり並ばないで済んだのは"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 今回あまり並ばないで済んだのは何時ごろがすいているか 事前に確認してから行ったから"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201712_p1_q45",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45. (教室で)\n生徒「これからご紹介するのは、私が新しい単語を覚える_★_ ___ ___ ___思いついた方法です。皆 さんも、ぜひ試してみてください。」",
+      "prompt_html": "45. （教室で）\n生徒「これからご紹介するのは、私が新しい単語を覚える_★_ ___ ___ ___思いついた方法です。皆 さんも、ぜひ試してみてください。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "のに"
+        },
+        {
+          "id": 2,
+          "text": "とあれこれ考えた"
+        },
+        {
+          "id": 3,
+          "text": "末に"
+        },
+        {
+          "id": 4,
+          "text": "いい方法はないか"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: のにいい方法はないかとあれこれ考えた末に"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201712_p1_q46",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46. 講師「片付けが苦手という話をよく聞きますが、それは ___ _★_ ___ ___だけなので、やり方を 身につければ必ず片付けられるようになります。」",
+      "prompt_html": "46. 講師「片付けが苦手という話をよく聞きますが、それは ___ _★_ ___ ___だけなので、やり方を 身につければ必ず片付けられるようになります。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "決して"
+        },
+        {
+          "id": 2,
+          "text": "やり方を知らない"
+        },
+        {
+          "id": 3,
+          "text": "ではなく"
+        },
+        {
+          "id": 4,
+          "text": "性格や能力の問題"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 決して性格や能力の問題ではなくやり方を知らない"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201712_p1_q47",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47. X市には、市民のための文化施設が ___ _★_ ___ ___行っている。",
+      "prompt_html": "47. X市には、市民のための文化施設が ___ _★_ ___ ___行っている。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "はじめとした"
+        },
+        {
+          "id": 2,
+          "text": "二つあり"
+        },
+        {
+          "id": 3,
+          "text": "さまざまな催しを"
+        },
+        {
+          "id": 4,
+          "text": "音楽コンサートを"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 二つあり音楽コンサートをはじめとしたさまざまな催しを"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201712_p1_q48",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 48,
+      "source_num": 48,
+      "prompt_text": "48. おなかがすいている ___ ___ _★_ ___だろう。",
+      "prompt_html": "48. おなかがすいている ___ ___ _★_ ___だろう。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "どうして"
+        },
+        {
+          "id": 2,
+          "text": "おなかが鳴るのは"
+        },
+        {
+          "id": 3,
+          "text": "でもないのに"
+        },
+        {
+          "id": 4,
+          "text": "わけ"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: わけでもないのにおなかが鳴るのはどうして"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201712_p1_q49",
+      "level": "N2",
+      "exam_id": "201712",
+      "order": 49,
+      "source_num": 49,
+      "prompt_text": "49. ___ ___ _★_ ___先週から工事で休業中なので、今回は別のホテルに泊まることにした。",
+      "prompt_html": "49. ___ ___ _★_ ___先週から工事で休業中なので、今回は別のホテルに泊まることにした。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "泊まっている"
+        },
+        {
+          "id": 2,
+          "text": "たびに"
+        },
+        {
+          "id": 3,
+          "text": "Yホテルが"
+        },
+        {
+          "id": 4,
+          "text": "出張に行く"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 出張に行くたびに泊まっているYホテルが"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201807_p1_q45",
+      "level": "N2",
+      "exam_id": "201807",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45. どんなスポーツでも、日々の練習が___ _★_ ___ ___ 行うと時間をかけてもなかなか上達しない。",
+      "prompt_html": "45. どんなスポーツでも、日々の練習が___ _★_ ___ ___ 行うと時間をかけてもなかなか上達しない。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "もちろんだが"
+        },
+        {
+          "id": 2,
+          "text": "欠かせないのは"
+        },
+        {
+          "id": 3,
+          "text": "上達に"
+        },
+        {
+          "id": 4,
+          "text": "間違った方法で"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 上達に 欠かせないのは もちろんだが 間違った方法で"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201807_p1_q46",
+      "level": "N2",
+      "exam_id": "201807",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46. 姉は歌手の赤川ケイの大ファンで、彼女の___ ___ _★_ ___ 知りたいと言っている。",
+      "prompt_html": "46. 姉は歌手の赤川ケイの大ファンで、彼女の___ ___ _★_ ___ 知りたいと言っている。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ことなら"
+        },
+        {
+          "id": 2,
+          "text": "小さな"
+        },
+        {
+          "id": 3,
+          "text": "ことでも"
+        },
+        {
+          "id": 4,
+          "text": "どんなに"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: ことなら どんなに 小さな ことでも"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201807_p1_q47",
+      "level": "N2",
+      "exam_id": "201807",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47. 明日の夕方が締め切りのレポートがまだ終わっていない。 明日は一日中授業?で時間がとれないので、今晩、___ ___ _★_ ___といけない。",
+      "prompt_html": "47. 明日の夕方が締め切りのレポートがまだ終わっていない。 明日は一日中授業?で時間がとれないので、今晩、___ ___ _★_ ___といけない。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "終わらせて"
+        },
+        {
+          "id": 2,
+          "text": "徹夜して"
+        },
+        {
+          "id": 3,
+          "text": "でも"
+        },
+        {
+          "id": 4,
+          "text": "しまわない"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 徹夜して でも 終わらせて しまわない"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201807_p1_q48",
+      "level": "N2",
+      "exam_id": "201807",
+      "order": 48,
+      "source_num": 48,
+      "prompt_text": "48. 田中さんは___ ___ _★_ ___、冬はいつもみかん を大量に買うそうだ。",
+      "prompt_html": "48. 田中さんは___ ___ _★_ ___、冬はいつもみかん を大量に買うそうだ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "食べ出すと"
+        },
+        {
+          "id": 2,
+          "text": "一度"
+        },
+        {
+          "id": 3,
+          "text": "みかんが好きらしく"
+        },
+        {
+          "id": 4,
+          "text": "止まらないほど"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 一度 食べ出すと 止まらないほど みかんが好きらしく"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201807_p1_q49",
+      "level": "N2",
+      "exam_id": "201807",
+      "order": 49,
+      "source_num": 49,
+      "prompt_text": "49. 私は、中学生になったころから___ ___ _★_ ___ 医者になろうと決めていた。",
+      "prompt_html": "49. 私は、中学生になったころから___ ___ _★_ ___ 医者になろうと決めていた。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "将来"
+        },
+        {
+          "id": 2,
+          "text": "医学に興味を持ち始め"
+        },
+        {
+          "id": 3,
+          "text": "高校に入ったときには"
+        },
+        {
+          "id": 4,
+          "text": "次第に"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 次第に 医学に興味を持ち始め 高校に入ったときには 将来"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201812_p1_q43",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 43,
+      "source_num": 43,
+      "prompt_text": "43. 山や植物の写真家 ___ ___ ___ _★_ 写真展が15日からABCデパートで開催される。",
+      "prompt_html": "43. 山や植物の写真家 ___ ___ ___ _★_ 写真展が15日からABCデパートで開催される。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "として"
+        },
+        {
+          "id": 2,
+          "text": "の"
+        },
+        {
+          "id": 3,
+          "text": "岩本まさき氏"
+        },
+        {
+          "id": 4,
+          "text": "有名な"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: として有名な岩本まさき氏 の"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201812_p1_q44",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 44,
+      "source_num": 44,
+      "prompt_text": "44. 子供のころは、1年が長く感じられたのに、年をとる ___ ___ _★_ ___だろうか。",
+      "prompt_html": "44. 子供のころは、1年が長く感じられたのに、年をとる ___ ___ _★_ ___だろうか。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "のは"
+        },
+        {
+          "id": 2,
+          "text": "につれて"
+        },
+        {
+          "id": 3,
+          "text": "なぜ"
+        },
+        {
+          "id": 4,
+          "text": "短く感じるようになる"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: につれて短く感じるようになる のは なぜ"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201812_p1_q45",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45. 情報をどのような ___ ___ _★_ ___ が変わってくるので、順番を意識して話す必要がある。",
+      "prompt_html": "45. 情報をどのような ___ ___ _★_ ___ が変わってくるので、順番を意識して話す必要がある。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "相手の受け止め方"
+        },
+        {
+          "id": 2,
+          "text": "提示するか"
+        },
+        {
+          "id": 3,
+          "text": "によって"
+        },
+        {
+          "id": 4,
+          "text": "順番で"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 順番で提示するか によって  相手の受け止め方"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201812_p1_q46",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46. 日本では、99歳のお祝いを「白寿」と言います。\n「百」の字から「一」をとる___ ___ _★_ ___そう呼ばれています。",
+      "prompt_html": "46. 日本では、99歳のお祝いを「白寿」と言います。\n「百」の字から「一」をとる___ ___ _★_ ___そう呼ばれています。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "と"
+        },
+        {
+          "id": 2,
+          "text": "字になる"
+        },
+        {
+          "id": 3,
+          "text": "ことから"
+        },
+        {
+          "id": 4,
+          "text": "「白」という"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: と「白」という 字になる ことから"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201812_p1_q47",
+      "level": "N2",
+      "exam_id": "201812",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47. 講師「最初は ___ ___ _★_ ___気になってくるということはありませんか。このような心理現象を『ザイオンス効果』と言います。」",
+      "prompt_html": "47. 講師「最初は ___ ___ _★_ ___気になってくるということはありませんか。このような心理現象を『ザイオンス効果』と言います。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "うちに"
+        },
+        {
+          "id": 2,
+          "text": "全く興味がなかった"
+        },
+        {
+          "id": 3,
+          "text": "商品なのに"
+        },
+        {
+          "id": 4,
+          "text": "CMなどで何度か見ている"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 全く興味がなかった商品なのに CMなどで何度か見ている うちに"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201907_p1_q43",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 43,
+      "source_num": 43,
+      "prompt_text": "43.料理の面白いところは、安い材料でも_____ ______ ___★___ ______ ができるところで",
+      "prompt_html": "43．料理の面白いところは、安い材料でも_____ ______ ___★___ ______ ができるところで",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ごちそう"
+        },
+        {
+          "id": 2,
+          "text": "工夫"
+        },
+        {
+          "id": 3,
+          "text": "豪華な"
+        },
+        {
+          "id": 4,
+          "text": "次第で"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 工夫 次第で 豪華な ごちそう"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201907_p1_q44",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 44,
+      "source_num": 44,
+      "prompt_text": "44.田中:「昨日は、息子の高校の入学式だったんですよ。」\n山田: 「田中さんの_____ ______ ___★___ ______ ですか。良いですね。",
+      "prompt_html": "44．田中:「昨日は、息子の高校の入学式だったんですよ。」\n山田: 「田中さんの_____ ______ ___★___ ______ ですか。良いですね。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "もう"
+        },
+        {
+          "id": 2,
+          "text": "息子さん"
+        },
+        {
+          "id": 3,
+          "text": "高校生"
+        },
+        {
+          "id": 4,
+          "text": "も"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 息子 も もう 高校生"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201907_p1_q45",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45.世界名国の国会議員選挙のはおける投票率 を世代ごとに見ること、若い世代の_____ ______ ___★___ ______ ことがわかる。",
+      "prompt_html": "45．世界名国の国会議員選挙のはおける投票率 を世代ごとに見ること、若い世代の_____ ______ ___★___ ______ ことがわかる。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "わが刻むに限らず"
+        },
+        {
+          "id": 2,
+          "text": "傾向がある"
+        },
+        {
+          "id": 3,
+          "text": "投票率は"
+        },
+        {
+          "id": 4,
+          "text": "担当的に"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": null,
+      "media": null
+    },
+    {
+      "id": "n2_201907_p1_q46",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46.5 歳の娘は、私と同じ警察官になりたいと言っている。本当に将来 _____ ______ ___★___ _____ 感激した。",
+      "prompt_html": "46．5 歳の娘は、私と同じ警察官になりたいと言っている。本当に将来 _____ ______ ___★___ _____ 感激した。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "別として"
+        },
+        {
+          "id": 2,
+          "text": "そんなことを"
+        },
+        {
+          "id": 3,
+          "text": "言ってくれたことに"
+        },
+        {
+          "id": 4,
+          "text": "なるかどうかは"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: なるかどうかは 別として そんなことを 言ってくれたことに"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201907_p1_q47",
+      "level": "N2",
+      "exam_id": "201907",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47.試合に負けて本当は _★_ _____ _____ ______ 表情だったのは、「つらいときこそ明るく」というのが監督の方針だからだそうだ。",
+      "prompt_html": "47．試合に負けて本当は ＿★＿ _____ _____ ______ 表情だったのは、「つらいときこそ明るく」というのが監督の方針だからだそうだ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "悔しいはずの"
+        },
+        {
+          "id": 2,
+          "text": "明るい"
+        },
+        {
+          "id": 3,
+          "text": "なぜか"
+        },
+        {
+          "id": 4,
+          "text": "選手たちが"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 悔しいはずの 選手たちが なぜか 明るい"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201912_p1_q43",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 43,
+      "source_num": 43,
+      "prompt_text": "43. 他社からの質問や問い合わせには、一度社内で___ ___ _★_ ___できないことになっています。",
+      "prompt_html": "43. 他社からの質問や問い合わせには、一度社内で___ ___ _★_ ___できないことになっています。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "検討"
+        },
+        {
+          "id": 2,
+          "text": "回答"
+        },
+        {
+          "id": 3,
+          "text": "でないと"
+        },
+        {
+          "id": 4,
+          "text": "してから"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 検討してからでないと回答"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201912_p1_q44",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 44,
+      "source_num": 44,
+      "prompt_text": "44. 昨日の夜は、11時までには___ ___ _★_ ___ 、結局寝たのは1時だった。",
+      "prompt_html": "44. 昨日の夜は、11時までには___ ___ _★_ ___ 、結局寝たのは1時だった。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "つい"
+        },
+        {
+          "id": 2,
+          "text": "寝ようと"
+        },
+        {
+          "id": 3,
+          "text": "思いつつ"
+        },
+        {
+          "id": 4,
+          "text": "テレビを見続けてしまい"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 寝ようと思いつつついテレビを見続けてしまい"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201912_p1_q45",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45. 私は、新しいことにチャレンジするときでも悩まない。___ ___ _★_ ___と思っているからだ。",
+      "prompt_html": "45. 私は、新しいことにチャレンジするときでも悩まない。___ ___ _★_ ___と思っているからだ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "まずやってみて"
+        },
+        {
+          "id": 2,
+          "text": "もう一度考えればいい"
+        },
+        {
+          "id": 3,
+          "text": "うまくいかなかったら"
+        },
+        {
+          "id": 4,
+          "text": "そのときにどうしたらいいか"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: まずやってみてうまくいかなかったらそのときにどうしたらいいかもう一度考えればいい"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201912_p1_q46",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46. 家の近くの本屋では___ ___ _★_ ___少し遠いけど行ってみようと思う。",
+      "prompt_html": "46. 家の近くの本屋では___ ___ _★_ ___少し遠いけど行ってみようと思う。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "買えなかった漫画の最新号が"
+        },
+        {
+          "id": 2,
+          "text": "まだ買えるらしいので"
+        },
+        {
+          "id": 3,
+          "text": "もう売り切れていて"
+        },
+        {
+          "id": 4,
+          "text": "隣町の ABC 書店に行けば"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: もう売り切れていて買えなかった漫画の最新号が隣町の ABC 書店に行けばまだ買えるらしいので"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_201912_p1_q47",
+      "level": "N2",
+      "exam_id": "201912",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47. 話題のカレー屋さんを初訪問。野菜の___ ___ _★_ ___「夏限定ベジタブルカレー」。評判どおりのおいしさだった。",
+      "prompt_html": "47. 話題のカレー屋さんを初訪問。野菜の___ ___ _★_ ___「夏限定ベジタブルカレー」。評判どおりのおいしさだった。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "中で"
+        },
+        {
+          "id": 2,
+          "text": "私が選んだのは、"
+        },
+        {
+          "id": 3,
+          "text": "夏の野菜がたっぷり入った"
+        },
+        {
+          "id": 4,
+          "text": "カレーがいくつかある"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: カレーがいくつかある中で私が選んだのは、夏の野菜がたっぷり入った"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202107_p1_q43",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 43,
+      "source_num": 43,
+      "prompt_text": "43. もうすぐ高校卒業だ。この学校で先生や友達と過ごす___ _★_  ___ ___。",
+      "prompt_html": "43. もうすぐ高校卒業だ。この学校で先生や友達と過ごす___ _★_  ___ ___。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "あと数週間だ"
+        },
+        {
+          "id": 2,
+          "text": "と思うと"
+        },
+        {
+          "id": 3,
+          "text": "のも"
+        },
+        {
+          "id": 4,
+          "text": "寂しさが増している"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: のも あと数週間だ と思うと 寂しさが増している"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202107_p1_q44",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 44,
+      "source_num": 44,
+      "prompt_text": "44. A:サラリーマンから農家 ___ ___ _★_ ___ があるんだね。 B:自分の夢をどうしてもあきらめきれなくてね。",
+      "prompt_html": "44. A:サラリーマンから農家 ___ ___ _★_ ___ があるんだね。<br/> B:自分の夢をどうしてもあきらめきれなくてね。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "勇気"
+        },
+        {
+          "id": 2,
+          "text": "とは"
+        },
+        {
+          "id": 3,
+          "text": "ずいぶん"
+        },
+        {
+          "id": 4,
+          "text": "になる"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: になる とは ずいぶん 勇気"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202107_p1_q45",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45. 遠足の日の朝、娘は、「いってきます」と ___ ___ _★_ ___ \n飛び出していった。",
+      "prompt_html": "45. 遠足の日の朝、娘は、「いってきます」と ___ ___ _★_ ___ \n飛び出していった。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "終わらないか"
+        },
+        {
+          "id": 2,
+          "text": "言い終わるか"
+        },
+        {
+          "id": 3,
+          "text": "玄関を"
+        },
+        {
+          "id": 4,
+          "text": "のうちに"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 言い終わるか 終わらないか のうちに 玄関を"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202107_p1_q46",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46. 参考書を読んで完壁に ___ ___ _★_ ___ ということがよくある。",
+      "prompt_html": "46. 参考書を読んで完壁に ___ ___ _★_ ___ ということがよくある。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "理解した"
+        },
+        {
+          "id": 2,
+          "text": "できない"
+        },
+        {
+          "id": 3,
+          "text": "問題を解いて見ると"
+        },
+        {
+          "id": 4,
+          "text": "つもりでも"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: 理解した つもりでも できない 問題を解いて見ると"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202107_p1_q47",
+      "level": "N2",
+      "exam_id": "202107",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47. この池に ___ ___ _★_ ___  そうだ。",
+      "prompt_html": "47. この池に ___ ___ _★_ ___  そうだ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ものもいる"
+        },
+        {
+          "id": 2,
+          "text": "魚の中には"
+        },
+        {
+          "id": 3,
+          "text": "すむ"
+        },
+        {
+          "id": 4,
+          "text": "100 年以上生きる"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 2,
+      "explanation": {
+        "transcript_text": "Tham khảo: すむ 魚の中には 100 年以上生きる ものもいる"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202112_p1_q43",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 43,
+      "source_num": 43,
+      "prompt_text": "43) もう酒は飲まないと ___ _★_ ___ ___ 絶対に守りたい。",
+      "prompt_html": "43) もう酒は飲まないと ___ _★_ ___ ___ 絶対に守りたい。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "決めた"
+        },
+        {
+          "id": 2,
+          "text": "どんなに"
+        },
+        {
+          "id": 3,
+          "text": "以上は"
+        },
+        {
+          "id": 4,
+          "text": "勧誘れても"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 決めた 以上は どんなに 勧誘されても"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202112_p1_q44",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 44,
+      "source_num": 44,
+      "prompt_text": "44) 必要のない物でも、欲しくなると ___  ___ _★_ ___ しまう。",
+      "prompt_html": "44) 必要のない物でも、欲しくなると ___  ___ _★_ ___ しまう。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "買わずには"
+        },
+        {
+          "id": 2,
+          "text": "すぐ買って"
+        },
+        {
+          "id": 3,
+          "text": "いられなく"
+        },
+        {
+          "id": 4,
+          "text": "なって"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 買わずには いられなく なって すぐ買っ て"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202112_p1_q45",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45) パンコンの電源を入れたのだが、画面に「お待ちください」という ___  ___ _★_ ___  電源を入れ直した。",
+      "prompt_html": "45) パンコンの電源を入れたのだが、画面に「お待ちください」という ___  ___ _★_ ___  電源を入れ直した。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "待っても"
+        },
+        {
+          "id": 2,
+          "text": "何分"
+        },
+        {
+          "id": 3,
+          "text": "メッセージが出たまま"
+        },
+        {
+          "id": 4,
+          "text": "先に進まないので"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: メッセージが出たまま 何分 待っても 先に進まないので"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202112_p1_q46",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46) (電話で)\nA「すみません、来週の 2 時からの会議ですが、その時間、別の用件が入ってしまいまして、もしそちらのご都合が ___  ___ _★_ ___  、いかがでしょうか。」B「こちらは大丈夫ですよ。」",
+      "prompt_html": "46) (電話で)<br/>\nA「すみません、来週の 2 時からの会議ですが、その時間、別の用件が入ってしまいまして、もしそちらのご都合が ___  ___ _★_ ___  、いかがでしょうか。」<br/>B「こちらは大丈夫ですよ。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ありがたいんですが"
+        },
+        {
+          "id": 2,
+          "text": "変更していただけると"
+        },
+        {
+          "id": 3,
+          "text": "4時以降に"
+        },
+        {
+          "id": 4,
+          "text": "よろしければ"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: よろしければ 四時以降に 変更していただけると ありがた いんですが、"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202112_p1_q47",
+      "level": "N2",
+      "exam_id": "202112",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47) 20 年前に初めてこの歌手の歌を聴いたとき、 ___  ___ ___ _★_",
+      "prompt_html": "47) 20 年前に初めてこの歌手の歌を聴いたとき、 ___  ___ ___ _★_",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "と思った"
+        },
+        {
+          "id": 2,
+          "text": "よく覚えている"
+        },
+        {
+          "id": 3,
+          "text": "のを"
+        },
+        {
+          "id": 4,
+          "text": "なんと美しい声なんだろう"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: なんて美しい声なんだろう と思った のを よく覚えている"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q43",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 43,
+      "source_num": 43,
+      "prompt_text": "43. この歌を聞く ___ ___ _★_ ___ ことだ。彼は\nカラオケに行くと必ずこの歌を歌っていた。",
+      "prompt_html": "43. この歌を聞く ___ ___ _★_ ___ ことだ。彼は\nカラオケに行くと必ずこの歌を歌っていた。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "のは"
+        },
+        {
+          "id": 2,
+          "text": "思い出す"
+        },
+        {
+          "id": 3,
+          "text": "たびに"
+        },
+        {
+          "id": 4,
+          "text": "高校時代の友人の"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: たびに 思い出すのは 高校時代の友人の"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q44",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 44,
+      "source_num": 44,
+      "prompt_text": "44. 昨日、アルバイトに遅刻しそうだったので ___ ___ _★_ ___ 結局遅刻してしまった。",
+      "prompt_html": "44. 昨日、アルバイトに遅刻しそうだったので ___ ___ _★_ ___ 結局遅刻してしまった。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "タクシーに乗ったら"
+        },
+        {
+          "id": 2,
+          "text": "かえって時間がかかり"
+        },
+        {
+          "id": 3,
+          "text": "急ごうと思って"
+        },
+        {
+          "id": 4,
+          "text": "道が渋滞していたせいで"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 急ごうと思って タクシーに乗ったら 道が渋滞していたせいで かえって時間がかかり"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q45",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45. 来月結婚する友人に結婚式のスピーチを頼まれた。大勢の前で話す のは ___ ___ _★_ ___ 引き受けることにした。",
+      "prompt_html": "45. 来月結婚する友人に結婚式のスピーチを頼まれた。大勢の前で話す のは ___ ___ _★_ ___ 引き受けることにした。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "悩んだのだが"
+        },
+        {
+          "id": 2,
+          "text": "と言われて"
+        },
+        {
+          "id": 3,
+          "text": "どうしても"
+        },
+        {
+          "id": 4,
+          "text": "苦手なので"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 苦手なので 悩んだのだが どうしても と言われて"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q46",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46. 先日の政治家 A 氏の発言はあまりに無責任だ。 ___ ___ _★_ ___ 、と思う。",
+      "prompt_html": "46. 先日の政治家 A 氏の発言はあまりに無責任だ。 ___ ___ _★_ ___ 、と思う。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "政治家としての"
+        },
+        {
+          "id": 2,
+          "text": "うえで"
+        },
+        {
+          "id": 3,
+          "text": "発言しなければならなかった"
+        },
+        {
+          "id": 4,
+          "text": "自分の立場をよく考えた"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 政治家として の 自分の立場をよく考えた うえで 発言しなければならなかった"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202207_p1_q47",
+      "level": "N2",
+      "exam_id": "202207",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47. 食事や睡眠などの生活習慣は一度乱てしまうと ___ ___ _★_ ___ 大切だ。",
+      "prompt_html": "47. 食事や睡眠などの生活習慣は一度乱てしまうと ___ ___ _★_ ___ 大切だ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "規則正しい生活を"
+        },
+        {
+          "id": 2,
+          "text": "戻そうとしても"
+        },
+        {
+          "id": 3,
+          "text": "普段から意識することが"
+        },
+        {
+          "id": 4,
+          "text": "なかなか戻せいないので"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 規則正しい生活を  戻そうとしても なかなか戻せいないので  普段から意識することが"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202212_p1_q43",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 43,
+      "source_num": 43,
+      "prompt_text": "43) 私はとにかく勉強が嫌いで、学校があまりすきではない子供だった。 そんな ___ _★_ ___ ___ きっかけだった。",
+      "prompt_html": "43) 私はとにかく勉強が嫌いで、学校があまりすきではない子供だった。 そんな ___ _★_ ___ ___ きっかけだった。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ある先生との"
+        },
+        {
+          "id": 2,
+          "text": "教師になりたいと思ったのは"
+        },
+        {
+          "id": 3,
+          "text": "私が"
+        },
+        {
+          "id": 4,
+          "text": "出会いが"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 私が 教師になりたいと思ったのは ある先生との出会いが"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202212_p1_q44",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 44,
+      "source_num": 44,
+      "prompt_text": "44) 若いときに努力して___ ___ _★_ ___なって必ず将来役に立つと思う。",
+      "prompt_html": "44) 若いときに努力して___ ___ _★_ ___なって必ず将来役に立つと思う。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "経験は"
+        },
+        {
+          "id": 2,
+          "text": "目標を"
+        },
+        {
+          "id": 3,
+          "text": "自信と"
+        },
+        {
+          "id": 4,
+          "text": "達成した"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 目標を達成した 経験は 自信と"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202212_p1_q45",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45) この町では、 都心で家を借りる ___ ___ _★_ ___  家が借りられる。",
+      "prompt_html": "45) この町では、 都心で家を借りる ___ ___ _★_ ___  家が借りられる。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "場合"
+        },
+        {
+          "id": 2,
+          "text": "半分程度の"
+        },
+        {
+          "id": 3,
+          "text": "家賃で"
+        },
+        {
+          "id": 4,
+          "text": "と比べて"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 場合と比べて半分程度の 家賃で"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202212_p1_q46",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46) ___ ___ _★_ ___ 酸素や栄養が十分に細胞に届かなくなってしまう。",
+      "prompt_html": "46) ___ ___ _★_ ___ 酸素や栄養が十分に細胞に届かなくなってしまう。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "運ばれる"
+        },
+        {
+          "id": 2,
+          "text": "悪くなると"
+        },
+        {
+          "id": 3,
+          "text": "血液の流れが"
+        },
+        {
+          "id": 4,
+          "text": "血液によって"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo:  血液の流れが悪くなると血液によって 運ばれる"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202212_p1_q47",
+      "level": "N2",
+      "exam_id": "202212",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47) さくら駅周辺の再開発事業を行う ___ ___ _★_ ___ 予定だ。",
+      "prompt_html": "47) さくら駅周辺の再開発事業を行う ___ ___ _★_ ___ 予定だ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "さくら市は"
+        },
+        {
+          "id": 2,
+          "text": "に先立って"
+        },
+        {
+          "id": 3,
+          "text": "関係者に対する"
+        },
+        {
+          "id": 4,
+          "text": "説明会を開催する"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: に先立ってさくら市は関係者に対する 説明会を開催する"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202307_p1_q43",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 43,
+      "source_num": 43,
+      "prompt_text": "43) 隣のクラスの友達とけんかしてしまい、学校の廊下で ___ ___ _★_ ___ なくなってしまった。",
+      "prompt_html": "43) 隣のクラスの友達とけんかしてしまい、学校の廊下で ___ ___ _★_ ___ なくなってしまった。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "こと"
+        },
+        {
+          "id": 2,
+          "text": "すら"
+        },
+        {
+          "id": 3,
+          "text": "目を合わせる"
+        },
+        {
+          "id": 4,
+          "text": "すれ違っても"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: すれ違っても 目を合わせる こと すら"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202307_p1_q44",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 44,
+      "source_num": 44,
+      "prompt_text": "44) このソファーは、それなりの大きさはあるが、見た目 ___ ___ _★_ ___  楽に動かせる。",
+      "prompt_html": "44) このソファーは、それなりの大きさはあるが、見た目 ___ ___ _★_ ___  楽に動かせる。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ほどの"
+        },
+        {
+          "id": 2,
+          "text": "でも"
+        },
+        {
+          "id": 3,
+          "text": "重さはないため"
+        },
+        {
+          "id": 4,
+          "text": "一人"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: ほどの重さはないため 一人 でも"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202307_p1_q45",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45) 友達にスキー旅行に誘われている 。返事を ___ ___ _★_ ___ まだ返事ができていない。",
+      "prompt_html": "45) 友達にスキー旅行に誘われている 。返事を ___ ___ _★_ ___ まだ返事ができていない。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "決まっていなくて"
+        },
+        {
+          "id": 2,
+          "text": "仕事の予定が"
+        },
+        {
+          "id": 3,
+          "text": "しなければ"
+        },
+        {
+          "id": 4,
+          "text": "と思いながらも"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo:  しなければと思いながらも 仕事の予定が 決まっていなくて"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202307_p1_q46",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46) 私は、美術館では音声ガイドの機械を借りて、説明を聞きながら作品を鑑賞する。作品のどこに ___ ___ _★_ ___ その作品をより深く味わえるからだ。",
+      "prompt_html": "46) 私は、美術館では音声ガイドの機械を借りて、説明を聞きながら作品を鑑賞する。作品のどこに ___ ___ _★_ ___ その作品をより深く味わえるからだ。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "わかると"
+        },
+        {
+          "id": 2,
+          "text": "注目して"
+        },
+        {
+          "id": 3,
+          "text": "いいのかが"
+        },
+        {
+          "id": 4,
+          "text": "鑑賞したら"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 注目して鑑賞したら いいのかが わかると"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202307_p1_q47",
+      "level": "N2",
+      "exam_id": "202307",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47) 雪が降っている ___ ___ _★_ ___ 風がほとんどないからだろう。",
+      "prompt_html": "47) 雪が降っている ___ ___ _★_ ___ 風がほとんどないからだろう。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "わりに"
+        },
+        {
+          "id": 2,
+          "text": "のは"
+        },
+        {
+          "id": 3,
+          "text": "寒く感じない"
+        },
+        {
+          "id": 4,
+          "text": "そんなに"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo:  わりにそんなに 寒く感じない のは"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202312_p1_q43",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 43,
+      "source_num": 43,
+      "prompt_text": "43) この本の内容をきちんと ___ _★_ ___ ___ 多いだろう。",
+      "prompt_html": "43) この本の内容をきちんと ___ _★_ ___ ___ 多いだろう。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "それなりの"
+        },
+        {
+          "id": 2,
+          "text": "理解するには"
+        },
+        {
+          "id": 3,
+          "text": "難しいと感じる人も"
+        },
+        {
+          "id": 4,
+          "text": "知識が求められるので"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 理解するには それなりの 知識が求められるので 難しいと感じる人も"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202312_p1_q44",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 44,
+      "source_num": 44,
+      "prompt_text": "44) 石油は、自動車や航空機などの ___ _★_ ___ ___ 原料としても利用されている。",
+      "prompt_html": "44) 石油は、自動車や航空機などの ___ _★_ ___ ___ 原料としても利用されている。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "使われる"
+        },
+        {
+          "id": 2,
+          "text": "だけでなく"
+        },
+        {
+          "id": 3,
+          "text": "プラスチック製品を作る"
+        },
+        {
+          "id": 4,
+          "text": "燃料として"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 燃料として 使われる だけでなく プラスチック製品を作る"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202312_p1_q45",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45) 東鉄道竹山線内にある二つの信号機が故障しており、大事故が ___ ___ _★_ ___ 明らかになった。",
+      "prompt_html": "45) 東鉄道竹山線内にある二つの信号機が故障しており、大事故が ___ ___ _★_ ___ 明らかになった。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "起きかねない"
+        },
+        {
+          "id": 2,
+          "text": "続いていたことが"
+        },
+        {
+          "id": 3,
+          "text": "状態が"
+        },
+        {
+          "id": 4,
+          "text": "危険な"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 起きかねない 危険な 状態が 続いていたことが"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202312_p1_q46",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46) (インタビューで)\n「店長になって最初の1年間は大変でした。 店長になった ___ ___ _★_ ___ と悩むこともありました。」",
+      "prompt_html": "46) (インタビューで)<br/>\n「店長になって最初の1年間は大変でした。 店長になった ___ ___ _★_ ___ と悩むこともありました。」",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "といっても"
+        },
+        {
+          "id": 2,
+          "text": "ばかりで"
+        },
+        {
+          "id": 3,
+          "text": "わからないこと"
+        },
+        {
+          "id": 4,
+          "text": "自分でいいのか"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: といっても わからないこと ばかりで  自分でいいのか"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202312_p1_q47",
+      "level": "N2",
+      "exam_id": "202312",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47) 家を買うことについて ___ ___ _★_ ___ 簡単に引っ越せないのが嫌だと言っている。",
+      "prompt_html": "47) 家を買うことについて ___ ___ _★_ ___ 簡単に引っ越せないのが嫌だと言っている。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "夫は"
+        },
+        {
+          "id": 2,
+          "text": "買ってしまうと"
+        },
+        {
+          "id": 3,
+          "text": "否定的な"
+        },
+        {
+          "id": 4,
+          "text": "一度"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 否定的な 夫は 一度 買ってしまうと"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q43",
+      "level": "N2",
+      "exam_id": "202407",
+      "order": 43,
+      "source_num": 43,
+      "prompt_text": "43.   「さわら」という魚は、 漢字で「鰆」 と書く ___ _★_ ___ ___ 魚の一つです。",
+      "prompt_html": "43.   「さわら」という魚は、 漢字で「鰆」 と書く ___ _★_ ___ ___ 魚の一つです。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ように"
+        },
+        {
+          "id": 2,
+          "text": "わかる。"
+        },
+        {
+          "id": 3,
+          "text": "ことから"
+        },
+        {
+          "id": 4,
+          "text": "春を代表する"
+        }
+      ],
+      "correct_answer": 2,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: ことから わかる ように春を代表する"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q44",
+      "level": "N2",
+      "exam_id": "202407",
+      "order": 44,
+      "source_num": 44,
+      "prompt_text": "44. 会議での西山さんのプレゼンは、普段はなかなか___ ___ _★_ ___素晴らしかった。",
+      "prompt_html": "44. 会議での西山さんのプレゼンは、普段はなかなか___ ___ _★_ ___素晴らしかった。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "ぐらい"
+        },
+        {
+          "id": 2,
+          "text": "部長が"
+        },
+        {
+          "id": 3,
+          "text": "慰める"
+        },
+        {
+          "id": 4,
+          "text": "褒めることがない"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 褒めることがない部長が 慰める ぐらい"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q45",
+      "level": "N2",
+      "exam_id": "202407",
+      "order": 45,
+      "source_num": 45,
+      "prompt_text": "45. 同じ高温 ___ ___ _★_ ___ は大きく変わる。",
+      "prompt_html": "45. 同じ高温 ___ ___ _★_ ___ は大きく変わる。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "感じ方"
+        },
+        {
+          "id": 2,
+          "text": "でも"
+        },
+        {
+          "id": 3,
+          "text": "温度や風の強さなど"
+        },
+        {
+          "id": 4,
+          "text": "によって"
+        }
+      ],
+      "correct_answer": 4,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: でも温度や風の強さなど によって 感じ方"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q46",
+      "level": "N2",
+      "exam_id": "202407",
+      "order": 46,
+      "source_num": 46,
+      "prompt_text": "46. 「山川大学アニメ研究会」は ___ ___ _★_ ___ できた団体です。",
+      "prompt_html": "46. 「山川大学アニメ研究会」は ___ ___ _★_ ___ できた団体です。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "学生が"
+        },
+        {
+          "id": 2,
+          "text": "集まって"
+        },
+        {
+          "id": 3,
+          "text": "アニメが"
+        },
+        {
+          "id": 4,
+          "text": "好きでたまらないという"
+        }
+      ],
+      "correct_answer": 1,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: アニメが好きでたまらないという 学生が 集まって"
+      },
+      "media": null
+    },
+    {
+      "id": "n2_202407_p1_q47",
+      "level": "N2",
+      "exam_id": "202407",
+      "order": 47,
+      "source_num": 47,
+      "prompt_text": "47. 雪会社の今井先輩は、自分はミスが多いといつも言っているが、___ ___ _★_ ___ ように見える。",
+      "prompt_html": "47. 雪会社の今井先輩は、自分はミスが多いといつも言っているが、___ ___ _★_ ___ ように見える。",
+      "target_word": null,
+      "images": [],
+      "passage": null,
+      "options": [
+        {
+          "id": 1,
+          "text": "新人で"
+        },
+        {
+          "id": 2,
+          "text": "何でも完璧にできている"
+        },
+        {
+          "id": 3,
+          "text": "私からすると"
+        },
+        {
+          "id": 4,
+          "text": "わからないことばかりの"
+        }
+      ],
+      "correct_answer": 3,
+      "points": 1,
+      "explanation": {
+        "transcript_text": "Tham khảo: 集まってわからないことばかりの 私からすると 何でも完璧にできている"
+      },
+      "media": null
+    }
+  ]
+}
