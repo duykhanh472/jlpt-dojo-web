@@ -1,13 +1,25 @@
 <!doctype html>
 <html lang="vi">
 <head>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0b1020">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#003366">
   <meta name="description" content="JLPT Dojo — offline-style drills and mock exams for JLPT N1, N2 and N3.">
   <title>JLPT Dojo</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="./styles.css">
+  <!--[if lt IE 9]>
+  <script>
+  (function () {
+    var tags = ['header', 'main', 'nav', 'section', 'article', 'aside', 'footer', 'figure', 'figcaption', 'audio'];
+    for (var i = 0; i < tags.length; i += 1) {
+      document.createElement(tags[i]);
+    }
+  }());
+  </script>
+  <![endif]-->
 </head>
 <body>
   <header class="topbar">
@@ -24,6 +36,15 @@
   </header>
 
   <main id="app" tabindex="-1"></main>
+
+  <noscript>
+    <div class="noscript-warning">
+      <h1>JavaScript is required</h1>
+      <p>JLPT Dojo needs JavaScript to load questions, save progress and run exams. Please enable JavaScript in your browser.</p>
+      <p lang="vi">JLPT Dojo cần JavaScript để tải câu hỏi, lưu tiến độ và làm bài thi. Vui lòng bật JavaScript trong trình duyệt.</p>
+      <p lang="ja">JLPT Dojo は問題の読み込み、進捗の保存、模試の実行に JavaScript が必要です。ブラウザの JavaScript を有効にしてください。</p>
+    </div>
+  </noscript>
 
   <nav class="bottom-nav" aria-label="Main navigation">
     <button class="nav-item" type="button" data-nav="study">
@@ -42,6 +63,7 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script type="module" src="./src/main.js"></script>
+  <!-- Single classic script: legacy core + ported ES5 views. No modules. -->
+  <script src="./app.js"></script>
 </body>
 </html>
