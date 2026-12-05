@@ -57,6 +57,7 @@ Only these items need to be published. There is no build step and no runtime dep
 - Timed mock exams per session with section toggles, passage-grouped navigation, answer sheet, scoring and review.
 - Listening is practised as a whole exam section: one screen, one local audio file for the entire test, answer everything, then submit and review. Native `<audio>` is used when available, and every session also shows visible Google Drive / external-player links for legacy browsers.
 - Progress overview, mistake list by pattern, and bookmarks.
+- Backup import/export compatible with the Android app (`jlpt-dojo-backup` JSON).
 - Vietnamese / English / Japanese UI, adjustable text size.
 
 ## Data
@@ -75,6 +76,16 @@ No audio or image files are bundled. Missing illustrations are shown as placehol
 ## State
 
 Preferences, progress, bookmarks and audio-source choices live in `localStorage` under `jlpt-dojo:v1`. If `localStorage` is unavailable, the app keeps state in memory for the current session. Nothing is uploaded anywhere. Audio files are not persisted between visits; use the Drive / external-player links, or pick a local file again.
+
+## Backup and restore
+
+The Settings page can import and export the same `jlpt-dojo-backup` version 1 JSON used by the Android app.
+
+- **Import** reads an Android backup and shows a preview before writing anything. Choose **Merge** to keep current web progress or **Replace** to overwrite web history and bookmarks. The imported language, active level and text size are applied.
+- **Export** downloads `jlpt-dojo-backup-YYYY-MM-DD.json`, ready to import in Android.
+- The web app only contains N1–N3. N4/N5 history, custom questions/passages, bookmark notes and game sessions/mistakes are not shown on web, but they are kept as passthrough data and included again when exporting so a round trip does not wipe them.
+- Web history stores the latest result per question, so an exported web backup contains one answer record per answered question. Imported Android answers keep their latest selected option, points and duration; older web answers without that metadata use safe fallbacks.
+- Importing a backup into Android replaces Android user data. Keep the original Android backup if you also need Android-only data that was never imported into the web app.
 
 ## Legacy browser support
 

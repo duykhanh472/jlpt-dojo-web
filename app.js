@@ -654,7 +654,34 @@
     'settings.mistakes': 'Current mistakes',
     'settings.memoryOnly': 'Storage is unavailable. Progress is kept only for this session.',
     'settings.sourceNote': 'Question data: JLPT Dojo dataset. Audio and images are not bundled.',
-    'settings.about': 'About'
+    'settings.about': 'About',
+    'settings.backup': 'Backup & restore',
+    'settings.backupHelp': 'Import progress from the Android app, or export a backup file for Android.',
+    'settings.backupExport': 'Export backup',
+    'settings.backupImport': 'Import backup',
+    'settings.backupNote': 'Android backup files are compatible. Custom questions, notes and game data are kept for Android but are not shown on web.',
+    'settings.backupPreparing': 'Preparing backup…',
+    'settings.backupExported': 'Backup downloaded.',
+    'settings.backupExportFailed': 'Could not create the backup file.',
+    'settings.backupDownloadFailed': 'Could not download the backup file.',
+    'settings.backupReadFailed': 'Could not read the selected file.',
+    'settings.backupEmptyFile': 'The selected file is empty.',
+    'settings.backupInvalidJson': 'The selected file is not valid JSON.',
+    'settings.backupWrongFormat': 'This is not a JLPT Dojo backup file.',
+    'settings.backupUnsupportedVersion': 'This backup version is not supported.',
+    'settings.backupInvalidData': 'The backup file is missing required data.',
+    'settings.backupPreview': 'Backup ready to import',
+    'settings.backupCreated': 'Created',
+    'settings.backupHistory': 'Answer records',
+    'settings.backupQuestions': 'Questions answered',
+    'settings.backupBookmarks': 'Bookmarks',
+    'settings.backupSkipped': 'Not shown on web',
+    'settings.backupExtras': 'Kept for Android',
+    'settings.backupMerge': 'Merge into current data',
+    'settings.backupReplace': 'Replace all local data',
+    'settings.backupReplaceConfirm': 'Replace all web progress and bookmarks with this backup?',
+    'settings.backupImported': 'Backup imported.',
+    'settings.backupMismatch': 'This backup uses a different question set. Some entries may be skipped.'
   };
 
   var DICT_VI = {
@@ -789,7 +816,34 @@
     'settings.mistakes': 'Câu sai hiện tại',
     'settings.memoryOnly': 'Không dùng được bộ nhớ lâu dài. Tiến trình chỉ được giữ trong phiên này.',
     'settings.sourceNote': 'Dữ liệu câu hỏi: bộ JLPT Dojo. Audio và hình ảnh không được đóng gói.',
-    'settings.about': 'Giới thiệu'
+    'settings.about': 'Giới thiệu',
+    'settings.backup': 'Sao lưu & khôi phục',
+    'settings.backupHelp': 'Nhập tiến trình từ app Android hoặc xuất bản sao lưu để nhập vào Android.',
+    'settings.backupExport': 'Xuất bản sao lưu',
+    'settings.backupImport': 'Nhập bản sao lưu',
+    'settings.backupNote': 'File backup của Android tương thích. Câu hỏi tự tạo, ghi chú và dữ liệu game được giữ cho Android nhưng không hiển thị trên web.',
+    'settings.backupPreparing': 'Đang chuẩn bị bản sao lưu…',
+    'settings.backupExported': 'Đã tải bản sao lưu.',
+    'settings.backupExportFailed': 'Không thể tạo file sao lưu.',
+    'settings.backupDownloadFailed': 'Không thể tải file sao lưu.',
+    'settings.backupReadFailed': 'Không thể đọc file đã chọn.',
+    'settings.backupEmptyFile': 'File đã chọn trống.',
+    'settings.backupInvalidJson': 'File đã chọn không phải JSON hợp lệ.',
+    'settings.backupWrongFormat': 'Đây không phải file sao lưu JLPT Dojo.',
+    'settings.backupUnsupportedVersion': 'Phiên bản sao lưu này không được hỗ trợ.',
+    'settings.backupInvalidData': 'File sao lưu thiếu dữ liệu bắt buộc.',
+    'settings.backupPreview': 'Bản sao lưu sẵn sàng để nhập',
+    'settings.backupCreated': 'Tạo lúc',
+    'settings.backupHistory': 'Bản ghi trả lời',
+    'settings.backupQuestions': 'Câu đã trả lời',
+    'settings.backupBookmarks': 'Câu đã lưu',
+    'settings.backupSkipped': 'Không hiển thị trên web',
+    'settings.backupExtras': 'Giữ cho Android',
+    'settings.backupMerge': 'Gộp vào dữ liệu hiện tại',
+    'settings.backupReplace': 'Thay thế toàn bộ dữ liệu local',
+    'settings.backupReplaceConfirm': 'Thay thế toàn bộ tiến trình và câu đã lưu trên web bằng bản sao lưu này?',
+    'settings.backupImported': 'Đã nhập bản sao lưu.',
+    'settings.backupMismatch': 'Bản sao lưu dùng bộ câu hỏi khác. Một số mục có thể bị bỏ qua.'
   };
 
   var DICT_JA = {
@@ -924,7 +978,34 @@
     'settings.mistakes': '現在の間違い',
     'settings.memoryOnly': '保存領域を利用できません。進捗はこのセッション内だけ保持されます。',
     'settings.sourceNote': '問題データ: JLPT Dojo データセット。音声と画像は同梱されていません。',
-    'settings.about': '情報'
+    'settings.about': '情報',
+    'settings.backup': 'バックアップと復元',
+    'settings.backupHelp': 'Androidアプリの進捗を読み込むか、Android用のバックアップを書き出します。',
+    'settings.backupExport': 'バックアップを書き出す',
+    'settings.backupImport': 'バックアップを読み込む',
+    'settings.backupNote': 'Androidのバックアップファイルに対応しています。自作問題・メモ・ゲームデータはAndroid用に保持されますが、Webでは表示されません。',
+    'settings.backupPreparing': 'バックアップを準備しています…',
+    'settings.backupExported': 'バックアップをダウンロードしました。',
+    'settings.backupExportFailed': 'バックアップファイルを作成できませんでした。',
+    'settings.backupDownloadFailed': 'バックアップファイルをダウンロードできませんでした。',
+    'settings.backupReadFailed': '選択したファイルを読み込めませんでした。',
+    'settings.backupEmptyFile': '選択したファイルは空です。',
+    'settings.backupInvalidJson': '選択したファイルは有効なJSONではありません。',
+    'settings.backupWrongFormat': 'JLPT Dojoのバックアップファイルではありません。',
+    'settings.backupUnsupportedVersion': 'このバックアップバージョンは対応していません。',
+    'settings.backupInvalidData': 'バックアップファイルに必要なデータがありません。',
+    'settings.backupPreview': '読み込む準備ができました',
+    'settings.backupCreated': '作成日時',
+    'settings.backupHistory': '解答記録',
+    'settings.backupQuestions': '解答した問題',
+    'settings.backupBookmarks': '保存した問題',
+    'settings.backupSkipped': 'Webでは非表示',
+    'settings.backupExtras': 'Android用に保持',
+    'settings.backupMerge': '現在のデータに統合',
+    'settings.backupReplace': 'ローカルデータをすべて置き換え',
+    'settings.backupReplaceConfirm': 'Webの進捗と保存した問題をこのバックアップで置き換えますか？',
+    'settings.backupImported': 'バックアップを読み込みました。',
+    'settings.backupMismatch': 'このバックアップは別の問題セットです。一部の項目はスキップされる場合があります。'
   };
 
   var DICTIONARIES = { vi: DICT_VI, en: DICT_EN, ja: DICT_JA };
@@ -964,15 +1045,30 @@
 
   var STORAGE_KEY = 'jlpt-dojo:v1';
 
+  function emptyBackupExtras() {
+    return {
+      history: [],
+      bookmarks: [],
+      customPassages: [],
+      customQuestions: [],
+      customOptions: [],
+      gameSessions: [],
+      gameMistakes: []
+    };
+  }
+
   function defaultState() {
     return {
       level: 'N3',
       lang: 'vi',
       fontScale: 1,
+      theme: 'BIOPHILIC',
+      themeMode: 'DARK',
       history: {},
       bookmarks: [],
       audioSources: {},
-      examSections: {}
+      examSections: {},
+      backupExtras: emptyBackupExtras()
     };
   }
 
@@ -1003,6 +1099,37 @@
     }
     if (!loaded.examSections) {
       loaded.examSections = {};
+    }
+    if (!isObject(loaded.backupExtras)) {
+      loaded.backupExtras = emptyBackupExtras();
+    } else {
+      if (!isArray(loaded.backupExtras.history)) {
+        loaded.backupExtras.history = [];
+      }
+      if (!isArray(loaded.backupExtras.bookmarks)) {
+        loaded.backupExtras.bookmarks = [];
+      }
+      if (!isArray(loaded.backupExtras.customPassages)) {
+        loaded.backupExtras.customPassages = [];
+      }
+      if (!isArray(loaded.backupExtras.customQuestions)) {
+        loaded.backupExtras.customQuestions = [];
+      }
+      if (!isArray(loaded.backupExtras.customOptions)) {
+        loaded.backupExtras.customOptions = [];
+      }
+      if (!isArray(loaded.backupExtras.gameSessions)) {
+        loaded.backupExtras.gameSessions = [];
+      }
+      if (!isArray(loaded.backupExtras.gameMistakes)) {
+        loaded.backupExtras.gameMistakes = [];
+      }
+    }
+    if (!loaded.theme) {
+      loaded.theme = 'BIOPHILIC';
+    }
+    if (!loaded.themeMode) {
+      loaded.themeMode = 'DARK';
     }
     if (contains(LEVELS, loaded.level) === false) {
       loaded.level = 'N3';
@@ -1038,13 +1165,26 @@
     return state;
   }
 
-  function recordAnswer(questionId, correct) {
+  function recordAnswer(questionId, correct, selectedOption, points) {
     var previous = state.history[questionId] || { n: 0 };
-    state.history[questionId] = {
+    var entry = {
       c: correct ? 1 : 0,
       n: (previous.n || 0) + 1,
       t: Legacy.now()
     };
+
+    if (selectedOption !== null && selectedOption !== undefined && Number(selectedOption) > 0) {
+      entry.o = Number(selectedOption);
+    } else if (previous.o) {
+      entry.o = previous.o;
+    }
+    if (points !== null && points !== undefined && !isNaN(Number(points))) {
+      entry.p = Number(points);
+    } else if (previous.p !== undefined) {
+      entry.p = previous.p;
+    }
+
+    state.history[questionId] = entry;
     persist();
   }
 
@@ -2732,7 +2872,7 @@
             question = view.q;
             picked = answers[question.id];
             correct = picked === question.correct_answer;
-            recordAnswer(question.id, correct);
+            recordAnswer(question.id, correct, picked, question.points);
 
             paintOptions(view.optionLabels, question.options, picked, true, question.correct_answer);
             disableOptions(view.optionLabels);
@@ -3248,7 +3388,7 @@
         for (k = 0; k < flat.length; k += 1) {
           q = flat[k];
           if (answers[q.id] !== undefined) {
-            recordAnswer(q.id, answers[q.id] === q.correct_answer);
+            recordAnswer(q.id, answers[q.id] === q.correct_answer, answers[q.id], q.points);
           }
         }
 
@@ -3711,7 +3851,7 @@
         }
 
         for (m = 0; m < questions.length; m += 1) {
-          recordAnswer(questions[m].id, answerKeys[questions[m].id] === questions[m].correct_answer);
+          recordAnswer(questions[m].id, answerKeys[questions[m].id] === questions[m].correct_answer, answerKeys[questions[m].id], questions[m].points);
         }
         score = scoreExam(questions, answerKeys);
 
@@ -4041,6 +4181,735 @@
     });
   }
 
+  /* ---------- backup import / export ---------- */
+
+  var BACKUP_FORMAT = 'jlpt-dojo-backup';
+  var BACKUP_VERSION = 1;
+  var BACKUP_LEVELS = ['N1', 'N2', 'N3', 'N4', 'N5'];
+  var BACKUP_THEMES = ['BIOPHILIC', 'MONOKAI', 'TOKYO_NIGHT', 'AMOLED'];
+  var BACKUP_THEME_MODES = ['SYSTEM', 'LIGHT', 'DARK'];
+  var webContentVersionCache = null;
+  var questionLocationsCache = null;
+
+  function isObject(value) {
+    return !!value && typeof value === 'object' && !isArray(value);
+  }
+
+  function asArray(value) {
+    return isArray(value) ? value : [];
+  }
+
+  function copyArray(value) {
+    return isArray(value) ? value.slice(0) : [];
+  }
+
+  function getWebContentVersion(callback) {
+    if (webContentVersionCache !== null) {
+      callback(null, webContentVersionCache);
+      return;
+    }
+    loadCached(DATA + 'metadata/content_version.json', function (error, data) {
+      if (error) {
+        callback(error, '');
+        return;
+      }
+      webContentVersionCache = data && data.content_version ? String(data.content_version) : '';
+      callback(null, webContentVersionCache);
+    });
+  }
+
+  function getQuestionLocations(index) {
+    var map;
+    var level;
+    var levelIndex;
+    var mondaiId;
+    var ids;
+    var i;
+    var j;
+
+    if (questionLocationsCache) {
+      return questionLocationsCache;
+    }
+    map = {};
+    for (i = 0; i < LEVELS.length; i += 1) {
+      level = LEVELS[i];
+      levelIndex = index[level] || {};
+      for (mondaiId in levelIndex) {
+        if (!hasOwn(levelIndex, mondaiId)) {
+          continue;
+        }
+        ids = levelIndex[mondaiId];
+        for (j = 0; j < ids.length; j += 1) {
+          map[ids[j]] = { level: level, mondaiId: mondaiId };
+        }
+      }
+    }
+    questionLocationsCache = map;
+    return map;
+  }
+
+  function examIdFromQuestionId(questionId) {
+    var match = String(questionId || '').match(/_(\d{6})_/);
+    return match ? match[1] : '';
+  }
+
+  function backupFileName() {
+    var date = new Date();
+    return 'jlpt-dojo-backup-' + date.getFullYear() + '-' + pad2(date.getMonth() + 1) + '-' + pad2(date.getDate()) + '.json';
+  }
+
+  function formatBackupDate(value) {
+    var date = new Date(Number(value));
+    if (isNaN(date.getTime())) {
+      return '—';
+    }
+    return date.getFullYear() + '-' + pad2(date.getMonth() + 1) + '-' + pad2(date.getDate()) + ' ' +
+      pad2(date.getHours()) + ':' + pad2(date.getMinutes());
+  }
+
+  function stringifyPretty(value) {
+    if (window.JSON && typeof window.JSON.stringify === 'function') {
+      return window.JSON.stringify(value, null, 2);
+    }
+    return stringifyJSON(value);
+  }
+
+  function downloadText(filename, text) {
+    var blob;
+    var urlApi;
+    var url;
+    var link;
+    var nav = window.navigator;
+
+    if (window.Blob && objectUrlApi()) {
+      blob = new window.Blob([text], { type: 'application/json;charset=utf-8' });
+      if (nav && nav.msSaveOrOpenBlob) {
+        nav.msSaveOrOpenBlob(blob, filename);
+        return true;
+      }
+      urlApi = objectUrlApi();
+      url = urlApi.createObjectURL(blob);
+      link = document.createElement('a');
+      link.href = url;
+      link.download = filename;
+      link.style.display = 'none';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      window.setTimeout(function () {
+        if (urlApi.revokeObjectURL) {
+          urlApi.revokeObjectURL(url);
+        }
+      }, 1000);
+      return true;
+    }
+
+    try {
+      link = document.createElement('a');
+      link.href = 'data:application/json;charset=utf-8,' + encodeURIComponent(text);
+      link.download = filename;
+      link.style.display = 'none';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      return true;
+    } catch (error) {
+      return false;
+    }
+  }
+
+  function readTextFile(file, callback) {
+    var reader;
+    if (!file) {
+      callback(new Error('No file selected.'), null);
+      return;
+    }
+    if (!window.FileReader) {
+      callback(new Error('FileReader is not available.'), null);
+      return;
+    }
+    reader = new window.FileReader();
+    reader.onload = function () {
+      callback(null, String(reader.result || ''));
+    };
+    reader.onerror = function () {
+      callback(reader.error || new Error('Could not read file.'), null);
+    };
+    reader.readAsText(file, 'utf-8');
+  }
+
+  function nearestFontScale(value) {
+    var allowed = [1, 1.15, 1.3];
+    var number = Number(value);
+    var best = allowed[0];
+    var difference;
+    var i;
+
+    if (isNaN(number) || number <= 0) {
+      return 1;
+    }
+    difference = Math.abs(number - best);
+    for (i = 1; i < allowed.length; i += 1) {
+      if (Math.abs(number - allowed[i]) < difference) {
+        best = allowed[i];
+        difference = Math.abs(number - best);
+      }
+    }
+    return best;
+  }
+
+  function backupLanguageToWeb(value) {
+    if (value === 'VIETNAMESE') {
+      return 'vi';
+    }
+    if (value === 'ENGLISH') {
+      return 'en';
+    }
+    if (value === 'JAPANESE') {
+      return 'ja';
+    }
+    return null;
+  }
+
+  function webLanguageToBackup(value) {
+    if (value === 'vi') {
+      return 'VIETNAMESE';
+    }
+    if (value === 'ja') {
+      return 'JAPANESE';
+    }
+    return 'ENGLISH';
+  }
+
+  function backupSettingsToPatch(settings) {
+    var patch = {};
+    var lang;
+    if (!isObject(settings)) {
+      return patch;
+    }
+    if (contains(LEVELS, settings.activeLevel)) {
+      patch.level = settings.activeLevel;
+    }
+    lang = backupLanguageToWeb(settings.language);
+    if (lang) {
+      patch.lang = lang;
+    }
+    if (settings.fontScale !== null && settings.fontScale !== undefined &&
+        !isNaN(Number(settings.fontScale))) {
+      patch.fontScale = nearestFontScale(settings.fontScale);
+    }
+    if (contains(BACKUP_THEMES, settings.theme)) {
+      patch.theme = settings.theme;
+    }
+    if (contains(BACKUP_THEME_MODES, settings.themeMode)) {
+      patch.themeMode = settings.themeMode;
+    }
+    return patch;
+  }
+
+  function isValidBackupHistoryEntry(entry) {
+    return isObject(entry) &&
+      Number(entry.id) > 0 &&
+      contains(BACKUP_LEVELS, entry.level) &&
+      trim(entry.examId) !== '' &&
+      trim(entry.mondaiId) !== '' &&
+      trim(entry.questionId) !== '' &&
+      Number(entry.selectedOption) >= 1 &&
+      (Number(entry.isCorrect) === 0 || Number(entry.isCorrect) === 1) &&
+      (entry.isCustom === undefined || entry.isCustom === null ||
+        Number(entry.isCustom) === 0 || Number(entry.isCustom) === 1) &&
+      Number(entry.pointsEarned) >= 0 &&
+      (entry.durationMs === undefined || entry.durationMs === null || Number(entry.durationMs) >= 0) &&
+      Number(entry.timestamp) > 0;
+  }
+
+  function isValidBackupBookmark(bookmark) {
+    return isObject(bookmark) &&
+      trim(bookmark.questionId) !== '' &&
+      contains(BACKUP_LEVELS, bookmark.level) &&
+      trim(bookmark.examId) !== '' &&
+      trim(bookmark.mondaiId) !== '' &&
+      (bookmark.isCustom === undefined || bookmark.isCustom === null ||
+        Number(bookmark.isCustom) === 0 || Number(bookmark.isCustom) === 1) &&
+      Number(bookmark.createdAt) > 0;
+  }
+
+  function compareAttempts(a, b) {
+    var leftId = Number(a.id) || 0;
+    var rightId = Number(b.id) || 0;
+    if (leftId !== rightId) {
+      return leftId - rightId;
+    }
+    return (Number(a.timestamp) || 0) - (Number(b.timestamp) || 0);
+  }
+
+  function convertBackupToWeb(backup, locations) {
+    var result = {
+      history: {},
+      bookmarks: [],
+      extras: emptyBackupExtras(),
+      counts: {
+        historyEntries: 0,
+        importedQuestions: 0,
+        bookmarks: 0,
+        skippedHistory: 0,
+        skippedBookmarks: 0,
+        customPassages: 0,
+        customQuestions: 0,
+        customOptions: 0,
+        gameSessions: 0,
+        gameMistakes: 0
+      }
+    };
+    var rawHistory = asArray(backup.history);
+    var rawBookmarks = asArray(backup.bookmarks);
+    var grouped = {};
+    var seenBookmarks = {};
+    var entry;
+    var latest;
+    var list;
+    var questionId;
+    var i;
+
+    for (i = 0; i < rawHistory.length; i += 1) {
+      entry = rawHistory[i];
+      result.counts.historyEntries += 1;
+      if (!isValidBackupHistoryEntry(entry)) {
+        result.counts.skippedHistory += 1;
+        continue;
+      }
+      questionId = String(entry.questionId);
+      if (!locations[questionId] || Number(entry.isCustom) === 1) {
+        result.extras.history.push(clone(entry));
+        result.counts.skippedHistory += 1;
+        continue;
+      }
+      if (!grouped[questionId]) {
+        grouped[questionId] = [];
+      }
+      grouped[questionId].push(entry);
+    }
+
+    for (questionId in grouped) {
+      if (!hasOwn(grouped, questionId)) {
+        continue;
+      }
+      list = grouped[questionId];
+      list.sort(compareAttempts);
+      latest = list[list.length - 1];
+      result.history[questionId] = {
+        c: Number(latest.isCorrect) === 1 ? 1 : 0,
+        n: list.length,
+        t: Number(latest.timestamp)
+      };
+      if (Number(latest.selectedOption) > 0) {
+        result.history[questionId].o = Number(latest.selectedOption);
+      }
+      if (latest.pointsEarned !== null && latest.pointsEarned !== undefined) {
+        result.history[questionId].p = Number(latest.pointsEarned);
+      }
+      if (latest.durationMs !== null && latest.durationMs !== undefined) {
+        result.history[questionId].d = Number(latest.durationMs);
+      }
+      result.counts.importedQuestions += 1;
+    }
+
+    for (i = 0; i < rawBookmarks.length; i += 1) {
+      entry = rawBookmarks[i];
+      result.counts.bookmarks += 1;
+      if (!isValidBackupBookmark(entry)) {
+        result.counts.skippedBookmarks += 1;
+        continue;
+      }
+      questionId = String(entry.questionId);
+      if (seenBookmarks[questionId]) {
+        continue;
+      }
+      seenBookmarks[questionId] = 1;
+      result.extras.bookmarks.push(clone(entry));
+      if (locations[questionId] && Number(entry.isCustom) !== 1) {
+        result.bookmarks.push(questionId);
+      } else {
+        result.counts.skippedBookmarks += 1;
+      }
+    }
+
+    result.extras.customPassages = copyArray(backup.customPassages);
+    result.extras.customQuestions = copyArray(backup.customQuestions);
+    result.extras.customOptions = copyArray(backup.customOptions);
+    result.extras.gameSessions = copyArray(backup.gameSessions);
+    result.extras.gameMistakes = copyArray(backup.gameMistakes);
+    result.counts.customPassages = result.extras.customPassages.length;
+    result.counts.customQuestions = result.extras.customQuestions.length;
+    result.counts.customOptions = result.extras.customOptions.length;
+    result.counts.gameSessions = result.extras.gameSessions.length;
+    result.counts.gameMistakes = result.extras.gameMistakes.length;
+
+    return result;
+  }
+
+  function parseBackupText(text) {
+    var backup = null;
+    text = String(text || '').replace(/^\uFEFF/, '');
+    if (!trim(text)) {
+      return { error: 'empty' };
+    }
+    try {
+      backup = parseJSON(text);
+    } catch (parseError) {
+      return { error: 'json' };
+    }
+    if (!isObject(backup)) {
+      return { error: 'format' };
+    }
+    if (backup.format !== BACKUP_FORMAT) {
+      return { error: 'format' };
+    }
+    if (Number(backup.version) !== BACKUP_VERSION) {
+      return { error: 'version' };
+    }
+    if (!isObject(backup.settings) || !(Number(backup.createdAt) > 0)) {
+      return { error: 'data' };
+    }
+    if ((backup.history !== undefined && !isArray(backup.history)) ||
+        (backup.bookmarks !== undefined && !isArray(backup.bookmarks)) ||
+        (backup.customPassages !== undefined && !isArray(backup.customPassages)) ||
+        (backup.customQuestions !== undefined && !isArray(backup.customQuestions)) ||
+        (backup.customOptions !== undefined && !isArray(backup.customOptions)) ||
+        (backup.gameSessions !== undefined && !isArray(backup.gameSessions)) ||
+        (backup.gameMistakes !== undefined && !isArray(backup.gameMistakes))) {
+      return { error: 'data' };
+    }
+    return { backup: backup };
+  }
+
+  function backupErrorMessage(code) {
+    if (code === 'empty') {
+      return t('settings.backupEmptyFile');
+    }
+    if (code === 'json') {
+      return t('settings.backupInvalidJson');
+    }
+    if (code === 'format') {
+      return t('settings.backupWrongFormat');
+    }
+    if (code === 'version') {
+      return t('settings.backupUnsupportedVersion');
+    }
+    return t('settings.backupInvalidData');
+  }
+
+  function mergeBookmarkLists(current, incoming) {
+    var merged = [];
+    var seen = {};
+    var i;
+    var id;
+    for (i = 0; i < current.length; i += 1) {
+      id = current[i];
+      if (!seen[id]) {
+        seen[id] = 1;
+        merged.push(id);
+      }
+    }
+    for (i = 0; i < incoming.length; i += 1) {
+      id = incoming[i];
+      if (!seen[id]) {
+        seen[id] = 1;
+        merged.push(id);
+      }
+    }
+    return merged;
+  }
+
+  function mergeHistoryIntoState(importedHistory, mode) {
+    var questionId;
+    var existing;
+    var incoming;
+    if (mode === 'replace') {
+      state.history = importedHistory;
+      return;
+    }
+    for (questionId in importedHistory) {
+      if (!hasOwn(importedHistory, questionId)) {
+        continue;
+      }
+      incoming = importedHistory[questionId];
+      existing = state.history[questionId];
+      if (!existing) {
+        state.history[questionId] = incoming;
+        continue;
+      }
+      if ((incoming.t || 0) >= (existing.t || 0)) {
+        state.history[questionId] = {
+          c: incoming.c,
+          n: (existing.n || 0) + (incoming.n || 0),
+          t: incoming.t
+        };
+        if (incoming.o || existing.o) {
+          state.history[questionId].o = incoming.o || existing.o;
+        }
+        if (incoming.p !== undefined || existing.p !== undefined) {
+          state.history[questionId].p = incoming.p !== undefined ? incoming.p : existing.p;
+        }
+        if (incoming.d !== undefined || existing.d !== undefined) {
+          state.history[questionId].d = incoming.d !== undefined ? incoming.d : existing.d;
+        }
+      } else {
+        existing.n = (existing.n || 0) + (incoming.n || 0);
+      }
+    }
+  }
+
+  function applyImportedBackup(backup, result, mode) {
+    mergeHistoryIntoState(result.history, mode);
+    if (mode === 'replace') {
+      state.bookmarks = result.bookmarks.slice(0);
+    } else {
+      state.bookmarks = mergeBookmarkLists(state.bookmarks, result.bookmarks);
+    }
+    state.backupExtras = result.extras;
+    extend(state, backupSettingsToPatch(backup.settings));
+    persist();
+    applyFontScale();
+    document.documentElement.lang = state.lang;
+  }
+
+  function buildBackupSettings() {
+    return {
+      activeLevel: contains(LEVELS, state.level) ? state.level : 'N3',
+      fontScale: Number(state.fontScale) || 1,
+      language: webLanguageToBackup(state.lang),
+      theme: contains(BACKUP_THEMES, state.theme) ? state.theme : 'BIOPHILIC',
+      themeMode: contains(BACKUP_THEME_MODES, state.themeMode) ? state.themeMode : 'DARK'
+    };
+  }
+
+  function buildBackupObject(locations, contentVersion) {
+    var extras = state.backupExtras || emptyBackupExtras();
+    var extraHistory = asArray(extras.history);
+    var extraBookmarks = asArray(extras.bookmarks);
+    var history = [];
+    var bookmarks = [];
+    var webQuestionIds = {};
+    var bookmarkMeta = {};
+    var seenBookmarks = {};
+    var questionId;
+    var location;
+    var examId;
+    var entry;
+    var bookmark;
+    var i;
+
+    for (questionId in state.history) {
+      if (!hasOwn(state.history, questionId)) {
+        continue;
+      }
+      location = locations[questionId];
+      examId = examIdFromQuestionId(questionId);
+      if (!location || !examId) {
+        continue;
+      }
+      entry = state.history[questionId] || {};
+      history.push({
+        id: 0,
+        level: location.level,
+        examId: examId,
+        mondaiId: location.mondaiId,
+        questionId: questionId,
+        isCustom: 0,
+        selectedOption: entry.o && Number(entry.o) > 0 ? Number(entry.o) : 1,
+        isCorrect: entry.c === 1 ? 1 : 0,
+        pointsEarned: entry.p !== null && entry.p !== undefined && !isNaN(Number(entry.p)) ?
+          Number(entry.p) : (entry.c === 1 ? 1 : 0),
+        durationMs: entry.d !== null && entry.d !== undefined && !isNaN(Number(entry.d)) ?
+          Number(entry.d) : 0,
+        timestamp: entry.t && Number(entry.t) > 0 ? Number(entry.t) : Legacy.now()
+      });
+      webQuestionIds[questionId] = 1;
+    }
+
+    for (i = 0; i < extraHistory.length; i += 1) {
+      entry = extraHistory[i];
+      if (!isValidBackupHistoryEntry(entry) || webQuestionIds[entry.questionId]) {
+        continue;
+      }
+      history.push(clone(entry));
+    }
+    for (i = 0; i < history.length; i += 1) {
+      history[i].id = i + 1;
+    }
+
+    for (i = 0; i < extraBookmarks.length; i += 1) {
+      bookmark = extraBookmarks[i];
+      if (isValidBackupBookmark(bookmark)) {
+        bookmarkMeta[bookmark.questionId] = bookmark;
+      }
+    }
+
+    for (i = 0; i < state.bookmarks.length; i += 1) {
+      questionId = state.bookmarks[i];
+      location = locations[questionId];
+      examId = examIdFromQuestionId(questionId);
+      if (!location || !examId || seenBookmarks[questionId]) {
+        continue;
+      }
+      bookmark = bookmarkMeta[questionId];
+      seenBookmarks[questionId] = 1;
+      bookmarks.push({
+        questionId: questionId,
+        level: location.level,
+        examId: examId,
+        mondaiId: location.mondaiId,
+        isCustom: 0,
+        notes: bookmark && bookmark.notes !== undefined ? bookmark.notes : null,
+        createdAt: bookmark && Number(bookmark.createdAt) > 0 ? Number(bookmark.createdAt) : Legacy.now()
+      });
+    }
+
+    for (i = 0; i < extraBookmarks.length; i += 1) {
+      bookmark = extraBookmarks[i];
+      if (!isValidBackupBookmark(bookmark) || seenBookmarks[bookmark.questionId]) {
+        continue;
+      }
+      if (locations[bookmark.questionId] && Number(bookmark.isCustom) !== 1) {
+        continue;
+      }
+      seenBookmarks[bookmark.questionId] = 1;
+      bookmarks.push(clone(bookmark));
+    }
+
+    return {
+      format: BACKUP_FORMAT,
+      version: BACKUP_VERSION,
+      createdAt: Legacy.now(),
+      appVersion: 'web-' + (window.JLPTLegacy && window.JLPTLegacy.version ? window.JLPTLegacy.version : '1.0.0'),
+      contentVersion: contentVersion || '',
+      settings: buildBackupSettings(),
+      history: history,
+      bookmarks: bookmarks,
+      customPassages: copyArray(extras.customPassages),
+      customQuestions: copyArray(extras.customQuestions),
+      customOptions: copyArray(extras.customOptions),
+      gameSessions: copyArray(extras.gameSessions),
+      gameMistakes: copyArray(extras.gameMistakes)
+    };
+  }
+
+  function showBackupError(host, message) {
+    clearChildren(host);
+    host.appendChild(el('p', { 'class': 'bad-text small', text: message }));
+  }
+
+  function renderBackupPreview(host, fileName, backup, result, currentVersion) {
+    var box = el('div', { 'class': 'backup-preview' });
+    var rows = el('div', { 'class': 'data-list' });
+    var extraCount = result.counts.customPassages + result.counts.customQuestions +
+      result.counts.customOptions + result.counts.gameSessions + result.counts.gameMistakes;
+
+    function addRow(label, value) {
+      rows.appendChild(el('div', {}, [
+        el('span', { 'class': 'muted', text: label }),
+        el('strong', { text: String(value) })
+      ]));
+    }
+
+    box.appendChild(el('h3', { text: t('settings.backupPreview') }));
+    box.appendChild(el('p', { 'class': 'muted small', text: fileName }));
+    addRow(t('settings.backupCreated'), formatBackupDate(backup.createdAt));
+    addRow(t('settings.backupHistory'), result.counts.historyEntries);
+    addRow(t('settings.backupQuestions'), result.counts.importedQuestions);
+    addRow(t('settings.backupBookmarks'), result.counts.bookmarks);
+    if (result.counts.skippedHistory || result.counts.skippedBookmarks) {
+      addRow(t('settings.backupSkipped'), result.counts.skippedHistory + result.counts.skippedBookmarks);
+    }
+    if (extraCount) {
+      addRow(t('settings.backupExtras'), extraCount);
+    }
+    box.appendChild(rows);
+
+    if (backup.contentVersion && currentVersion && backup.contentVersion !== currentVersion) {
+      box.appendChild(el('p', { 'class': 'backup-warning small', text: t('settings.backupMismatch') }));
+    }
+
+    box.appendChild(el('div', { 'class': 'button-row' }, [
+      button(t('settings.backupMerge'), function () {
+        applyImportedBackup(backup, result, 'merge');
+        clearChildren(host);
+        toast(t('settings.backupImported'));
+        render();
+      }, 'btn btn-small btn-primary'),
+      button(t('settings.backupReplace'), function () {
+        if (!confirmAction(t('settings.backupReplaceConfirm'))) {
+          return;
+        }
+        applyImportedBackup(backup, result, 'replace');
+        clearChildren(host);
+        toast(t('settings.backupImported'));
+        render();
+      }, 'btn btn-small btn-danger'),
+      button(t('common.cancel'), function () {
+        clearChildren(host);
+      }, 'btn btn-small btn-ghost')
+    ]));
+
+    clearChildren(host);
+    host.appendChild(box);
+  }
+
+  function prepareBackupImport(file, host) {
+    clearChildren(host);
+    host.appendChild(el('p', { 'class': 'muted small', text: t('common.loading') }));
+    readTextFile(file, function (readError, text) {
+      var parsed;
+      if (readError) {
+        showBackupError(host, t('settings.backupReadFailed'));
+        return;
+      }
+      parsed = parseBackupText(text);
+      if (parsed.error) {
+        showBackupError(host, backupErrorMessage(parsed.error));
+        return;
+      }
+      getMondaiIndex(function (indexError, index) {
+        if (indexError) {
+          showBackupError(host, t('common.error'));
+          return;
+        }
+        getWebContentVersion(function (versionError, currentVersion) {
+          var locations = getQuestionLocations(index);
+          var result = convertBackupToWeb(parsed.backup, locations);
+          renderBackupPreview(host, file.name, parsed.backup, result, currentVersion);
+        });
+      });
+    });
+  }
+
+  function exportBackupFile() {
+    toast(t('settings.backupPreparing'));
+    getMondaiIndex(function (indexError, index) {
+      if (indexError) {
+        toast(t('settings.backupExportFailed'));
+        return;
+      }
+      getWebContentVersion(function (versionError, contentVersion) {
+        var locations = getQuestionLocations(index);
+        var backup = buildBackupObject(locations, contentVersion);
+        var text;
+        try {
+          text = stringifyPretty(backup);
+        } catch (stringifyError) {
+          toast(t('settings.backupExportFailed'));
+          return;
+        }
+        if (!downloadText(backupFileName(), text)) {
+          toast(t('settings.backupDownloadFailed'));
+          return;
+        }
+        toast(t('settings.backupExported'));
+      });
+    });
+  }
+
   /* ---------- settings view ---------- */
 
   function renderSettings(route, levels, done) {
@@ -4049,6 +4918,8 @@
     var languageButtons = [];
     var levelButtons = [];
     var fontButtons = [];
+    var backupFileInput;
+    var backupPreviewBox;
     var values = historyValues();
     var answered = values.length;
     var correct = 0;
@@ -4131,6 +5002,30 @@
         applyFontScale();
         render();
       }, 'btn btn-danger btn-small')
+    ]));
+    backupFileInput = el('input', { type: 'file', accept: '.json,application/json', 'class': 'hidden' });
+    bindEvent(backupFileInput, 'change', function () {
+      var file = backupFileInput.files && backupFileInput.files[0];
+      backupFileInput.value = '';
+      if (file) {
+        prepareBackupImport(file, backupPreviewBox);
+      }
+    });
+    backupPreviewBox = el('div', { 'class': 'backup-preview-host' });
+    root.appendChild(card('settings-card', [
+      el('h2', { text: t('settings.backup') }),
+      el('p', { 'class': 'muted small', text: t('settings.backupHelp') }),
+      el('div', { 'class': 'button-row' }, [
+        button(t('settings.backupExport'), function () {
+          exportBackupFile();
+        }, 'btn btn-small btn-primary'),
+        button(t('settings.backupImport'), function () {
+          backupFileInput.click();
+        }, 'btn btn-small btn-outline')
+      ]),
+      backupFileInput,
+      backupPreviewBox,
+      el('p', { 'class': 'muted small', text: t('settings.backupNote') })
     ]));
     root.appendChild(card('settings-card', [
       el('h2', { text: t('settings.about') }),

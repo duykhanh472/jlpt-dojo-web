@@ -803,6 +803,24 @@ p { margin: 0 0 10px; }
 
 .data-list > div > strong { text-align: right; }
 
+.backup-preview {
+  margin: 12px 0;
+  padding: 12px;
+  border: 1px solid #c9d3dd;
+  background: #f7f9fb;
+}
+
+.backup-preview h3 {
+  margin: 0 0 6px;
+  font-size: 15px;
+}
+
+.backup-preview .button-row {
+  margin-top: 10px;
+}
+
+.backup-warning { color: #8a5a00; }
+
 .settings-level-picker .btn {
   min-width: 64px;
   padding: 8px 18px;
