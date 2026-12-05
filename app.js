@@ -682,7 +682,7 @@
     'common.of': '/',
     'common.none': 'Không có',
     'common.open': 'Mở',
-    'nav.study': 'Học',
+    'nav.study': 'Học / Luyện tập',
     'nav.exams': 'Thi thử',
     'nav.progress': 'Tiến trình',
     'nav.settings': 'Cài đặt',
@@ -2288,7 +2288,6 @@
       var isListening;
       var practiceTarget;
       var reviewButton;
-      var cardActions;
 
       if (error) {
         done(error, null);
@@ -2347,25 +2346,26 @@
               };
             }(info.mondai_id, s.mistakes)), 'btn btn-small btn-outline') : null;
 
-          cardActions = el('div', { 'class': 'card-actions' }, [
-            button(isListening ? t('listening.fullTest') : t('home.practice'), (function (target) {
-              return function () {
-                go(target);
-              };
-            }(practiceTarget)), 'btn btn-primary btn-small'),
-            reviewButton
-          ]);
-
           root.appendChild(card('mondai-card', [
-            el('div', { 'class': 'mondai-head' }, [
-              el('span', { 'class': 'mondai-num', text: circled(info.mondai_num) }),
-              el('strong', { text: info.name_jp }),
-              el('span', { 'class': 'spacer' }),
-              pill(s.answered + '/' + s.total, s.total > 0 && s.answered === s.total ? 'done' : '')
+            el('div', { 'class': 'mondai-main' }, [
+              el('div', { 'class': 'mondai-info' }, [
+                el('div', { 'class': 'mondai-title-row' }, [
+                  el('span', { 'class': 'mondai-num', text: circled(info.mondai_num) }),
+                  el('strong', { 'class': 'mondai-title', text: info.name_jp })
+                ]),
+                el('p', { 'class': 'muted small desc', text: info.name_vi })
+              ]),
+              el('div', { 'class': 'mondai-side' }, [
+                pill(s.answered + '/' + s.total, s.total > 0 && s.answered === s.total ? 'done' : ''),
+                button(isListening ? t('listening.fullTest') : t('home.practice'), (function (target) {
+                  return function () {
+                    go(target);
+                  };
+                }(practiceTarget)), 'btn btn-primary btn-small'),
+                reviewButton
+              ])
             ]),
-            el('p', { 'class': 'muted small desc', text: info.name_vi }),
-            progressBar(ratio),
-            cardActions
+            progressBar(ratio)
           ]));
         }
       }
@@ -2429,11 +2429,13 @@
             text: session.total_questions + ' ' + t('common.questions') + ' · ' + counts.join(' · ')
           })
         ]),
-        button(t('exams.start'), (function (examId) {
-          return function () {
-            go('/exam/' + level + '/' + examId);
-          };
-        }(session.exam_id)), 'btn btn-small btn-primary')
+        el('div', { 'class': 'exam-row-action' }, [
+          button(t('exams.start'), (function (examId) {
+            return function () {
+              go('/exam/' + level + '/' + examId);
+            };
+          }(session.exam_id)), 'btn btn-small btn-primary')
+        ])
       ]));
     }
 
@@ -2548,9 +2550,11 @@
       var nextButton;
 
       root.appendChild(el('header', { 'class': 'drill-header' }, [
-        button('‹', function () {
-          go('/');
-        }, 'icon-btn'),
+        el('div', { 'class': 'back-cell' }, [
+          button('‹', function () {
+            go('/');
+          }, 'icon-btn')
+        ]),
         el('div', { 'class': 'drill-heading' }, [
           el('h1', { text: title }),
           el('p', { 'class': 'muted small', text: modeLabel })
@@ -2684,12 +2688,7 @@
             labels = optionLabels;
 
             cardEl = card('question-card', [
-              el('div', { 'class': 'question-meta' }, [
-                el('span', {
-                  'class': 'pill',
-                  text: isPassage ? (t('drill.question') + ' ' + (qi + 1)) : t('drill.question')
-                }),
-                el('span', { 'class': 'spacer' }),
+              el('div', { 'class': 'question-tools' }, [
                 bookmarkButton
               ]),
               question.images && question.images.length ?
@@ -2784,7 +2783,7 @@
         clearChildren(body);
         body.appendChild(el('div', { 'class': 'row between drill-unit-head' }, [
           el('span', {
-            'class': 'pill',
+            'class': 'muted small',
             text: (isPassage ? t('drill.passageUnit') : t('drill.question')) + ' ' + (index + 1) + '/' + batch.length
           }),
           el('span', { 'class': 'muted small', text: sessionLabel(questionSession(first)) })
@@ -2918,9 +2917,11 @@
 
       function backHeader(title, target) {
         return el('header', { 'class': 'page-header with-back' }, [
-          button('‹', function () {
-            go(target);
-          }, 'icon-btn'),
+          el('div', { 'class': 'back-cell' }, [
+            button('‹', function () {
+              go(target);
+            }, 'icon-btn')
+          ]),
           el('div', [
             el('h1', { text: title }),
             el('p', { 'class': 'muted', text: sessionLabel(session) })
@@ -3025,12 +3026,14 @@
             el('strong', { text: sessionLabel(session) }),
             el('p', { 'class': 'muted small', text: all.length + ' ' + t('common.questions') })
           ]),
-          timer,
-          button(t('exams.submit'), function () {
-            if (confirmAction(t('exams.submitConfirm'))) {
-              finish(false);
-            }
-          }, 'btn btn-small btn-primary')
+          el('div', { 'class': 'exam-bar-actions' }, [
+            timer,
+            button(t('exams.submit'), function () {
+              if (confirmAction(t('exams.submitConfirm'))) {
+                finish(false);
+              }
+            }, 'btn btn-small btn-primary')
+          ])
         ]);
 
         clearChildren(root);
@@ -3130,7 +3133,7 @@
           unitHead = el('div', { 'class': 'row between exam-unit-head' }, [
             el('div', {}, [
               el('span', {
-                'class': 'pill',
+                'class': 'muted small',
                 text: (isPassage ? t('drill.passageUnit') : t('exams.questionNav')) +
                   ' ' + (current + 1) + '/' + ordered.length
               }),
@@ -3165,16 +3168,7 @@
 
           for (k = 0; k < questionViews.length; k += 1) {
             view = questionViews[k];
-            questionChildren = [
-              el('div', { 'class': 'question-meta' }, [
-                el('span', {
-                  'class': 'pill',
-                  text: isPassage && unit.questions.length > 1 ?
-                    (t('drill.question') + ' ' + (k + 1) + '/' + unit.questions.length) :
-                    t('drill.question')
-                })
-              ])
-            ];
+            questionChildren = [];
             if (view.q.images && view.q.images.length) {
               questionChildren.push(el('p', {
                 'class': 'image-note muted small',
@@ -3413,9 +3407,11 @@
     var info;
 
     root.appendChild(el('header', { 'class': 'page-header with-back' }, [
-      button('‹', function () {
-        go('/exams/' + level);
-      }, 'icon-btn'),
+      el('div', { 'class': 'back-cell' }, [
+        button('‹', function () {
+          go('/exams/' + level);
+        }, 'icon-btn')
+      ]),
       el('div', [
         el('h1', { text: t('listening.title') }),
         el('p', { 'class': 'muted', text: t('listening.selectExam') })
@@ -3462,11 +3458,13 @@
                 ' ' + t('common.questions') + ' · ' + (session.listening_track_layout || '')
             })
           ]),
-          button(t('home.practice'), (function (examId) {
-            return function () {
-              go('/listening/' + level + '/' + examId);
-            };
-          }(session.exam_id)), 'btn btn-small btn-primary')
+          el('div', { 'class': 'exam-row-action' }, [
+            button(t('home.practice'), (function (examId) {
+              return function () {
+                go('/listening/' + level + '/' + examId);
+              };
+            }(session.exam_id)), 'btn btn-small btn-primary')
+          ])
         ]));
       }
 
@@ -3681,11 +3679,7 @@
             }
 
             testBody.appendChild(card('question-card listening-question', [
-              el('div', { 'class': 'row between' }, [
-                el('span', {
-                  'class': 'pill',
-                  text: t('drill.question') + ' ' + (question.order || (k + 1))
-                }),
+              el('div', { 'class': 'question-tools' }, [
                 bookmarkButton
               ]),
               question.images && question.images.length ?
@@ -4085,7 +4079,7 @@
         levelButtons.push(button(level, function () {
           patchState({ level: level });
           render();
-        }, 'btn btn-small ' + (st.level === level ? 'btn-primary' : 'btn-outline')));
+        }, 'btn ' + (st.level === level ? 'btn-primary' : 'btn-outline')));
       }(LEVELS[i]));
     }
 
@@ -4100,12 +4094,12 @@
     }
 
     root.appendChild(card('settings-card', [
-      el('h2', { text: t('settings.language') }),
-      el('div', { 'class': 'button-row' }, languageButtons)
+      el('h2', { text: t('settings.level') }),
+      el('div', { 'class': 'button-row settings-level-picker' }, levelButtons)
     ]));
     root.appendChild(card('settings-card', [
-      el('h2', { text: t('settings.level') }),
-      el('div', { 'class': 'button-row' }, levelButtons)
+      el('h2', { text: t('settings.language') }),
+      el('div', { 'class': 'button-row' }, languageButtons)
     ]));
     root.appendChild(card('settings-card', [
       el('h2', { text: t('settings.font') }),
@@ -4202,31 +4196,18 @@
 
   function applyFontScale() {
     var scale = getState().fontScale || 1;
-    var fontButton = document.getElementById('font-btn');
     if (document.body) {
       document.body.style.zoom = String(scale);
-    }
-    if (fontButton) {
-      setText(fontButton, scale === 1 ? 'A' : 'A+');
-      fontButton.setAttribute('aria-label', t('settings.font') + ' ' + scale);
     }
   }
 
   function updateChrome(route) {
-    var levelButtons = qsa('.level-btn');
     var navItems = qsa('.nav-item');
     var i18nNodes = qsa('[data-i18n]');
-    var langButton = document.getElementById('lang-btn');
     var i;
 
-    for (i = 0; i < levelButtons.length; i += 1) {
-      toggleClass(levelButtons[i], 'active', levelButtons[i].getAttribute('data-level') === getState().level);
-    }
     for (i = 0; i < navItems.length; i += 1) {
       toggleClass(navItems[i], 'active', navItems[i].getAttribute('data-nav') === navFor(route));
-    }
-    if (langButton) {
-      setText(langButton, getLang().toUpperCase());
     }
     for (i = 0; i < i18nNodes.length; i += 1) {
       setText(i18nNodes[i], t(i18nNodes[i].getAttribute('data-i18n')));
@@ -4293,76 +4274,6 @@
   }
 
   function setupChrome() {
-    var levelSwitch = document.getElementById('level-switch');
-    var langButton = document.getElementById('lang-btn');
-    var fontButton = document.getElementById('font-btn');
-    var bottomNav = qsa('.bottom-nav')[0];
-
-    if (levelSwitch) {
-      bindEvent(levelSwitch, 'click', function (event) {
-        var target = closestAttr(eventTarget(event), 'data-level');
-        var route;
-        if (!target) {
-          return;
-        }
-        patchState({ level: target.getAttribute('data-level') });
-        route = parseRoute();
-        if (route.level && (route.name === 'drill' || route.name === 'exams' ||
-            route.name === 'exam' || route.name === 'listening')) {
-          route.level = target.getAttribute('data-level');
-          go(routePath(route));
-        } else {
-          render();
-        }
-      });
-    }
-
-    if (langButton) {
-      bindEvent(langButton, 'click', function () {
-        var codes = [];
-        var current = getLang();
-        var position;
-        var i;
-        for (i = 0; i < LANGUAGES.length; i += 1) {
-          codes.push(LANGUAGES[i][0]);
-        }
-        position = indexOf(codes, current);
-        setLang(codes[(position + 1) % codes.length]);
-        render();
-      });
-    }
-
-    if (fontButton) {
-      bindEvent(fontButton, 'click', function () {
-        var steps = [1, 1.15, 1.3];
-        var current = getState().fontScale || 1;
-        var next = steps[(indexOf(steps, current) + 1) % steps.length];
-        patchState({ fontScale: next });
-        applyFontScale();
-        if (parseRoute().name === 'settings') {
-          render();
-        }
-      });
-    }
-
-    if (bottomNav) {
-      bindEvent(bottomNav, 'click', function (event) {
-        var target = closestAttr(eventTarget(event), 'data-nav');
-        var level = getState().level;
-        var targets;
-        if (!target) {
-          return;
-        }
-        targets = {
-          study: '/',
-          exams: '/exams/' + level,
-          progress: '/progress',
-          settings: '/settings'
-        };
-        go(targets[target.getAttribute('data-nav')] || '/');
-      });
-    }
-
     Legacy.bindEvent(window, 'hashchange', render);
   }
 
